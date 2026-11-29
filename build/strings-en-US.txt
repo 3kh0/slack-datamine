@@ -6086,6 +6086,7 @@ cmd_handlers.6136956: *{user}* is a Single-Channel Guest and can’t be added to
 cmd_handlers.f79fa90: *{user}* is already in {maxChannels} channels, the limit for Frontline members.
 cmd_handlers.1445fa3: *{user}* is not a member of any workspaces associated with this channel.
 cmd_handlers.1b0cf3b: *{user}* is not a member of this {channel}.
+cmd_handlers.40cb978: *{user}* is not a member of {team_name}.
 cmd_handlers.90bc356: *{user}* is not a member of {workspaces}.
 cmd_handlers.0f23d79: @user
 cmd_handlers.3ddd73e: A GIF is worth a thousand words
@@ -6093,6 +6094,7 @@ cmd_handlers.04f117d: A valid 6 character hex code is required, like `FF0000`.
 cmd_handlers.760ffa6: A valid channel name is required.
 cmd_handlers.965d031: A valid member name is required.
 cmd_handlers.9d1fea6: All members of this workspace are meant to be in *{channel}*, so you won’t be able to remove anyone.
+cmd_handlers.86d86f2: All of the users in that user group are already in this channel.
 cmd_handlers.6fb2dc2: Attach a GIF is not enabled.
 cmd_handlers.50902f1: Channel names can’t contain spaces, periods, or most punctuation. Try again?
 cmd_handlers.d45b36b: Direct messages don’t even have a name! Ergo, regrettably, you can’t change it.
@@ -6100,6 +6102,8 @@ cmd_handlers.76673e4: GIFs can’t be shared in this huddle.
 cmd_handlers.10ebbe9: Go to Agents Tab
 cmd_handlers.8374304: Hmm, something went wrong. Try again?
 cmd_handlers.9057f2b: I couldn’t find a channel named “{channel_name}”, sorry!
+cmd_handlers.34c0a87: It looks like *{user}* isn’t in an IDP group connected to {formattedChannelName}, so it’s not possible to add them to this channel.
+cmd_handlers.ae0b4cf: It looks like this user group has some users who aren’t in an IDP group connected to {formattedChannelName}, so it’s not possible to add them to this channel.
 cmd_handlers.d349d66: I’ve collapsed all files in this channel for you.
 cmd_handlers.161691d: I’ve expanded all files in this channel for you.
 cmd_handlers.2990f28: Leave a channel
@@ -6122,6 +6126,7 @@ cmd_handlers.eb3dc7d: This channel can’t be renamed.
 cmd_handlers.c874049: This channel doesn’t allow guests
 cmd_handlers.d0facb9: This command is not available in this channel
 cmd_handlers.a9adb27: To add people to a private channel, invite them separately from apps and user groups.
+cmd_handlers.7b6476c: We can’t add anyone from *{userGroupName}* right now. They’ll need to join an associated workspace before they can access this channel.
 cmd_handlers.046d784: We only added some members of *{userGroupName}* to this channel. Unfortunately, we couldn’t add everyone because they need to be a member of an associated workspace.
 cmd_handlers.1d71027: You can’t remove anyone from *{channel}* while it is archived.
 cmd_handlers.9842b65: You can’t remove someone from a direct message.
@@ -6165,6 +6170,7 @@ cmd_handlers.784d745: shortcuts
 cmd_handlers.58f9e3c: this agent
 cmd_handlers.b415e16: topic
 cmd_handlers.f2a8775: your message
+cmd_handlers.8f8cc8c: {user} is already in this channel.
 coachmarks.45d891b: Just type and press Enter
 coachmarks.326fe72: Your coworkers will see your messages when they join. Feel free to use your own words instead!
 code-channel-pr-comments.63bd63f: PR feedback
@@ -19187,6 +19193,16 @@ referral_welcome_modal.5780530: Search the way you speak
 referral_welcome_modal.68e3b0d: Use Slack’s built-in AI in a channel
 referral_welcome_modal.a35975b: Welcome to Slack
 referral_welcome_modal.c5bccc1: Your team now has access to advanced AI and other premium features, through your {partnerName} partnership discount.
+refreshed_header.8559034: Already have an account?
+refreshed_header.3f4f547: Create an account
+refreshed_header.2f63cb0: Don’t have an account yet?
+refreshed_header.c2d7919: Missing something?
+refreshed_header.3cd1f50: New to Slack?
+refreshed_header.b8cc542: New to Slack’s Developer Program?
+refreshed_header.778d7f5: Setup {stepNumber} of {totalStepsCount}
+refreshed_header.2ba4023: Sign Up
+refreshed_header.b33149e: Sign in instead
+refreshed_header.5eaf09a: Sign in to another account
 related-messages.f1702b4: Messages
 rename_team_in_client.77dfd21: Cancel
 rename_team_in_client.efc007a: Save
@@ -21978,7 +21994,9 @@ sidekicks.d7e0376: Test in Private Channel
 sidekicks.91b8a1c: Testing <@{agentUserId}> before it joins <#{targetChannelId}>.
 sidekicks.c1a01a8: Untitled Sidekick
 sidekicks.8bdf057: Upload
+sign_in.95b60f3: <a>Having trouble finding your code?</a>
 sign_in.285cc7f: An unknown error occurred.
+sign_in.b5141bd: Apologies! There were too many SMS message requests in a short period, so you’ll have to wait a moment to try again.
 sign_in.bff237b: Check the list of emergency backup codes provided when setting up 2FA.
 sign_in.ca75faa: Check your authentication app for your code.
 sign_in.7b32b21: Enter the code from your two-factor authentication app or SMS
@@ -21996,11 +22014,14 @@ sign_in.3804780: Use Emergency Backup Code
 sign_in.9ad3e75: We don’t recognize this browser
 sign_in.ace54f0: We don’t recognize this device
 sign_in.ab7d3bf: We hate to be a bother, but we need to do our due diligence to keep your account safe. Please enter the code we’ve just sent to {emailAddress} below to complete your sign-in.
+sign_in.77bf938: We’ve detected too many failed attempts to enter a code. For safety we’ve reset your password. Please check your email for further information.
 sign_in.a5e1ad4: We’ve sent a fresh code to your phone for signing into <strong>{teamName}</strong>.
 sign_in.27a8835: We’ve sent a fresh code to {emailAddress} for signing into <strong>{teamName}</strong>.
 sign_in.2356a8a: We’ve sent an authentication code to your backup phone <br></br> for signing into <strong>{teamName}</strong>.
 sign_in.2e07187: We’ve sent an authentication code to your phone for signing into <strong>{teamName}</strong>.
 sign_in.cfe2082: You're already signed in to {loggedInTeams, plural, =1 {this workspace} other {these workspaces}}:
+sign_in.b2d3d1e: Your two-factor authentication code was incorrect. Please try again.
+sign_in.7773426: You’ve been trying to log in too often. Wait a few minutes and try again.
 sign_in.8a4d4bf: {codeLength}-digit confirmation code
 signout.77dfd21: Cancel
 signout.aea3b5d: Choose how you’d like to leave:
@@ -26027,6 +26048,7 @@ snippet-dialog.e542903: Sharing snippet in a thread
 snippet-dialog.e83add9: Sorry, something went wrong with saving your changes. Try again in a moment.
 snippet-dialog.932fc13: Title (optional)
 snippet-dialog.3deb745: Type
+snippet-dialog.621521f: Untitled
 snippet-dialog.c3447e7: Wrap
 snippet-dialog.0f821a5: Yes, Discard the Changes
 snippet-dialog.bdfa8e1: snippet.txt
