@@ -1562,7 +1562,6 @@ ai_apps.175130e: Small: 7 members, 7 channels
 ai_apps.8d886c0: Something went wrong
 ai_apps.4244e82: Something went wrong. Try again.
 ai_apps.a2a5bde: Sort by
-ai_apps.991ef42: Start A Chat
 ai_apps.bc06330: Start new chat
 ai_apps.4641d34: That sample data is not available.
 ai_apps.7aa4aa0: The original Slack sidekick
@@ -1964,6 +1963,7 @@ app_details.1d06648: {appName} is installed on {teamName}
 app_details.2a4c7f0: ‘{appName}’ will be able to do
 app_details.96cb78d: ‘{appName}’ will be able to view
 app_dialog.b16c7ac: (optional)
+app_dialog.0997bad: Header Icon
 app_dialog.2dacf65: Submit
 app_dialog.ab90d9d: This field is required.
 app_dialog.26dc55d: We had some trouble connecting. <a>Try again?</a>
@@ -2087,7 +2087,6 @@ app_space.ad086cf: Read more
 app_space.db56b97: Remove from VIP
 app_space.0ff0210: Report this app
 app_space.b15fe11: Screenshot of {appName}
-app_space.597b635: Screenshots
 app_space.4c852b2: Show less
 app_space.090ec5f: Tasks
 app_space.bf33461: Video of {appName}
@@ -4675,7 +4674,6 @@ channel_details.03cd6f5: {count, plural, =1 {# member} other {# members}}
 channel_details.0829a45: {count, plural, =1 {# skill in this set is inactive (channel limit)} other {# skills in this set are inactive (channel limit)}}
 channel_details.f55bdcf: {count, plural, =1 {# tool available} other {# tools available}}
 channel_details.57ca87c: {count, plural, =1 {Workspace} other {Workspaces}}
-channel_details.360fffb: {count, plural, one {# pending request to join} other {# pending requests to join}}
 channel_details.ca25627: {count, plural, one {# request to join} other {# requests to join}}
 channel_details.5dcd9ca: {count, plural, one {Approve # person?} other {Approve # people?}}
 channel_details.688bdd8: {count, plural, one {Ignore # request?} other {Ignore # requests?}}
@@ -5170,13 +5168,13 @@ channel_sidebar.cf4e4cb: Can’t score with a model named {model}. Check the nam
 channel_sidebar.8703a74: Catch up
 channel_sidebar.879f0b1: Channel
 channel_sidebar.610e4cf: Channel invitations
+channel_sidebar.8f4f417: Channel sections keep related conversations close together.
 channel_sidebar.18e03e2: Channels
 channel_sidebar.876d683: Choose what to pin…
 channel_sidebar.130cd7f: Classic
 channel_sidebar.fb99bef: Clear out the clutter and hide {numMutedChannels} {numMutedChannels, plural, =1 {muted channel} other {muted channels}} from view. They’ll only pop up again if someone mentions you.
 channel_sidebar.247fd63: Clear selection
 channel_sidebar.a46f533: Close split view
-channel_sidebar.af6f23d: Close workflow
 channel_sidebar.adac693: Code
 channel_sidebar.49bcd35: Code channel
 channel_sidebar.dd6947b: Code channels
@@ -5202,6 +5200,7 @@ channel_sidebar.e0bc011: Currently in {sectionName}
 channel_sidebar.2e3bede: Custom model
 channel_sidebar.dda3472: Custom sections are no longer available
 channel_sidebar.0e8e35d: DMs
+channel_sidebar.53ff6d0: Daily tools
 channel_sidebar.d536cfe: Delete message?
 channel_sidebar.216d02b: Deleted {channelSection}.
 channel_sidebar.fc7f864: Direct message
@@ -5368,6 +5367,7 @@ channel_sidebar.d2f1882: Press {keys} to find or create a channel
 channel_sidebar.13aedf8: Press {keys} to find or create a direct message. Press delete to remove a direct message from the sidebar
 channel_sidebar.886cbff: Priority
 channel_sidebar.dcfabac: Private channel
+channel_sidebar.80b1a07: Ready to get organized?
 channel_sidebar.76eec76: Recent
 channel_sidebar.f9957cc: Recent apps
 channel_sidebar.95c6a85: Recent files
@@ -5425,9 +5425,9 @@ channel_sidebar.ccb8204: Show recents
 channel_sidebar.0f38ffa: Show {count} more
 channel_sidebar.8f30fab: Showing all channels.
 channel_sidebar.64cdad7: Showing all code channels.
-channel_sidebar.29211e0: Showing fewer canvases and lists.
 channel_sidebar.5f4cc99: Showing fewer code channels.
-channel_sidebar.c868907: Showing more canvases and lists.
+channel_sidebar.4bfd7d8: Showing fewer conversations in this section.
+channel_sidebar.11753b8: Showing more conversations in this section.
 channel_sidebar.740ce0a: Sidebar view
 channel_sidebar.87b8077: Slack Connect invitation
 channel_sidebar.9fbb94b: Slackbot
@@ -5533,15 +5533,12 @@ channel_sidebar.f9ecef2: shared channel
 channel_sidebar.8af56de: you
 channel_sidebar.6e201aa: {agentName} conversations
 channel_sidebar.879b0c2: {agentName} needs input
-channel_sidebar.f430633: {appName}, opens in app marketplace
 channel_sidebar.6db181e: {authorName}: {preview}
 channel_sidebar.c2c005b: {badgeCount} unread {badgeCount, plural, =1 {invite} other {invites}}
 channel_sidebar.e8c2ea0: {channelCount,plural, =1 {{channelCount} group channel} other {{channelCount} group channels}}
-channel_sidebar.3df1ef7: {channelName}, {count, plural, =1 {# mention} other {# mentions}}
 channel_sidebar.2d891d6: {channel}, failed to send message
 channel_sidebar.57c546d: {count, plural, =1 {# file} other {# files}}
 channel_sidebar.12f139d: {count, plural, =1 {# mention} other {# mentions}}
-channel_sidebar.3ac3e22: {count, plural, =1 {# mention} other {# mentions}} in a channel you haven’t joined
 channel_sidebar.accd9c4: {count, plural, =1 {# new message} other {# new messages}}
 channel_sidebar.2743d1b: {count, plural, =1 {# unread message} other {# unread messages}}
 channel_sidebar.c5e835b: {count, plural, one {View # more draft} other {View # more drafts}}
@@ -5552,7 +5549,6 @@ channel_sidebar.8b35716: {hours, plural, =1 {# hour} other {# hours}}
 channel_sidebar.82badf9: {maxPicks} of {maxPicks} selected. Uncheck a conversation to pick a different one.
 channel_sidebar.09a22c2: {minutes} min
 channel_sidebar.26d4d69: {name} (you)
-channel_sidebar.5934935: {name}, Slack Connect invitation
 channel_sidebar.a9d2f4b: {numFiles, plural, =1 {# file} other {# files}}
 channel_sidebar.3b2e865: {numMutedChannels} channels are now hidden
 channel_sidebar.835c272: {numSelected} of {maxPicks} selected
@@ -5846,6 +5842,7 @@ classic_nav.c47ae15: Help
 classic_nav.c05ea34: Help, with {unreads, plural, =1 {# unread} other {# unreads}}
 classic_nav.eff152e: Hide workspace switcher
 classic_nav.90ccd64: History
+classic_nav.615e0f7: History Navigation
 classic_nav.8c99a8e: How does this impact your current use of Slack or how could it potentially improve your use of Slack in the future?
 classic_nav.2e29f8d: How would you describe the search results you’re seeing?
 classic_nav.a0767c2: Huddle
@@ -9954,6 +9951,7 @@ files.c043160: Clear all
 files.2dd26ad: Click to open original
 files.33b49f4: Click to view details
 files.bbfa773: Close
+files.dd6947b: Code channels
 files.9cf188d: Collapse
 files.b65463c: Connect
 files.4a7f6f5: Connect app
@@ -14154,7 +14152,6 @@ menu.80cec9c: Mute and hide
 menu.3a4727a: Mute channel
 menu.d261547: Mute conversation
 menu.ec5a2c9: Muted conversations
-menu.a22cfe2: New activity within the last 3 days
 menu.09c8ea4: New activity within the last 30 days
 menu.a388818: New window
 menu.522fe5b: No messages in at least 30 days
@@ -19893,6 +19890,7 @@ search.3a71495: Channel {channelName}
 search.18e03e2: Channels
 search.1043840: Channels are spaces for gathering all the right people, messages, files and tools. Organize them by any project, group, initiative or topic of your choosing.
 search.611a4c9: Channels you’ve joined
+search.0f64372: Cheers to {anniversaryYear, plural, one {# year} other {# years}}!
 search.29d6f91: Choose reaction from anyone
 search.1dac63d: Choose reaction from you
 search.719ea39: Clear
@@ -20621,6 +20619,7 @@ search.ab538ef: You replied
 search.b42307f: You:
 search.623ea3c: Your account could not be connected
 search.4e7015b: Your agents
+search.4307a82: Your anniversary
 search.a5e94df: Your closest collab
 search.fc16780: Your closest collabs
 search.9826b2b: Your day, organized
@@ -22287,7 +22286,6 @@ singer.11b27a9: Close a card and it waits in your card stack, sorted by when you
 singer.8962525: Close conversation
 singer.11d16ea: Close meeting controls
 singer.fa0b7b3: Close panel
-singer.cd78b1d: Close quick switcher
 singer.88d86b7: Closed
 singer.a14881f: Closing browser…
 singer.adac693: Code
@@ -22348,7 +22346,6 @@ singer.e3080a7: Couldn’t load recent threads.
 singer.ad5a095: Couldn’t load your conversations. Try again.
 singer.57c9dc8: Couldn’t mark as read. Try again.
 singer.d4df57f: Couldn’t open that conversation. Try again.
-singer.517b3bf: Couldn’t open that item. Try again.
 singer.e1f58c2: Couldn’t open this activity. Try again.
 singer.16e5c12: Couldn’t reach Speck. Nothing was sent again.
 singer.d92b74e: Couldn’t save · open the canvas to edit
@@ -22435,7 +22432,6 @@ singer.6ce6c51: Files
 singer.580b6aa: Files can’t be added to this conversation.
 singer.95b51aa: Filter Slack activity
 singer.96e5782: Filters
-singer.10a9e46: Find a conversation or file
 singer.a8af873: Find a desk lamp under $60 with good reviews
 singer.0f7d9f4: Finish dictating
 singer.2798aac: Finish dictating before leaving this message.
@@ -22687,7 +22683,6 @@ singer.6fe9f48: No audio is being recorded. Stop recording, then try again.
 singer.af99741: No audio is coming through
 singer.41f901c: No code tasks yet
 singer.bba47e1: No conversations match. Try a different name or phrase.
-singer.896f7cf: No conversations or files found.
 singer.0217856: No meetings
 singer.396cc16: No meetings today
 singer.3d8be3b: No merge conflicts
@@ -25501,6 +25496,7 @@ slackforce.a589dc7: Available once Slackbot is ready.
 slackforce.b52b36b: Back
 slackforce.5ba07a3: Below
 slackforce.1f5ee9c: Browse recent activity and full record details, and click into fields to make changes.
+slackforce.221aafb: CRM Pulse
 slackforce.291a0a5: Call
 slackforce.0a19b7e: Calls
 slackforce.77dfd21: Cancel
@@ -28455,6 +28451,7 @@ view.82542d6: Automations
 view.b52b36b: Back
 view.5999491: Back to Projects
 view.6008cbe: Briefs, tables and drafts your agent makes for this project collect here.
+view.221aafb: CRM Pulse
 view.a3f80b8: Canvas
 view.e2d397a: Canvases
 view.8703a74: Catch up
