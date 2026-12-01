@@ -125,7 +125,7 @@
 2. Paste the response below, or paste your exported memory file.
 30 seconds left. Dictation will auto-submit.
 :(F?(0,x.SR)(t,D):void 0)??
-:(L?(0,x.SR)(t,!1):void 0)??
+:(L?(0,S.SR)(t,!1):void 0)??
 :(P?(0,C.SR)(i,L):void 0)??
 :(ad?(0,eL.SR)(ej,ac):void 0)??
 :_ instanceof RegExp?
@@ -360,6 +360,7 @@ Abrir postal
 Abrir tarjeta
 Absolute Difference (days)
 Absolute Value Difference
+Accept All
 Accept All Requests
 Accept Invitation
 Accept an invite within the slack window
@@ -2527,6 +2528,7 @@ Clears all follow-up suggestions for a Slackbot AI thread
 Clears identity_links_prefs, and sets identity_links_global_prefs.date_disabled
 Clears meeting prep blocks for a calendar event by event link ID
 Clears the error state
+Clears the kept-alive audio if it still names this src
 Clears the window
 Clears workspace retrying state
 Click Singer anytime to ask.
@@ -2661,6 +2663,7 @@ Closed captions
 Closed captions (opens in a new window)
 Closed lost
 Closed stage
+Closed won this quarter
 Closing existing window before creating new one
 Closing flexpane: last message in thread deleted
 Closing flexpane: user left private channel
@@ -3367,12 +3370,14 @@ Create Your Own Skill
 Create a (or update an existing) Start from Scratch workflow with the passed new trigger
 Create a Channel
 Create a Code Channel
+Create a Custom Agent
 Create a Google Document
 Create a Google Presentation
 Create a Google Spreadsheet
 Create a Google file
 Create a Section
 Create a Session Channel
+Create a Sidekick
 Create a Slack Connect channel
 Create a Slack surface of my current pipeline
 Create a Slack surface with the latest updates from this past week
@@ -3404,7 +3409,6 @@ Create a session channel
 Create a sidebar section
 Create a skill
 Create a skill set
-Create a space to collaborate
 Create a surface
 Create a table for a project release schedule for # 
 Create a table for roles and responsibilities of people in # 
@@ -3535,6 +3539,10 @@ Curved Trapezoid
 Custom Built
 Custom Reminder
 Custom User Groups
+Custom agent results
+Custom agent tabs
+Custom agents
+Custom agents you create or co-own will appear here.
 Custom channel summary date range picker
 Custom contract
 Custom date range
@@ -5927,7 +5935,6 @@ Gets fuzzy matches for a given search term and upserts the members into redux
 Gets fuzzy matches for a given search term and upserts the team into redux
 Gets the context menu template for a display-rule section heading
 Gets the next set of members
-Gets the reason a file cannot be shared in a channel
 Gets the role members name and email for the role dashboard
 Gets the template for copy display name menu item
 Gets user group matches for a given search term
@@ -6244,6 +6251,7 @@ Hi! Good to meet you.
 Hidden Fields
 Hidden people
 Hide Advanced Settings
+Hide Changes
 Hide Page
 Hide Pinned
 Hide Singer
@@ -8966,6 +8974,8 @@ No conversations selected
 No conversations to score.
 No conversations yet
 No credit card required.
+No custom agents
+No custom agents yet
 No dashboards or surfaces have been shared in this channel yet.
 No data sources are available
 No data sources were recorded for this surface.
@@ -9038,6 +9048,7 @@ No matching agent sessions
 No matching agent threads
 No matching channels
 No matching code channels
+No matching custom agents
 No matching people
 No matching session channels
 No matching sessions or workflows
@@ -9149,7 +9160,6 @@ No selection found to apply range
 No selection found to apply range for mutation
 No session channels yet
 No sessions match these filters.
-No sessions match this filter.
 No sessions yet
 No sessions yet.
 No setup published for Slack
@@ -9739,6 +9749,7 @@ Open internal feedback
 Open invite modal with pre-populated channels
 Open item
 Open items
+Open leads by stage
 Open link
 Open list
 Open meeting details by event link ID
@@ -9834,6 +9845,7 @@ Opportunities grid
 Opportunity name is required.
 Opportunity object
 Opportunity stages
+Opportunity values by stage
 Optimal line length
 Optimistically replace admin user groups
 Optimistically update admin user groups
@@ -10895,6 +10907,7 @@ Registry predecessor disagrees with display order
 Registry successor disagrees with display order
 Reinstall it from the Slack Marketplace so Slackbot gets the access it needs.
 Reinstall to grant access
+Reject All
 Reject this approval work item
 Rejected open-link request
 Related Channels
@@ -11794,6 +11807,7 @@ Search cleared
 Search code channels
 Search connectors
 Search conversations
+Search custom agents
 Search documents
 Search emails
 Search error
@@ -12413,6 +12427,7 @@ Sets fetched state of agent sessions
 Sets insights for user
 Sets mcp servers stale flag
 Sets meeting prep blocks for a calendar event
+Sets one agent
 Sets the NUX activity tier for prompt card selection
 Sets the active channel session id
 Sets the active skills library
@@ -12434,7 +12449,7 @@ Sets the session list from a sent fetch
 Sets the session-scoped Skills browser preferences
 Sets the window that should use the focused Slackbot composer treatment
 Sets the workspace id and navigation props for the workspace user wants to switch to while it is still booting.
-Sets when the last fetch with message counts was sent
+Sets when the last fetch of one agent
 Sets whether MCP servers are currently being fetched
 Sets whether an admin is testing Slackbot as a member of their org
 Sets whether deep research mode is active for the next message
@@ -12771,6 +12786,7 @@ Sidebar header
 Sidebar organization
 Sidebar titlebar
 Sidebar width
+Sidekick Tabs
 Sidekick conversation
 Sidekick settings
 Sidekicks results
@@ -15581,7 +15597,6 @@ VIP list
 VIP messages
 VIP notification sound
 VIP unreads
-VIPs only
 Validation errors
 Validation failed.
 Validations passed in much be an object defining all param validations
@@ -16355,6 +16370,8 @@ You are one with the focus
 You are over an area that cannot be dropped on
 You are previewing Slackbot
 You are unable to join the Huddle as you do not have permission to join Huddles.
+You are using an experimental version of the Sidekicks experience
+You are using an experimental version of the custom agents experience
 You are viewing a thread from an archived channel
 You asked
 You can also choose how individual sections are sorted directly from your sidebar.
@@ -16495,6 +16512,7 @@ Your admin denied approval for this app to act on your behalf.
 Your admin has blocked access to your email account
 Your admin has disabled access to the text of messages in private channels for this trigger. Remove private channels or contact an admin to continue.
 Your admin has limited who can start new direct messages. You can still message people you already have a conversation with.
+Your admin has restricted who can edit canvases.
 Your admin has to review this first.
 Your admin turned off email logging.
 Your admin turned on apps for this channel, but none are available to you.
@@ -16510,6 +16528,7 @@ Your agency contact tagged you in #ext-agency-tyconet waiting on creative feedba
 Your agent groups related work into projects as it goes. The first one shows up here.
 Your agent keeps what it learns about you, your projects and your people here.
 Your agent sessions
+Your agents
 Your anniversary
 Your answer is ready in chat.
 Your answers show up here.
