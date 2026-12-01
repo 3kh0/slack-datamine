@@ -9,6 +9,11 @@ a11y.f641b7f: New channel invitation, {name}, {date} at {time}: {message}
 a11y.9a65a56: New channel invitation, {name}: {message}
 a11y.a919796: New channel invitation, {name}: {message} At {time}.
 a11y.5caac54: New channel invitation, {name}: {message} {date} at {time}.
+a11y.0086d46: New external invitation, at {time}: {message}
+a11y.9c274da: New external invitation, {date} at {time}: {message}
+a11y.2a789b9: New external invitation: {message}
+a11y.a48cb7b: New external invitation: {message} At {time}.
+a11y.e807692: New external invitation: {message} {date} at {time}.
 a11y.8f78fc4: New mention from {name} in {channelName}, at {time}: {message}
 a11y.0c93dae: New mention from {name} in {channelName}, {date} at {time}: {message}
 a11y.3ad2fd4: New mention from {name} in {channelName}: {message}
@@ -315,6 +320,10 @@ a11y.091f616: {channelName}, previously {previousChannelName}, {workspaceDescrip
 a11y.9b43a71: {channelName}, previously {previousChannelName}, {workspaceDescription} ({context})
 a11y.195fba1: {channelName}, {workspaceDescription}
 a11y.07bb25d: {channelName}, {workspaceDescription} ({context})
+a11y.b593a19: {invitingMemberName} from {invitingTeamName} invited you to direct message.
+a11y.378dcb8: {invitingMemberName} from {invitingTeamName} invited you to direct message: {message}.
+a11y.1bbba31: {invitingMemberName} from {invitingTeamName} invited you to {channelName}.
+a11y.2345fa8: {invitingMemberName} from {invitingTeamName} invited you to {channelName}: {message}.
 a11y.63bd77c: {name} ({context})
 a11y.175cd9a: {name} ({userInfo})
 a11y.55201e5: {name} ({userInfo}) ({context})
@@ -10893,6 +10902,7 @@ hermes_builtin_workflow_templates.782a74a: AI content review is auto-approved fo
 hermes_builtin_workflow_templates.e9cc996: AI-generated content will be reviewed before this step runs
 hermes_builtin_workflow_templates.763f352: Complete — {title}
 hermes_builtin_workflow_templates.8542fe3: Duplicate branch rules — These rules are the same as another branch. Since workflows only run on the first matching branch, consider updating the rules to make them unique.
+hermes_builtin_workflow_templates.c7c2b01: Step primary actions
 hermes_builtin_workflow_templates.4ea3d85: Step requires configuration in order to run.
 hermes_builtin_workflow_templates.e710a77: This step might not open, because a form’s response can’t carry over a branch. Add a “Send a message” step with a button at the start of this branch.
 hermes_builtin_workflow_templates.bab15db: This trigger has been restricted by an admin. Please reach out to your admin for help.
@@ -14822,6 +14832,9 @@ message-list.37f698b: Recent history in
 message-list.3144449: Start of unread messages.
 message-list.1117d9b: The very beginning
 message-list.b041e19: This is your space. Draft messages, list your to-dos, or keep links and files handy.
+message-list.eb0a751: Thread from {senderName}, {date} at {time}
+message-list.536359f: Thread from {senderName}, {date} at {time}, unread replies
+message-list.9f3a930: Threads in this channel
 message-list.24345a1: Today
 message-list.da24830: Yesterday
 message-list.485b382: separator
@@ -23170,7 +23183,6 @@ singer.cc8baf8: Some audio didn’t transcribe.
 singer.0488529: Some audio didn’t transcribe. Live answers may have gaps.
 singer.ec41d26: Some cards update on their own. The island shows what Singer is working on, so you can keep going.
 singer.d591a93: Some files couldn’t be attached. Check the message and try again.
-singer.35bb097: Someone
 singer.27c6e18: Someone else
 singer.48f88ac: Something else
 singer.81d81f0: Sometimes, it’s easier to say it.
@@ -25360,7 +25372,6 @@ slackbot-home.8f95d64: How to use Slack
 slackbot-home.722fe78: Invite your team
 slackbot-home.3cd17dc: I’m all set up with context from your team, so I can be your trusty guide for just about anything.
 slackbot-home.e0d7314: Join
-slackbot-home.d424cff: Late night session. How can I help?
 slackbot-home.1c254a4: Learn how you can use Slackbot to work faster with Salesforce
 slackbot-home.5222cc7: Learn how your team uses Slack
 slackbot-home.8544be2: Learn how {teamName} uses Slack
@@ -25368,7 +25379,6 @@ slackbot-home.b68899f: Loading calendar
 slackbot-home.6792019: Looking at {label}
 slackbot-home.15ed0bb: Meeting prep
 slackbot-home.3c48649: More room to work
-slackbot-home.14d732e: Night owl mode, {firstName}?
 slackbot-home.0217856: No meetings
 slackbot-home.396cc16: No meetings today
 slackbot-home.877e551: Not using your view as context. Turn back on anytime.
@@ -25644,6 +25654,7 @@ slackforce.af6dac7: Are you sure you want to delete this {objectLabel}? It will 
 slackforce.7a05ba9: As your team tracks deals in Slack, you’ll see record updates and activity here.
 slackforce.2b226c7: Ascending
 slackforce.310efbc: Ask Slackbot
+slackforce.ddbaba7: Ask Slackbot to create a report for exactly what you want to track, then pin it to your Slack sidebar to open anytime.
 slackforce.e5f90fb: Ask Slackbot to update details or log events.
 slackforce.acdac20: Audio
 slackforce.a589dc7: Available once Slackbot is ready.
@@ -25657,6 +25668,8 @@ slackforce.bd2615c: Can’t load email
 slackforce.f7cbc69: Can’t load email.
 slackforce.592f46e: Can’t load your activity.
 slackforce.78bb8db: Can’t load your tasks.
+slackforce.75e8b24: Can’t open Slackbot. Try again.
+slackforce.b3dd54a: Catch up on this past week
 slackforce.732c212: Change Owner
 slackforce.a158434: Change owner without saving changes?
 slackforce.9b473f2: Changes apply to everyone in this channel. A workflow that’s paused doesn’t post here, and nothing is sent later.
@@ -25712,10 +25725,14 @@ slackforce.749b73f: Couldn’t load records.
 slackforce.1dabd38: Couldn’t load related fields.
 slackforce.f5ed2fb: Couldn’t mark task complete. Try again.
 slackforce.3f4bfac: Couldn’t reopen task. Try again.
+slackforce.1b54b3b: Create a Slack surface of my current pipeline
+slackforce.2bce537: Create a Slack surface with the latest updates from this past week
 slackforce.21eebd0: Create records based on conversations found in Slack or any connected calendars and inboxes.
 slackforce.ff2eb17: Create records based on messages found in Slack or any connected calendars and inboxes.
 slackforce.9a5823c: Create records for more of your customers so you can manage your whole pipeline.
 slackforce.8387245: Create records from spreadsheets, notes, emails, or anything you want to share.
+slackforce.3cde32a: Create with Slackbot
+slackforce.320201f: Create your own sales report
 slackforce.458b688: Data was added to your Sales Tracker.
 slackforce.e88b8d1: Deal amount
 slackforce.aad1896: Deal amount ({currencySymbol})
@@ -25917,6 +25934,7 @@ slackforce.6e1e7bc: Past Activity
 slackforce.3e77087: Pause this workflow
 slackforce.c7dfb6f: Paused
 slackforce.5c57aa8: People you might know
+slackforce.b08805c: Pipeline report
 slackforce.21406f0: Please select a new owner
 slackforce.55a7307: Please select an existing account or create a new one.
 slackforce.8660dac: Please select an existing contact or create a new one.
@@ -25955,6 +25973,7 @@ slackforce.434c698: Research {recordName} in Slack
 slackforce.44c57ab: Reset
 slackforce.ae256b1: Resume this workflow
 slackforce.9f5cd8a: Retry
+slackforce.7e09bc0: Review your current pipeline
 slackforce.d663461: Run a pipeline update.
 slackforce.fcc9a72: Sales Hub is no longer available. The Salesforce org was disconnected.
 slackforce.9762a89: Sales Tracker
@@ -26032,7 +26051,6 @@ slackforce.f37703a: Slackbot found {count} records based on conversations in you
 slackforce.31881a0: Slackbot is AI and can make mistakes.
 slackforce.0e766c5: Slackbot will search in Slack and connected accounts for people and companies that might have been mentioned in a sales context. It will create new leads or opportunities based on that info.
 slackforce.e8b0dc6: Some types of records can’t be viewed in Slack. To see this list, open it in Salesforce.
-slackforce.35bb097: Someone
 slackforce.8d886c0: Something went wrong
 slackforce.bc8bb4b: Something went wrong drafting the email
 slackforce.95dc0cf: Something went wrong while converting this lead. Please try again.
@@ -26147,6 +26165,7 @@ slackforce.63e218d: We found an existing contact and account that could match th
 slackforce.5d7525d: We found an existing contact that could match this lead. Make sure it’s correct before proceeding.
 slackforce.5eac489: We were unable to delete this {objectLabel}. Salesforce sent the following message:
 slackforce.0548598: We were unable to delete this {objectLabel}. Salesforce sent the following messages:
+slackforce.ce2a925: Weekly status report
 slackforce.373984d: We’re having trouble loading this record
 slackforce.769bb19: When
 slackforce.b709e0a: When: {range}
@@ -29263,8 +29282,8 @@ workflow_builder.eb84cdf: Add a Source
 workflow_builder.5df0e8b: Add a branch
 workflow_builder.ef155f0: Add a button
 workflow_builder.e7a7ad9: Add a canvas tab to channel
-workflow_builder.e4c6fd9: Add a destination
-workflow_builder.f8c156a: Add a failure alert destination
+workflow_builder.83445b6: Add a channel
+workflow_builder.dce4ec6: Add a channel for failure alerts
 workflow_builder.f475c9e: Add a form for this step
 workflow_builder.6db0d60: Add a form for this step?
 workflow_builder.dbdffd1: Add a message step with a "Continue Workflow" button before this interactive step in order to use it.
@@ -29328,7 +29347,6 @@ workflow_builder.dfee530: After a set number of occurrences
 workflow_builder.d682699: Afternoon
 workflow_builder.0ebe23e: Agent response
 workflow_builder.64acf7e: Agents
-workflow_builder.f3bf982: Alert for every failure (similar failures grouped)
 workflow_builder.b51ebf5: Alert routing failed ({detail}). Only the owners were notified.
 workflow_builder.8dfc711: All <strong>Send to Salesforce App</strong> and <strong>Send to Sales Home</strong> steps in this workflow must have the same recipient.
 workflow_builder.3a7853c: All Salesforce steps must use an account in the same Salesforce organization.
@@ -29571,7 +29589,6 @@ workflow_builder.a406db7: Custom steps are only available with specific paid pla
 workflow_builder.81f83be: Customer support
 workflow_builder.e781c1d: Customize how to start the workflow
 workflow_builder.728298d: Daily
-workflow_builder.b0a92ef: Daily digest
 workflow_builder.c946878: Dang
 workflow_builder.59fa00f: Data Variables
 workflow_builder.196acb8: Data management
@@ -29606,6 +29623,8 @@ workflow_builder.73d8824: Delete this step?
 workflow_builder.f544858: Delete workflow
 workflow_builder.fa7cc3c: Delete {emojiName} emoji
 workflow_builder.214d485: Delete {label}
+workflow_builder.a363d06: Delete {stepTitle}
+workflow_builder.0294209: Delete {stepTitle} step
 workflow_builder.7cdc1bc: Deleted {fileType}
 workflow_builder.d46c75d: Deleting a list item
 workflow_builder.53577bb: Deny
@@ -29617,9 +29636,7 @@ workflow_builder.55f8ebc: Description
 workflow_builder.388de6f: Description (optional)
 workflow_builder.4fc1a48: Developer tools
 workflow_builder.3f1c632: Diagnose
-workflow_builder.1a1d733: Diagnose my workflow failure: workflow_id={workflow_id}, execution_id={execution_id}
 workflow_builder.1c6d938: Diagnose with Slackbot
-workflow_builder.5b2eb6e: Digest sent
 workflow_builder.c1e9003: Direct Message
 workflow_builder.7a2255d: Disable button on a certain date
 workflow_builder.36fff63: Discard
@@ -29647,8 +29664,11 @@ workflow_builder.7078538: Draft project update
 workflow_builder.d8e3981: Drafts clear and concise answers to common questions based on provided context or knowledge.
 workflow_builder.fc2d12b: Dropdown
 workflow_builder.63a3e37: Dropdown options must be unique.
+workflow_builder.972d573: Duplicate
 workflow_builder.8542fe3: Duplicate branch rules — These rules are the same as another branch. Since workflows only run on the first matching branch, consider updating the rules to make them unique.
 workflow_builder.31db64f: Duplicate workflow
+workflow_builder.26d8439: Duplicate {stepTitle}
+workflow_builder.c375233: Duplicate {stepTitle} step
 workflow_builder.ac8e719: ENTERPRISE+
 workflow_builder.24bb14b: Each form can have a maximum of {maxQuestionCount} questions
 workflow_builder.5301648: Edit
@@ -29663,6 +29683,8 @@ workflow_builder.9d3e5f5: Edit workflow segment
 workflow_builder.89b863b: Edit workflow title, description, or avatar
 workflow_builder.529c8a8: Edit {buttonName} button
 workflow_builder.3358e4f: Edit {label}
+workflow_builder.c9f602c: Edit {stepTitle}
+workflow_builder.c02427b: Edit {stepTitle} step
 workflow_builder.46d5eb7: Edit {title}
 workflow_builder.346a83a: Editor loaded
 workflow_builder.c4340df: Eek
@@ -29923,6 +29945,10 @@ workflow_builder.496db9e: Move branches here
 workflow_builder.260ff8a: Move down
 workflow_builder.52134b0: Move step here
 workflow_builder.b4f57cd: Move up
+workflow_builder.21131c0: Move {stepTitle} down
+workflow_builder.39d9764: Move {stepTitle} step down
+workflow_builder.e06f04e: Move {stepTitle} step up
+workflow_builder.ab3eaf4: Move {stepTitle} up
 workflow_builder.08b5326: Moving channels by metadata
 workflow_builder.530dc45: Moving channels conditionally
 workflow_builder.740922a: Multiple
@@ -29946,12 +29972,11 @@ workflow_builder.534c34c: Next Month
 workflow_builder.c107752: Next Quarter
 workflow_builder.816c52f: No
 workflow_builder.90a1e23: No MCP servers available.
+workflow_builder.270435d: No channels yet.
 workflow_builder.32e90bd: No data sources are available
 workflow_builder.c1dfb1b: No destinations were set then, so only the owners were notified.
-workflow_builder.871d72c: No failures to send yet
 workflow_builder.a45c4ab: No filters. All rows (up to {limit}) will be returned.
 workflow_builder.f4e1241: No items
-workflow_builder.1244499: No other destinations yet.
 workflow_builder.86d682c: No outputs defined.
 workflow_builder.ff161bb: No responses yet
 workflow_builder.e9cc6d0: No results found.
@@ -29979,7 +30004,7 @@ workflow_builder.c5e21de: On the last day of the month
 workflow_builder.29495a9: On the {dayOfMonth, selectordinal, one {#st} two {#nd} few {#rd} other {#th}} day
 workflow_builder.d9c7687: Once
 workflow_builder.e5c231f: One or more MCP servers aren’t available to you. If they were removed, this step can’t use them when it runs.
-workflow_builder.6878c9e: One or more destinations can’t receive alerts. Check that the channel, user group, or person still exists, that you can post in the channel, and that user groups have no more than 25 members.
+workflow_builder.2fda77e: One or more destinations can’t receive alerts. Alerts can only go to channels that still exist and that you can post in.
 workflow_builder.5571a7f: One or more selected canvases have restricted sharing. Choose a different canvas or ask the owner for sharing permissions.
 workflow_builder.878829a: One or more selected canvases were not found. Choose a different canvas to continue.
 workflow_builder.75f3337: One or more selected files were not found. Choose a different file to continue.
@@ -30022,7 +30047,6 @@ workflow_builder.5bdccc8: Permanently delete the workflow
 workflow_builder.94d0eb1: Permanently delete this template?
 workflow_builder.69288b1: Permanently delete this workflow?
 workflow_builder.d06d555: Permissions
-workflow_builder.8c41ae8: Person
 workflow_builder.813e04e: Person who last interacted with the workflow
 workflow_builder.97da139: Pin a message in {channelDisplay}
 workflow_builder.3e958d2: Pin a message in {error}
@@ -30118,7 +30142,6 @@ workflow_builder.66bdfe3: Repeat on
 workflow_builder.a441afa: Repeat step started
 workflow_builder.27d1544: Repeating for each item
 workflow_builder.fe0e71f: Replying to a message in thread
-workflow_builder.6e2c712: Report issue
 workflow_builder.4aed03c: Request
 workflow_builder.859ca6c: Request access
 workflow_builder.8ae71e8: Request submitted successfully
@@ -30262,7 +30285,6 @@ workflow_builder.11a55bf: Select {filterFieldName}…
 workflow_builder.4ee17a7: Selected channels:
 workflow_builder.d25c96b: Selecting channels
 workflow_builder.9bc2575: Send
-workflow_builder.8b02ccd: Send Digest Now
 workflow_builder.e777dbc: Send Summary To My Sales Home
 workflow_builder.4625be9: Send Summary To My Salesforce App
 workflow_builder.4ec339c: Send Summary To Salesforce App
@@ -30703,7 +30725,6 @@ workflow_builder.f433bb9: Use this link in any message, canvas or channel
 workflow_builder.a98da96: Useful for turning text with a channel ID into a channel, or a user ID into a user.
 workflow_builder.9f8a238: User
 workflow_builder.b0e799e: User clicked button: {buttonName}
-workflow_builder.9c7b544: User group
 workflow_builder.4add952: User groups
 workflow_builder.8bcb088: User groups are only available with specific paid plans. To continue using this step, upgrade your plan.
 workflow_builder.db5c67c: User picked option: {dropdownOptionTitle}
@@ -30729,13 +30750,14 @@ workflow_builder.840d13c: View activity log
 workflow_builder.fe7315d: View in Slack Automations
 workflow_builder.8bddb4c: View trigger
 workflow_builder.c841cb4: View workflow segment
+workflow_builder.61e9980: View {stepTitle}
+workflow_builder.dcad67b: View {stepTitle} step
 workflow_builder.348e703: Want each button to do something different? Turn them into workflow branches in one click.
 workflow_builder.5e15fda: Want each emoji reaction to do something different? Turn them into workflow branches in one click.
 workflow_builder.c6b2c68: Want to manage existing workflows?
 workflow_builder.f052edb: Ways to start
 workflow_builder.6d1a800: We couldn’t load failure alert settings.
 workflow_builder.ae11c2b: We couldn’t save failure alert settings. Try again.
-workflow_builder.04c1543: We couldn’t send the digest. Try again.
 workflow_builder.103b8ba: We had a problem loading your spreadsheet. Learn more about <{gsheetsLink}|Google Sheets for Workflow Builder>.
 workflow_builder.bb7bccf: We will generate a real link here once you publish the workflow.
 workflow_builder.b8386b4: Web request URL
@@ -30769,7 +30791,6 @@ workflow_builder.9b81b80: When a person joins a Salesforce channel
 workflow_builder.a2cd0fc: When a person joins a channel
 workflow_builder.62af8b6: When an emoji reaction is used
 workflow_builder.c0aef80: When should the summary be sent
-workflow_builder.275f2fb: When to send alerts
 workflow_builder.84176ae: When you delete this template, it will be removed form your templates list and you won’t be able to access it again.
 workflow_builder.5b94ceb: When you delete this workflow, it'll stop working for anyone who uses it and you won't be able to use it again.
 workflow_builder.7cef76a: When you save this step, we will create a new spreadsheet for you.
@@ -30810,7 +30831,7 @@ workflow_builder.a57699d: Workflow managers only
 workflow_builder.089bf9e: Workflow managers, plus specific people, channels, and workspaces
 workflow_builder.c0ad97c: Workflow names can’t support special characters (i.e. !#$%&).
 workflow_builder.35831a4: Workflow names can’t use punctuation marks and certain special characters, for example: ! ? @ # % + & $ * : " , / [ ]
-workflow_builder.2eafccf: Workflow owners always get a direct message when this workflow fails. You can also send alerts to up to {max} other places.
+workflow_builder.bebb82d: Workflow owners always get a direct message when this workflow fails. You can also send alerts to up to {max} channels.
 workflow_builder.cfff72a: Workflow start has been updated
 workflow_builder.e7a7d12: Workflow starting
 workflow_builder.281c576: Workflow title
@@ -30908,7 +30929,7 @@ workflow_builder.45b7df2: You’ll need to add a message step with a button here
 workflow_builder.6997476: You’ll need to add a message step with a button to use the function in the next step.
 workflow_builder.c5e6323: You’ll need to pick a person or a user group.
 workflow_builder.49066ee: You’re not a member of the selected channel. To edit this step, rejoin the channel or select a different one.
-workflow_builder.ce1aff1: You’ve added the maximum of {max} destinations.
+workflow_builder.ae4bd73: You’ve added the maximum of {max} channels.
 workflow_builder.1c3c04c: You’ve imported a workflow
 workflow_builder.7f336f4: Zoe Maxwell
 workflow_builder.1c31f25: _blank_
@@ -31010,6 +31031,7 @@ workflow_builder.7f32313: {appName} was successfully approved
 workflow_builder.94001ff: {appName} was successfully denied
 workflow_builder.720e2d7: {ariaLabel} (optional)
 workflow_builder.30ac489: {branchCount, plural, =1 {# branch} other {# branches}}
+workflow_builder.6f5e26c: {branchName} branch
 workflow_builder.14d0f85: {categoryName}
 workflow_builder.d81172d: {category} {type} require admin configuration.
 workflow_builder.961c96f: {category} {type} require configuration. <button>Request help from an admin</button>
@@ -31033,6 +31055,7 @@ workflow_builder.587fb47: {length} {serviceName} {length, plural, =1 {field} oth
 workflow_builder.5920522: {listName} · {count} rows
 workflow_builder.455ac29: {listifiedIncludeKeywords}, but not {listifiedExcludeKeywords}
 workflow_builder.c7130fb: {name} ({host})
+workflow_builder.5d96d3b: {name} has been published!
 workflow_builder.6919ea9: {nthDay} {dayOfWeek} of the month
 workflow_builder.42d64ae: {providerName} account connected
 workflow_builder.0081538: {providerName} account used
@@ -31182,6 +31205,7 @@ workspace_apps_manage.c71766d: Back to Agents
 workspace_apps_manage.dc9fe0f: Bring an agent you use to Slack by its URL. Slack works out how to talk to it, and you can try it before you add it.
 workspace_apps_manage.77dfd21: Cancel
 workspace_apps_manage.84d8abf: Cancel Request
+workspace_apps_manage.580796b: Can’t open this request here.
 workspace_apps_manage.2162fc3: Can’t reach an agent at this URL. Check the URL and try again.
 workspace_apps_manage.ca09c54: Capabilities
 workspace_apps_manage.e51b7a9: Change how Slack signs in
@@ -31388,6 +31412,7 @@ workspace_apps_manage.5a4b2f5: Restarted an expired session
 workspace_apps_manage.1dcb017: Restrict this app from installation?
 workspace_apps_manage.9f5cd8a: Retry
 workspace_apps_manage.90f7659: Retry Deny
+workspace_apps_manage.dba97de: Review it on the Requests page
 workspace_apps_manage.525f174: Review request
 workspace_apps_manage.175b411: Review your AI agent
 workspace_apps_manage.27f4a61: Salesforce (each user connects their own account)
