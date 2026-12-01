@@ -64,14 +64,14 @@ agents.a2a.request: agent_card_url
 agents.bindings.add: binding
 agents.bindings.detect: url
 agents.bindings.draft: mode, url
-agents.bindings.request: binding
+agents.bindings.request: binding, is_personal
 agents.bindings.test: binding, message
 agents.mcp.settings.list: agent_app_id
 agents.mcp.settings.listTools: agent_app_id, cursor, server_id
 agents.mcp.settings.setServerEnabled: agent_app_id, is_enabled, server_id
 agents.sessions.setResponseMode: agent_response_mode, bot_user_id, channel_id, thread_ts
 agents.sessions.stop: bot_user_id, channel, thread_ts
-agents.socialProof.info: bot_user_id, limit
+agents.socialProof.info: bot_user_id
 agents.threads.archive: channel, thread_ts
 agents.threads.rename: channel, name, thread_ts
 ai.agents.channelAgent.configure: channel_id, custom_instructions, include_all_files, include_all_messages, proactive_replies
@@ -102,6 +102,7 @@ ai.alpha.sidekicks.delete: app
 ai.alpha.sidekicks.draft: agent_type, description, tools
 ai.alpha.sidekicks.getOrCreateMemoryCanvas: channel_id
 ai.alpha.sidekicks.rewritePrompt: instructions
+ai.alpha.sidekicks.setChannelRestriction: app, channel_ids, channel_restriction_mode, expected_channel_id
 ai.alpha.sidekicks.testPrompt: effort, history, instructions, knowledge, model, name, persona
 ai.alpha.sidekicks.update: app, avatar_temp_id, effort, instructions, knowledge, model, name, persona, tools
 ai.alpha.singer.browsers.viewer: expected_revision, task_id
@@ -249,6 +250,8 @@ calls.reject: app_id, channel_id, id
 calls.request: app, channel, phone_number, type
 canvases.agents.markRead: canvas_id
 canvases.drafts.get: canvas_id, draft_id
+canvases.export.undo: canvas_id
+canvases.export: canvas_id, destination
 canvases.getCannedTemplates: is_user_locale, template_names
 canvases.getTemplates: section_type
 canvases.listHeaders: header_id
@@ -369,7 +372,7 @@ conversations.unarchive: channel
 conversations.updateDefaultState: channel_id, set_as_default
 conversations.updateTab: channel_id, data, id, label
 conversations.validateName: name, team_id
-conversations.view: channel
+conversations.view: channel, no_emojis
 dataResidency.status: mock_region_name
 developer.apps.mcp.updateToolsSnapshot: app_id, mcp_server_id
 developer.apps.owners.add: app_id, user_id
@@ -458,7 +461,7 @@ files.embedWithPermissions: access_level, channel_id, embedded_canvas_id, parent
 files.external.checkPermission: app_id, channel_id, file_id, trigger_id
 files.external.getOrCreate: app_id, external_url, target_team_id
 files.external.getProviders: query_source
-files.external.getReadiness: provider_key, query_source, target_team_id
+files.external.getReadiness: needs_file_create, provider_key, query_source, target_team_id
 files.external.preview: app_id, file_id
 files.external.searchConnector: app_id, query, search_app_args
 files.favorites.add: collection_id, file_id
@@ -833,6 +836,10 @@ subteams.info: usergroups
 subteams.validateHandle: handle, target_team
 subteams.validateName: name, target_team
 tableau.embeds.list: entity_ids, view
+tasksV2.info: task_id
+tasksV2.lists.addTask: list_id, task_id
+tasksV2.lists.info: list_id
+tasksV2.lists.removeTask: list_id, task_id
 team.changeInfo: name, target_team, update_url_on_name_change
 team.checkEmailDomains: email_domains
 team.connectedOrgs.list: connection_status_filter, limit, query, workspace_filter

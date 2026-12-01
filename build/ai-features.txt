@@ -87,6 +87,7 @@ agent_canvases
 agent_card
 agent_card_fetch_failed
 agent_channel
+agent_channel_agent_mention
 agent_channel_header
 agent_channel_thread_naming
 agent_channel_unfurl
@@ -98,6 +99,7 @@ agent_disabled
 agent_display_name
 agent_dm
 agent_dm_alignment_chat
+agent_dm_attenuated_tokens
 agent_dm_conversation
 agent_dm_details
 agent_dm_details_about
@@ -120,6 +122,12 @@ agent_dm_details_settings
 agent_dm_details_settings_empty
 agent_dm_details_settings_shown_in_conversation
 agent_dm_details_settings_view
+agent_dm_details_skill_row
+agent_dm_details_skill_switch
+agent_dm_details_skills
+agent_dm_details_skills_empty
+agent_dm_details_skills_error
+agent_dm_details_skills_loading
 agent_dm_foreword
 agent_dm_header_icon
 agent_dm_history
@@ -255,9 +263,11 @@ agent_sessions_pr_synth
 agent_sessions_reset_filters
 agent_sessions_sidebar
 agent_sessions_sort
+agent_sessions_synth_hide_threads
 agent_sessions_synth_view
 agent_sessions_type
 agent_share_back_button
+agent_skill_limit_reached
 agent_social_proof_two_names_probe
 agent_state_invalid_type
 agent_state_not_found
@@ -358,7 +368,6 @@ agentic_ia_slackbot_jellyfish_prompt_sent
 agentic_ia_slackbot_rev2
 agentic_ia_slackbot_sessions_in_slackbot
 agentic_ia_slackbot_split_label
-agentic_ia_slackbot_tabs
 agentic_ia_todos_split_view
 agentic_ia_todos_split_view_overview_tab
 agentic_ia_translations
@@ -379,6 +388,7 @@ agentic_sidebar_kept_threads_fetch
 agentic_sidebar_latest_replies_fetch
 agentic_sidebar_session_row
 agentic_sidebar_slackbot_peek
+agentic_ux_i18n
 agentic_workspace_filter_banner
 agentic_workspace_filter_banner_remove
 agents
@@ -837,6 +847,7 @@ channel_open_with_ai_sampling_channel_summary_contextual_nudge
 channel_section_menu__slackbot_more_conversation
 channel_section_menu__slackbot_recents_count
 channel_section_menu__view_all_slackbot_conversations
+channel_setup_slackbot
 channel_sidebar_slackbot_conversation_click
 channel_sidebar_slackbot_conversation_menu
 channel_skill_limit_reached
@@ -931,13 +942,10 @@ enable_recap_view
 enable_slackbot_form_toggle
 enable_slackbot_view
 enable_wfb_ai_answer_step
-enable_wfb_ai_verification_step
-end_of_day_recap
 end_of_trial_plan_recommender_slackbot_plans_comparison
 end_user_no_ai
 end_user_with_ai
 enterprise_search_settings_ai_addon_fallback
-evening_recap
 example_prompt
 exclude_from_ai
 exclude_from_slack_ai
@@ -989,6 +997,7 @@ gpt_live_block_kit_approval_card
 gpt_live_block_kit_approval_error
 gpt_live_block_kit_auth_card
 gpt_live_block_kit_card
+gpt_live_block_kit_permission_card
 gpt_live_button
 gpt_live_call_beta_tag
 gpt_live_call_bottom_bar
@@ -1028,7 +1037,6 @@ gpt_live_slackbot_tile_art
 gpt_live_slackbot_tile_face
 gpt_live_slackbot_tile_join
 gpt_live_thread_panel
-gpt_live_thread_panel_close
 gpt_live_tile_reconnecting
 gpt_live_user_tile
 gpt_live_view_context_pill
@@ -1153,6 +1161,7 @@ mcp_app_block_load_config_error
 mcp_app_block_load_hidden_timeout
 mcp_app_block_load_prefetch_timeout
 mcp_app_block_load_ready
+mcp_app_block_load_ready_after_hidden_timeout
 mcp_app_block_load_runtime_error
 mcp_app_block_load_runtime_error_after_ready
 mcp_app_block_load_sandbox_proxy_timeout
@@ -1202,6 +1211,11 @@ meeting_assistant_enable_transcription_banner
 meeting_assistant_open
 meeting_assistant_record_button
 meeting_assistant_user_attribution
+meeting_recap
+meeting_recap_share
+meeting_recap_start
+meeting_recap_topic_agenda
+meeting_recap_topic_thread
 meetings_prompts_summarize
 member_agent_sandbox_create_title
 member_agent_sandbox_list_title
@@ -1215,6 +1229,7 @@ message_attachment_mcp_ui
 message_context_required_ask_agentforce
 message_list_ai_summary_banner
 message_user_is_not_channel_agent
+mny_13954_slackbot_pro_trial_campaign
 modal_workflow_ai_step_mcp_test_run_blocker
 my_agents_browser
 my_agents_open_dm
@@ -1727,6 +1742,7 @@ slack_system_user_slackbot_banner
 slackbot
 slackbot_3p_handoff
 slackbot__k6a5r
+slackbot_add_server_ux_revamp
 slackbot_admin_enablement
 slackbot_admin_nav
 slackbot_admin_voice_mode
@@ -1854,7 +1870,6 @@ slackbot_ai_skill_sets_authoring
 slackbot_ai_skill_slot_0
 slackbot_ai_skill_slot_1
 slackbot_ai_skill_slot_2
-slackbot_ai_skill_suggestion_card
 slackbot_ai_skills
 slackbot_ai_skills_browser_v2
 slackbot_ai_skills_bulk_import
@@ -2184,7 +2199,6 @@ slackbot_thread_conversion
 slackbot_thread_ts
 slackbot_transcribe_chunking
 slackbot_unavailable
-slackbot_unread_i18n
 slackbot_unread_threads
 slackbot_unread_v2
 slackbot_unsupported
@@ -2320,7 +2334,6 @@ wfb_agent_tasks_recent_prompts
 wfb_agent_tasks_tab_nux
 wfb_agents_can_create_simple_automations_improved_tab
 wfb_agents_can_create_simple_automations_tab_ms3
-wfb_agents_can_create_simple_event_triggered_automations
 wfb_ai_answer_fail_on_unavailable_mcp
 wfb_ai_answer_feedback
 wfb_ai_answer_feedback_negative

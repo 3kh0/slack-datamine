@@ -150,6 +150,7 @@ ai.alpha.sidekicks.delete
 ai.alpha.sidekicks.draft
 ai.alpha.sidekicks.getOrCreateMemoryCanvas
 ai.alpha.sidekicks.rewritePrompt
+ai.alpha.sidekicks.setChannelRestriction
 ai.alpha.sidekicks.testPrompt
 ai.alpha.sidekicks.update
 ai.alpha.singer.browsers.control
@@ -384,6 +385,8 @@ calls.request
 canvases.agents.list
 canvases.agents.markRead
 canvases.drafts.get
+canvases.export
+canvases.export.undo
 canvases.getCannedTemplates
 canvases.getTemplates
 canvases.listHeaders
@@ -495,7 +498,6 @@ conversations.createChild
 conversations.createFromDmMpdm
 conversations.delete
 conversations.disconnectShared
-conversations.dms.mark
 conversations.emailaddresses.create
 conversations.emailaddresses.delete
 conversations.emailaddresses.info
@@ -910,10 +912,8 @@ megaphone.visualizer.spaces.get
 messages.list
 messages.sent.list
 moderation.flags.create
-moderation.flags.dismiss
 moderation.locks.create
 moderation.locks.remove
-moderation.removeMessage
 moderation.thread.hide
 mpim.list
 mpim.view
@@ -1026,7 +1026,6 @@ saved.update
 schemaless.getClientLock
 screenhero.rooms.info
 screenhero.rooms.invite
-screenhero.rooms.inviteResponse
 screenhero.rooms.join
 screenhero.rooms.proxyLogs
 screenhero.rooms.proxyMeetingEvents
@@ -1053,6 +1052,7 @@ search.modules.channels
 search.modules.dms
 search.modules.external
 search.modules.files
+search.modules.topResults
 search.modules.workObjects
 search.save
 search.team
@@ -1217,6 +1217,9 @@ slackbot.projects.threads.list
 slackbot.projects.threads.remove
 slackbot.projects.threads.update
 slackbot.projects.update
+slackbot.skills.library.add
+slackbot.skills.library.remove
+slackbot.skills.list
 slackbot.suggestions.list
 slackbot.suggestions.listForDesktop
 slides.addAttachment
@@ -1248,6 +1251,19 @@ subteams.info
 subteams.validateHandle
 subteams.validateName
 tableau.embeds.list
+tasksV2.checkAccess
+tasksV2.create
+tasksV2.info
+tasksV2.lists.addTask
+tasksV2.lists.checkShare
+tasksV2.lists.create
+tasksV2.lists.info
+tasksV2.lists.list
+tasksV2.lists.removeTask
+tasksV2.messages.lookup
+tasksV2.myTasks.list
+tasksV2.share
+tasksV2.update
 team.admins.list
 team.changeInfo
 team.checkEmailDomains

@@ -31,8 +31,10 @@ agent_state_not_found
 agent_unavailable
 all_invites_failed
 already_answered
+already_exported
 already_in_channel
 already_in_huddle
+already_in_list
 already_licensed
 already_locked
 already_marked
@@ -90,6 +92,7 @@ cannot_bookmark_from_external_org
 cannot_bookmark_restricted_sharing_enabled
 cannot_change_default_view_name
 cannot_combine_frontline_and_ultra_restricted
+cannot_dm
 cannot_fetch_function_execution
 cannot_get_available_data_for_trigger
 cannot_huddle_here
@@ -98,6 +101,8 @@ cannot_install
 cannot_invite_external
 cannot_load_plugin
 cannot_reply_to_message
+cannot_see_task
+cannot_share
 cannot_share_channel_space
 cannot_share_cross_workspace_channel
 cannot_share_file_uploads_disabled
@@ -128,6 +133,8 @@ channel_conversion_incomplete
 channel_creation_failed
 channel_creation_in_progress
 channel_excluded
+channel_ids_not_allowed
+channel_ids_required
 channel_invite_failed
 channel_is_archived
 channel_is_frozen
@@ -139,6 +146,9 @@ channel_not_found
 channel_not_org_wide_shared
 channel_not_supported
 channel_posting_permissions_failed
+channel_restriction_managed_by_admin
+channel_restriction_requires_app_access
+channel_restriction_unavailable
 channel_shared_with_nonapproved_team
 channel_skill_limit_reached
 channel_subscription_limit_reached
@@ -257,6 +267,8 @@ event_link_id_invalid
 event_not_found
 excluded_from_slack_ai
 expired
+export_failed
+export_in_progress
 external_api_failed
 external_channel_migrating
 external_file_not_allowed_in_shared_channel
@@ -312,6 +324,7 @@ field_level_error
 field_not_available
 file_already_added
 file_attach_after_send_disabled
+file_comment_not_found
 file_content_empty
 file_deleted
 file_download_failed
@@ -353,6 +366,7 @@ function_invalid_inputs
 function_not_found
 function_returned_error
 g_channel_conversion_started
+gateway_not_supported
 general_channel_cannot_be_linked
 generic
 giphy_no_match
@@ -420,6 +434,7 @@ invalid_blocks
 invalid_blocks_format
 invalid_bookmark_type
 invalid_channel
+invalid_channel_esc
 invalid_channel_id
 invalid_channel_type
 invalid_channels
@@ -479,6 +494,7 @@ invalid_name_specials
 invalid_namespace
 invalid_oauth_config
 invalid_operations
+invalid_option_id
 invalid_option_type
 invalid_parameters
 invalid_parent_type
@@ -520,6 +536,7 @@ invalid_thread_ts
 invalid_time
 invalid_time_range
 invalid_timestamp
+invalid_title
 invalid_token_url
 invalid_trigger_config
 invalid_trigger_input
@@ -601,6 +618,7 @@ mcp_server_not_found
 meeting_not_found
 member_limit_exceeded
 memory_not_found
+message_has_task
 message_is_not_in_expected_handoff_state
 message_limit_exceeded
 message_not_found
@@ -662,6 +680,7 @@ no_messages_found
 no_pending_request
 no_permission
 no_perms
+no_pin
 no_self_vip
 no_serializable_content
 no_speech
@@ -677,6 +696,7 @@ no_valid_report_ids
 no_valid_role_scopes
 no_valid_scopes
 no_valid_users
+not_a_sidekick
 not_a_skill
 not_a_valid_https_url
 not_a_valid_name
@@ -702,6 +722,7 @@ not_enabled
 not_found
 not_in_channel
 not_in_huddle
+not_in_list
 not_in_team
 not_in_workspace
 not_object
@@ -710,10 +731,12 @@ not_owner
 not_paid
 not_permitted
 not_pinnable
+not_pinned
 not_redacted
 not_starred
 not_supported
 not_supported_for_item_type
+not_task_list
 not_task_owner
 not_thread_agent_session
 not_verified
@@ -934,6 +957,7 @@ too_large
 too_many_agents
 too_many_attachments
 too_many_bookmarks
+too_many_channel_ids
 too_many_channels
 too_many_emails
 too_many_emoji
@@ -944,18 +968,22 @@ too_many_frames
 too_many_frontline_channels
 too_many_ids_provided
 too_many_invitees
+too_many_lists
 too_many_mcp_servers
 too_many_members
 too_many_named_entities
 too_many_opt_outs
 too_many_options
 too_many_pending_invites
+too_many_people
 too_many_pins
 too_many_quotes
 too_many_reactions
 too_many_requests
 too_many_role_scopes
+too_many_shares
 too_many_tabs
+too_many_tasks
 too_many_teams_provided
 too_many_users
 too_many_vips
@@ -1037,6 +1065,7 @@ user_not_visible
 user_removed_from_team
 user_required_to_accept_as_private_but_cannot
 user_wrong_team
+usergroup_not_found
 validation_error
 validation_failed
 value_not_string
