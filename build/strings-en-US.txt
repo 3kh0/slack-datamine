@@ -1002,7 +1002,6 @@ agents.d61f09b: Add skill
 agents.d531d05: Add to Slackbot
 agents.6b2fa0f: Add your first skill
 agents.aa3a255: Added to Slackbot.
-agents.82d9f93: Adding skill
 agents.40db3c8: Agent details
 agents.8bc3b98: Agentforce Feedback
 agents.4e899ec: Agentforce results
@@ -1123,7 +1122,6 @@ agents.57033ba: Failed to create skill set. Please try again.
 agents.ae413b7: Failed to create skill. Please try again.
 agents.1dfd031: Failed to duplicate skill. Please try again.
 agents.96f5f37: Failed to load skill details.
-agents.4104235: Failed to load this template.
 agents.dbd3de0: Failed to remove skill. Please try again.
 agents.c2aa149: Failed to revoke external links. Please try again.
 agents.b68b7e7: Failed to save. Please try again.
@@ -1182,7 +1180,6 @@ agents.9d7789c: No sessions yet
 agents.926a64f: No skills added yet
 agents.f01097f: No skills found
 agents.fbae275: No skills match
-agents.f11224d: No templates found
 agents.6eef664: None
 agents.8b02f3d: Not connected
 agents.e457149: Not now
@@ -1235,7 +1232,6 @@ agents.c9ef66b: Run {skill} and send me the results.
 agents.d0edfb6: Sales
 agents.efc007a: Save
 agents.c0ae8f6: Saved
-agents.c57df54: Search skill templates
 agents.502b0d6: Search skills
 agents.dbcf499: Search your skills
 agents.1a6a5ba: Searching…
@@ -1268,8 +1264,6 @@ agents.89429b7: Skill not found
 agents.970292e: Skill set deleted
 agents.1e71a96: Skill set is already in your Slackbot library.
 agents.15ccba1: Skill sources
-agents.2359238: Skill template instructions
-agents.69c5bf2: Skill templates
 agents.e09212c: Skills
 agents.09ff5ee: Skills from other organizations can’t be added to Slackbot
 agents.04aecf5: Skills teach Slackbot how you work, and it uses them when they’re relevant. Create your own, or start from one made by Slack.
@@ -1313,6 +1307,7 @@ agents.782b90b: Turn on the skills this agent can use.
 agents.a0144ae: Turn regular tasks into reusable skills
 agents.d3a065a: Type {skill} where the skill’s name should appear.
 agents.39fc721: Undo
+agents.07b032b: Unread
 agents.b711fce: Untitled Agent
 agents.c1a01a8: Untitled Sidekick
 agents.2dd7710: Untitled Skill
@@ -3015,28 +3010,13 @@ automatic_x_device_signin.75710fa: Want to add {workspacesCount, plural, =1 {thi
 automatic_x_device_signin.bf84e27: You recently signed in to {teamName} on your mobile device. Add it now for easy access on desktop.
 automatic_x_device_signin.1ec4ee5: You recently signed in to {workspacesCount} other workspaces on your mobile device. Choose which ones you’d like to add on desktop.
 automatic_x_device_signin.209c52d: paper plane
-availability_prefs.678acfd: <b>{afterWorkingHoursEmoji} Outside work hours</b> for outside working hours
-availability_prefs.481e210: <b>{calendarEmoji} In a meeting</b> for scheduled meetings
-availability_prefs.33f333c: <b>{focusEmoji} In focus mode</b> for focus mode
-availability_prefs.aa661fe: <b>{huddleEmoji} In a huddle</b> for huddles
-availability_prefs.7c01d33: <b>{oooEmoji} Out of office</b> for scheduled time away
 availability_prefs.bd2f4e0: Additional options
-availability_prefs.452009c: Automatic statuses
-availability_prefs.681b5b5: Availability
-availability_prefs.6cc41ca: Calendar sync required
-availability_prefs.9a2af5e: Focus mode
 availability_prefs.516afc5: Get caught up on what you missed while you were in focus mode.
 availability_prefs.3f6caca: Google Calendar sync required
 availability_prefs.fc71ca8: Let people know when responses might be delayed. If you already have a status set, Slack won’t change it.
 availability_prefs.bf55587: Send a recap after focus mode ends
-availability_prefs.dda86d3: Set status to:
 availability_prefs.c6db2da: To enable this preference, connect Google Calendar
-availability_prefs.a3ddb66: To enable this preference, connect a calendar app
-availability_prefs.f9c6f4c: To enable this preference, re-authorize your calendar app in your calendar app settings
-availability_prefs.6306ea0: To enable this preference, turn on calendar status sync first
-availability_prefs.2fc9456: Turn on focus mode when:
 availability_prefs.d9e27fc: VIPs
-availability_prefs.85fd412: Working hours
 availability_prefs.2c072b8: Your calendar has a focus block
 availability_prefs.27c8c35: You’ll only receive notifications in the hours you choose. Outside of those times, notifications will be paused except for {vipsLink}.
 availability_prefs.bfc0330: You’ll only receive notifications in the hours you choose. Outside of those times, notifications will be paused.
@@ -5559,6 +5539,7 @@ channel_sidebar.879b0c2: {agentName} needs input
 channel_sidebar.f430633: {appName}, opens in app marketplace
 channel_sidebar.6db181e: {authorName}: {preview}
 channel_sidebar.c2c005b: {badgeCount} unread {badgeCount, plural, =1 {invite} other {invites}}
+channel_sidebar.e8c2ea0: {channelCount,plural, =1 {{channelCount} group channel} other {{channelCount} group channels}}
 channel_sidebar.3df1ef7: {channelName}, {count, plural, =1 {# mention} other {# mentions}}
 channel_sidebar.2d891d6: {channel}, failed to send message
 channel_sidebar.57c546d: {count, plural, =1 {# file} other {# files}}
@@ -6740,8 +6721,6 @@ code_channels.6f63f19: GitHub Enterprise connected. GitHub organization not appr
 code_channels.e4b5a0e: GitHub organization not approved
 code_channels.04091c0: Loading view
 code_channels.9682754: Session channel views
-color_picker.0beef3a: Use up and down to move the slider along the Y axis, left and right to move along the X axis.
-color_picker.1fa3bc4: color wheel
 comments.60b9e1c: Hide older comments
 comments.ae00334: Save this file comment
 comments.f560b67: See older comments
@@ -6851,7 +6830,6 @@ confirm-leave-channels.6fc6ab0: You can’t leave these channels.
 confirm-leave-channels.3e1c642: You’re about to leave {totalChannels, plural, =1{# channel} other {# channels}}, but {channelIdsThatCannotBeLeftCount, plural, =1{# channel} other {these # channels}} can’t be removed just yet. Would you still like to continue with the others?
 connected-accounts.77dfd21: Cancel
 connected-accounts.b65463c: Connect
-connected-accounts.0943da7: Connected accounts
 connected-accounts.b59cf9e: Decline
 connected-accounts.ed28e06: Disconnect
 connected-accounts.824d76b: Learn more
@@ -9262,6 +9240,7 @@ enterprise_dashboard.e9b450d: Done
 enterprise_dashboard.58a219d: Done configuring settings in the other tab? Refresh to continue.
 enterprise_dashboard.84add5b: Email
 enterprise_dashboard.82eaed3: Email verified. This app is now ready to use.
+enterprise_dashboard.89d10cd: End date
 enterprise_dashboard.d61fd15: Enter the domain you want to connect. Everyone with an email address on this domain will get access.
 enterprise_dashboard.4fd4631: Enterprise Search
 enterprise_dashboard.c756f6a: Everyone
@@ -11110,7 +11089,6 @@ huddles.69dc6b2: <strong>{firstParticipantName} and {numRemaining, plural, =1 {{
 huddles.57a4193: <strong>{firstParticipantName} and {numRemaining, plural, =1 {{numRemaining} other} other {{numRemaining} others}}</strong> are talking. Join when ready.
 huddles.3f51ed0: <strong>{min}m left</strong> until your huddle will end automatically. {cta}
 huddles.ed0d57d: <strong>{pendingAmount} people</strong> are requesting access to this huddle. <a>View requests</a>.
-huddles.8224adb: <strong>{title}</strong> scheduled
 huddles.0a67869: <strong>{userName}</strong> is requesting access to this huddle. <a>View request</a>.
 huddles.c59e2ea: @channel
 huddles.2d50ed2: @here
@@ -11151,6 +11129,7 @@ huddles.b68734c: Added
 huddles.3aa5426: Added to channel
 huddles.47b4492: After 1 minute
 huddles.f2c786e: After 30 seconds
+huddles.8c96af0: After a number of huddles
 huddles.64acf7e: Agents
 huddles.6a72085: All
 huddles.2d14d64: All Blues by Miles Davis
@@ -11169,7 +11148,6 @@ huddles.00a53fb: Always start transcription in this channel
 huddles.c160dbe: An external huddle is happening
 huddles.bcf54cd: An external huddle link has been shared
 huddles.dbe399e: An external huddle link was shared with you
-huddles.8119ebd: Any details for the invite?
 huddles.d785411: Any time
 huddles.8b89522: Anything else you want to add?
 huddles.8e4aa3a: Applause
@@ -11268,6 +11246,7 @@ huddles.364d3c2: Disable preview
 huddles.f4f4473: Disabled
 huddles.70afe9e: Dismiss
 huddles.8a7e323: Do you want people to see and hear you?
+huddles.69f96c8: Does not repeat
 huddles.b352a36: Dolphin
 huddles.e9b450d: Done
 huddles.c97501d: Don’t ask me again
@@ -11286,12 +11265,15 @@ huddles.f059377: Email unavailable. Enter their email to invite them.
 huddles.d9b6d60: Enable mic in browser address bar
 huddles.8e03c97: Enable noise suppression
 huddles.df174a3: Enabled
+huddles.89d10cd: End date
 huddles.cd7800d: End time
 huddles.91856dc: Ends
 huddles.9a405df: Enjoy the tranquility, or <a>invite someone</a>.
 huddles.6619460: Enjoy the tranquility, or invite someone.
 huddles.52599ee: Enter new topic
+huddles.e0fe406: Every 2 weeks on {weekday}
 huddles.3b2eb51: Every day
+huddles.bf58ac4: Every week on {weekday}
 huddles.2232117: Every weekday (Monday to Friday)
 huddles.74eba76: Everyone in {channelDisplayName} will have access to the notes and transcript.
 huddles.508905e: Everyone in {channelDisplayName} will have access to the notes.
@@ -11353,6 +11335,7 @@ huddles.a7ed2d5: Hide thread
 huddles.b1a5954: High
 huddles.70f8bb9: Home
 huddles.0234bb6: Host a team brainstorm from anywhere
+huddles.bd88489: How often
 huddles.1f29fd6: How was the audio and video?
 huddles.a0767c2: Huddle
 huddles.9bdf032: Huddle AI Notes
@@ -11515,9 +11498,11 @@ huddles.bebbb31: Nothing scheduled yet. Want to meet with people at a later time
 huddles.6cb59d6: Notification timing
 huddles.060af2a: Notify me for all-day events
 huddles.f2e92f6: Now you can stay organized, plan ahead, and follow up after meetings from here in Slack.
+huddles.2b08798: Number of huddles
 huddles.9ce3bd4: OK
 huddles.6c3a72e: Office
 huddles.e0049a6: On
+huddles.62d53b7: On a date
 huddles.acd844a: On mobile
 huddles.fb8f00c: Once your request has been approved, you can join the huddle
 huddles.9321c5e: One of these people can’t be found. Remove them and try again.
@@ -11955,6 +11940,7 @@ huddles.c1f8c09: {count, plural, =1 {# person is} other {# people are}} requesti
 huddles.cd1f97c: {count, plural, =1 {# person} other {# people}} here {count, plural, =1 {isn’t} other {aren’t}} in your workspace. Remember to not share any private information. <a>Learn more</a>
 huddles.f088f0b: {count, plural, =1 {Someone is already in the huddle.} other {There are # people already in the huddle.}}
 huddles.5f3fd97: {count, plural, =1 {This person is not a member} other {These people are not members}} of {channelName}
+huddles.d380281: {count} huddles
 huddles.a6becaa: {count} {count, plural, =1 {invitee} other {invitees}}
 huddles.0f124ce: {emoji} Bring external meetings into Slack
 huddles.1a92611: {emoji} Meet with anyone, right in Slack
@@ -11972,6 +11958,8 @@ huddles.5414714: {huddleStatus}. {huddleBody}
 huddles.af6fe33: {huddleTopic} happened
 huddles.6dd3e64: {huddleTopic} happened, but no one joined
 huddles.e60ab3f: {huddleTopic} is happening
+huddles.33a4f5a: {interval, plural, =1 {Every day} other {Every # days}}
+huddles.c5de781: {interval, plural, =1 {Every week} other {Every # weeks}}
 huddles.4335f31: {inviteSenderMemberName} and {numRemaining, plural, =1 {{numRemaining} other} other {{numRemaining} others}}
 huddles.e8203c1: {inviteSenderMemberName} and {otherMemberName}
 huddles.e608790: {inviteSenderMemberName} in {channelName}
@@ -12079,15 +12067,26 @@ huddles-readiness-checker.640ab2b: Test
 huddles-readiness-checker.285ec85: Troubleshooting
 huddles-readiness-checker.9c3ab8c: Video connectivity
 huddles-readiness-checker.5397e05: Yes
+huddles_audio_video_prefs.61d92fb: Accessibility preferences
+huddles_audio_video_prefs.8b70f8e: Allow for reactions & effects
+huddles_audio_video_prefs.f57b6ea: Animations are turned off in {accessibilityPreferencesLink}.
+huddles_audio_video_prefs.8cb5140: Automatically leave huddles
 huddles_audio_video_prefs.4da9c9a: Camera
 huddles_audio_video_prefs.3bca281: Camera permission denied
+huddles_audio_video_prefs.019b09c: Enable automatic gain control
 huddles_audio_video_prefs.8e03c97: Enable noise suppression
+huddles_audio_video_prefs.218f82c: Huddle motion
+huddles_audio_video_prefs.088af1b: Input level:
 huddles_audio_video_prefs.2428053: Microphone
 huddles_audio_video_prefs.fb28c69: Microphone permission denied
 huddles_audio_video_prefs.ec21b7d: Play music
 huddles_audio_video_prefs.16a4155: Please select an option
+huddles_audio_video_prefs.267f76c: Prompt to leave after 20 minutes
 huddles_audio_video_prefs.7c23b0d: Speaker
 huddles_audio_video_prefs.d890e6d: Test Speaker
+huddles_audio_video_prefs.79ee96f: When alone in a huddle…
+huddles_audio_video_prefs.36458c9: When your screen saver starts or computer locks…
+huddles_audio_video_prefs.a594666: Who can join your calendar huddles
 ia4.560040c: AI
 ia4.4a0025c: AI-powered bird’s eye view of your day
 ia4.c3cd636: Actions
@@ -17368,7 +17367,9 @@ prefs.61cc55a: Add
 prefs.83445b6: Add a channel
 prefs.5554c99: Add a delegate
 prefs.2a5ee7b: Add a workspace
+prefs.27c0cf4: Add channels to a section in your Home
 prefs.cf05eca: Add reaction
+prefs.36117a3: Add section?
 prefs.f9afcf8: Add to your VIP list
 prefs.4d824c1: Added to your VIP list
 prefs.dda174c: Additional calendar controls
@@ -17392,7 +17393,6 @@ prefs.f65b78c: Alt text reminders
 prefs.a91bcce: Always
 prefs.d092cd7: Always allow notifications from VIPs
 prefs.a9a1db8: Always use dark color mode when in focus mode.
-prefs.4e0c580: An Admin for {workspace} has claimed that email domain. So if discoverability is turned off for {workspace}, your account won’t be discoverable here, either.
 prefs.aba62d0: Anyone with your email address <strong>({email})</strong>
 prefs.3258a29: App agents & assistants
 prefs.41def7a: Appearance
@@ -17405,8 +17405,6 @@ prefs.c8e8b26: Ask before turning on caret browsing with F7
 prefs.c09e9de: Attachment count
 prefs.21a58f7: Audio & video
 prefs.5fda23d: Author
-prefs.94a4038: Automatically activate Privacy Mode when sharing your screen in a huddle or recording a clip.
-prefs.681b5b5: Availability
 prefs.20ec7e3: A–Z
 prefs.f03b60f: Beta
 prefs.30fdbdc: Blend <strong>Window background</strong> and <strong>Selected items</strong> colors together in window backgrounds.
@@ -17426,7 +17424,6 @@ prefs.18e03e2: Channels
 prefs.643678e: Channels set to “All new posts”
 prefs.b1d1f32: Channels with notifications set to “All new posts”
 prefs.5b31933: Choose if Slack’s appearance should be light or dark, or follow your computer’s settings.
-prefs.e572837: Choose the default language you’d like to translate into.
 prefs.cc64a82: Choose the language you’d like to use with Slack.
 prefs.98f022e: Choose which parts of a message to include and the order in which they are announced.
 prefs.709fb62: Choose who can find you via Slack search. They’ll only be able to see that you’re on Slack - no personal or workspace details will be shared. <a>Learn more</a>
@@ -17442,39 +17439,36 @@ prefs.5a147cc: Configure these tabs in the navigation bar. At smaller window siz
 prefs.bec84c8: Configure these tabs in the navigation bar:
 prefs.b65463c: Connect
 prefs.c9f72c9: Connect Gmail to log your emails with contacts and leads.
-prefs.0943da7: Connected accounts
 prefs.de984c4: Connected to {eacConnectedEmail}
 prefs.ee1abaf: Contact sharing
 prefs.740c137: Contact your admin to add or remove Salesforce orgs.
 prefs.8e3df45: Copied
 prefs.b7c3ca0: Copied!
 prefs.af74f7c: Copy
+prefs.02b840d: Copy email address
 prefs.ea8b9ad: Create VIP unreads section
 prefs.dd6a02a: Ctrl
 prefs.081ae3f: Custom
 prefs.c38c6a2: Custom Font
 prefs.ce49566: Custom theme
-prefs.fc7c29a: Customize quick reaction slot 1 of 3, {emoji}
-prefs.c66a102: Customize quick reaction slot 2 of 3, {emoji}
-prefs.2dfaa0d: Customize quick reaction slot 3 of 3, {emoji}
-prefs.784326a: Customize slot 1
-prefs.bc17947: Customize slot 2
-prefs.2791ff4: Customize slot 3
 prefs.81b886d: Customize your screen reader experience
 prefs.689626f: DMs and group DMs
 prefs.ae1ef01: Dark
 prefs.dae0896: Darker sidebars
 prefs.07c9c3a: Date and time
 prefs.5e72634: Decide who or what you want prioritized at the top of your Home, DMs and Activity.
-prefs.73e6b75: Default translation language
 prefs.12ab214: Delegate
 prefs.7dcccba: Delegates
 prefs.fbcd883: Desktop notifications 
 prefs.baba478: Desktop notifications are disabled
+prefs.857b26e: Disable Address
+prefs.b3ac837: Disable this address
 prefs.d3f0b43: Discard changes?
 prefs.ed28e06: Disconnect
 prefs.9747db9: Disconnect Einstein Activity Capture?
 prefs.574ff9b: Display
+prefs.40ed405: Display color swatches next to hexadecimal values
+prefs.64eae06: Display information about who is currently typing a message
 prefs.c4fe8f7: Does Slack feel noisy to you?
 prefs.7b0aa6d: Does Slack feel noisy?
 prefs.08482ad: Dogfood
@@ -17489,8 +17483,6 @@ prefs.df9983f: Einstein Activity Capture already logs your email.
 prefs.c63fd55: Email activity capture
 prefs.5090a9e: Emoji
 prefs.8ec6f7d: Enable Notifications
-prefs.ec8e606: Enable auto-detection
-prefs.7e0e193: Enable the keyboard shortcut
 prefs.cd7800d: End time
 prefs.2b9eceb: Enter
 prefs.3b2eb51: Every day
@@ -17515,6 +17507,7 @@ prefs.308cfff: Get notified about all thread replies in this channel
 prefs.9c70b6c: Get notified about all thread replies in this conversation
 prefs.4f6d4f4: Go online to change your language.
 prefs.c8a4874: Got It
+prefs.eb0b04f: Group channels will be organized in your sidebar under <strong>{usergroupName}</strong>. Channels you already have organized in a custom section will stay put. You can re-organize channels or remove this section for yourself anytime.
 prefs.d7925e8: Halloween
 prefs.b50460c: Has draft reply
 prefs.b701146: Hello World.
@@ -17548,7 +17541,6 @@ prefs.ced7d4a: Keep Editing
 prefs.6662c40: Keyboard
 prefs.2666954: Keyboard shortcuts
 prefs.89b86ab: Language
-prefs.f185e6f: Languages you know
 prefs.824d76b: Learn more
 prefs.767d650: Learn more about Slack Connect
 prefs.df18c0d: Leo Hao
@@ -17584,7 +17576,6 @@ prefs.88ac2cf: Most recent
 prefs.71b35d4: Most relevant
 prefs.1bdf634: Move focus to the message list
 prefs.ddade2b: Move focus to the message list, only if the message field is empty
-prefs.2909307: Move items with unread Mentions ({emoji}) to top of sections
 prefs.3a4727a: Mute channel
 prefs.b9e78ce: Muted
 prefs.9764196: Muted channels are greyed out at the bottom of your channel list. You’ll still see a badge in the sidebar if you’ve been mentioned.
@@ -17624,6 +17615,8 @@ prefs.d488d87: Once your admin set up Salesforce org connections, Salesforce org
 prefs.bd0d6bd: Only people at {topLevelTeam}
 prefs.4e13562: Open System Settings
 prefs.e5ba863: Operating System
+prefs.cf2c95c: Organize external conversations into the External Connections section
+prefs.f01b2bf: Organize group channels into a shared section in Home. These are the sections you’ve previously removed from your sidebar, but can add back, if you’d like.
 prefs.0c6e3f4: Other display options
 prefs.5a313ba: Paste in a theme string
 prefs.d8fe45f: Paste your legacy theme colors
@@ -17634,7 +17627,6 @@ prefs.06e24bc: Pick a color
 prefs.f931216: Pinned
 prefs.16a4155: Please select an option
 prefs.9dfd349: Preferences
-prefs.25a1abc: Preferences only apply to this workspace
 prefs.1c2ccee: Presence indication
 prefs.1024b98: Press {up_arrow_key} in the empty message field to:
 prefs.886cbff: Priority
@@ -17681,6 +17673,7 @@ prefs.7213cc9: Send a notification for
 prefs.f85d29f: Send notifications to my <t1>mobile devices</t1>:
 prefs.1d37b89: Send notifications to my mobile devices:
 prefs.3254cc5: Send on behalf
+prefs.e817a1f: Send to Slack <{emailForwardingAddress}>
 prefs.17b874d: Sender
 prefs.c07cf13: Set Email Notifications
 prefs.4ccdfc0: Set email notifications, including for when you’re not active on desktop, in your account settings
@@ -17694,6 +17687,7 @@ prefs.114b300: Show a badge in your channel list ({mentionBadge}) for every mess
 prefs.2842918: Show an Example
 prefs.30f4d6a: Show attribution when a delegate sends a message on your behalf
 prefs.c38872a: Show one-click reactions on messages
+prefs.2ade9e1: Show times with 24-hour clock
 prefs.6e780f3: Show workspaces in {currentTeamName}
 prefs.9acc058: Simplified layout mode
 prefs.51b35f6: Single color
@@ -17717,6 +17711,7 @@ prefs.7bb0ddf: Task
 prefs.fa7af7d: Team photo
 prefs.1bdc8f3: Tell us what you’d generally like to be notified about. You can also set specific rules for specific conversations.
 prefs.56d708b: That access has already been removed.
+prefs.7e13ecc: The address <strong>{emailForwardingAddress}</strong> will no longer work. If you’d like, you can always request a new forwarding address.
 prefs.0b9fe7c: The delegate is not in the channel you specified.
 prefs.7a01828: The following conditions might be preventing them from appearing how they should:
 prefs.5894841: The last message you sent will be selected and in editing mode
@@ -17726,7 +17721,7 @@ prefs.4035d33: Theme colors
 prefs.94d5186: Themes
 prefs.6158788: These act like mentions but can be set for topics that are important to you. <a>Learn more.</a>
 prefs.81ae19f: These appear as a banner on your desktop or mobile device.
-prefs.5ee7d4a: This account is connected to {email}
+prefs.6bf8f75: This address will be permanently deleted
 prefs.49f5015: This person can’t be added as a delegate.
 prefs.7ab74ab: This section will appear at the top of your sidebar so you never miss a mention or message.
 prefs.d56662b: Thread replies
@@ -17734,7 +17729,6 @@ prefs.76031dd: Thursday
 prefs.eea79af: Time zone
 prefs.fd5a109: To change notification sounds, go to {notificationsLink}
 prefs.35f79a0: To enable notifications for Slack, you’ll need to allow notifications in your web browser’s preferences first.
-prefs.c8d340c: To make sure no one can search for you, you’ll need to change this preference across all your workspaces. <find-my-teams-link>Find my workspaces</find-my-teams-link>
 prefs.224571f: To set your notifications for this channel, you’ll need to enable desktop notifications first.
 prefs.30b544f: To-do reminders
 prefs.994c7be: Translation available
@@ -17758,8 +17752,8 @@ prefs.59cdce6: Unreads only
 prefs.cdb115e: Updated classics
 prefs.f9c9a74: Use commas to separate each keyword. Keywords are not case sensitive.
 prefs.cee4949: Use different settings for mobile devices
-prefs.ab807e4: Use the keyboard shortcut {shortcut} to turn Privacy Mode on and off.
 prefs.025dce7: Use this setting to choose whether you want light or dark sidebars.
+prefs.8811a58: User group channels and sections
 prefs.944b88d: VIP
 prefs.7d604d7: VIP List
 prefs.d1ae6ad: VIP Notifications
@@ -17770,7 +17764,6 @@ prefs.ee4ff35: We noticed you’re in a lot channels. You’re also getting noti
 prefs.4c33f40: We turned down the noise
 prefs.381cedd: Web search
 prefs.5656b9b: Wednesday
-prefs.6fd7bf0: We’ll hide the Translate button for messages in these languages. Nice work, polyglot.
 prefs.eb07e10: We’ve turned down the noise
 prefs.1e5578f: What do you know, it works?
 prefs.32d0e22: What to notify you about
@@ -17790,8 +17783,6 @@ prefs.43b2ebc: You have reached the maximum of {max_delegates} delegates.
 prefs.27ebed7: You haven’t added any delegates yet. Add someone above to get started.
 prefs.d780393: You haven’t blocked any invitations from anyone yet.
 prefs.3090b18: You haven’t hidden anyone yet.
-prefs.3d4b4db: You won’t get notifications or see messages from these people. <Link>Learn more</Link>
-prefs.78be678: You won’t receive notifications on Saturday or Sunday.
 prefs.dcf07a3: Your browser does not support desktop notifications. <a>Try using our app instead.</a>
 prefs.b98c933: Your delegates
 prefs.de598e8: Your emails with contacts and leads are saved to the matching records.
@@ -20190,8 +20181,6 @@ search.c0a3ef6: Move to…
 search.51c1d56: Moved {count, plural, =1 {# file} other {# files}}.
 search.24a3adc: Name hidden
 search.15447d6: Neither satisfied nor dissatisfied
-search.abd5d17: New Canvas
-search.10d98b5: New List
 search.bceeb45: New hire
 search.f10051f: New section
 search.c195083: New surface
@@ -20202,6 +20191,7 @@ search.bc98198: Next
 search.d2f0cc5: Next result
 search.a6fd981: No agents or apps are available in this workspace.
 search.7fee04a: No direct messages match your search.
+search.c01dff5: No files in {sectionName} match “{query}”
 search.ac1fe62: No matches in this channel
 search.11afd03: No matches in this channel. <link>Search everywhere</link>
 search.ea67822: No matches in this conversation
@@ -28827,6 +28817,7 @@ work-objects.106821c: Editing {title}
 work-objects.09ba557: Email Address
 work-objects.d6a1465: Email Details
 work-objects.d37cad6: Email {name}
+work-objects.89d10cd: End date
 work-objects.2a275b6: Error saving to fields
 work-objects.8d98467: Exclude apps, bots, and workflows
 work-objects.cbf8fe6: Exclude automations
