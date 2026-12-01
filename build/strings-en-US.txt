@@ -988,6 +988,7 @@ agents.c7fdb45: "{skillName}" duplicated
 agents.0736c21: "{skillName}" has been turned off
 agents.68bbc5b: "{skillName}" has been turned on
 agents.376b51d: "{skillName}" removed from Slackbot
+agents.b6e8be0: "{skillSetName}" copied
 agents.a043f53: A scan found potentially unsafe instructions in this skill. Review the full instructions carefully before making a copy.
 agents.50d6325: A-Z
 agents.6b21fb7: About
@@ -997,6 +998,7 @@ agents.fb2c404: Add a shared skill
 agents.766aa04: Add a skill to Slackbot
 agents.9cbb3e6: Add an example prompt
 agents.6e95c79: Add new skills
+agents.d61f09b: Add skill
 agents.d531d05: Add to Slackbot
 agents.6b2fa0f: Add your first skill
 agents.aa3a255: Added to Slackbot.
@@ -1045,6 +1047,7 @@ agents.e8e82df: Contains {count, plural, one {# skill} other {# skills}}
 agents.0e73834: Copied to clipboard
 agents.b7c3ca0: Copied!
 agents.2f84eea: Copy link
+agents.a896165: Copy of {skillSetName}
 agents.2ce3176: Copy this link to share the skill
 agents.d946478: Couldn’t create a share link. Please try again.
 agents.1715565: Couldn’t deactivate the skill. Please try again.
@@ -1063,6 +1066,7 @@ agents.aa609a0: Create external link
 agents.03d1805: Create from scratch
 agents.f7fc4f0: Create skill
 agents.3cde32a: Create with Slackbot
+agents.7474aae: Create your own
 agents.5d73cc3: Created by
 agents.d3f0ec6: Created by Slack
 agents.8c29271: Created by you
@@ -1114,6 +1118,7 @@ agents.2856a4c: External links revoked
 agents.bdfa7dc: Failed to add skill set. Please try again.
 agents.6d2ddee: Failed to add skill. Please try again.
 agents.88d7798: Failed to copy link. Please try again.
+agents.3e91f94: Failed to copy skill set. Please try again.
 agents.57033ba: Failed to create skill set. Please try again.
 agents.ae413b7: Failed to create skill. Please try again.
 agents.1dfd031: Failed to duplicate skill. Please try again.
@@ -1168,12 +1173,15 @@ agents.71b35d4: Most relevant
 agents.8b11f91: Needs your input
 agents.bb1fb35: New Conversation
 agents.7f031b1: New conversation
+agents.a7b4904: New skill
 agents.5422db6: New skill created
 agents.472d469: No available apps
 agents.1756acc: No one at your organization will be able to use this skill unless you reactivate it.
 agents.c2e3ac1: No results for "{query}"
 agents.9d7789c: No sessions yet
+agents.926a64f: No skills added yet
 agents.f01097f: No skills found
+agents.fbae275: No skills match
 agents.f11224d: No templates found
 agents.6eef664: None
 agents.8b02f3d: Not connected
@@ -1229,6 +1237,7 @@ agents.efc007a: Save
 agents.c0ae8f6: Saved
 agents.c57df54: Search skill templates
 agents.502b0d6: Search skills
+agents.dbcf499: Search your skills
 agents.1a6a5ba: Searching…
 agents.72b68db: See {agentName}’s info, sessions, and settings
 agents.2311486: Send prompt
@@ -1297,6 +1306,7 @@ agents.768e0c1: Title
 agents.e580145: To share this prompt, add a space before the slash “/”.
 agents.24345a1: Today
 agents.cef2fe0: Try Again
+agents.8b38093: Try a different search or clear your filters.
 agents.2aec248: Try this skill
 agents.8807c2b: Turn off
 agents.782b90b: Turn on the skills this agent can use.
@@ -1324,6 +1334,7 @@ agents.4a46181: View Instructions
 agents.5559dd0: View only
 agents.519fd31: View profile for {name}
 agents.ca42112: View skill
+agents.ee0c10d: View skill set
 agents.e9901dc: View version history
 agents.f88b55b: View your skills
 agents.38c7397: Want to share your own prompt?
@@ -1441,7 +1452,6 @@ ai_apps.156b60d: About {agentName}
 ai_apps.bbd3e6e: About {appName}
 ai_apps.51b5c8d: Active in {count, plural, one {# channel or DM} other {# channels and DMs}}
 ai_apps.61cc55a: Add
-ai_apps.70e99c7: Add Agents
 ai_apps.2fd97f5: Add agent
 ai_apps.1f7f16d: Add an Agent
 ai_apps.5ce2e6f: Agent
@@ -1540,7 +1550,6 @@ ai_apps.bb1f603: Open {appName}
 ai_apps.1718e55: Open {name} agent
 ai_apps.5a281e6: Opening a sandbox signs you in with your confirmed email.
 ai_apps.3ae9cb0: Pin {name} to top bar
-ai_apps.28efb42: Pinned by admin
 ai_apps.86b41d6: Pinned by you
 ai_apps.9bef397: Pinned by your admin
 ai_apps.6fe36ed: Popular agents
@@ -1577,7 +1586,6 @@ ai_apps.ea86ba7: There aren’t any sidekicks matching your search criteria.
 ai_apps.196ce5f: There was a problem loading agents. Please try again.
 ai_apps.06245fe: This app hasn’t shared a privacy policy link. Contact the developer directly for more information.
 ai_apps.2b76d52: This tool uses generative AI, which can produce inaccurate or harmful responses. Review for accuracy and safety before using.
-ai_apps.35c58ac: Toggle all agents
 ai_apps.2c37bbe: Try these prompts:
 ai_apps.c21b577: Unpin {name}
 ai_apps.621521f: Untitled
@@ -1605,7 +1613,6 @@ ai_apps.2f2bbaa: {isConnecting, select, true {Connecting…} other {Connect}}
 ai_apps.a2629ba: {name}, pinned
 ai_apps.0c8333b: {sandboxName} and everything in it will be deleted. This can’t be undone.
 ai_apps.cc1489e: {used} of {max} used
-ai_apps.60a9601: {visible} of {total} Agents
 ai_workspace_setup.e450199:  Welcome to #{name}
 ai_workspace_setup.2e8bbf3: Advanced settings
 ai_workspace_setup.77dfd21: Cancel
@@ -2117,8 +2124,10 @@ apps.99aaf3a: Don’t Allow
 apps.4731db6: Grant {appName} Access
 apps.4c852b2: Show less
 apps.25911d4: Show more
+apps.3dca670: {appName} would like to do the following in <strong>all channels it’s a member of</strong>:
 apps.798e7d6: {appName} would like to do the following in your direct message with {channelName}:
 apps.28fcf44: {appName} would like to do the following in {channelName}:
+apps.7f5cbfa: {appName} would like to:
 apps_browser.61cc55a: Add
 apps_browser.3ce6301: Add agents and apps to {channelName}
 apps_browser.1ae2c6a: Add app
@@ -2964,6 +2973,9 @@ attachments.19608ba: bsky.app
 attachments.dc7e8b6: missing image
 attachments.71ac3b6: x.com
 attachments.f7469b5: {count, plural, =1 {+ # more attachment} other {+ # more attachments}}
+attachments.5ebaa97: {count, plural, =1 {audio clip} other {# audio clips}}
+attachments.07e4789: {count, plural, =1 {image} other {# images}}
+attachments.0d1cded: {count, plural, =1 {video} other {# videos}}
 attachments.d732540: {remainingAttachments, plural, =1 {# attachment} other {# attachments}}
 audio_player.23dd82d: Buffering
 audio_player.7f2f6a1: Error
@@ -5017,6 +5029,7 @@ channel_links.d051707: Link
 channel_links.4bd3e28: No conversations found
 channel_links.2ac28d2: Shared on {date}
 channel_links.2cd1730: Shared {date}
+channel_member_limit.d1fa7b2: You can’t join this channel. Channel membership limit reached.
 channel_modal.d5eb68f: Channel Name
 channel_modal.a2e2a64: For some weird reason, that didn’t work. Please try again to continue.
 channel_modal.709a232: Name
@@ -5702,6 +5715,7 @@ channel_token.453cb01: You don’t have access to this channel (ex. it’s priva
 channel_token.4f0aa52: link
 channel_token.738486f: private-channel
 channel_token.8af56de: you
+channel_token.00c0c59: {count} others
 channel_token.1c294ed: {header} timeline with {toolCount, plural, one {# tool} other {# tools}}, in progress.
 channel_token.62cc62d: {header} timeline with {toolCount, plural, one {# tool} other {# tools}}.
 channel_token.2c71385: {header} timeline, in progress.
@@ -5854,7 +5868,6 @@ classic_nav.c47ae15: Help
 classic_nav.c05ea34: Help, with {unreads, plural, =1 {# unread} other {# unreads}}
 classic_nav.eff152e: Hide workspace switcher
 classic_nav.90ccd64: History
-classic_nav.615e0f7: History Navigation
 classic_nav.8c99a8e: How does this impact your current use of Slack or how could it potentially improve your use of Slack in the future?
 classic_nav.2e29f8d: How would you describe the search results you’re seeing?
 classic_nav.a0767c2: Huddle
@@ -6083,12 +6096,17 @@ client.27129a2: {viewName} collapsed
 client_error_screens.c828370: <a>Check the Slack service</a> to make sure it’s not a Slack issue.
 client_error_screens.1cfdfef: <a>Restart Slack</a>. Sometimes that’s all it takes.
 client_error_screens.bcb2fef: <a>Try our suggestions for troubleshooting</a> connection issues.
+client_error_screens.a02101f: Browse Workspaces
+client_error_screens.e6de983: Continue to Your Workspace
 client_error_screens.dee8e91: From your organization:
 client_error_screens.cce7155: Reload
 client_error_screens.34b1507: Reload Slack
 client_error_screens.db89a00: Review Terms of Service
 client_error_screens.7e08abd: This is one of those times when we’re not sure what went wrong, but we do have some suggestions that might help.
+client_error_screens.ac37626: Time to join a workspace
 client_error_screens.16f9d38: To continue using Slack, please review and agree to your organization’s terms of service. Once accepted, please reload Slack.
+client_error_screens.06b4e2e: To work with {orgName}, join a workspace and you’ll be on your way.
+client_error_screens.d6180bf: Welcome to {enterprisePlanName}!
 client_error_screens.5c545dd: We’re having trouble loading your workspace
 client_error_screens.9ef3c0e: You can only access Slack during your shift
 client_error_screens.d66b5c6: You need to agree to your organization’s terms of service.
@@ -8344,6 +8362,7 @@ drafts.0295f0b: You’re about to share {comboLabelsList}. Anyone at {remainingT
 drafts.23617c0: You’re about to share {filesCount, plural, =1 {a canvas} other {canvases}} with external people from {remainingTeamsCount, plural, =0 {<b>{connectedTeam1}</b>} =1 {<b>{connectedTeam1}</b> and <b>{connectedTeam2}</b>} other {<b>{connectedTeam1}</b> and # other organizations}}.
 drafts.9baaff8: You’re about to share {filesCount, plural, =1 {a file} other {{filesCount} files}}. When you share {filesCount, plural, =1 {this file} other {these files}}, anyone at {remainingTeamsCount, plural, =0 {<b>{connectedTeam1}</b>} =1 {<b>{connectedTeam1}</b> and <b>{connectedTeam2}</b>} other {<b>{connectedTeam1}</b> and # other organizations}} can share {filesCount, plural, =1 {the file} other {these files}} with other members of their organization.
 drafts.ce5aa66: You’re about to share {filesCount, plural, =1 {a list} other {lists}} with external people from {remainingTeamsCount, plural, =0 {<b>{connectedTeam1}</b>} =1 {<b>{connectedTeam1}</b> and <b>{connectedTeam2}</b>} other {<b>{connectedTeam1}</b> and # other organizations}}.
+drafts.ee16e93: You’ve reached the maximum number of drafts allowed
 drafts.95f5541: You’ve scheduled this for later. Note: the channel you’re sending {comboLabelsList} to ({channelName}) includes external people from {remainingTeamsCount, plural, =0 {<b>{connectedTeam1}</b>} =1 {<b>{connectedTeam1}</b> and <b>{connectedTeam2}</b>} other {<b>{connectedTeam1}</b> and # other organizations}}.
 drafts.ba9e87a: You’ve scheduled this for later. Note: the channel you’re sending {comboLabelsList} to ({channelName}). Anyone at {remainingTeamsCount, plural, =0 {<b>{connectedTeam1}</b>} =1 {<b>{connectedTeam1}</b> and <b>{connectedTeam2}</b>} other {<b>{connectedTeam1}</b> and # other organizations}} can share {otherFileCount, plural, =1 {this file} other {these {otherFileCount} files}} with other members of their organization.
 drafts.d5f955e: You’ve scheduled this for later. Note: the channel you’re sending {filesCount, plural, =1 {a canvas} other {canvases}} to ({channelName}) includes external people from {remainingTeamsCount, plural, =0 {<b>{connectedTeam1}</b>} =1 {<b>{connectedTeam1}</b> and <b>{connectedTeam2}</b>} other {<b>{connectedTeam1}</b> and # other organizations}}.
@@ -8564,6 +8583,7 @@ emoji.f4e5834: {size} {emojiName} {size, plural, =1 {emoji} other {emojis}}
 emoji.22dbe88: {size} {emojiName} {size, plural, =1 {emoji} other {emojis}} with {skinToneDescription}
 emoji_button.5090a9e: Emoji
 emoji_button.4c2f242: Right click to<br></br>customize skin tones
+emoji_keywords.501e85c: );e((0,l.BV)(t())[a]?(0,s.p6)({appId:a,isInteractable:n.is_interactable}):(0,o.G)([n]))}catch(e){(0,i.A)({getState:t}).error(
 emoji_keywords.356a192: 1
 emoji_keywords.b1d5781: 10
 emoji_keywords.310b86e: 100
@@ -11040,7 +11060,6 @@ huddles.9e85782: (No title)
 huddles.9838569: (Optional) Open your device’s system preferences and grant camera access to Slack. If you’ve already done so, quit and reopen Slack.
 huddles.3f001b6: (Optional) Please enable your camera in your browser’s address bar.
 huddles.1d06e4b: (Optional) Your camera is unavailable. Make sure it`s connected and that you`ve granted permission to share video with Slack.
-huddles.69c3cda: );let qr=
 huddles.02386d9: 1 minute before
 huddles.b1e2cdb: 10 minutes before
 huddles.4bba5a7: 15 minutes before
@@ -11091,6 +11110,7 @@ huddles.69dc6b2: <strong>{firstParticipantName} and {numRemaining, plural, =1 {{
 huddles.57a4193: <strong>{firstParticipantName} and {numRemaining, plural, =1 {{numRemaining} other} other {{numRemaining} others}}</strong> are talking. Join when ready.
 huddles.3f51ed0: <strong>{min}m left</strong> until your huddle will end automatically. {cta}
 huddles.ed0d57d: <strong>{pendingAmount} people</strong> are requesting access to this huddle. <a>View requests</a>.
+huddles.8224adb: <strong>{title}</strong> scheduled
 huddles.0a67869: <strong>{userName}</strong> is requesting access to this huddle. <a>View request</a>.
 huddles.c59e2ea: @channel
 huddles.2d50ed2: @here
@@ -11149,6 +11169,7 @@ huddles.00a53fb: Always start transcription in this channel
 huddles.c160dbe: An external huddle is happening
 huddles.bcf54cd: An external huddle link has been shared
 huddles.dbe399e: An external huddle link was shared with you
+huddles.8119ebd: Any details for the invite?
 huddles.d785411: Any time
 huddles.8b89522: Anything else you want to add?
 huddles.8e4aa3a: Applause
@@ -11350,6 +11371,7 @@ huddles.0c171eb: Huddle links work only once. Ask for a new one or create your o
 huddles.16e1dcd: Huddle music player
 huddles.1b0f2b4: Huddle primary actions
 huddles.a46e780: Huddle request approved
+huddles.c5b6c3a: Huddle scheduled
 huddles.a548efe: Huddle secondary content
 huddles.e3e2f46: Huddle type
 huddles.e108c1d: Huddle window actions
@@ -11643,7 +11665,6 @@ huddles.e52ecee: Start huddle in {channelName}
 huddles.5aba7b0: Start huddle with {dmPersons}
 huddles.88d8206: Start time
 huddles.f36f789: Start transcription automatically for every huddle in {channelDisplayName}?
-huddles.68c1c5a: Start typing a name…
 huddles.df08177: Starting a huddle?
 huddles.29fddb6: Stop Sharing
 huddles.e5580a1: Stop drawing on your own screen
@@ -12302,9 +12323,6 @@ ia4.c88696b: {todoCount, plural, =1 {# overdue to-do} other {# overdue to-dos}} 
 ia4.3438496: {todoCount, plural, =1 {# overdue to-do} other {# overdue to-dos}} and {notificationCount, plural, =1 {# unread notification} other {# unread notifications}}
 ia4.b66a9ff: {workspaceName}, has new messages
 ia4_peeks.08482ad: Dogfood
-ia4_peeks.7684b09: Past events
-ia4_peeks.6e28c84: See tomorrow
-ia4_peeks.9c93cef: See yesterday
 im_foreword.77dfd21: Cancel
 im_foreword.d6bc57a: Help your new teammate feel welcome. Share a channel where they can get to know the rest of the team.
 im_foreword.b3c8845: Image of a hand holding welcome card
@@ -14129,7 +14147,6 @@ menu.42283d9: Move conversation
 menu.2951b94: Move to new section
 menu.98d183e: Move to section
 menu.b4a8641: Move to thread
-menu.91fa860: Move to thread (modal)
 menu.c0a3ef6: Move to…
 menu.945c779: Move {entityType}
 menu.f589ed2: Move {itemCount, plural, =1 {channel} other {channels}}
@@ -14214,7 +14231,6 @@ menu.10dad62: Unstar channel
 menu.7c11f7e: Unstar conversation
 menu.419b007: View agent profile
 menu.02fc0cf: View agents & apps
-menu.acdf387: View app details
 menu.fa4fe5f: View channel details
 menu.da9ea9a: View channel insights
 menu.2c07fc7: View conversation details
@@ -14223,7 +14239,6 @@ menu.80b8479: View in Slack Marketplace
 menu.4d66568: View members
 menu.225220d: View paused workflows
 menu.b98795a: View profile
-menu.7f25898: View {quipLabel} details
 menu.d7a4841: Workflow
 menu.9dda926: Workflow options ready
 menu.ee43020: Workflows with Salesforce data
@@ -15001,6 +15016,7 @@ messages_action_items.c551b66: Report to Slack
 messages_action_items.ec85297: Restore response
 messages_action_items.00e8abf: Summarize message
 messages_action_items.bfa17ca: Summarize thread
+migration_blocker_page.e6de983: Continue to Your Workspace
 migration_blocker_page.a0a573b: Your workspace is joining an organization!
 mobile_app_promos.70afe9e: Dismiss
 mobile_app_promos.e6974d4: Download the Slack mobile app
@@ -15211,7 +15227,6 @@ modernselling.e8ad397: Close deals faster — right here
 modernselling.ef8d2ac: Closing within the next …
 modernselling.6dc658f: Collaborate with my team on deals and accounts
 modernselling.76e5b1b: Collaborate with your team and track your sales prospects as you move them from being new leads all the way to paying customers.
-modernselling.e86864b: Collapse Sales Tracker
 modernselling.897ff24: Company is a required field. Match a column to Company to continue.
 modernselling.a4c41c6: Compare plans
 modernselling.2f49793: Condition
@@ -15320,7 +15335,6 @@ modernselling.51afbf1: Exclude the person who created the opportunity
 modernselling.4f23c07: Exclude the person who made the update
 modernselling.fd504ca: Existing sales notifications will stop sending to channels not in those workspaces. The people who created the notifications won’t be notified.
 modernselling.f9047ef: Existing sales notifications will stop sending to those channels. The people who created the notifications won’t be notified.
-modernselling.9000764: Expand Sales Tracker
 modernselling.b7d2491: Explore your trial
 modernselling.5f24bd8: Export full member list
 modernselling.b151065: Export started…
@@ -16243,12 +16257,8 @@ modernselling.1af4c75: 🦄 <strong>Salesforce lists in Slack!</strong> Pick a l
 monkey_bear.6792543: Please select a valid channel
 monkey_bear.e15cc88: Select an existing channel
 monkey_bear.d921a79: Uploading…
-move-message-to-thread.77dfd21: Cancel
-move-message-to-thread.76cdb95: Move
 move-message-to-thread.b4a8641: Move to thread
 move-message-to-thread.ec8035b: Start a thread
-move-message-to-thread.bb12e8a: Threads
-move-message-to-thread.c4f8e1e: {replyCount, plural, =1 {# reply} other {# replies}}
 mpdm_audience_expansion.9fecd8a: <inviter>{actor}</inviter> created {channelLink} from this conversation.
 mpdm_audience_expansion.40279f7: <inviter>{actor}</inviter> moved all of the messages from this conversation to {channelLink}.
 mpdm_audience_expansion.78be8d9: <inviter>{actor}</inviter> moved all the messages from this conversation to one with {channelLink}.
@@ -20567,7 +20577,6 @@ search.56b71e8: Videos
 search.69bd4ef: View
 search.a52fc2a: View all results
 search.36d9162: View all {totalCountStr} results
-search.acdf387: View app details
 search.21cffcf: View as dense
 search.12e66ad: View as detailed
 search.22829a6: View full search
@@ -21413,6 +21422,7 @@ share-dialog.2f99978: You will join this channel when you share the file into it
 share-dialog.a26be60: You will join this channel when you share the message into it.
 share-dialog.27396ec: Your access will change
 share-dialog.ac0cc10: Your admins have disabled file upload in this Slack Connect conversation.
+share-dialog.c53b4db: Your message is {count, plural, =1 {# character} other {# characters}} too long
 share-dialog.f1e9cd9: You’ll lose access to this canvas
 share-dialog.3345b92: You’ll lose access to this folder
 share-dialog.4b402b8: You’ll lose access to this list
@@ -22199,7 +22209,6 @@ singer.ac9041e: Automatic
 singer.4fae892: Away
 singer.35f483e: Away, notifications snoozed
 singer.b52b36b: Back
-singer.2d428bf: Back to Message
 singer.4855132: Back to Messages
 singer.3630488: Back to Slackbot
 singer.00e2696: Back to card
@@ -22245,7 +22254,6 @@ singer.5625817: Can’t turn that recording into text. Try speaking again or typ
 singer.2a7e4be: Card stack
 singer.885b7b6: Cards from Singer
 singer.131cf57: Catch me up
-singer.fad94e1: Catch me up on these unread updates. Highlight what needs my attention and link to the messages. Keep it brief.
 singer.8703a74: Catch up
 singer.7534779: Catching up
 singer.d907d11: Change it…
@@ -22648,6 +22656,7 @@ singer.19a532c: Modified
 singer.4bab2d8: More
 singer.a1e34f9: More actions
 singer.151a837: More audio for this meeting’s canvas.
+singer.aebb592: More channel actions
 singer.9f8eb5f: More for you
 singer.a94019b: More reactions
 singer.1ddcf19: More thread actions
@@ -23186,6 +23195,7 @@ singer.685ed0a: View Profile
 singer.1e03442: View Work
 singer.a172d36: View conversation
 singer.044a38a: View files
+singer.4d66568: View members
 singer.0c77991: View on GitHub
 singer.5559dd0: View only
 singer.39eb5cd: View thread
@@ -23938,6 +23948,8 @@ slack_connect_hub.e4e4bbc: You’ll see the status of invitations you’ve sent 
 slack_connect_hub.da38860: close
 slack_connect_hub_next.892dd5b: (direct message)
 slack_connect_hub_next.e879186: 0 channels
+slack_connect_hub_next.897585b: <b>What’s next:</b> Once they accept, you can send each other messages. They’ll only have access to this specific conversation.
+slack_connect_hub_next.1a154fc: <b>{profileDisplay}</b> uses Slack, but they’re from an external organization. Invite them to message using Slack Connect. 
 slack_connect_hub_next.95b0e1d: <strong>{formattedMemberCountForDisplay} {count, plural, =1 {member</strong> is from} other {members</strong> are from}}
 slack_connect_hub_next.8374304: Hmm, something went wrong. Try again?
 slack_connect_hub_next.ea878a9: Invitation Sent
@@ -23952,8 +23964,10 @@ slack_connect_hub_next.157c7d9: Other channels
 slack_connect_hub_next.b0c48e6: People you might know at {teamName}
 slack_connect_hub_next.5766f1f: Search for a channel or person
 slack_connect_hub_next.a7191c3: Send Invitation
+slack_connect_hub_next.a39ee72: Send an invitation to connect
 slack_connect_hub_next.9e8825f: Start a conversation by inviting them to join this workspace. If they’re from an external organization, use <link>Slack Connect instead</link>. 
 slack_connect_hub_next.3bff4f9: This organization’s identity has been verified by Slack.
+slack_connect_hub_next.2949c9e: We couldn’t find an account for <b>{profileDisplay}</b>. But you can still invite them to start a conversation.
 slack_connect_hub_next.2f287be: You don’t have permission to start a DM with people outside your company.
 slack_connect_hub_next.d05a303: Your channels
 slack_connect_hub_next.0bc7882: Your conversations
@@ -24086,6 +24100,7 @@ slack_docs.99d6336: Last 24 hours
 slack_docs.df833fe: Last 7 days
 slack_docs.28e6f54: Layouts
 slack_docs.378cbbf: Learn More
+slack_docs.b8100f5: Library
 slack_docs.d051707: Link
 slack_docs.a1fffaa: List
 slack_docs.33ce417: Loading…
@@ -27605,8 +27620,6 @@ toast.bbfa773: Close
 today.854783f: <strong>Missing out on something?</strong> Ask Slackbot to edit your daily briefing.
 today.7cc1d08: A peek at your day
 today.a14a086: AI suggested to-dos are paused.
-today.028ec04: Add Huddle
-today.d8de514: Add huddle to talk with your team right in Slack
 today.243c942: Add messages or write your own to-dos, and get the satisfaction of checking them off your list. Saved is now a separate spot to store things for reference.
 today.140b367: Add to-do
 today.9ce55c1: Added by you
@@ -27659,7 +27672,6 @@ today.804eb5a: Good morning, {firstName}!
 today.c8a4874: Got It
 today.5b8027f: Got it
 today.75b8883: Guests ({numGuests})
-today.abc0ea9: Happening now
 today.68edd11: Head back to Home
 today.3534844: Hello, {firstName}!
 today.8fab06d: Hide past events
@@ -27742,12 +27754,10 @@ today.8d886c0: Something went wrong
 today.e61561a: Starred
 today.952f375: Start
 today.87588fb: Start Huddle
-today.db14bf2: Starting {timeAgo}
 today.e835f68: Stay in the loop on important conversations.
 today.2dacf65: Submit
 today.01d94f4: Summaries of your most important unreads.
 today.588c583: Summarize this meeting
-today.23e7c72: The best memories are sometimes created in the calmest moments
 today.d19ceca: Tip
 today.6ce08d6: To-dos
 today.acae6f6: To-dos is the new home for tasks
@@ -27786,8 +27796,6 @@ today.bc67a44: {count} selected
 today.7cd0ac6: {emoji} Action items you might have missed
 today.00a8132: {emoji} Agenda
 today.52f27c3: {emoji} Recent highlights
-today.d11d6cb: {eventTime}
-today.6229e1c: {eventTime} {isImHuddle, plural, =1 {with} other {in}} {channelName}
 today.6d806e6: {icon} Join {meetingName}
 today.d8f2daa: {otherMemberName} and {numMembersMinusOne, plural, =1 {# other is} other {# others are}} in the huddle
 today.c39c537: {otherMemberName} and {numMembersMinusOne} others are invited
@@ -28233,6 +28241,7 @@ unavailable_channel.1d6fb57: {teamName} is making changes to their workspace
 unavailable_channel.bed2f7e: {teamName} is making changes to their workspace, and this thread will be unavailable until that process is complete.
 unavailable_channel.f7914b9: {teamName} is making some changes to their workspace, so content and conversations shared with them are temporarily unavailable.
 unfurl_skeletons.a3f80b8: Canvas
+unfurl_skeletons.6a6310f: Loading link preview
 unfurl_skeletons.118106c: Loading link preview for {domain}
 unfurl_skeletons.278845a: This preview failed to load.
 unfurl_skeletons.098b114: {title}, failed to load link preview for {domain}
@@ -28455,6 +28464,8 @@ view.a5b79f5: Artifacts
 view.cac5d74: Assigned to you
 view.82542d6: Automations
 view.b52b36b: Back
+view.5999491: Back to Projects
+view.6008cbe: Briefs, tables and drafts your agent makes for this project collect here.
 view.a3f80b8: Canvas
 view.e2d397a: Canvases
 view.8703a74: Catch up
@@ -28508,6 +28519,7 @@ view.c47ae15: Help
 view.1101582: Help Center
 view.d4c2792: Hidden
 view.d7e28b5: Hide tab
+view.40cd1b4: High priority
 view.70f8bb9: Home
 view.7e966cf: Huddle transcript
 view.cfed893: Huddles
@@ -28518,16 +28530,19 @@ view.7b23670: Item view
 view.9caf661: Joined from: {name}, because of the same email
 view.b465751: Keyboard Shortcuts
 view.56e2f5d: Later
+view.b8100f5: Library
 view.d051707: Link
 view.a1fffaa: List
 view.57c9502: Lists
 view.dfe60ca: Load more
 view.80d7e98: Loading the wiki…
+view.dafa118: Low priority
 view.6311650: Managed by you
 view.e954cbb: Mark each fact right or wrong. {agentName} uses your marks to test itself.
 view.13018e3: Marked right
 view.6d263eb: Marked wrong
 view.0c77aee: Media
+view.3045318: Medium priority
 view.b23a193: Meetings
 view.1cb449c: Members
 view.68f4145: Message
@@ -28546,8 +28561,12 @@ view.37a612d: My stuff
 view.55ffd95: My tasks
 view.c1418c2: New Workflow
 view.1ed2e7b: New message
+view.39477af: No date yet
 view.0caea46: No facts about you yet.
 view.cac330d: No projects yet
+view.4e4f313: Nothing has happened here yet
+view.23a0c8c: Nothing here needs you
+view.c7649c9: Nothing needs you
 view.b54a538: Nothing saved yet
 view.8d3fe6b: Nothing written yet
 view.c18f8f2: Notification
@@ -28564,6 +28583,7 @@ view.6e6a6f2: Other
 view.b37554f: People
 view.d06d555: Permissions
 view.8c41ae8: Person
+view.abf2813: Pin to Projects
 view.8bdb8bb: Primary View
 view.12f4c13: Process
 view.ed7308b: Processes
@@ -28571,6 +28591,7 @@ view.dd3b86d: Product
 view.fe0a091: Products
 view.ff4fc02: Profile
 view.f6f4da8: Project
+view.29d6544: Project sections
 view.53e890d: Projects
 view.881e743: Pull request
 view.a49698c: Recap
@@ -28642,7 +28663,11 @@ view.1f0c0fc: Use the arrow keys to move the panel
 view.9f8a238: User
 view.4add952: User groups
 view.10a47da: What’s New
+view.1cce3cc: When your agent starts on something from the chat, or someone needs an answer from you, it shows up here.
+view.a49dcae: Wiki page
+view.55f70ae: With {members}
 view.00040ba: Work
+view.0eb1fc8: Work in this project that needs you, or that your agent finishes, shows up here.
 view.b3e3b7a: Workflow Builder
 view.e38e3ca: Workflow Creation
 view.5d7024a: Workflow Editor
@@ -29021,7 +29046,6 @@ workflow_builder.a45046f: (first matching branch will run)
 workflow_builder.b16c7ac: (optional)
 workflow_builder.c99c13b: ))&&(z=Y.createElement(H),Y.head.insertBefore(z,Y.querySelector(
 workflow_builder.ce5457e: )))}}logDependencies(){if(this.logger.getLogLevel()>n.default.INFO||!this.dependencies)return;let e=this.dependencies.filter(e=>e).map(e=>e.name()).join(", ");this.logger.info(
-workflow_builder.d86b5f3: ),uK=a(
 workflow_builder.3aa00ef: **ROLE:**\nAct as a Knowledge Base Specialist. Use a conversational, helpful, and non-technical tone.\n\n**TASK:**\nI need you to help me provide clear answers to user FAQs by synthesizing internal data and general knowledge. This is important because users need jargon-free answers that prioritize our internal company truth.\n\n**DATA:**\n[[question_variable]]\n\n**STEPS:**\n1. Search and prioritize the provided internal resources (Slack, Canvases, Lists) first.\n1. Draft a direct answer to the query immediately.\n1. Add a "Supporting Details" section for extra context.\n\n**RULES:**\n- **DO NOT:** Explain your internal reasoning process ("thought leak"). Do not ask follow-up questions or prolong the conversation.\n- **ALWAYS:** If using info NOT found in internal resources, start that sentence with: "Based on general knowledge beyond the provided resources…"\n- **ALWAYS:** If resources conflict, state: "Resource A says X, but Resource B says Y, so you should understand that there is no definite answer."\n\n**OUTPUT FORMAT:**\n**Answer**\n[Direct, concise answer]\n**Supporting Details**\n- [Detail 1]\n- [Detail 2]\n- [Source citations]
 workflow_builder.8513bfd: **ROLE:**\nAct as a Project Manager. Use a neutral, professional, and objective tone.\n\n**TASK:**\nI need you to help me distill raw internal project updates into a high-level executive briefing for leadership. This is important because stakeholders need to quickly understand progress and obstacles without reading through chat logs.\n\n**DATA:**\n[[text_variable]]\n\n**STEPS:**\n1. Review the data for "Key Updates" (overarching milestones) and "Blockers" (issues preventing work).\n1. Summarize the progress into a list of meaningful updates.\n1. Identify all critical blockers or issues mentioned.\n\n**RULES:**\n- **DO NOT:** Use more than one sentence per bullet point. Do not exceed 5 bullet points per section.\n- **ALWAYS:** Focus on high-level progress rather than granular tasks. If no blockers exist, write "No blockers reported."\n\n**OUTPUT FORMAT:**\nTwo sections with the headers "Summary" and "Blockers" using bulleted lists.
 workflow_builder.c157497: **ROLE:**\nAct as a Senior Site Reliability Engineer (SRE) and Incident Lead. Use a technical, precise, and analytical tone.\n\n**TASK:**\nI need you to help me generate a comprehensive incident postmortem report by analyzing Slack messages. This is important because we need an accurate, unbiased record to prevent future outages and improve our response.\n\n**DATA:**\n[[channel_variable]]\n\n**STEPS:**\n1. Analyze the logs to identify discovery, impact, root cause, and the chronological timeline.\n1. Convert all timestamps to PST.\n1. Extract the "Three Perspectives": what went well, what went wrong, and how we got lucky.\n1. Map out remediation items, distinguishing between what was explicitly committed to and what remains uncommitted.\n\n**RULES:**\n- **DO NOT:** Use outside knowledge; rely strictly on the provided data. Do not exceed 15 timeline events unless absolutely critical.\n- **ALWAYS:** Cite every claim using <link to key event|[citation_number]>. Use @mentions for usernames. If info is missing for a section, write "Insufficient information."\n\n**OUTPUT FORMAT:**\nUse these exact headers and structures:\n- Incident Summary: An ordered list for Discovery, Impact type, Users impacted, and Root Cause.\n- Incident Timeline: [HH:MM AM/PM PST]: [1-sentence description] <citation>.\n- What Went Well / Wrong / How We Got Lucky: [Point]: [1-sentence context] <citation>.\n- Remediation Actions / Committed / Uncommitted: [Action/Idea]: [1-sentence context/status].
@@ -29053,7 +29077,6 @@ workflow_builder.be16c5a: <strong>Needs attention.</strong> You’ll need to pic
 workflow_builder.f5aa7d1: <strong>Needs attention.</strong> You’ll need to pick an emoji.
 workflow_builder.1cfe9f9: <strong>Needs attention.</strong> You’ll need to pick another channel.
 workflow_builder.92f5df4: <strong>Needs attention.</strong> {errorMessage}
-workflow_builder.6558931: <strong>New!</strong> You can now nest up to 5 additional branches beneath each primary branch. <link>Learn more</link>
 workflow_builder.5febbc3: <strong>On the current version of Slack, workflows with "{stepFunctionName}" steps are view-only.</strong> To edit and create workflows with "{stepFunctionName}" steps, {upgradePrompt}. <link>Learn more</link>
 workflow_builder.fadc85a: <strong>Permission required.</strong> Private channels are disabled for this step.
 workflow_builder.c0be0e7: <strong>Permission required.</strong> Private channels are disabled for this trigger.
@@ -31215,6 +31238,7 @@ workspace_apps_manage.41c06c1: No one
 workspace_apps_manage.aaa612a: No one has signed in to this agent yet. Add it now?
 workspace_apps_manage.de78c78: No setup published for Slack
 workspace_apps_manage.b34f1ac: No sign-in server
+workspace_apps_manage.93039e6: Not set
 workspace_apps_manage.ca6e642: Not the reply? Choose another part of the response
 workspace_apps_manage.f161d05: Nothing answered at this address
 workspace_apps_manage.3f54c59: Nothing asked Slack to sign in, so it sends messages without a key.

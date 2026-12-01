@@ -89,7 +89,7 @@
 %cTip: This selector is causing unnecessary re-renders. Consider using a shallow equality check or empty constants. Note that deeper equality checks come with added performance cost.
 ) are ignored.
 ) that performed expensive computation.
-)&&(eH(!1),sR(void 0),eW(sZ?
+)&&(eH(!1),sD(void 0),eW(sQ?
 ))),e((0,m.R3)(g)),e((0,m.p4)(g?a:void 0)),_(g?
 ). If you meant to render a collection of children, use an array instead.
 )??new Set;y.current.clear(),y.current.set(o??
@@ -2197,7 +2197,7 @@ Changes: Object Contents
 Changes: Payload
 Changes: Presence
 Changes: Web Socket Listener
-Changing enrollments only works in dev, or for teams in activation_prod_testing_experiment.
+Changing enrollments only works in dev.
 Changing the current members DND type from DND snooze to DND schedule
 Channel & DM notification defaults
 Channel Details
@@ -3338,7 +3338,6 @@ Could not write voice focus cache to localStorage:
 Counted huddle reconnect attempt
 Counters should not be decremented outside of a change callback
 Counters should not be incremented outside of a change callback
-Counts a new top-level message in a channel session
 Cover image
 Covered this update.
 Cozy Knit
@@ -4493,7 +4492,7 @@ Enqueue skill enabled toast
 Enqueue the generic to-do error toast (gated by later_todos)
 Enroll me
 Enroll the workspace in German data residency if the creator chose it during setup
-Enrolling, jumping and exiting only work in dev, or for teams in activation_prod_testing_experiment.
+Enrolling, jumping and exiting only work in dev.
 Enron (June 22, 2001 memo)
 Enron Americas
 Enron Broadband Services
@@ -4915,6 +4914,7 @@ Failed to add one or more agent managers
 Failed to add skill set to library
 Failed to add skill set. Please try again.
 Failed to add team to exclude list; continuing with signout
+Failed to archive agent session
 Failed to attach captured region
 Failed to attach desktop context
 Failed to attach file. Please try again.
@@ -7057,7 +7057,6 @@ Keep your projects, teams, and priorities straight. Organize your channels and c
 Keep your request URL secure. Anyone with the link can post leads into this channel. The URL is generated after you save.
 Keeps count of how many members are in a team
 Keeps count of how many times a user has seen the quick reactions customization tooltip
-Keeps the changes made to the session list until no agent sessions fetch is in flight
 Keith Holst
 Ken Rice
 Kenneth Lay
@@ -8124,7 +8123,7 @@ Market cap
 Marketing Assets
 Marketing assets
 Marks a SlackCRM onboarding zero state card as complete
-Marks one agent sessions fetch as started (true) or done (false)
+Marks one fetch of one agent
 Marks that the server
 Marks the SlackCRM onboarding splash as seen
 Marks the current pending external auth to skip auto-opening the manage modal
@@ -8585,7 +8584,6 @@ Move to next display
 Move to project
 Move to section
 Move to thread
-Move to thread (modal)
 Move undone. You can edit this canvas again.
 Move unread items to top of sections
 Move view down
@@ -8807,7 +8805,6 @@ New stage name
 New status name
 New surface
 New task
-New thread
 New to Slack?
 New to this? Watch a quick video about managing your sales and more in Slack CRM.
 New version available
@@ -9373,7 +9370,6 @@ Notes are ready.
 Notes by Gemini
 Notes go to a new Slack canvas.
 Notes or voiceover script for this slide
-Notes that RTM changed a session thread root while an agent sessions fetch was in flight
 Nothing answered at this address
 Nothing asked Slack to sign in, so it sends messages without a key.
 Nothing changed
@@ -9461,7 +9457,6 @@ Number of days
 Number of time periods
 Numbered List
 Numbered list item
-Numbers the agent sessions fetch being sent, one past the last
 OAuth Scopes
 OAuth client
 OAuth client credentials
@@ -9848,6 +9843,7 @@ Opportunity stages
 Opportunity values by stage
 Optimal line length
 Optimistically replace admin user groups
+Optimistically toggles the pin state of a session
 Optimistically update admin user groups
 Optimize readability
 Opting in, graph 
@@ -12423,15 +12419,14 @@ Set-up a cookie with the SSB instance ID to send along with API requests
 Sets a new ID for the search session
 Sets a pending prompt to pre-fill in the Slackbot input
 Sets an inline follow-up suggestion for a Slackbot AI thread
-Sets fetched state of agent sessions
 Sets insights for user
 Sets mcp servers stale flag
 Sets meeting prep blocks for a calendar event
-Sets one agent
 Sets the NUX activity tier for prompt card selection
 Sets the active channel session id
 Sets the active skills library
 Sets the cached tools list for an MCP server
+Sets the code channel sessions
 Sets the connector to open the manage modal for after external auth completes
 Sets the desktop restorable-state archive for a given windowId across all booted workspaces
 Sets the encoded id of this user
@@ -12445,11 +12440,9 @@ Sets the number of uses remaining for the current user and total uses
 Sets the originating Omniswitcher core_client_request_id for a Slackbot thread
 Sets the paginated channel
 Sets the session id
-Sets the session list from a sent fetch
 Sets the session-scoped Skills browser preferences
 Sets the window that should use the focused Slackbot composer treatment
 Sets the workspace id and navigation props for the workspace user wants to switch to while it is still booting.
-Sets when the last fetch of one agent
 Sets whether MCP servers are currently being fetched
 Sets whether an admin is testing Slackbot as a member of their org
 Sets whether deep research mode is active for the next message
@@ -12466,7 +12459,6 @@ Sets whether to override the NUX toggle
 Sets whether we
 Sets whether we are currently switching workspaces
 Sets whether web search mode is active for the next message
-Sets which sent agent sessions fetch the list holds the sessions of
 Sets window viewport (position and size) for a given windowId across all booted workspaces
 Setting URL rewriter to use TURN port override
 Setting a11y description when no such container exists.
@@ -13822,6 +13814,7 @@ Take meeting notes
 Take over anytime. Singer picks up where you left off.
 Take over editing
 Takes a deleted message out of its code channel session
+Takes a deleted top-level message out of a channel session
 Talk instead of typing
 Talk it out in a huddle
 Talk through your day, get quick answers, draft messages, and more with Slackbot voice mode.
@@ -14118,7 +14111,6 @@ There are no eligible automations to choose from, try creating one with a templa
 There are no eligible workflows to choose from
 There are no eligible workflows to choose from, try creating one with a template
 There are no open windows, persisting an empty scene.
-There are no recent messages in this channel to move this message to.
 There are no workflows configured for this channel
 There are not any sidekicks available for you to use just yet.
 There aren
@@ -14819,7 +14811,6 @@ Triggers a side-effect that opens the compare plans modal in client
 Triggers a side-effect that opens the data table fullscreen modal
 Triggers a side-effect that opens the data_visualization data as a table modal
 Triggers a side-effect that opens the edit record modal in client from block kit
-Triggers a side-effect that opens the move-to-thread modal
 Triggers a side-effect that opens the page block share modal
 Triggers a side-effect that opens the plan sources modal
 Triggers a side-effect that opens the record creation modal in client
@@ -15791,6 +15782,7 @@ View latest details
 View leads
 View link details
 View list details
+View members
 View message
 View message history
 View messages and files older than 90 days
@@ -16769,6 +16761,7 @@ ll only receive notifications in the hours you choose. Outside of those times, n
 ll only receive notifications in the hours you choose. Outside of those times, notifications will be paused.
 localStorage read failed; client theme will not be persisted.
 localStorage write failed; client theme will not be persisted.
+localStorage write failed; system sync default will not be persisted.
 localStorage write failed; system sync will not be persisted.
 m Slackbot!
 malformed comment.
@@ -16833,6 +16826,7 @@ subteam_created: No message event provided, or no subteam provided in the messag
 subteam_deleted: No message event provided, or no subteam provided in the message event.
 subteam_self_added: No message event provided, or no subteam id provided in the message event.
 subteam_self_removed: No message event provided, or no subteam id provided in the message event.
+system theme reconcile failed; client theme may not match the OS.
 t add one of these canvases. Check that you can still view it.
 t add one of these channels. Check that you still have access to it.
 t add one of these lists. Check that you can still view it.
