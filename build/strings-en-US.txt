@@ -445,6 +445,7 @@ activity.4c2f2a5: Activity item actions
 activity.1c2464e: Activity item cleared
 activity.b218ba7: Activity now has a dense layout that makes scanning much easier.
 activity.25d4d70: Add agents to DMs
+activity.f12327c: Add new tab
 activity.d602a9c: Add new view
 activity.140b367: Add to-do
 activity.56f1c8f: Add view
@@ -5544,7 +5545,6 @@ channel_sidebar.6e201aa: {agentName} conversations
 channel_sidebar.879b0c2: {agentName} needs input
 channel_sidebar.6db181e: {authorName}: {preview}
 channel_sidebar.c2c005b: {badgeCount} unread {badgeCount, plural, =1 {invite} other {invites}}
-channel_sidebar.e8c2ea0: {channelCount,plural, =1 {{channelCount} group channel} other {{channelCount} group channels}}
 channel_sidebar.2d891d6: {channel}, failed to send message
 channel_sidebar.57c546d: {count, plural, =1 {# file} other {# files}}
 channel_sidebar.12f139d: {count, plural, =1 {# mention} other {# mentions}}
@@ -5848,7 +5848,6 @@ classic_nav.c47ae15: Help
 classic_nav.c05ea34: Help, with {unreads, plural, =1 {# unread} other {# unreads}}
 classic_nav.eff152e: Hide workspace switcher
 classic_nav.90ccd64: History
-classic_nav.615e0f7: History Navigation
 classic_nav.8c99a8e: How does this impact your current use of Slack or how could it potentially improve your use of Slack in the future?
 classic_nav.2e29f8d: How would you describe the search results you’re seeing?
 classic_nav.a0767c2: Huddle
@@ -6828,13 +6827,44 @@ confirm-leave-channels.17b8c92: Leave channels
 confirm-leave-channels.9ce3bd4: OK
 confirm-leave-channels.6fc6ab0: You can’t leave these channels.
 confirm-leave-channels.3e1c642: You’re about to leave {totalChannels, plural, =1{# channel} other {# channels}}, but {channelIdsThatCannotBeLeftCount, plural, =1{# channel} other {these # channels}} can’t be removed just yet. Would you still like to continue with the others?
+connected-accounts.28a62a6: All settings will be reset when you enable it again.
+connected-accounts.715d7fa: Allow Slack to connect with other apps
+connected-accounts.9f30a7c: Are you sure you want to disconnect {appName}
+connected-accounts.c6dbb99: Are you sure you want to disconnect {appName}?
+connected-accounts.7849ee2: Are you sure you want to turn off Connected accounts?
 connected-accounts.77dfd21: Cancel
+connected-accounts.315e0a6: Configurable notifications, rich link previews, and quick actions may stop working
 connected-accounts.b65463c: Connect
+connected-accounts.51f4a5f: Connected ({numOfConnectedApps})
+connected-accounts.0943da7: Connected accounts
+connected-accounts.2399ef6: Currently connected accounts will be disconnected.
 connected-accounts.b59cf9e: Decline
+connected-accounts.ff59b80: Declined
 connected-accounts.ed28e06: Disconnect
+connected-accounts.01753f8: Disconnected ({numOfDisconnectedApps})
+connected-accounts.c34376e: For now, you can find the apps that you have signed in with slack in your {thirdPartyAppsLink}.
+connected-accounts.032ec6e: If you decline a request or skip it 3 times, you won’t get requests from that app again. If you change your mind, you can reconnect that app in Preferences.
 connected-accounts.824d76b: Learn more
+connected-accounts.62d3a1b: Links and content from other apps
+connected-accounts.02a9c3d: No apps connected yet.
+connected-accounts.59d9cc3: Requests to connect ({numOfSkippedApps})
+connected-accounts.5c4bc32: Signed in with Slack
+connected-accounts.104923f: Skip Forever
+connected-accounts.3dd8326: Skip forever?
+connected-accounts.6317c40: This feature has been disabled by admin. Contact your administrator for turning this on.
 connected-accounts.17a3484: Turn Off
 connected-accounts.931e1a4: View all
+connected-accounts.e9ee13c: What will change:
+connected-accounts.0d68003: When you open a link from another app or service, you can use your Slack sign-in info to connect your account and see that link’s content. Apps will send you a request to connect when you open their links.
+connected-accounts.5df2599: You can connect your Slack account with other apps and services for faster sign-in, rich previews of links and more. {learnMoreLink}
+connected-accounts.f757e6c: You may need to sign in manually to view the contents of links if you’re not logged in already
+connected-accounts.c976918: You wont be able to undo this action.
+connected-accounts.f613c1b: You won’t get any new connection requests.
+connected-accounts.59daad7: You’ll no longer see the connection request from this app, but you can still connect from here at any time.
+connected-accounts.ec21356: app management page
+connected-accounts.c7e1681: skip
+connected-accounts.d962050: skips
+connected-accounts.48a99d6: {remainingSkips} {skipText} remaining
 connected-workflow-account.9a7d4e0: Disable
 connected-workflow-account.df174a3: Enabled
 connected-workflow-account.bf58d17: Manage
@@ -6842,6 +6872,7 @@ connected-workflow-account-app-row.c2f9b7b: Connected
 connected-workflow-account-confirmation-modal.77dfd21: Cancel
 connected-workflow-account-confirmation-modal.ed28e06: Disconnect
 connected-workflow-account-confirmation-modal.9a3ea05: Something went wrong. Please try again.
+connected-workflow-account-confirmation-modal.e9ee13c: What will change:
 connected-workflow-manage-modal.6855920: Added by your administrator
 connected-workflow-manage-modal.77dfd21: Cancel
 connected-workflow-manage-modal.c2f9b7b: Connected
@@ -15230,7 +15261,6 @@ modernselling.e8ad397: Close deals faster — right here
 modernselling.ef8d2ac: Closing within the next …
 modernselling.6dc658f: Collaborate with my team on deals and accounts
 modernselling.76e5b1b: Collaborate with your team and track your sales prospects as you move them from being new leads all the way to paying customers.
-modernselling.e86864b: Collapse Sales Tracker
 modernselling.897ff24: Company is a required field. Match a column to Company to continue.
 modernselling.a4c41c6: Compare plans
 modernselling.2f49793: Condition
@@ -15339,7 +15369,6 @@ modernselling.51afbf1: Exclude the person who created the opportunity
 modernselling.4f23c07: Exclude the person who made the update
 modernselling.fd504ca: Existing sales notifications will stop sending to channels not in those workspaces. The people who created the notifications won’t be notified.
 modernselling.f9047ef: Existing sales notifications will stop sending to those channels. The people who created the notifications won’t be notified.
-modernselling.9000764: Expand Sales Tracker
 modernselling.b7d2491: Explore your trial
 modernselling.5f24bd8: Export full member list
 modernselling.b151065: Export started…
@@ -17376,9 +17405,7 @@ prefs.61cc55a: Add
 prefs.83445b6: Add a channel
 prefs.5554c99: Add a delegate
 prefs.2a5ee7b: Add a workspace
-prefs.27c0cf4: Add channels to a section in your Home
 prefs.cf05eca: Add reaction
-prefs.36117a3: Add section?
 prefs.f9afcf8: Add to your VIP list
 prefs.4d824c1: Added to your VIP list
 prefs.dda174c: Additional calendar controls
@@ -17448,18 +17475,24 @@ prefs.5a147cc: Configure these tabs in the navigation bar. At smaller window siz
 prefs.bec84c8: Configure these tabs in the navigation bar:
 prefs.b65463c: Connect
 prefs.c9f72c9: Connect Gmail to log your emails with contacts and leads.
+prefs.0943da7: Connected accounts
 prefs.de984c4: Connected to {eacConnectedEmail}
 prefs.ee1abaf: Contact sharing
 prefs.740c137: Contact your admin to add or remove Salesforce orgs.
 prefs.8e3df45: Copied
 prefs.b7c3ca0: Copied!
 prefs.af74f7c: Copy
-prefs.02b840d: Copy email address
 prefs.ea8b9ad: Create VIP unreads section
 prefs.dd6a02a: Ctrl
 prefs.081ae3f: Custom
 prefs.c38c6a2: Custom Font
 prefs.ce49566: Custom theme
+prefs.fc7c29a: Customize quick reaction slot 1 of 3, {emoji}
+prefs.c66a102: Customize quick reaction slot 2 of 3, {emoji}
+prefs.2dfaa0d: Customize quick reaction slot 3 of 3, {emoji}
+prefs.784326a: Customize slot 1
+prefs.bc17947: Customize slot 2
+prefs.2791ff4: Customize slot 3
 prefs.81b886d: Customize your screen reader experience
 prefs.689626f: DMs and group DMs
 prefs.ae1ef01: Dark
@@ -17470,14 +17503,10 @@ prefs.12ab214: Delegate
 prefs.7dcccba: Delegates
 prefs.fbcd883: Desktop notifications 
 prefs.baba478: Desktop notifications are disabled
-prefs.857b26e: Disable Address
-prefs.b3ac837: Disable this address
 prefs.d3f0b43: Discard changes?
 prefs.ed28e06: Disconnect
 prefs.9747db9: Disconnect Einstein Activity Capture?
 prefs.574ff9b: Display
-prefs.40ed405: Display color swatches next to hexadecimal values
-prefs.64eae06: Display information about who is currently typing a message
 prefs.c4fe8f7: Does Slack feel noisy to you?
 prefs.7b0aa6d: Does Slack feel noisy?
 prefs.08482ad: Dogfood
@@ -17516,7 +17545,6 @@ prefs.308cfff: Get notified about all thread replies in this channel
 prefs.9c70b6c: Get notified about all thread replies in this conversation
 prefs.4f6d4f4: Go online to change your language.
 prefs.c8a4874: Got It
-prefs.eb0b04f: Group channels will be organized in your sidebar under <strong>{usergroupName}</strong>. Channels you already have organized in a custom section will stay put. You can re-organize channels or remove this section for yourself anytime.
 prefs.d7925e8: Halloween
 prefs.b50460c: Has draft reply
 prefs.b701146: Hello World.
@@ -17537,7 +17565,9 @@ prefs.d6fbc9d: Import
 prefs.d041191: Import Slack theme strings. We’ll adapt the colors as best we can to preserve contrast. 
 prefs.42c00e6: Import theme
 prefs.3098fd1: In reply to: Anyone available for a review?
+prefs.8a7ec82: Include a preview of the message in each notification <span class="sk_dark_gray">(disable this for extra privacy)</span>
 prefs.4c84fa6: Include the root message of a thread before the reply sent to the conversation.
+prefs.1c61712: Include thread replies in badge count on Activity
 prefs.f03ee7a: Include thread replies in badge counts on Activity
 prefs.5ab3d12: Includes external people who can see you in Slack.
 prefs.bd92dab: Includes people from {topLevelTeam} and any external people you’re using Slack Connect to work with.
@@ -17585,6 +17615,9 @@ prefs.88ac2cf: Most recent
 prefs.71b35d4: Most relevant
 prefs.1bdf634: Move focus to the message list
 prefs.ddade2b: Move focus to the message list, only if the message field is empty
+prefs.534401e: Mute all calendar sounds from Slack
+prefs.2fc5b1b: Mute all huddle sounds from Slack
+prefs.fa15332: Mute all messaging sounds from Slack
 prefs.3a4727a: Mute channel
 prefs.b9e78ce: Muted
 prefs.9764196: Muted channels are greyed out at the bottom of your channel list. You’ll still see a badge in the sidebar if you’ve been mentioned.
@@ -17611,6 +17644,7 @@ prefs.4481948: Nothing
 prefs.2da08ee: Notification schedule
 prefs.f76ca59: Notification sound
 prefs.678704f: Notification sound (VIP messages only)
+prefs.091c805: Notification sound (calendar)
 prefs.ec1cfad: Notification sound (huddles)
 prefs.58bda7b: Notification sound (messages)
 prefs.5a70b13: Notification sound (receiving a message while in the conversation)
@@ -17624,8 +17658,6 @@ prefs.d488d87: Once your admin set up Salesforce org connections, Salesforce org
 prefs.bd0d6bd: Only people at {topLevelTeam}
 prefs.4e13562: Open System Settings
 prefs.e5ba863: Operating System
-prefs.cf2c95c: Organize external conversations into the External Connections section
-prefs.f01b2bf: Organize group channels into a shared section in Home. These are the sections you’ve previously removed from your sidebar, but can add back, if you’d like.
 prefs.0c6e3f4: Other display options
 prefs.5a313ba: Paste in a theme string
 prefs.d8fe45f: Paste your legacy theme colors
@@ -17682,8 +17714,8 @@ prefs.7213cc9: Send a notification for
 prefs.f85d29f: Send notifications to my <t1>mobile devices</t1>:
 prefs.1d37b89: Send notifications to my mobile devices:
 prefs.3254cc5: Send on behalf
-prefs.e817a1f: Send to Slack <{emailForwardingAddress}>
 prefs.17b874d: Sender
+prefs.e472fab: Separate private channels from public ones in sidebar
 prefs.c07cf13: Set Email Notifications
 prefs.4ccdfc0: Set email notifications, including for when you’re not active on desktop, in your account settings
 prefs.9022934: Set up mobile overrides
@@ -17696,7 +17728,7 @@ prefs.114b300: Show a badge in your channel list ({mentionBadge}) for every mess
 prefs.2842918: Show an Example
 prefs.30f4d6a: Show attribution when a delegate sends a message on your behalf
 prefs.c38872a: Show one-click reactions on messages
-prefs.2ade9e1: Show times with 24-hour clock
+prefs.d9a2c33: Show profile photos next to DMs
 prefs.6e780f3: Show workspaces in {currentTeamName}
 prefs.9acc058: Simplified layout mode
 prefs.51b35f6: Single color
@@ -17720,7 +17752,6 @@ prefs.7bb0ddf: Task
 prefs.fa7af7d: Team photo
 prefs.1bdc8f3: Tell us what you’d generally like to be notified about. You can also set specific rules for specific conversations.
 prefs.56d708b: That access has already been removed.
-prefs.7e13ecc: The address <strong>{emailForwardingAddress}</strong> will no longer work. If you’d like, you can always request a new forwarding address.
 prefs.0b9fe7c: The delegate is not in the channel you specified.
 prefs.7a01828: The following conditions might be preventing them from appearing how they should:
 prefs.5894841: The last message you sent will be selected and in editing mode
@@ -17730,7 +17761,6 @@ prefs.4035d33: Theme colors
 prefs.94d5186: Themes
 prefs.6158788: These act like mentions but can be set for topics that are important to you. <a>Learn more.</a>
 prefs.81ae19f: These appear as a banner on your desktop or mobile device.
-prefs.6bf8f75: This address will be permanently deleted
 prefs.49f5015: This person can’t be added as a delegate.
 prefs.7ab74ab: This section will appear at the top of your sidebar so you never miss a mention or message.
 prefs.d56662b: Thread replies
@@ -17738,6 +17768,7 @@ prefs.76031dd: Thursday
 prefs.eea79af: Time zone
 prefs.fd5a109: To change notification sounds, go to {notificationsLink}
 prefs.35f79a0: To enable notifications for Slack, you’ll need to allow notifications in your web browser’s preferences first.
+prefs.270d172: To see whose invitations you’ve blocked, you’ll need to verify your email address{memberEmail}.
 prefs.224571f: To set your notifications for this channel, you’ll need to enable desktop notifications first.
 prefs.30b544f: To-do reminders
 prefs.994c7be: Translation available
@@ -17762,7 +17793,6 @@ prefs.cdb115e: Updated classics
 prefs.f9c9a74: Use commas to separate each keyword. Keywords are not case sensitive.
 prefs.cee4949: Use different settings for mobile devices
 prefs.025dce7: Use this setting to choose whether you want light or dark sidebars.
-prefs.8811a58: User group channels and sections
 prefs.944b88d: VIP
 prefs.7d604d7: VIP List
 prefs.d1ae6ad: VIP Notifications
@@ -17805,10 +17835,12 @@ prefs.44b8e0e: You’re in a lot of channels. Changing your notifications defaul
 prefs.7998913: You’re in a lot of channels. So we changed your notification default to help you focus. You’ll only be notified about <strong>mentions, direct messages, and keywords</strong> from here on out.
 prefs.d6c9d9d: You’ve muted this channel
 prefs.0050de5: You’ve reached the maximum number of workspaces that can be shown.
+prefs.5bb74f8: You’ve stopped receiving Slack Connect invitations from these people.
 prefs.9b3cbed: Zoom
 prefs.c7ba743: handy keyboard shortcuts
 prefs.a1e71ee: message components
 prefs.a20bf93: mobile device notifications
+prefs.d6135e2: waving hand
 prefs.4e119ca: your notification sound settings
 prefs.eefa363: {font} (Default)
 prefs.063ebf7: {font} (System)
@@ -26862,6 +26894,7 @@ tabbed-channel.57517bd: Add file or link to folder
 tabbed-channel.7ff9124: Add files and links to reference later
 tabbed-channel.538b47c: Add link
 tabbed-channel.6fececa: Add link to folder
+tabbed-channel.f12327c: Add new tab
 tabbed-channel.7744218: Add template to channel
 tabbed-channel.bfad960: Add to folder
 tabbed-channel.03c8413: Add to saved
@@ -28531,6 +28564,7 @@ view.1e38158: Channel preview
 view.66c7734: Chart
 view.8610e3e: Charts
 view.2ced57f: Chat
+view.f477cb9: Check facts
 view.7ed2590: Check the facts about you
 view.bbfa773: Close
 view.749776f: Close Channel
@@ -28722,6 +28756,7 @@ view.9f8a238: User
 view.4add952: User groups
 view.10a47da: What’s New
 view.1cce3cc: When your agent starts on something from the chat, or someone needs an answer from you, it shows up here.
+view.4f983a6: Wiki
 view.a49dcae: Wiki page
 view.55f70ae: With {members}
 view.00040ba: Work
@@ -28743,6 +28778,7 @@ view.ac1e950: You don’t have permission to message {member}.
 view.f2c2f44: Your agent keeps what it learns about you, your projects and your people here.
 view.adcfed3: Your templates
 view.732f940: Your two organizations are no longer connected.
+view.0c1a054: replaced {date}
 view.86a3db1: {app_name} has turned off direct messaging, so you won’t be able to respond to these messages.
 view.45f4a1c: {channel_or_group} was moved to another workspace.
 view.468ddec: {label}: {value}
@@ -28868,6 +28904,7 @@ work-objects.daaf089: Create Channel
 work-objects.ca2fa8c: Create a Channel for {recordTitle}
 work-objects.4d4d145: Data may be stale. Synced over {timeAgo} from {appName}
 work-objects.eb9a4bc: Date
+work-objects.ff59b80: Declined
 work-objects.f6fdbe4: Delete
 work-objects.4be7edc: Delete comment
 work-objects.36377ad: Descending
