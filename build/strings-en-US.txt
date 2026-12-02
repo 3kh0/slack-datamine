@@ -324,13 +324,44 @@ a11y.b593a19: {invitingMemberName} from {invitingTeamName} invited you to direct
 a11y.378dcb8: {invitingMemberName} from {invitingTeamName} invited you to direct message: {message}.
 a11y.1bbba31: {invitingMemberName} from {invitingTeamName} invited you to {channelName}.
 a11y.2345fa8: {invitingMemberName} from {invitingTeamName} invited you to {channelName}: {message}.
+a11y.a1e63f9: {name} (deactivated)
+a11y.67864ed: {name} (deactivated, { memberCount, plural, =1 {# member} other {# members}})
+a11y.6d539e4: {name} (deactivated, { memberCount, plural, =1 {# member} other {# members}}, {teamName})
+a11y.72dcf33: {name} (deactivated, {teamName})
+a11y.7a5d65d: {name} ({ memberCount, plural, =1 {# member} other {# members}})
+a11y.27c004d: {name} ({ memberCount, plural, =1 {# member} other {# members}}, {teamName})
 a11y.63bd77c: {name} ({context})
+a11y.dba9ab1: {name} ({teamName})
 a11y.175cd9a: {name} ({userInfo})
 a11y.55201e5: {name} ({userInfo}) ({context})
 a11y.bf35d59: {name} ({userInfo}), status: {status}
 a11y.310b44c: {name} ({userInfo}), status: {status} ({context})
+a11y.3987d19: {name}, @{handle}
+a11y.9912ba8: {name}, @{handle} (deactivated)
+a11y.16de15d: {name}, @{handle} (deactivated, { memberCount, plural, =1 {# member} other {# members}})
+a11y.95023a9: {name}, @{handle} (deactivated, { memberCount, plural, =1 {# member} other {# members}}, {teamName})
+a11y.1e00461: {name}, @{handle} (deactivated, {teamName})
+a11y.763170f: {name}, @{handle} ({ memberCount, plural, =1 {# member} other {# members}})
+a11y.b1500b1: {name}, @{handle} ({ memberCount, plural, =1 {# member} other {# members}}, {teamName})
+a11y.f3244bd: {name}, @{handle} ({teamName})
+a11y.c181968: {name}, @{handle}, {purpose}
+a11y.c699433: {name}, @{handle}, {purpose} (deactivated)
+a11y.1281ecd: {name}, @{handle}, {purpose} (deactivated, { memberCount, plural, =1 {# member} other {# members}})
+a11y.378fe8b: {name}, @{handle}, {purpose} (deactivated, { memberCount, plural, =1 {# member} other {# members}}, {teamName})
+a11y.a3ed3e7: {name}, @{handle}, {purpose} (deactivated, {teamName})
+a11y.4b28032: {name}, @{handle}, {purpose} ({ memberCount, plural, =1 {# member} other {# members}})
+a11y.c7c5eec: {name}, @{handle}, {purpose} ({ memberCount, plural, =1 {# member} other {# members}}, {teamName})
+a11y.27312b3: {name}, @{handle}, {purpose} ({teamName})
 a11y.92bb48c: {name}, status: {status}
 a11y.e5c3a22: {name}, status: {status} ({context})
+a11y.880dd9a: {name}, {purpose}
+a11y.3dda0d7: {name}, {purpose} (deactivated)
+a11y.9b8b2c6: {name}, {purpose} (deactivated, { memberCount, plural, =1 {# member} other {# members}})
+a11y.12e1113: {name}, {purpose} (deactivated, { memberCount, plural, =1 {# member} other {# members}}, {teamName})
+a11y.1d7810f: {name}, {purpose} (deactivated, {teamName})
+a11y.3287082: {name}, {purpose} ({ memberCount, plural, =1 {# member} other {# members}})
+a11y.0cd6faa: {name}, {purpose} ({ memberCount, plural, =1 {# member} other {# members}}, {teamName})
+a11y.770b803: {name}, {purpose} ({teamName})
 a11y.e346767: {statusEmoji} {statusText}
 about_page.f7f9e16: About this app
 about_page.0a19b7e: Calls
@@ -2266,6 +2297,7 @@ assistant.bfc19c2: An AI file summary will be ready here soon…
 assistant.30891c3: Another conversation is still moving to a channel. Wait a moment, then try again.
 assistant.d5eeea0: Answer sharing has been disabled by your organization.
 assistant.84fb69f: Anytime your recap channels have new messages, refresh to get the latest.
+assistant.a5b79f5: Artifacts
 assistant.310efbc: Ask Slackbot
 assistant.0b3cb73: Ask questions, catch up on conversations, and get a head start on your work.
 assistant.cd95704: Ask the Writing coach skill to polish my draft into a clear, on-voice version and summarize what changed.
@@ -2328,6 +2360,7 @@ assistant.c1f3b71: Connecting
 assistant.fd3e796: Connecting…
 assistant.65fd6ef: Continue Without Muting
 assistant.8cc335f: Conversation actions
+assistant.07c59b4: Conversations
 assistant.b7c3ca0: Copied!
 assistant.af74f7c: Copy
 assistant.2f84eea: Copy link
@@ -2394,6 +2427,7 @@ assistant.b329003: Extra, extra!
 assistant.b144c5d: File Summary
 assistant.e5b2aac: File summary
 assistant.4a2d794: Files shared
+assistant.7ba7940: Filter history
 assistant.df251b0: Find
 assistant.8ae978e: Find action items from my recent conversations.
 assistant.a7875b1: Find additional approval context
@@ -2488,9 +2522,7 @@ assistant.6953ce0: Let’s dive in
 assistant.a8e97c7: Level of detail was helpful
 assistant.cf544a8: Link copied to clipboard
 assistant.6c19a47: Listening…
-assistant.6402331: Load Older Conversations
 assistant.d19f9cd: Loading conversation history
-assistant.237aacd: Loading more conversations…
 assistant.9bc152e: Look at you go
 assistant.1f56bf0: Lost network connection. We’re attempting to reconnect…
 assistant.61e404e: Manage AI
@@ -2560,7 +2592,6 @@ assistant.d3a0aef: No saved preferences yet
 assistant.a93be73: No saved topics yet
 assistant.fec937e: No speech detected. Please try again.
 assistant.4d258ae: No summary available for this file yet.
-assistant.ed11f11: No unread conversations in recent history
 assistant.b7ac241: No unreads or recent activity to summarize
 assistant.cf338d0: None of your <strong>{channelCount}</strong> recap channels had messages to summarize — you’re in the clear! Your next recap will be ready {date} at <strong>{time}</strong>
 assistant.7b13823: Not enough detail
@@ -2644,6 +2675,7 @@ assistant.2e1878c: Search Slackbot conversations
 assistant.a075340: Search by channel name
 assistant.28abc03: Search by name
 assistant.7087888: Search conversations
+assistant.620fcad: Search history
 assistant.0144dae: Search results
 assistant.7be281a: Searching Slack conversations…
 assistant.2fce269: See original
@@ -2795,6 +2827,7 @@ assistant.6584e89: Unmute channel
 assistant.200c77d: Unmuted
 assistant.e6ba0dd: Unreads
 assistant.53d82f1: Unreads summary not available
+assistant.621521f: Untitled
 assistant.c99407b: Untitled conversation
 assistant.7f50e43: Update 
 assistant.402253f: Update Next Recap
@@ -2854,6 +2887,7 @@ assistant.693b5de: You saved about {numMinutes, plural, =1 {{numMinutes} minute}
 assistant.b42307f: You:
 assistant.e9e3500: Your AI recap is ready to skim, saving you about {numMinutes, plural, =1 {{numMinutes} minute} other {{numMinutes} minutes}} of reading time. Your secret’s safe with us.
 assistant.64f7e23: Your Channels
+assistant.406b909: Your browser blocked the sign-in window.
 assistant.471b87e: Your computer’s privacy settings are blocking your browser from using the microphone. Allow microphone access for your browser in system settings, then try again.
 assistant.58f4f3f: Your conversation with Slackbot moves to a private channel where invited people can see the full history and participate.
 assistant.62cc0e2: Your daily recap has a fresh update
@@ -2884,7 +2918,7 @@ assistant.0e00092: {actionItems, plural, =1 {# action item for you} other {# act
 assistant.3e84ff6: {channelName} muted
 assistant.a2ce024: {channelName} unmuted
 assistant.eb0d11e: {channelName}, {isChannelSelected, select, selected {selected} other {not selected}}, {isChannelMuted, select, muted {muted} other {not muted}}
-assistant.7673c56: {count, plural, one {# unread conversation} other {# unread conversations}}
+assistant.9e04b10: {count, plural, one {# result} other {# results}}
 assistant.452db9d: {count, plural, one {Moving your conversation, but # person couldn’t be added.} other {Moving your conversation, but # people couldn’t be added.}}
 assistant.7e20641: {current} of {total}
 assistant.7d59625: {dateRange} summary not available
@@ -2909,7 +2943,10 @@ assistant.aaf9b41: {startDate} from {startTime} to {stopDate} at {stopTime}
 assistant.d03fa79: {startDate} from {startTime} to {stopTime}
 assistant.e22d643: {startTime} to {stopTime}
 assistant.9dabc64: {stepNumber} of {totalStepCount}
+assistant.1501fe8: {title}, needs input
 assistant.f909122: {title}, unread
+assistant.3bea691: {title}, working
+assistant.bc5052b: {title}, {kind}, {date}
 assistant.ce9f692: “{title}” and the conversation that created it move to a private channel where invited people can view, edit, and keep working with Slackbot.
 atlas_org_chart.8a2074f: Copy link to org chart
 atlas_org_chart.a1e34f9: More actions
@@ -5971,6 +6008,7 @@ client.d1a7fa4: *{command}* failed because the app did not respond. Please try a
 client.8f41805: *{command}* failed with an unknown error.
 client.2060c34: *{command}* failed with the error "{reason}"
 client.04da529: *{command}* is not supported in threads. Sorry!
+client.fb6510d: <b>Something went wrong.</b> Try typing the email again.
 client.cde3c02: About {userGroupName}
 client.81c0d91: Activity
 client.4e7afeb: Admin
@@ -6055,6 +6093,8 @@ client.b1acbe8: Setup People
 client.4ee3a78: Setup Plans
 client.d9d6169: Setup Team Name
 client.9f83aed: Setup Welcome
+client.8ac2f6f: Sidebar collapsed
+client.a2ce87d: Sidebar expanded
 client.e21da9e: Slack Connect
 client.d44ff7c: Slack Connect Invitation
 client.8177ab6: Slack workspace settings have updated
@@ -9877,9 +9917,12 @@ file-upload.5ca4c27: Couldn’t attach file
 file-upload.9d215ec: Due to your custom file retention policy, this file will be deleted after {duration}
 file-upload.2ee30cf: Edit Message
 file-upload.fec726c: File not uploaded
+file-upload.e8f1943: File sharing has been disabled in conversations using Slack Connect.
 file-upload.a0704a4: File too large
 file-upload.85d0e9b: File uploads to this workspace have been disabled at the request of your administrator.
 file-upload.e92eb32: Files can’t be bigger than {limit}. To change that limit, or remove it entirely, you’ll need to talk to admin.
+file-upload.9795219: Files of this type can’t be shared in conversations according to your enterprise policy
+file-upload.37e1dbf: Files of this type can’t be shared in conversations using Slack Connect.
 file-upload.d8f3069: Go to channel
 file-upload.5b8027f: Got it
 file-upload.8374304: Hmm, something went wrong. Try again?
@@ -19141,6 +19184,7 @@ recent_page.d521320: Find a DM
 recent_page.dcca1f0: Find a DM…
 recent_page.24a3adc: Name hidden
 recent_page.1ed2e7b: New message
+recent_page.2eff3a4: Recent conversations
 recent_page.4bbd163: Search DMs
 recent_page.e5e0530: Search query
 recent_page.5502fc4: Shared {channelSectionName}
@@ -19834,7 +19878,6 @@ search.3ae085e: A to Z
 search.d12c2d2: AI answer
 search.c7c6033: AI explanation
 search.e34b9d4: AI isn’t perfect quite yet so some information may be inaccurate.
-search.bfb8d9a: AI search preview
 search.144b49b: Account type
 search.36bae31: Accounts
 search.97c89a4: Action
@@ -19857,7 +19900,6 @@ search.64acf7e: Agents
 search.2e98813: Agents & Apps
 search.0124bb7: Agents & tools
 search.d377104: Agents and apps
-search.cc361c5: Ai Summary
 search.6a72085: All
 search.edaa72a: All MCP connectors
 search.b94d6cc: All agents
@@ -19913,7 +19955,6 @@ search.f178bb7: Before You Share…
 search.61715f3: Before {dateString}
 search.40bd889: Before…
 search.d41c638: Bring in external files
-search.97180ff: Broaden Search
 search.b34b363: Browse Agents
 search.68f7373: Browse Slack Marketplace
 search.340da37: Browse Slack Marketplace, opens in new window
@@ -19922,7 +19963,6 @@ search.7d14933: Browse by
 search.21063d1: Build me a new surface
 search.8af5dea: Build with Slackbot
 search.f0424e9: Bulk manage files
-search.6d1e856: But if you’ve been loving it, get unlimited AI answers on our Business+ plan.
 search.2444b40: Can you find results related to "{searchText}"?
 search.77dfd21: Cancel
 search.9057a19: Cannot find this item
@@ -20062,6 +20102,7 @@ search.241363e: Exclude channels I’m in
 search.2a52884: Exclude deactivated
 search.80001eb: Exclude deactivated accounts
 search.9869e50: Expand
+search.330047f: Expand Search
 search.0d3216e: External & Invitations
 search.94ddc39: Feature request
 search.5c3a35e: February
@@ -20134,6 +20175,12 @@ search.9e28547: Has file
 search.4f08557: Has pin
 search.fed3a0a: Has unread replies
 search.308a882: Help me find a file
+search.7afa7ca: Help me find the channel(s). Try related terms or a broader search if needed.
+search.23b2035: Help me find the direct message(s). Try related terms or a broader search if needed.
+search.a10220e: Help me find the file(s). Try related terms or a broader search if needed.
+search.573000a: Help me find the message(s). Try related terms or a broader search if needed.
+search.2ef60d3: Help me find the person or people. Try related terms or a broader search if needed.
+search.39948af: Help me find what I’m looking for. Try related terms or a broader search if needed.
 search.31c822e: Help me set up an automation
 search.6c42915: Hide answer
 search.4a6971a: Hide from sidebar
@@ -20145,7 +20192,14 @@ search.cfed893: Huddles
 search.eee102c: I had a general idea, but wasn’t sure it existed
 search.2d5b7b0: I had seen it before, but didn’t remember the details
 search.5d0abe6: I knew exactly what I was looking for and where it was
+search.4547b12: I searched for channels about {query} and didn’t find any.
+search.9c0687c: I searched for direct messages about {query} and didn’t find any.
+search.618d96f: I searched for files about {query} and didn’t find any.
+search.ec79d8b: I searched for messages about {query} and didn’t find any.
+search.5abddef: I searched for people matching {query} and didn’t find anyone.
+search.b36078b: I searched for {query} and didn’t find any results.
 search.adfb597: I was looking for something completely new to me
+search.83bdaa8: If you’re looking for an external file shared in Slack, heads up that search displays a max of 50.
 search.09e871c: Images
 search.aef3650: In
 search.334b838: In Activity
@@ -20192,7 +20246,6 @@ search.dfe60ca: Load more
 search.e9d8880: Loading agents
 search.4bb7abc: Loading browser…
 search.4156128: Loading search results
-search.9ca9429: Loading work object results…
 search.33ce417: Loading…
 search.d219c68: Location
 search.b8f490a: Love it!
@@ -20215,13 +20268,13 @@ search.66776d8: Message has
 search.09609bb: Message is
 search.58de145: Message preview
 search.a3900d8: Message results from channel
-search.514e5ed: Message results, page {page} of {pageCount}
 search.f1702b4: Messages
 search.a9479c0: Miss using AI search?
 search.19a532c: Modified
 search.932eeb1: Monday
 search.4bab2d8: More
 search.a1e34f9: More actions
+search.50fd034: More details:
 search.86c0a35: More options
 search.a94019b: More reactions
 search.2d8abd8: More types
@@ -20254,8 +20307,6 @@ search.df0c52e: No matches in this conversation. <link>Search everywhere</link>
 search.c8ece08: No matches in your suggested records
 search.0f112c9: No matching sessions or workflows
 search.30b0af7: No matching workflows
-search.b6b23a4: No message results found, Try <bold>other related matches:</bold>
-search.03a9680: No message results found, Try other related matches
 search.bb60f28: No recent agents
 search.c7aefbd: No recent matches. Hit enter to search all messages.
 search.b993b0c: No results
@@ -20377,7 +20428,6 @@ search.e51c552: Records
 search.a436721: Regular members
 search.3ebc1fd: Related match
 search.90af9cc: Related match results include keywords that have similar meaning to your search
-search.3a68ded: Relevant people
 search.cfa444b: Remove from all sections
 search.2409838: Remove from {sectionName}
 search.413b238: Removed {count, plural, =1 {# file} other {# files}} from their sections.
@@ -20447,7 +20497,6 @@ search.b565ea6: Search people
 search.f2b67bc: Search people at {teamName}
 search.2495e62: Search records
 search.0144dae: Search results
-search.f00965c: Search results for query {searchText}
 search.73ffe89: Search tasks
 search.08b9a69: Search templates
 search.c13a61a: Search with Slackbot like asking a teammate — the classic who, what, where, or when will do. Just search the way you talk.
@@ -20520,8 +20569,10 @@ search.cf8fdf1: Slack can show up to {maxRecords} records in search, so there mi
 search.1e8daf6: Slack couldn’t find anything by that name. You might try…
 search.cdd5bfc: Slack now automatically sorts your results to surface the most relevant files and messages every time you search
 search.9fbb94b: Slackbot
+search.8bfb162: Slackbot didn’t find an answer. You can ask Slackbot in the message box.
 search.f636ccd: Slackbot doesn’t have a good answer for that right now
 search.f9df983: Slackbot has an answer for you
+search.0cd4d03: Slackbot is looking…
 search.b051517: Slackbot teaser
 search.622ff63: Slackbot’s answer
 search.ae05fb5: Snippets
@@ -20574,7 +20625,6 @@ search.657843d: This browser couldn’t load.
 search.3b3ce71: This channel’s content is not available. 
 search.1e0f92f: This could be a connection issue, or just a little blip.
 search.d24d692: This is taking a while but we haven’t given up yet…
-search.e256dfc: This is your last AI search preview
 search.8ed6711: This link does not come from data in your Slack workspace. Make sure you trust this link before continuing.
 search.d4ad99b: This link opens a website outside of Slack. It was used as a source by Slackbot to answer your question.
 search.1b47853: This month
@@ -20620,7 +20670,6 @@ search.78b4e85: Type of feedback
 search.7edc389: Type the name of a Salesforce record
 search.39fc721: Undo
 search.b05d96b: Unknown file
-search.d6ab53a: Unknown item
 search.09bd824: Unlimited AI answers are available on our Business+ plan.
 search.fb1c2ac: Unlock AI Search
 search.34a3414: Unreads & drafts
@@ -20684,6 +20733,7 @@ search.5caecd4: You don’t have any threads with VIPs
 search.4054c10: You haven’t run any workflows recently. Try searching.
 search.abd3e82: You made it
 search.e5dac54: You made it!
+search.8556c96: You may want to adjust your search.<br></br><slackbotIcon></slackbotIcon> Or try asking <b>Slackbot:</b>
 search.e800137: You may want to try adjusting your filters.
 search.adb24d0: You may want to try different keywords, check for typos, or adjust your filters.
 search.5c4f13e: You may want to try different keywords, check for typos, or adjust your filters. Slack can show up to 50 external results in search, so there might be results that match your search but aren’t shown here.
@@ -20716,7 +20766,6 @@ search.717e343: Your top MCP connectors
 search.48d58d1: Your workspaces
 search.8f82f9f: You’re about to forward AI-generated content. As a reminder, make sure you’re not forwarding sensitive info before sending because it may include info that not everyone has access to.
 search.987c85d: You’re leaving Slack
-search.94cd30e: You’re seeing this because you asked a question or used at least four words in your search.
 search.13105f4: Z to A
 search.c0fc188: ^{keyboardNumber}
 search.405906c: after
@@ -20774,7 +20823,6 @@ search.c4a0bf4: {label}, {summary}
 search.468ddec: {label}: {value}
 search.ae02600: {name} (Deactivated)
 search.d8dd14f: {name}: {value}
-search.9300987: {numRemaining} remaining
 search.fb39e42: {queryLabel} <b>{searchText}</b>
 search.104e003: {realName}{maybeApp}{maybeTeam}, Direct Message{maybeUnreads}{maybeDeactivated}{maybePresence}
 search.b80ac7a: {replies} · last reply {ago}
@@ -21243,6 +21291,7 @@ share-dialog.b1d3758: Enter a full email address
 share-dialog.79576c1: Everyone in your organization has the ability to edit.
 share-dialog.61cf0e9: Everyone who can view this can see the queries behind its data.
 share-dialog.f920958: External orgs
+share-dialog.e8f1943: File sharing has been disabled in conversations using Slack Connect.
 share-dialog.567f1d0: File sharing has been disabled in conversations using Slack Connect. Thus, you are unable to share this canvas since it contains a file.
 share-dialog.701d373: File sharing has been disabled in conversations using Slack Connect. Thus, you are unable to share this dashboard since it contains a file.
 share-dialog.a1e2b6f: File sharing has been disabled in conversations using Slack Connect. Thus, you are unable to share this item since it contains a file.
@@ -21250,6 +21299,8 @@ share-dialog.15ac8d1: File sharing has been disabled in conversations using Slac
 share-dialog.232f098: File sharing has been disabled in conversations using Slack Connect. Thus, you are unable to share this list view since it contains a file.
 share-dialog.8600bbb: File sharing has been disabled in conversations using Slack Connect. Thus, you are unable to share this surface since it contains a file.
 share-dialog.ba5e342: File sharing has been disabled in conversations using Slack Connect. Thus, you are unable to share this template since it contains a file.
+share-dialog.9795219: Files of this type can’t be shared in conversations according to your enterprise policy
+share-dialog.37e1dbf: Files of this type can’t be shared in conversations using Slack Connect.
 share-dialog.ba4e722: Forward
 share-dialog.e7359de: Forward AI answer
 share-dialog.a6502c6: Forward AI explanation
@@ -24674,6 +24725,8 @@ slackbot-ai.f1f1450: Create task
 slackbot-ai.3cde32a: Create with Slackbot
 slackbot-ai.6ef32f9: Create your first task
 slackbot-ai.5d73cc3: Created by
+slackbot-ai.e94dc61: Created in {conversation}
+slackbot-ai.d6cf0c1: Created with Slackbot
 slackbot-ai.366371f: Customize Slackbot
 slackbot-ai.91e1bb5: Customizing settings for {channelName}
 slackbot-ai.b58b1c6: Daily at {time} {timezone}
@@ -24720,6 +24773,7 @@ slackbot-ai.d1d2717: Every {repeatsEvery} years on {date} at {time} {timezone}
 slackbot-ai.61472b8: Every {repeatsEvery} years on {date} between {startTime} and {endTime} {timezone}
 slackbot-ai.4294832: Example prompts
 slackbot-ai.88d7798: Failed to copy link. Please try again.
+slackbot-ai.2c3cafa: File
 slackbot-ai.6ce6c51: Files
 slackbot-ai.078d6d8: Filter by unread chats; {n, plural, one {# unread} other {# unread}}
 slackbot-ai.ae6d5dc: Find a conversation
@@ -24759,6 +24813,7 @@ slackbot-ai.cf1b916: Last update
 slackbot-ai.56e2f5d: Later
 slackbot-ai.b61a5de: Let Slackbot organize your day
 slackbot-ai.12b9158: Let Slackbot see your schedule and add events
+slackbot-ai.d051707: Link
 slackbot-ai.c2e9847: Link copied
 slackbot-ai.a1fffaa: List
 slackbot-ai.57c9502: Lists
@@ -24795,6 +24850,7 @@ slackbot-ai.fd57e65: New Project
 slackbot-ai.cc3dbd4: New Task
 slackbot-ai.1ed2e7b: New message
 slackbot-ai.bc98198: Next
+slackbot-ai.9d23ac9: Next artifacts
 slackbot-ai.b7f992b: Next email
 slackbot-ai.7b204b2: No apps available yet
 slackbot-ai.89b41d5: No apps available yet.
@@ -24827,6 +24883,7 @@ slackbot-ai.5ef5732: Preparing your briefing…
 slackbot-ai.95cc208: Preparing your plan…
 slackbot-ai.f1fbb2b: Preview
 slackbot-ai.1373f6a: Preview ended
+slackbot-ai.bd3cdf2: Previous artifacts
 slackbot-ai.aee7e47: Previous email
 slackbot-ai.b75fca7: Project memory
 slackbot-ai.73e4ae3: Project memory saved. Your newer edits aren’t saved yet.
@@ -24844,6 +24901,7 @@ slackbot-ai.20c7c55: Ready
 slackbot-ai.4487732: Ready to use
 slackbot-ai.76eec76: Recent
 slackbot-ai.6d2bcae: Recent Slackbot conversations
+slackbot-ai.2eff3a4: Recent conversations
 slackbot-ai.5f0500c: Recently updated
 slackbot-ai.8438010: Recents
 slackbot-ai.9ef9375: Recommended
@@ -24881,6 +24939,7 @@ slackbot-ai.d4998b9: Search for channels
 slackbot-ai.c1a4de1: Search for lists
 slackbot-ai.90d5635: Search your tasks
 slackbot-ai.cfa1b08: Search {teamName}
+slackbot-ai.8196e42: See All
 slackbot-ai.0d2a9b4: See and download your calendars
 slackbot-ai.c510d6c: See more
 slackbot-ai.9bc2575: Send
@@ -25846,7 +25905,6 @@ slackforce.405bf70: One or more files could not be uploaded. You can attach up t
 slackforce.4af2659: One or more workflows failed to load, this list may be incomplete
 slackforce.6c10ebe: One or more workflows failed to save, please try again later
 slackforce.8f7b174: Only for you. Nothing is sent later.
-slackforce.a94b235: Only people who are members of this Slack workspace can can view this list in Slack.<br></br><br></br>If you have a Salesforce account with access to the records in this list, you can view the list in Salesforce.
 slackforce.89f228b: Only some people in {org} can open this list view.
 slackforce.1eea181: Only you can open this list view.
 slackforce.ea4773b: Oops, something went wrong
@@ -26183,6 +26241,7 @@ slides.1d082c3: + Add link
 slides.70891d2: Add a caption
 slides.9695c76: Animation effect
 slides.67fbdff: Aubergine
+slides.b52b36b: Back
 slides.10644b0: Bar chart
 slides.900aa99: Blur
 slides.19e0743: Bold
@@ -26463,6 +26522,7 @@ solutions_onboarding.5fc5b2b: List template
 solutions_onboarding.15a829e: Make edits to this canvas
 solutions_onboarding.183fba9: Maybe Later
 solutions_onboarding.55c0cd1: Once you feel comfortable with the channel’s set up, this is where you can invite your teammates to join.
+solutions_onboarding.3c8e2af: Project Tracker
 solutions_onboarding.4d89a20: Project tracker
 solutions_onboarding.5e5c0f9: Ready to invite the team?
 solutions_onboarding.7f46721: Start Editing
@@ -26497,6 +26557,7 @@ sponsored_connections.bf66ddd: Slack Connect is a paid feature — but this one 
 ssb-in-product-survey.b52b36b: Back
 ssb-in-product-survey.bc98198: Next
 start_call.ffeb7f7: Please allow pop-ups in your browser to make a call. You can <{url}|contact Slack> if you need help.
+stashed_messages.dfb0376: Stashed message restored
 stock_ticker_snapshots.2c5bef1: 1M
 stock_ticker_snapshots.28234cf: 1Y
 stock_ticker_snapshots.6dce163: 3M
@@ -27702,8 +27763,7 @@ timeline-feed.cc043f3: Overdue · {timeAgo}
 timeline-feed.24345a1: Today
 timeline-feed.da24830: Yesterday
 timeline_condensed.80d96a2: (Sources)
-timeline_condensed.dceaaeb: Collapse timeline
-timeline_condensed.6ee783c: Expand timeline
+timeline_condensed.b6bd42e: In progress
 timeline_condensed.87fa9b7: View sources
 toast.bbfa773: Close
 today.854783f: <strong>Missing out on something?</strong> Ask Slackbot to edit your daily briefing.
@@ -27788,6 +27848,7 @@ today.0c01849: Mark complete
 today.56dd8d0: Maybe
 today.0dc60af: Meeting Notes
 today.68f4145: Message
+today.b03aafe: Message marked as read.
 today.182348c: Messages and tasks that need your attention.
 today.a1e34f9: More actions
 today.473710d: More details
