@@ -1084,6 +1084,7 @@ An AI file summary preview will appear when files are shared in conversations, a
 An OpenAPI document that opens without signing in.
 An activity was logged
 An admin already approved or declined this agent.
+An admin does not allow that tool
 An admin has disabled external file access for AI workflow steps. Remove external files to continue.
 An admin has disabled file access for AI workflow steps. Remove files to continue.
 An admin has restricted this app. Ask your admin if you need it.
@@ -10550,6 +10551,9 @@ Quick actions
 Quick app storage is not available for a file from another organization
 Quick app storage is not available with data residency
 Quick app storage is not enabled
+Quick app tool calls are not enabled
+Quick apps may not call that server or tool
+Quick apps may only call tools that read
 Quick edits
 Quick filters
 Quick reactions
@@ -13897,6 +13901,8 @@ That name is too long. Try a shorter one.
 That one was handled in your Slackbot DM.
 That private channel has been archived.
 That sample data is not available.
+That server could not be reached as the person using this app; they may need to sign in to it again
+That server has no tool by that name
 That transcript is no longer available. Try attaching the meeting again.
 That user has been deactivated.
 The **City of Palo Alto** is a California municipal gas customer of Enron. It holds a AAA bond rating. In 2001 Enron scheduled Palo Alto
@@ -13935,6 +13941,7 @@ The announcement calls it a new group. It says one hire was meant to restart Enr
 The app is approved. Now you can install it.
 The app may have been uninstalled or you do not have permission to view it.
 The argument must be a React element, but you passed 
+The arguments name something that is withheld from AI
 The attached window is no longer available.
 The attendee couldn
 The attendee joined from another device.
@@ -14021,6 +14028,8 @@ The people and resources you just added to this channel are right here in a canv
 The people who can edit this automation will also have access to any files shared here
 The people you choose will be asked to review this pull request on GitHub, added to this channel, and mentioned here.
 The person using the workflow
+The person using this app has not connected that server
+The person using this app has turned that tool off
 The person who last interacted with the workflow
 The previous day
 The query is only visible to the author
@@ -14056,6 +14065,7 @@ The text version of your conversation with Slackbot will appear here.
 The thread will still be visible
 The token URL must be a valid HTTPS URL on the same domain as the authorization URL.
 The token server turned this client away. Check the client ID, secret and token URL, then try again.
+The tool did not answer; try again
 The transcript for your meeting couldn
 The two main currencies at work are performance and connections.
 The uploaded file will not be used as a header image because you navigated away.
@@ -14622,6 +14632,8 @@ Too many requests. Please try again in a moment.
 Too many stages. Remove one to continue.
 Too many statuses. Remove one to continue.
 Too many users to display. You may only add users here. To remove users, please use the API.
+Tool calls are not available for a file from another organization
+Tool calls are not available with data residency
 Tool execution failed
 Tool permissions
 Tools loaded.
