@@ -1042,6 +1042,7 @@ agents.71b61f7: Agent details sections
 agents.8bc3b98: Agentforce Feedback
 agents.4e899ec: Agentforce results
 agents.64acf7e: Agents
+agents.1748943: Agents for {skillName}
 agents.6a72085: All
 agents.b94d6cc: All agents
 agents.5a6f43a: All sidekicks
@@ -1150,7 +1151,6 @@ agents.bdfa7dc: Failed to add skill set. Please try again.
 agents.6d2ddee: Failed to add skill. Please try again.
 agents.88d7798: Failed to copy link. Please try again.
 agents.3e91f94: Failed to copy skill set. Please try again.
-agents.57033ba: Failed to create skill set. Please try again.
 agents.ae413b7: Failed to create skill. Please try again.
 agents.1dfd031: Failed to duplicate skill. Please try again.
 agents.96f5f37: Failed to load skill details.
@@ -1170,7 +1170,6 @@ agents.9be6b90: Generating response…
 agents.c7cefb8: Get more from {skillName}
 agents.410bbfd: Give Slackbot instructions on how you work. Slackbot applies the right skill automatically when it’s relevant.
 agents.086158f: Give feedback
-agents.3c382cc: Help me create a new skill: {description}
 agents.f8c2483: Hide details
 agents.d6fbc9d: Import
 agents.64751c7: Import a markdown file
@@ -1216,7 +1215,7 @@ agents.8b02f3d: Not connected
 agents.e457149: Not now
 agents.c67a89d: Nothing turned up
 agents.e0049a6: On
-agents.4ce5b52: On for {agentNames}
+agents.b1182e9: On for {agentIcon}{agentNames}
 agents.d2d3fd2: On for {agentNames}. Turn it off there to use it with another agent.
 agents.37d8fc3: Once added, Slackbot can use this to provide better answers. You can remove it anytime.
 agents.2ba9b89: Once added, you can ask Slackbot to use this skill
@@ -1333,6 +1332,10 @@ agents.8b38093: Try a different search or clear your filters.
 agents.042c862: Try again
 agents.2aec248: Try this skill
 agents.8807c2b: Turn off
+agents.ce590fa: Turn off for all agents
+agents.a38ce3b: Turn on for
+agents.e1a3257: Turn on for Slackbot
+agents.2acc19d: Turn on for another agent
 agents.782b90b: Turn on the skills this agent can use.
 agents.a0144ae: Turn regular tasks into reusable skills
 agents.d3a065a: Type {skill} where the skill’s name should appear.
@@ -1382,7 +1385,6 @@ agents.cabd889: You’re about to delete this sidekick. Do you want to proceed?
 agents.032aefe: You’re already one impressive human. Together with AI agents, you’ll be a force to be reckoned with. Browse agents that take the grunt work out of your day, and the guesswork out of decisions.
 agents.f139bf3: You’re getting an early look at Sidekicks! They’re still warming up, but they can already help automate tasks, pull in the right info, and keep work moving. Take a spin through the gallery or build your own to see what’s possible.
 agents.9f7823f: You’re getting an early look at custom agents! They’re still warming up, but they can already help automate tasks, pull in the right info, and keep work moving. Take a spin through the gallery or build your own to see what’s possible.
-agents.6d245a3: [New skill set]
 agents.b9f9b32: [New skill]
 agents.0608c40: agent
 agents.d1e6a41: an external organization
@@ -10508,8 +10510,7 @@ form_inputs.d7decf1: Filter
 form_inputs.9be9f7b: Loading {count, plural, =1 {# more entry} other {# more entries}}
 form_inputs.7c72728: No items selected
 form_inputs.e963907: Remove
-form_inputs.cc4360a: You can’t enter more than {maxCharacterLimit, plural, =1 {# character} other {# characters}}.
-form_inputs.ab2d96d: You must enter at least {minCharacterLimit, plural, =1 {# character} other {# characters}}.
+form_inputs.8281e22: {legendText} <r1>(optional)</r1>
 free_to_plus_trials.b7d2491: Explore your trial
 free_to_plus_trials.d3292d0: Free for {trialLength} days
 free_to_plus_trials.04e7217: See what you can do
@@ -11399,6 +11400,7 @@ huddles.a7ed2d5: Hide thread
 huddles.b1a5954: High
 huddles.70f8bb9: Home
 huddles.0234bb6: Host a team brainstorm from anywhere
+huddles.7d52c67: How is your huddle?
 huddles.bd88489: How often
 huddles.1f29fd6: How was the audio and video?
 huddles.a0767c2: Huddle
@@ -11667,6 +11669,7 @@ huddles.a02bc06: Share event
 huddles.351757d: Share files
 huddles.589d014: Share this event
 huddles.6c51990: Share this one-time link with anyone you’d like to meet with, including people outside your org.
+huddles.9f2f140: Share your feedback
 huddles.469d5b1: Shift
 huddles.78e2f5c: Show a reminder card
 huddles.ab2d96c: Show everything
@@ -11737,6 +11740,7 @@ huddles.39776ca: Talk privately 1:1 with someone
 huddles.d5c6dc8: Talk with a teammate
 huddles.d890e6d: Test Speaker
 huddles.b4e4669: Thanks for letting us know! Your feedback helps us keep the good stuff coming.
+huddles.6298140: Thanks for the feedback
 huddles.50405cb: Thanks for your feedback!
 huddles.793c6f1: The Huddle has ended.
 huddles.590deaf: The huddle has ended.
@@ -11816,7 +11820,6 @@ huddles.da15692: Unmute microphone
 huddles.2eba6a0: Unpin
 huddles.523baab: Upcoming
 huddles.794b563: Use Microphone
-huddles.46bf85e: Use arrow keys to move your video tile between corners
 huddles.b11095f: Use both devices
 huddles.3eb16ed: Use camera only
 huddles.2c01a4f: Use microphone only
@@ -31487,7 +31490,8 @@ workspace_apps_manage.1932084: Slack worked this out from the agent’s API. Che
 workspace_apps_manage.30d4b7c: Some of the channels for this app no longer exist or aren’t in your organization. Deny the request and ask for a new one with different channel limits.
 workspace_apps_manage.ecbeb10: Someone already asked for this agent, and an admin hasn’t decided yet.
 workspace_apps_manage.48f88ac: Something else
-workspace_apps_manage.580de38: Something went wrong while denying this request. Try again in a few minutes.
+workspace_apps_manage.81502b2: Something went wrong and the request wasn’t denied. Try again in a few minutes.
+workspace_apps_manage.143a828: Something went wrong and the request wasn’t denied. Your reason is still here. Try again in a few minutes.
 workspace_apps_manage.2d750dd: Specific people
 workspace_apps_manage.b16c9d3: Specific people and workspaces
 workspace_apps_manage.dc3c6d2: Start Over
@@ -31557,11 +31561,12 @@ workspace_apps_manage.bf6bded: This agent now requires a sign-in or API key to c
 workspace_apps_manage.30eda82: This agent requires a sign-in or API key to connect. If it uses an API key, check the box below that fits and enter it.
 workspace_apps_manage.15a5204: This agent’s card asks each user to sign in, so the agent may refuse requests made another way.
 workspace_apps_manage.fbc5aa9: This agent’s card asks for an API key, so the agent may refuse requests without one.
-workspace_apps_manage.b125269: This connector is built by Slack, so it can only be denied for the whole organization. Nothing was denied. Deny it from your organization’s settings, or ask an org admin.
+workspace_apps_manage.5c3638b: This connector is built by Slack, so it can only be denied for the whole organization. Nothing was denied. Ask an org admin to deny it.
 workspace_apps_manage.9a46607: This is how people see the agent in Slack. You can change it later.
 workspace_apps_manage.b500dcf: This isn’t valid JSON. Check the card and try again.
 workspace_apps_manage.c2ade53: This looks like a Salesforce agent, but no connected Salesforce org hosts it.
 workspace_apps_manage.491a5a6: This request has already been handled.
+workspace_apps_manage.13d9d7e: This request was already handled, so nothing changed. Close this to see the latest decision.
 workspace_apps_manage.020cd98: This setup doesn’t send a key. Go back to Sign in and choose how Slack signs in.
 workspace_apps_manage.d200b07: This setup has problems to fix
 workspace_apps_manage.4e69426: This workspace only allows apps from the Slack Marketplace, so an admin has to add this agent.
@@ -31600,6 +31605,7 @@ workspace_apps_manage.5212511: Write the Setup Yourself
 workspace_apps_manage.905cb32: You
 workspace_apps_manage.0e8328c: You can try this agent, but only an admin can add agents to this workspace.
 workspace_apps_manage.9399be0: You can’t add agents here
+workspace_apps_manage.d98f106: You can’t deny apps here. Nothing was denied. Ask an admin who can manage apps.
 workspace_apps_manage.f8b4643: You changed where this app can be used, and you don’t have permission to manage channels. Keep the requested channels, or ask an admin with that permission to approve this request.
 workspace_apps_manage.aec55a5: You don’t have permission to add a private channel you’re not in. Remove it from where this app can be used, or ask an admin with permission to manage private channels to approve this request.
 workspace_apps_manage.8173977: You don’t have permission to connect this agent. Ask a workspace admin for help.
