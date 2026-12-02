@@ -200,6 +200,8 @@ apps.certified.install: app_id
 apps.certified.list: app_ids
 apps.channelGrants.list: channel_id
 apps.channelGrants.remove: bot_user_id, channel_id
+apps.channelGrants.v2.list: channel_id
+apps.channelGrants.v2.remove: bot_user_id, channel_id
 apps.context.changed: bot_user_id, context, team_id
 apps.datasources.external.delete: datasource_id
 apps.datasources.external.fieldreferences.list: as_integration_user, datasource_id, field_id, query, schema_object_id
@@ -719,6 +721,7 @@ sfdc.approvals.getApprovalProgress: record_id, salesforce_org_id
 sfdc.autoStarter.integration.admin.addMembers: profile, salesforce_org_id, users
 sfdc.autoStarter.integration.admin.getLicensedMembers: salesforce_org_id
 sfdc.autoStarter.integration.admin.updateMemberProfile: profile, salesforce_org_id, user_id
+sfdc.checkListViewStaleness: date_last_fetched, record_ids, salesforce_org_id, sobject_api_name, step
 sfdc.checkUiApiCompatibility: as_integration_user, salesforce_org_id, sobject_api_name
 sfdc.eacConfigs.disconnect: salesforce_org_id
 sfdc.emailToCaseConfigs.delete: salesforce_org_id
