@@ -1038,6 +1038,7 @@ agents.d531d05: Add to Slackbot
 agents.6b2fa0f: Add your first skill
 agents.aa3a255: Added to Slackbot.
 agents.40db3c8: Agent details
+agents.71b61f7: Agent details sections
 agents.8bc3b98: Agentforce Feedback
 agents.4e899ec: Agentforce results
 agents.64acf7e: Agents
@@ -5810,7 +5811,6 @@ checklist_block.25911d4: Show more
 checklist_block.46e39f6: Something went wrong, try again
 checklist_block.453c1a1: This field cannot be edited
 checklist_block.e2f1326: This item couldn’t be added
-checklist_block.97cf4e8: View checklist
 checkout_abandonment.202c92a: Looks like you started upgrading to a more powerful paid plan, but didn’t make it all the way through. <a>Finish checkout</a>
 checkout_v2.7e5111d: By redeeming this offer, you agree that these offer terms form part of and modify Slack’s <mainServicesLink>Customer Terms of Service</mainServicesLink> (or the terms of your written agreement regarding your use of Slack’s services) (your “Agreement”) entered into between you and the Slack entity identified in the Agreement and that, after the Discount Period, Slack’s then-current standard pricing set forth on Slack’s <pricingPageLink>Pricing Page</pricingPageLink> will apply to the remainder of your plan and to any plan renewals. Please see the terms of your Agreement for information on how to cancel or downgrade your paid subscription prior to any such renewal.
 checkout_v2.453fd5f: By redeeming this offer, you agree that these offer terms form part of and modify Slack’s <mainServicesLink>Customer Terms of Service</mainServicesLink> (or the terms of your written agreement regarding your use of Slack’s services) (your “Agreement”) entered into between you and the Slack entity identified in the Agreement. You further agree that, after the Discount Period, you will be subject to the Slack Business+ standard pricing that is current as of the date the Discount Period ends, as set forth on Slack’s <pricingPageLink>Pricing Page</pricingPageLink>, including all or part of any plan renewals. For clarity, after the Discount Period, if you continue with the Slack Business+ plan at the conclusion of the Discount Period, you will be charged at the standard rate for the Slack Business+ plan you have selected unless and until you cancel your subscription. If you redeem this offer and then cancel or downgrade your paid Slack Business+ plan at any time during the Discount Period, this offer will no longer be available to you.
@@ -16417,6 +16417,7 @@ msg_input.83a5624: Attachment
 msg_input.8a8b594: Attachment hidden
 msg_input.b8873b7: Attachment shown
 msg_input.82dd2cd: Block
+msg_input.f1f842e: Carousel
 msg_input.61b2946: Checklist
 msg_input.adac693: Code
 msg_input.2f84eea: Copy link
@@ -19977,7 +19978,6 @@ search.29d6f91: Choose reaction from anyone
 search.1dac63d: Choose reaction from you
 search.719ea39: Clear
 search.c043160: Clear all
-search.4122267: Clear filters
 search.67300d0: Clear search
 search.247fd63: Clear selection
 search.2305f59: Click the ⭐ star on any canvas or list to add it here for later.
@@ -20104,6 +20104,7 @@ search.51a4c58: File: {title}
 search.6ce6c51: Files
 search.eaa79f3: Files & directories
 search.d7decf1: Filter
+search.107c03f: Filter ({count})
 search.872595e: Filter AI answer sources
 search.72c84e1: Filter End Date
 search.adcfc52: Filter Sources
@@ -20411,7 +20412,6 @@ search.37929a0: Reply in a thread
 search.c0cbe00: Request to Unlock AI Search
 search.eed6bfb: Required
 search.44c57ab: Reset
-search.39c90eb: Reset to default
 search.612e12d: Results
 search.f2d60b2: Results are sorted by relevance provided by each third party app
 search.cd2f489: Results feel off?
@@ -20767,7 +20767,6 @@ search.45d5eeb: {count, plural, =1 {# reply} other {# replies}}
 search.10e31fa: {count, plural, =1 {# result} other {# results}}
 search.ddc0da3: {count, plural, =1 {# result} other {# results}} found
 search.768f9e5: {count, plural, =1 {Direct} other {# messages from a direct}} message with {conversationName} on {date}:
-search.991279f: {count, plural, =1 {Filters, # applied} other {Filters, # applied}}
 search.f2c2800: {count, plural, =1 {From} other {# messages in}} {conversationName} in {workspaceName} on {date}:
 search.24e3b2c: {count, plural, =1 {From} other {# messages in}} {conversationName} on {date}:
 search.24663e6: {count, plural, =1 {From} other {# messages in}} {conversationName}, a shared channel, on {date}:
@@ -20784,11 +20783,8 @@ search.8951b81: {displayString} {count, plural, =1 {result} other {results}}
 search.5a588fb: {label}, Canvas
 search.7e06c85: {label}, Folder
 search.d37043d: {label}, List
-search.66071ef: {label}, {count} selected
-search.c4a0bf4: {label}, {summary}
 search.468ddec: {label}: {value}
 search.ae02600: {name} (Deactivated)
-search.d8dd14f: {name}: {value}
 search.fb39e42: {queryLabel} <b>{searchText}</b>
 search.b80ac7a: {replies} · last reply {ago}
 search.54438d7: {sender} in {channelName}
@@ -22369,7 +22365,6 @@ singer.d2d135c: Choose a skill, then add your context.
 singer.130cd7f: Classic
 singer.0f82e1f: Clean sweep.
 singer.895ce74: Clear Status
-singer.4122267: Clear filters
 singer.1c18173: Clear skies ahead.
 singer.67bb417: Click Singer anytime to ask.
 singer.4b869a6: Click Singer anytime to ask. Here are a few to start with.
@@ -23408,7 +23403,6 @@ singer.98a8d2b: {head} → {base}
 singer.ae7ba37: {label}. {prompt}
 singer.09a22c2: {minutes} min
 singer.b1603e9: {minutes}m
-singer.d8dd14f: {name}: {value}
 singer.340a84f: {pixels}px
 singer.bd51187: {score, plural, one {# point} other {# points}}
 singer.a22da57: {status} until {date}
@@ -23457,6 +23451,13 @@ sk_banner.42a8f65: Success
 sk_banner.ecb26f4: Urgent
 sk_banner.e9c4556: Warning
 sk_calendar.cf03cf2: Navigation
+sk_carousel.a4cf971: Next slide
+sk_carousel.8e53512: Previous slide
+sk_carousel.dee2b1f: Slide {current} of {total}
+sk_carousel.df78407: Slides {first} through {last} of {total}
+sk_carousel.a1df46f: Slides {slides} of {total}
+sk_carousel.9ef0a58: carousel
+sk_carousel.7e20641: {current} of {total}
 sk_entities.e963907: Remove
 skill-details.ec9f630: Skill
 skills-button.531d589: A new skill is available to try
@@ -31192,6 +31193,7 @@ workspace_apps_manage.8f64847: Automatic update · {timeAgo}
 workspace_apps_manage.b52b36b: Back
 workspace_apps_manage.c71766d: Back to Agents
 workspace_apps_manage.dc9fe0f: Bring an agent you use to Slack by its URL. Slack works out how to talk to it, and you can try it before you add it.
+workspace_apps_manage.4ba5d2f: Built by Slack
 workspace_apps_manage.77dfd21: Cancel
 workspace_apps_manage.84d8abf: Cancel Request
 workspace_apps_manage.580796b: Can’t open this request here.
@@ -31218,6 +31220,7 @@ workspace_apps_manage.c9f71da: Connect an A2A agent
 workspace_apps_manage.614fb34: Connect an agent to Slack by its URL. Slack works out how to talk to it, and you can try it before anyone else can use it.
 workspace_apps_manage.7605fa0: Connect to Slack AI features through MCP servers
 workspace_apps_manage.9dfd396: Connect your Salesforce account to add this agent.
+workspace_apps_manage.ba35830: Connector
 workspace_apps_manage.2e02623: Continue
 workspace_apps_manage.fd6df2c: Continue to set it up from its Agent Card.
 workspace_apps_manage.2a20c75: Conversation
@@ -31248,6 +31251,7 @@ workspace_apps_manage.edf1cf7: Couldn’t send your request. Try again.
 workspace_apps_manage.72ddcb2: Couldn’t set up sign-in with this agent’s authorization server. Slack needs the server to support dynamic client registration to connect this agent.
 workspace_apps_manage.ec9299c: Credential header name
 workspace_apps_manage.d43564c: Credential secret
+workspace_apps_manage.081ae3f: Custom
 workspace_apps_manage.53577bb: Deny
 workspace_apps_manage.31b6d03: Deny Request
 workspace_apps_manage.8f82e32: Deny {appName}?
@@ -31294,6 +31298,7 @@ workspace_apps_manage.c756f6a: Everyone
 workspace_apps_manage.8e6e6f9: Everyone in the workspace
 workspace_apps_manage.35792e2: Everyone in the workspace who uses this agent will use your key or password, so the agent acts as you for everyone.
 workspace_apps_manage.eaf7b5e: Everyone in {targetName}
+workspace_apps_manage.b734856: Everyone whose request this denies will see your reason.
 workspace_apps_manage.ca34f81: Ex. $.id, $.email, $.user.id
 workspace_apps_manage.41a8988: Ex. https://provider.com/oauth/authorize
 workspace_apps_manage.5b83c32: Ex. https://provider.com/oauth/token
@@ -31387,6 +31392,7 @@ workspace_apps_manage.17ec20d: Read Docs
 workspace_apps_manage.fe13d79: Read its reply
 workspace_apps_manage.ad086cf: Read more
 workspace_apps_manage.97b0a0d: Ready to connect. Each person signs in with their own account the first time they use this agent.
+workspace_apps_manage.f219cc0: Reason
 workspace_apps_manage.1007c4f: Redirect URL
 workspace_apps_manage.fdcc910: Redirect URL copied
 workspace_apps_manage.4b0b86f: Remembers
@@ -31581,6 +31587,9 @@ workspace_apps_manage.784c835: What did I say first?
 workspace_apps_manage.47a5b7a: Where it can be used
 workspace_apps_manage.127d997: Who can use it
 workspace_apps_manage.fd2139b: Why do you need it?
+workspace_apps_manage.02bd264: Why, or another way to get this workflow done
+workspace_apps_manage.75498a0: Why, or what you’d approve instead
+workspace_apps_manage.8b99735: Why, or which changes you’d accept
 workspace_apps_manage.9ffcd6e: With a key in the {header} header
 workspace_apps_manage.c1e6064: With a key, sent as a bearer token
 workspace_apps_manage.73b6584: Without signing in
