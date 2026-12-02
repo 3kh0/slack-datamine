@@ -1963,7 +1963,6 @@ app_details.1d06648: {appName} is installed on {teamName}
 app_details.2a4c7f0: ‘{appName}’ will be able to do
 app_details.96cb78d: ‘{appName}’ will be able to view
 app_dialog.b16c7ac: (optional)
-app_dialog.0997bad: Header Icon
 app_dialog.2dacf65: Submit
 app_dialog.ab90d9d: This field is required.
 app_dialog.26dc55d: We had some trouble connecting. <a>Try again?</a>
@@ -3134,6 +3133,7 @@ block_kit.b6bd42e: In progress
 block_kit.aaee51a: Join the channel to interact with this message
 block_kit.8cbb5df: Legacy workflows are no longer available.
 block_kit.5b92de6: Line chart
+block_kit.8f26c65: Loading
 block_kit.630b962: Loading.
 block_kit.89c8a28: Memory
 block_kit.b205065: Message from {author}.
@@ -9762,14 +9762,11 @@ file.26d4d69: {name} (you)
 file.7cbc1b0: ⌘ Click
 file.362e018: ⌘ Opt Click
 file-collection.50d6325: A-Z
-file-collection.8ec955d: Create a Section
 file-collection.27d0323: Delete section
-file-collection.0d62f28: Group your files with custom sections.
 file-collection.583c9e2: Last updated
 file-collection.a1e34f9: More actions
 file-collection.6cd287b: New canvas
 file-collection.d44f1a8: New list
-file-collection.81206eb: Organize it your way
 file-collection.fd316b7: Recently viewed
 file-collection.87dbc62: Sidebar section
 file-collection.a2a5bde: Sort by
@@ -9920,6 +9917,7 @@ files.af3d09a: All Files
 files.f7857dc: All files
 files.73c781e: Another team owns this canvas. It’s only been shared with specific people in your organization.
 files.7892b9b: Another team owns this list. It’s only been shared with specific people in your organization.
+files.3921151: Another team owns this list. Lists from external organizations can’t be viewed by members of {currentWorkspaceOrgName}.
 files.ed6afbf: Another team owns this template. It’s only been shared with specific people in your organization.
 files.641a51e: Are you sure you want to restore this {fileType, select, quip {canvas} other {list}}?
 files.356d272: Are you sure you want to revoke this public link?
@@ -9944,6 +9942,7 @@ files.6dac438: Canvases and Documents
 files.210bedd: Can’t remove that from the message. Try again.
 files.fb8124c: Can’t share files
 files.c56e29e: Can’t upload file
+files.b78e1da: Can’t view this list
 files.4d4ce73: Card
 files.1fd6a88: Cc
 files.c043160: Clear all
@@ -10290,6 +10289,7 @@ files.3a0afe2: This will be the default view for anyone who opens the list
 files.c74ed24: This will disable the Public Link for this file. This will cause any previously shared links to stop working.
 files.768e0c1: Title
 files.ae79ea1: To
+files.056cf4b: Tombstoned
 files.8a12d56: Trending
 files.cef2fe0: Try Again
 files.be367ba: Try a different filter.
@@ -11034,6 +11034,7 @@ huddles.9e85782: (No title)
 huddles.9838569: (Optional) Open your device’s system preferences and grant camera access to Slack. If you’ve already done so, quit and reopen Slack.
 huddles.3f001b6: (Optional) Please enable your camera in your browser’s address bar.
 huddles.1d06e4b: (Optional) Your camera is unavailable. Make sure it`s connected and that you`ve granted permission to share video with Slack.
+huddles.69c3cda: );let qr=
 huddles.02386d9: 1 minute before
 huddles.b1e2cdb: 10 minutes before
 huddles.4bba5a7: 15 minutes before
@@ -12870,6 +12871,7 @@ lists.dac7d6d: All lists
 lists.fd4dee6: Allow multiple selections
 lists.61415d0: An error occurred. Please try again.
 lists.e275a19: Another restore is already running for this list. Please try again shortly.
+lists.3921151: Another team owns this list. Lists from external organizations can’t be viewed by members of {currentWorkspaceOrgName}.
 lists.d868ce4: Anyone with access to the template can create new lists using the same contents.
 lists.844537e: Approval in { parentObjectName }
 lists.7b2c7f1: Approve
@@ -12930,6 +12932,7 @@ lists.a3f80b8: Canvas
 lists.0d06e63: Canvas Inline
 lists.fa09993: Can’t undo the bulk edit, because the list has changed since
 lists.7615786: Can’t view this item
+lists.b78e1da: Can’t view this list
 lists.5505a71: Cell copied
 lists.0789c40: Cell pasted
 lists.264b874: Cell pasted with errors
@@ -13209,6 +13212,7 @@ lists.8d0606f: List title
 lists.694bbd7: List view
 lists.bf810c4: Lists are not available for free teams.
 lists.001e78c: Lists are not yet available for everyone.
+lists.6d308e1: Lists have been turned off by your admins.
 lists.d4af0c7: Lists results
 lists.75e940e: Loading history
 lists.a6d07e0: Loading item’s related threads…
@@ -13519,6 +13523,8 @@ lists.4a82f12: This list has too many fields to add the ones that track agent wo
 lists.f1878bf: This list is already being updated. Try again in a moment.
 lists.ac75922: This list is no longer available.
 lists.154830b: This list view was deleted
+lists.c831f61: This list was deleted.
+lists.950dfb7: This list was not found.
 lists.35a8bda: This may clear item data.
 lists.3ca4a5d: This record can’t be restored because it would bring back files, and your admin has turned off file uploads in Slack Connect conversations this list is shared in.
 lists.61acea6: This record will be updated to match the version last edited by {author} {date} at {time}
@@ -13541,6 +13547,7 @@ lists.8f4977b: To make changes, ask the owner for edit access.
 lists.f19c96e: To view this message, CMD+O to open the item
 lists.24345a1: Today
 lists.85cd236: Tomato
+lists.056cf4b: Tombstoned
 lists.1948bf2: Tomorrow
 lists.a54673c: Track agent work
 lists.8401b9a: Track agent work on this list?
@@ -13614,6 +13621,7 @@ lists.befba55: Viewing version by <b>{author}, {date} at {time}</b>
 lists.24be612: Views
 lists.7e9a540: Views can be seen by everyone with access to the list.
 lists.64f8729: Vote
+lists.74c245a: Was that a mistake? <link>Restore this list</link>.
 lists.825ce9e: Workflows
 lists.be5134b: Wrap field
 lists.5397e05: Yes
@@ -13673,6 +13681,7 @@ lists.bcdc9fd: is not me
 lists.a7f8e7c: just now
 lists.279431f: mm/dd/yyyy
 lists.4f351b0: select {currentRating} out of {maxRating} {emojiName}
+lists.c1c88d8: your organization
 lists.2853e6e: yyyy/mm/dd
 lists.6f8e01c: {attachmentCount} {attachmentCount, plural, =1 {attachment} other {attachments}}
 lists.7346447: {author}, {date} at {time}
@@ -15221,6 +15230,7 @@ modernselling.e8ad397: Close deals faster — right here
 modernselling.ef8d2ac: Closing within the next …
 modernselling.6dc658f: Collaborate with my team on deals and accounts
 modernselling.76e5b1b: Collaborate with your team and track your sales prospects as you move them from being new leads all the way to paying customers.
+modernselling.e86864b: Collapse Sales Tracker
 modernselling.897ff24: Company is a required field. Match a column to Company to continue.
 modernselling.a4c41c6: Compare plans
 modernselling.2f49793: Condition
@@ -15329,6 +15339,7 @@ modernselling.51afbf1: Exclude the person who created the opportunity
 modernselling.4f23c07: Exclude the person who made the update
 modernselling.fd504ca: Existing sales notifications will stop sending to channels not in those workspaces. The people who created the notifications won’t be notified.
 modernselling.f9047ef: Existing sales notifications will stop sending to those channels. The people who created the notifications won’t be notified.
+modernselling.9000764: Expand Sales Tracker
 modernselling.b7d2491: Explore your trial
 modernselling.5f24bd8: Export full member list
 modernselling.b151065: Export started…
@@ -15959,7 +15970,6 @@ modernselling.563ce4d: Turn Slack into your CRM
 modernselling.4ff4703: Turn Slack into your CRM with Business+
 modernselling.3deb745: Type
 modernselling.37488d6: Type and enter to add
-modernselling.fec4526: Type at least 3 characters to search roles
 modernselling.b8c0348: Type at least three characters to search for a Salesforce list. Asterisk (*) and quote (") are ignored.
 modernselling.ab5297f: Type to search
 modernselling.b285a84: Unable to connect. Check your internet connection and try again. <a>Upload another file</a>
@@ -17894,7 +17904,6 @@ priority_manage.8374304: Hmm, something went wrong. Try again?
 priority_manage.e963907: Remove
 priority_manage.8654e9f: Remove {memberName}
 privacy_mode.c90bd15: Blur again
-privacy_mode.2cb5a0a: Blur all again
 privacy_mode.fc7f864: Direct message
 privacy_mode.6d6234b: Group DM
 privacy_mode.ea948eb: Privacy Mode
@@ -17902,7 +17911,6 @@ privacy_mode.dd327fa: Privacy Mode is off.
 privacy_mode.ea0b12d: Privacy Mode is on
 privacy_mode.a584fc5: Privacy Mode is on. Sensitive content stays blurred.
 privacy_mode.6f420cd: Privacy Mode is on. Sensitive content stays blurred. <a>Turn off</a>
-privacy_mode.b477430: Privacy Mode: unblur a conversation
 privacy_mode.dcfabac: Private channel
 privacy_mode.569d597: Unblur this channel for now
 privacy_mode.2ae9907: Unblur this conversation for now
@@ -18539,7 +18547,6 @@ quip-floating-formatting-toolbar.db52872: Comment toolbar visible
 quip-floating-formatting-toolbar.841f832: Formatting
 quip-floating-formatting-toolbar.d14345c: Formatting toolbar hidden
 quip-floating-formatting-toolbar.455f710: Formatting toolbar visible
-quip_autocomplete.0035403: No results.
 quip_autocomplete.47e994d: Press Enter to activate top result.
 quip_autocomplete.d0b4a14: Top result: {resultName}. Press Enter to activate.
 quip_autocomplete.75ac922: {count, plural, =1 {# search result} other {# search results}}
@@ -23579,6 +23586,7 @@ slack-docs.4eaf9e2: There was a problem converting the canvas to a template. Try
 slack-docs.692ba49: There was a problem creating a new template. {tryAgain}
 slack-docs.1085c18: There was an error creating your workflow. Please try again.
 slack-docs.35f7092: This file was deleted.
+slack-docs.c831f61: This list was deleted.
 slack-docs.bab1116: This workflow will use variables to:
 slack-docs.f7209dd: To customize the form, build it in <span>Workflow Builder</span>. Heads up-once you get to Workflow Builder, you’ll have to finish your workflow there.
 slack-docs.cef2fe0: Try Again
@@ -24486,7 +24494,6 @@ slack_seasonal_delight.c67c705: Your Slack has returned to its normal form. Happ
 slack_seasonal_delight.a99003b: Your Slack will return to its normal state when the clock strikes midnight on November 1 or <link>remove now, please</link>.
 slackbot-ai.18fc177: (No content)
 slackbot-ai.2f1f27d: (No subject)
-slackbot-ai.f58811b: ;var Y$=n(
 slackbot-ai.1e70a9e: @Slackbot
 slackbot-ai.ac846e2: About {seconds}s left
 slackbot-ai.61cc55a: Add
@@ -29221,6 +29228,7 @@ workflow_builder.3871b76: All new connected external orgs will need to be manual
 workflow_builder.ce28036: All skin tones
 workflow_builder.b390ab3: All tools
 workflow_builder.56d4288: Allow Slackbot to continue the workflow
+workflow_builder.b215a96: Allow {toolTitle}
 workflow_builder.d5ee94e: Also include connected, external organizations to find and run. 
 workflow_builder.21024e3: Also send alerts to
 workflow_builder.a62293d: Always notified
@@ -29312,7 +29320,6 @@ workflow_builder.1d24422: Change It
 workflow_builder.dda50a9: Change Trigger
 workflow_builder.25a3d34: Change how this workflow starts
 workflow_builder.158fc4e: Change list
-workflow_builder.ced9534: Change spreadsheet
 workflow_builder.62a326d: Changes you’ve made to this step will be lost, and other steps might stop working if they’re using information from the step you delete.
 workflow_builder.fb2c832: Changing status
 workflow_builder.879f0b1: Channel
@@ -29665,7 +29672,6 @@ workflow_builder.06aac45: Get rows from a Google Sheet to iterate over
 workflow_builder.7ec9ad8: Give Slackbot context to shape its answer — hidden from the conversation
 workflow_builder.61dedcf: Good
 workflow_builder.e5ec4cf: Google Sheet
-workflow_builder.c16b81a: Google Sheet · {sheetName}
 workflow_builder.729b913: Google Sheets
 workflow_builder.c8a4874: Got It
 workflow_builder.933bf21: Green
@@ -29769,6 +29775,7 @@ workflow_builder.bacba5a: List item {itemNumber}
 workflow_builder.57c9502: Lists
 workflow_builder.8f26c65: Loading
 workflow_builder.e159202: Loading conditions
+workflow_builder.1fb7111: Loading servers
 workflow_builder.3534999: Loading tools
 workflow_builder.33ce417: Loading…
 workflow_builder.5d94aec: Local options use your timezone,
@@ -30433,6 +30440,8 @@ workflow_builder.156bcc1: This is not a valid string.
 workflow_builder.992d932: This is not a valid timestamp.
 workflow_builder.1ecb780: This knowledge source has already been selected. Please choose a different one.
 workflow_builder.96e68a8: This list couldn’t be created because it requires the first field to be text.
+workflow_builder.a00de05: This list has too many items. Add filters to narrow your results.
+workflow_builder.eaabb77: This list has {count} items. Add filters to reduce to {maxItems} or fewer.
 workflow_builder.5c6a7b6: This message is only visible to a specific person in the channel. A few notes about “only visible to you” messages:
 workflow_builder.3f87dfe: This number is too large.
 workflow_builder.72d65a8: This number is too small.
@@ -30517,6 +30526,7 @@ workflow_builder.f0eff12: To use this step, you’ll need to start the workflow 
 workflow_builder.f92c0c0: To use this workflow, you’ll need to approve or request approval for the following connectors.
 workflow_builder.24345a1: Today
 workflow_builder.85cd236: Tomato
+workflow_builder.a801506: Too many items match your filters. Add more filters to narrow your results.
 workflow_builder.c1a17d5: Too many results. Please add more keywords.
 workflow_builder.a5465e3: Tool permissions
 workflow_builder.5a99c00: Top 10
@@ -30541,7 +30551,6 @@ workflow_builder.58f96fb: Turn an existing variable into a new variable with a d
 workflow_builder.832e9fe: Turning off DND
 workflow_builder.02bb308: Turning on DND
 workflow_builder.3deb745: Type
-workflow_builder.fec4526: Type at least 3 characters to search roles
 workflow_builder.4548321: Type to search…
 workflow_builder.08d738c: Type your message
 workflow_builder.0e2d9b0: URL
@@ -30910,7 +30919,9 @@ workflow_builder.6c65021: {count, plural, =1 {# error} other {# errors}}
 workflow_builder.0a136ae: {count, plural, =1 {# more step} other {# more steps}}
 workflow_builder.2703581: {count, plural, =1 {# more step} other {# more steps}} with errors
 workflow_builder.fc417fe: {count, plural, =1 {# prior action} other {# prior actions}}
+workflow_builder.8427db0: {count} items selected. Remove {excess} items to continue.
 workflow_builder.b4753c5: {count} more {count, plural, =1 {channel} other {channels}}:
+workflow_builder.b08c9f5: {count} of {maxItems} items. You can add {remaining} more.
 workflow_builder.b04aaf6: {count} rows match your selection criteria.
 workflow_builder.870984d: {date} at {time}
 workflow_builder.e401cd7: {fieldLabel} is no longer available as an option.
