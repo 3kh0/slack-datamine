@@ -2010,11 +2010,10 @@ app_details.1d06648: {appName} is installed on {teamName}
 app_details.2a4c7f0: ‘{appName}’ will be able to do
 app_details.96cb78d: ‘{appName}’ will be able to view
 app_dialog.b16c7ac: (optional)
+app_dialog.0997bad: Header Icon
 app_dialog.2dacf65: Submit
 app_dialog.ab90d9d: This field is required.
 app_dialog.26dc55d: We had some trouble connecting. <a>Try again?</a>
-app_dialog.38ffdb9: You can't enter more than {maxLength, plural, =1 {# character} other {# characters}}.
-app_dialog.d800655: You must enter at least {minLength, plural, =1 {# character} other {# characters}}.
 app_home.f0ee13e: Access restricted
 app_home.378cbbf: Learn More
 app_home.cce7155: Reload
@@ -3925,6 +3924,7 @@ channel_browser_coachmark.5b3a684: Delete this section?
 channel_browser_coachmark.e7596a0: Direct messages
 channel_browser_coachmark.3a261fe: List views you added to <strong>{inlineChannelSection}</strong> will move back to the Salesforce section.
 channel_browser_coachmark.5f4b3e9: Salesforce
+channel_browser_coachmark.f474e7a: Section options
 channel_details.f030c3d: 1 hour
 channel_details.0882a07: 6YDu
 channel_details.878b234: <b>Something went wrong.</b> Sorry about that — please try again later, and contact Slack if this problem persists.
@@ -5046,7 +5046,6 @@ channel_invite.c3a28d7: {count, plural, =1 {Add as Channel Visitor} other {Add a
 channel_invite.e773702: {email} can’t be invited to this channel right now.
 channel_invite.d097453: {name} cannot be added to any new channels.
 channel_invite.8a49b33: {name} is already a member of this channel.
-channel_invite.3dfd7ea: }}));i?.threadTs&&(s(i.threadTs),e.id&&a(ik({itemId:e.id,slackbotThreadTs:i.threadTs})))}finally{d.current=!1}}},[a,t,e.id,p]);return{existingThreadTs:p,createFocusThread:g,checkThreadDeleted:_}})({focusItem:e,prompt:d}),{isFocusItemThreadAlreadyOpen:_,navigateToFocusItemThread:g}=(({threadTs:e,isSlackbotAiNextEnabled:t})=>{let a=(0,r.wA)(),n=(0,o.d4)(e=>(0,tq.o2)(e,nc.Q$))||
 channel_links.11576d0: Conversations {count}
 channel_links.d192893: First shared by {firstSharer}
 channel_links.d051707: Link
@@ -6266,11 +6265,8 @@ code-channel-review-request.7407055: {name} tried to request your review on {pro
 code-channel-review-request.1db130a: {provider} connected
 code-channel-review-submitted.9be1668: Changes requested
 code-channel-review-submitted.094e3ef: PR approved
-code-channels-browser.8e389b3: 1. Select an agent
 code-channels-browser.e86f908: 2. Prompt (optional)
-code-channels-browser.f89b1c5: 2. Workspace
 code-channels-browser.656132b: 3. Prompt (optional)
-code-channels-browser.c24a04e: 3. Visibility
 code-channels-browser.588cced: 4. Prompt
 code-channels-browser.d68ad9c: 4. Prompt (optional)
 code-channels-browser.2f641d2: 5. Channel name (optional)
@@ -6305,8 +6301,6 @@ code-channels-browser.2f84eea: Copy link
 code-channels-browser.8fc7e38: Copy thread link
 code-channels-browser.430175c: Couldn’t load agents. Close this and try again.
 code-channels-browser.6e157c5: Create
-code-channels-browser.4e2f50a: Create a Code Channel
-code-channels-browser.e49132c: Create a Session Channel
 code-channels-browser.8c29271: Created by you
 code-channels-browser.817b79b: Creator
 code-channels-browser.9b6f8fb: Creator: You
@@ -6365,8 +6359,6 @@ code-channels-browser.2b00f83: PR merged
 code-channels-browser.91ebb55: PR open
 code-channels-browser.6d746d5: PRs: {openCount, plural, other {# open}}, {mergedCount, plural, other {# merged}}
 code-channels-browser.6ca50ee: Private — only specific people
-code-channels-browser.a40b5bb: Public — anyone in <b>{workspace}</b>
-code-channels-browser.f8c80e8: Public — anyone in the workspace
 code-channels-browser.881e743: Pull request
 code-channels-browser.80302e5: Pull requests
 code-channels-browser.44c57ab: Reset
@@ -6392,8 +6384,6 @@ code-channels-browser.a2affb3: Select an agent before creating this channel.
 code-channels-browser.97879b8: Session channels are a multiplayer coding environment designed for everyone, not just developers.
 code-channels-browser.4c852b2: Show less
 code-channels-browser.0f38ffa: Show {count} more
-code-channels-browser.6ea3436: Something went wrong creating the code channel. Please try again.
-code-channels-browser.be868e4: Something went wrong creating the session channel. Please try again.
 code-channels-browser.bae7d5b: Status
 code-channels-browser.76fb765: Status: {status}
 code-channels-browser.861edba: Suggestions
@@ -6419,6 +6409,9 @@ code-channels-browser.07c21af: You don’t have permission to create this code c
 code-channels-browser.21faa96: You don’t have permission to create this session channel.
 code-channels-browser.79d27e9: You don’t have permission to start a code channel from that message.
 code-channels-browser.8917de1: Your agent sessions
+code-channels-browser.8b54d1b: Your channel was created, but it couldn’t be opened.
+code-channels-browser.0731ece: Your channel was created, but the agent couldn’t be added.
+code-channels-browser.6773dbf: Your channel was created, but {agent} couldn’t be added.
 code-channels-browser.276de98: Your code channel was created, but it couldn’t be fully set up. Find it in your sidebar.
 code-channels-browser.b3ddc08: Your sessions
 code-channels-browser.95a9a7e: e.g. Add dark mode
@@ -6562,7 +6555,6 @@ code-tab.cf05eca: Add reaction
 code-tab.85174b7: All changes
 code-tab.41b81eb: Approved
 code-tab.e1e6574: Auto-merge on
-code-tab.f3a4aa0: Branch {branch}
 code-tab.77dfd21: Cancel
 code-tab.fe25abc: Changed files
 code-tab.9be1668: Changes requested
@@ -6575,7 +6567,6 @@ code-tab.ff337dc: Comment deleted
 code-tab.b024afd: Comment updated
 code-tab.74536b5: Commits
 code-tab.5eb9d05: Commits to show
-code-tab.73ea9a9: Comparing {base} ← {head}
 code-tab.ff4aceb: Connect your GitHub account to change this pull request’s status.
 code-tab.2b56f45: Connect your GitHub account to delete this comment.
 code-tab.614f319: Connect your GitHub account to edit this comment.
@@ -6592,15 +6583,12 @@ code-tab.8c0451d: Copy GitHub link
 code-tab.2f84eea: Copy link
 code-tab.a310281: Couldn’t change this pull request’s status. Give it another try.
 code-tab.8cf663d: Couldn’t load more comments.
-code-tab.70859e0: Couldn’t load the changes in these commits.
-code-tab.4c39728: Couldn’t load the changes. Try again.
 code-tab.de77bd4: Couldn’t load the latest commits
 code-tab.f6fdbe4: Delete
 code-tab.4be7edc: Delete comment
 code-tab.687c1cb: Delete comment?
 code-tab.556c939: Description updated
 code-tab.38c1b65: Diff display options
-code-tab.01beb79: Diff truncated — too many files or changes to display
 code-tab.23d33e2: Draft
 code-tab.3b16825: Edit comment
 code-tab.2ebe5b3: Edit description
@@ -6618,9 +6606,7 @@ code-tab.d338d08: Jump to file
 code-tab.972ad8d: Layout
 code-tab.fcf82cb: Load more comments
 code-tab.2470ebc: Loading commits…
-code-tab.41a5c16: Loading diff
 code-tab.04999e3: Loading more comments
-code-tab.3a25ab1: Loading the commits’ changes
 code-tab.6a3b6a2: Merge conflicts
 code-tab.0c44559: Merged
 code-tab.4bab2d8: More
@@ -6660,39 +6646,31 @@ code-tab.73989d9: Running
 code-tab.efc007a: Save
 code-tab.ccc7c45: Saving comment
 code-tab.ed27be4: Saving description
-code-tab.a414274: Show All Changes
 code-tab.f5b60f4: Show file tree
 code-tab.4c852b2: Show less
 code-tab.25911d4: Show more
 code-tab.7237359: Show resolved
-code-tab.d4a36c1: Showing changes from some commits. Comments are hidden.
 code-tab.30c9bdc: Some comments aren’t shown. View the pull request on GitHub to see them all.
 code-tab.fc8230b: Split
 code-tab.f55f74b: Tab size
-code-tab.2fdec01: The changes in these commits are too large to show.
 code-tab.cad84dc: There was a problem deleting this comment. Give it another try.
 code-tab.592a3e0: There was a problem resolving this conversation. Give it another try.
 code-tab.a115c77: There was a problem saving this comment. Give it another try.
 code-tab.1fdb66d: There was a problem saving this description. Give it another try.
 code-tab.b78e420: There was a problem unresolving this conversation. Give it another try.
-code-tab.cd287d8: These commits don’t change any files.
 code-tab.a2cd3f2: This also deletes the comment on GitHub. This can’t be undone.
 code-tab.c8e66c7: This comment no longer exists on GitHub.
 code-tab.35b46ef: This conversation no longer exists on GitHub.
 code-tab.c27f171: This conversation was marked as resolved.
 code-tab.a0ddf21: This description was changed on GitHub. Reload the Code tab to edit the latest version.
-code-tab.08b90ac: This is a merge commit.
-code-tab.ad2239f: This pull request can’t be shown here yet
 code-tab.0925258: This pull request has already merged.
 code-tab.d19ceca: Tip
 code-tab.cef2fe0: Try Again
 code-tab.042c862: Try again
-code-tab.9afdcac: Unable to load diff
 code-tab.287fda8: Unified
 code-tab.88cab05: Unresolve Conversation
 code-tab.97e5ac0: Unresolving conversation
 code-tab.334d9a1: View Comments
-code-tab.c511e1c: View it on GitHub
 code-tab.23a6732: View message
 code-tab.0c77991: View on GitHub
 code-tab.e9c4556: Warning
@@ -6707,8 +6685,6 @@ code-tab.bf43146: {author} on {location}: {comment}
 code-tab.db03f19: {count, plural, =1 {Review changes (1 pending comment)} other {Review changes (# pending comments)}}
 code-tab.5643f7d: {count, plural, one {# comment} other {# comments}}
 code-tab.c0ccea2: {count, plural, one {# commit} other {# commits}}
-code-tab.dd7e868: {count, plural, one {# earlier commit isn’t included because it comes before a merge commit.} other {# earlier commits aren’t included because they come before a merge commit.}}
-code-tab.f35d82c: {count, plural, one {# earlier commit isn’t included because it comes before a merge from {base}.} other {# earlier commits aren’t included because they come before a merge from {base}.}}
 code-tab.525dedc: {count, plural, one {# file changed} other {# files changed}}
 code-tab.fd1d44e: {count, plural, one {# new commit} other {# new commits}}
 code-tab.97d3b45: {count, plural, one {Files Changed, # file} other {Files Changed, # files}}
@@ -7232,7 +7208,6 @@ create_channel_modal.91efb14: Others can see the name and details, and ask to jo
 create_channel_modal.f3b218b: PRO
 create_channel_modal.a16801c: Please select a workspace
 create_channel_modal.6ca50ee: Private — only specific people
-create_channel_modal.a40b5bb: Public — anyone in <b>{workspace}</b>
 create_channel_modal.4508423: Securely work with people outside {workspaceName} in the same channel. Check with your admins to see if they have specific instructions for your organization.
 create_channel_modal.770982e: Securely work with people outside {workspaceName} in the same channel. Take a look at the <link>instructions from your admins</link> for details.
 create_channel_modal.aec8a73: Select a workspace
@@ -16394,6 +16369,7 @@ mpdm_naming.d6e3e0a: Name the conversation (optional)
 mpdm_naming.ac85894: Name this group DM (optional)
 mpdm_naming.71dd2ef: Name:
 mpdm_naming.69c4a14: You already have a conversation with this name. Consider using a unique name to tell them apart.
+mrkdwn-channel-tab.264057b: Archived channel
 mrkdwn-channel-tab.49bcd35: Code channel
 mrkdwn-channel-tab.dcfabac: Private channel
 mrkdwn-channel-tab.bf5e905: {tabLabel} in {channelName}
@@ -19134,6 +19110,7 @@ quip_collab.01ba688: {value} selected ({index} of {total})
 quip_embedded_ui.3fae218: Based on this content
 quip_embedded_ui.776db20: Edit with AI
 quip_embedded_ui.82ba629: Quick edits
+quip_embedded_ui.f474e7a: Section options
 quip_embedded_ui.206911c: Write with AI
 quip_shortcut_handlers.560040c: AI
 quip_shortcut_handlers.e11174a: Add a summary
@@ -23141,6 +23118,7 @@ singer.cc8baf8: Some audio didn’t transcribe.
 singer.0488529: Some audio didn’t transcribe. Live answers may have gaps.
 singer.ec41d26: Some cards update on their own. The island shows what Singer is working on, so you can keep going.
 singer.d591a93: Some files couldn’t be attached. Check the message and try again.
+singer.35bb097: Someone
 singer.48f88ac: Something else
 singer.81d81f0: Sometimes, it’s easier to say it.
 singer.b4eb8e8: Sound check
@@ -25507,8 +25485,6 @@ slackbot-skills-announcement-pro.076e9b9: Use {skillName} to always sound your b
 slackbot-skills-announcement-pro.89e40ad: Want to try another skill?
 slackbot-skills-announcement-pro.e9a9e98: What are my priorities for today?
 slackbot-skills-announcement-pro.031857a: Writing Coach
-slackbot-test-as-member-button.3cb6f30: See how Slackbot answers members of your org, without your admin tools. Search results and connected apps still use your own access.
-slackbot-test-as-member-button.866ee22: Test as member
 slackbot_3p_handoff.9c016f8: Agent suggestion dismissed
 slackbot_3p_handoff.f428b3c: Handed off
 slackbot_3p_handoff.d22f78e: Handing off…
@@ -25836,7 +25812,6 @@ slackforce.6b32985: Last 30 days
 slackforce.14d5436: Last 6 months
 slackforce.df833fe: Last 7 days
 slackforce.6b7efc4: Last synced {timeAgo}
-slackforce.92f5271: Last updated {ago}
 slackforce.c9867eb: Last updated {date}
 slackforce.c6f71d8: Lead
 slackforce.824d76b: Learn more
@@ -25863,6 +25838,7 @@ slackforce.bef7110: Media viewer
 slackforce.17dc9a8: Meeting
 slackforce.b23a193: Meetings
 slackforce.a1e34f9: More actions
+slackforce.e431301: More actions for “{update}”
 slackforce.86c0a35: More options
 slackforce.260ff8a: Move down
 slackforce.795434c: Move failed
@@ -25898,6 +25874,7 @@ slackforce.1eea181: Only you can open this list view.
 slackforce.ea4773b: Oops, something went wrong
 slackforce.80fa09e: Open Sales Tracker
 slackforce.0e8250f: Open activity
+slackforce.bc6421f: Open email
 slackforce.a70ff38: Open in Salesforce
 slackforce.a75732d: Open in new window
 slackforce.29a0bc3: Open leads by stage
@@ -26040,6 +26017,7 @@ slackforce.f37703a: Slackbot found {count} records based on conversations in you
 slackforce.31881a0: Slackbot is AI and can make mistakes.
 slackforce.0e766c5: Slackbot will search in Slack and connected accounts for people and companies that might have been mentioned in a sales context. It will create new leads or opportunities based on that info.
 slackforce.e8b0dc6: Some types of records can’t be viewed in Slack. To see this list, open it in Salesforce.
+slackforce.35bb097: Someone
 slackforce.8d886c0: Something went wrong
 slackforce.bc8bb4b: Something went wrong drafting the email
 slackforce.95dc0cf: Something went wrong while converting this lead. Please try again.
