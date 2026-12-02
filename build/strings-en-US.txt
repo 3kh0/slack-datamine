@@ -1449,6 +1449,7 @@ ai_apps.156b60d: About {agentName}
 ai_apps.bbd3e6e: About {appName}
 ai_apps.51b5c8d: Active in {count, plural, one {# channel or DM} other {# channels and DMs}}
 ai_apps.61cc55a: Add
+ai_apps.70e99c7: Add Agents
 ai_apps.2fd97f5: Add agent
 ai_apps.1f7f16d: Add an Agent
 ai_apps.5ce2e6f: Agent
@@ -1547,6 +1548,7 @@ ai_apps.bb1f603: Open {appName}
 ai_apps.1718e55: Open {name} agent
 ai_apps.5a281e6: Opening a sandbox signs you in with your confirmed email.
 ai_apps.3ae9cb0: Pin {name} to top bar
+ai_apps.28efb42: Pinned by admin
 ai_apps.86b41d6: Pinned by you
 ai_apps.9bef397: Pinned by your admin
 ai_apps.6fe36ed: Popular agents
@@ -1582,6 +1584,7 @@ ai_apps.ea86ba7: There aren’t any sidekicks matching your search criteria.
 ai_apps.196ce5f: There was a problem loading agents. Please try again.
 ai_apps.06245fe: This app hasn’t shared a privacy policy link. Contact the developer directly for more information.
 ai_apps.2b76d52: This tool uses generative AI, which can produce inaccurate or harmful responses. Review for accuracy and safety before using.
+ai_apps.35c58ac: Toggle all agents
 ai_apps.2c37bbe: Try these prompts:
 ai_apps.c21b577: Unpin {name}
 ai_apps.621521f: Untitled
@@ -1609,6 +1612,7 @@ ai_apps.2f2bbaa: {isConnecting, select, true {Connecting…} other {Connect}}
 ai_apps.a2629ba: {name}, pinned
 ai_apps.0c8333b: {sandboxName} and everything in it will be deleted. This can’t be undone.
 ai_apps.cc1489e: {used} of {max} used
+ai_apps.60a9601: {visible} of {total} Agents
 ai_workspace_setup.e450199:  Welcome to #{name}
 ai_workspace_setup.2e8bbf3: Advanced settings
 ai_workspace_setup.77dfd21: Cancel
@@ -24918,7 +24922,6 @@ slackbot-ai.e61561a: Starred
 slackbot-ai.bae7d5b: Status
 slackbot-ai.8d183db: Subject
 slackbot-ai.de89b41: Suggested tasks
-slackbot-ai.bd139d1: Summarize my recent activity
 slackbot-ai.1343710: Summarize what happened in my most active channel and send me a morning briefing every workday.
 slackbot-ai.eb3b730: Summarizing…
 slackbot-ai.cda05ca: Surface
@@ -25406,7 +25409,6 @@ slackbot-mini.17dc9a8: Meeting
 slackbot-mini.470bbc4: Meeting Assistant will record and transcribe audio from your microphone and computer speakers using AI. Please ensure all meeting participants have been informed.
 slackbot-mini.0dc60af: Meeting Notes
 slackbot-mini.f8a8cd8: Meeting assistant
-slackbot-mini.64a6810: Meeting detected
 slackbot-mini.216ddf6: Meeting notes generated
 slackbot-mini.2428053: Microphone
 slackbot-mini.e36f592: More Options
@@ -25479,7 +25481,6 @@ slackbot_ai.760554a: Group this channel with similar conversations in your sideb
 slackbot_ai.e64b733: Help me respond
 slackbot_ai.6e64625: Here’s what you need to know
 slackbot_ai.10aefe3: Improved Slackbot memory
-slackbot_ai.cd7e2d8: Let me help you prioritize
 slackbot_ai.7b85d51: Memory :brain: - Personalize what Slackbot remembers about your unique work.
 slackbot_ai.91803e1: Mention @Slackbot whenever your team needs to do research, build a report or answer a question.
 slackbot_ai.e7c5c26: Old system notifications sent from Slackbot moved to your <r1>conversation with @Slack.</r1>
@@ -25487,7 +25488,6 @@ slackbot_ai.16afa1f: Only the person who made this request can respond.
 slackbot_ai.058e19b: Only {name} can approve or decline this request.
 slackbot_ai.a76ddcf: Open Slackbot mini
 slackbot_ai.89e4827: Open Slackbot to help you respond to this thread
-slackbot_ai.ec125a9: Open Slackbot to summarize your recent activity
 slackbot_ai.f48d2c9: Personalize Slackbot Memory
 slackbot_ai.66300e0: Share to channel
 slackbot_ai.e04a3f6: Share to channel, {channel}
@@ -25499,18 +25499,13 @@ slackbot_ai.62dcf5c: System messages are now from @Slack
 slackbot_ai.aa8d090: Take Slackbot wherever you go
 slackbot_ai.dc90a05: Try it with Slackbot Mini
 slackbot_ai.68e0cd5: Unable to share to the channel. Please try again.
-slackbot_ai.5ba33d9: Want a quick summary of your recent activity?
 slackbot_ai.440cf25: this thread
-slackbot_ai.f32d28c: {count, plural, one {# message needs} other {# messages need}} your reply
-slackbot_ai.2ead3c7: {count, plural, one {# thread is} other {# threads are}} worth reading
 slackbot_ai.d8434bf: {inviter} added you to {channel}.
 slackbot_ai.b56cd20: {label}, {verifiedLabel}
 slackbot_ai.f70083c: {parachute_emoji} Jump right into {channelName}
 slackbot_ai.0664895: {skillName}, {skillLabel}
 slackbot_ai.e094722: {skillName}, {skillLabel}, {description}
-slackbot_ai.5e71078: {summary}.
 slackbot_ai.822c5fc: {wave_emoji} Welcome to {channelName}
-slackbot_ai.6c8cabb: ~{count} items are safe to skip
 slackbot_ai_skills.531002e: Help me create a new skill.
 slackbot_channel.6a9d57a: Couldn’t remove this response. Please try again.
 slackbot_channel.0d975f9: Couldn’t restore this response. Only the person who removed it, a channel manager, or an admin of this channel’s workspace can restore it.
@@ -25594,7 +25589,6 @@ slackforce.af6dac7: Are you sure you want to delete this {objectLabel}? It will 
 slackforce.7a05ba9: As your team tracks deals in Slack, you’ll see record updates and activity here.
 slackforce.2b226c7: Ascending
 slackforce.310efbc: Ask Slackbot
-slackforce.ddbaba7: Ask Slackbot to create a report for exactly what you want to track, then pin it to your Slack sidebar to open anytime.
 slackforce.e5f90fb: Ask Slackbot to update details or log events.
 slackforce.acdac20: Audio
 slackforce.a589dc7: Available once Slackbot is ready.
@@ -25750,6 +25744,7 @@ slackforce.7d3a714: Generate actionable insights about a record.
 slackforce.5553511: Generating AI draft
 slackforce.94f22ca: Get a deep dive on the latest about a record, sourced from inside Slack and beyond.
 slackforce.1474a61: Get a detailed agenda, talking points and more.
+slackforce.9613f4a: Get a dynamic view of the metrics, trends, and insights that matter to you — Slackbot can create a custom report with just a prompt.
 slackforce.382c268: Get an automatic weekly update of your sales records
 slackforce.72be152: Get an overview of how to manage sales and more in Slack CRM.
 slackforce.dddc8be: Get prepped for a customer meeting, with a detailed agenda, talking points and more.
