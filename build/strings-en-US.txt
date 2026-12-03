@@ -1493,6 +1493,7 @@ ai_apps.156b60d: About {agentName}
 ai_apps.bbd3e6e: About {appName}
 ai_apps.51b5c8d: Active in {count, plural, one {# channel or DM} other {# channels and DMs}}
 ai_apps.61cc55a: Add
+ai_apps.70e99c7: Add Agents
 ai_apps.2fd97f5: Add agent
 ai_apps.1f7f16d: Add an Agent
 ai_apps.5ce2e6f: Agent
@@ -1593,6 +1594,7 @@ ai_apps.bb1f603: Open {appName}
 ai_apps.1718e55: Open {name} agent
 ai_apps.5a281e6: Opening a sandbox signs you in with your confirmed email.
 ai_apps.3ae9cb0: Pin {name} to top bar
+ai_apps.28efb42: Pinned by admin
 ai_apps.86b41d6: Pinned by you
 ai_apps.9bef397: Pinned by your admin
 ai_apps.6fe36ed: Popular agents
@@ -1628,6 +1630,7 @@ ai_apps.ea86ba7: There aren’t any sidekicks matching your search criteria.
 ai_apps.196ce5f: There was a problem loading agents. Please try again.
 ai_apps.06245fe: This app hasn’t shared a privacy policy link. Contact the developer directly for more information.
 ai_apps.2b76d52: This tool uses generative AI, which can produce inaccurate or harmful responses. Review for accuracy and safety before using.
+ai_apps.35c58ac: Toggle all agents
 ai_apps.2c37bbe: Try these prompts:
 ai_apps.c21b577: Unpin {name}
 ai_apps.621521f: Untitled
@@ -1656,6 +1659,7 @@ ai_apps.2f2bbaa: {isConnecting, select, true {Connecting…} other {Connect}}
 ai_apps.a2629ba: {name}, pinned
 ai_apps.0c8333b: {sandboxName} and everything in it will be deleted. This can’t be undone.
 ai_apps.cc1489e: {used} of {max} used
+ai_apps.60a9601: {visible} of {total} Agents
 ai_workspace_setup.e450199:  Welcome to #{name}
 ai_workspace_setup.2e8bbf3: Advanced settings
 ai_workspace_setup.77dfd21: Cancel
@@ -11998,9 +12002,6 @@ ia4.c88696b: {todoCount, plural, =1 {# overdue to-do} other {# overdue to-dos}} 
 ia4.3438496: {todoCount, plural, =1 {# overdue to-do} other {# overdue to-dos}} and {notificationCount, plural, =1 {# unread notification} other {# unread notifications}}
 ia4.b66a9ff: {workspaceName}, has new messages
 ia4_peeks.08482ad: Dogfood
-ia4_peeks.7684b09: Past events
-ia4_peeks.6e28c84: See tomorrow
-ia4_peeks.9c93cef: See yesterday
 im_foreword.77dfd21: Cancel
 im_foreword.d6bc57a: Help your new teammate feel welcome. Share a channel where they can get to know the rest of the team.
 im_foreword.b3c8845: Image of a hand holding welcome card
@@ -13900,6 +13901,7 @@ menu.10dad62: Unstar channel
 menu.7c11f7e: Unstar conversation
 menu.419b007: View agent profile
 menu.02fc0cf: View agents & apps
+menu.acdf387: View app details
 menu.fa4fe5f: View channel details
 menu.da9ea9a: View channel insights
 menu.2c07fc7: View conversation details
@@ -13908,6 +13910,7 @@ menu.80b8479: View in Slack Marketplace
 menu.4d66568: View members
 menu.225220d: View paused workflows
 menu.b98795a: View profile
+menu.7f25898: View {quipLabel} details
 menu.d7a4841: Workflow
 menu.9dda926: Workflow options ready
 menu.ee43020: Workflows with Salesforce data
@@ -20133,6 +20136,7 @@ search.56b71e8: Videos
 search.69bd4ef: View
 search.a52fc2a: View all results
 search.36d9162: View all {totalCountStr} results
+search.acdf387: View app details
 search.21cffcf: View as dense
 search.12e66ad: View as detailed
 search.22829a6: View full search
@@ -24156,7 +24160,10 @@ slackbot-ai.07c59b4: Conversations
 slackbot-ai.0e73834: Copied to clipboard
 slackbot-ai.b7c3ca0: Copied!
 slackbot-ai.672d82d: Copy Link
+slackbot-ai.88fb3d3: Copy Task
 slackbot-ai.5fb9a41: Copy to My Slackbot
+slackbot-ai.7549c56: Copy to my Slackbot
+slackbot-ai.d05dee3: Copy with edits
 slackbot-ai.74c3816: Couldn’t confirm your update. Your changes are still here.
 slackbot-ai.89c6656: Couldn’t load projects
 slackbot-ai.eb758b2: Couldn’t load this right now.
@@ -24233,10 +24240,10 @@ slackbot-ai.b0d1e1a: Give me a daily sales update from my CRM data every morning
 slackbot-ai.973bcc3: Give this agent a prompt and a schedule. It runs the prompt for you and sends you what it finds, so you don’t have to ask again.
 slackbot-ai.0f50dd9: Give your task a name
 slackbot-ai.f4b0369: Give {agentName} a prompt and a schedule. It runs the prompt for you and sends you what it finds, so you don’t have to ask again.
+slackbot-ai.a4c0a82: Go to My Tasks
 slackbot-ai.e76c619: Group related conversations around a topic and give Slackbot custom instructions so every chat picks up where the last one left off.
 slackbot-ai.4eb2fde: Help me respond to this thread: {permalink}
 slackbot-ai.bd5db47: Help me set up a new task.
-slackbot-ai.094fc81: Hi, I’m Slackbot, your AI teammate.
 slackbot-ai.90ccd64: History
 slackbot-ai.741bb4e: How Tasks Work
 slackbot-ai.305549b: I found {count, plural, one {# thing} other {# things}} I can take off your plate.
@@ -24526,6 +24533,7 @@ slackbot-ai.35772be: {days} every {repeatsEvery} weeks at {time} {timezone}
 slackbot-ai.bbfbec7: {days} every {repeatsEvery} weeks between {startTime} and {endTime} {timezone}
 slackbot-ai.5e71bf3: {failedNames} could not be loaded. The file may have been deleted or you may have lost access.
 slackbot-ai.773f608: {name} actions
+slackbot-ai.d411259: {name} copied to your Slackbot.
 slackbot-ai.f70e39e: {name} disconnected.
 slackbot-ai.e50fb1d: {name}, view details
 slackbot-ai.1c63ee4: {name}, {tagline}
@@ -24566,8 +24574,6 @@ slackbot-ai-nux.c95fe7b: Surprise me!
 slackbot-ai-nux.d37f208: Tell me about what you can do.
 slackbot-ai-nux-splash.deefbca: Hey there! I’m Slackbot.
 slackbot-ai-nux-splash.3a98093: Let me reintroduce myself…
-slackbot-ai-nux-splash.c6f4982: Let me show you what I can do.
-slackbot-ai-nux-splash.7e11425: You now have access to the new Slackbot
 slackbot-ai-paywall.3630488: Back to Slackbot
 slackbot-ai-paywall.b7540d2: Brainstorm talking points for my next meeting.
 slackbot-ai-paywall.ea96354: Compare Plans
@@ -24681,7 +24687,6 @@ slackbot-ai-paywall.1e82a06: You’ve reached your Slackbot limit.
 slackbot-ai-sampling-nux-zero-state.a3889b9: Hi, I’m Slackbot!
 slackbot-ai-sampling-nux-zero-state.3cd17dc: I’m all set up with context from your team, so I can be your trusty guide for just about anything.
 slackbot-ai-sampling-nux-zero-state.505be18: Suggested prompts
-slackbot-ai-sampling-nux-zero-state.50cf376: Think of me as your personal AI assistant. I’m all set up with context from your docs and channels and ready to jump in with you.
 slackbot-ai-sampling-nux-zero-state.325b56e: What happened in Slack this week?
 slackbot-ai-sampling-nux-zero-state.7b10966: What needs my attention today?
 slackbot-ai-thread-zero-state.ac9080f: Declutter your channel list to find stuff faster.
@@ -25632,12 +25637,15 @@ slackforce.324794f: {attachmentCount, plural, =1 {Toggle file} other {Toggle # f
 slackforce.6a1e97c: {count, plural, =1 {# suggestion} other {# suggestions}}
 slackforce.30eade9: {currentStep} of {totalSteps}
 slackforce.8e101a3: {filterCount} applied
+slackforce.38e6b03: {label} {value}
 slackforce.784c365: {label}, read only
 slackforce.6e0a2c6: {numEmails, plural, =1 {# email} other {# emails}} • Last reply sent {date}
 slackforce.ce9711e: {ownerName} is already the owner
+slackforce.0bde170: {primary} of {target} {targetLabel} · {days, plural, =1 {# day} other {# days}} left in {period}
 slackforce.f0986ff: {sortCount} applied
 slackforce.4635854: {toolCount, plural, =1 {Used # tool} other {Used # tools}}
 slackforce.0cbd0b4: {toolCount, plural, =1 {Using # tool} other {Using # tools}}
+slackforce.4549fb1: {value} {label}
 slackforce.4fea32c: ☝️ Add a Salesforce list so you can quickly find and update Salesforce info right from Slack.
 slackforce.4617038: ☝️ Channels are where your team can chat about a specific record or topic and find any related info.
 slackforce.4f7c8c6: ☝️ Join the discussion about this account. You can see the full history of the conversation and all related info.
@@ -27251,8 +27259,6 @@ toast.bbfa773: Close
 today.854783f: <strong>Missing out on something?</strong> Ask Slackbot to edit your daily briefing.
 today.7cc1d08: A peek at your day
 today.a14a086: AI suggested to-dos are paused.
-today.028ec04: Add Huddle
-today.d8de514: Add huddle to talk with your team right in Slack
 today.243c942: Add messages or write your own to-dos, and get the satisfaction of checking them off your list. Saved is now a separate spot to store things for reference.
 today.140b367: Add to-do
 today.9ce55c1: Added by you
@@ -27305,7 +27311,6 @@ today.804eb5a: Good morning, {firstName}!
 today.c8a4874: Got It
 today.5b8027f: Got it
 today.75b8883: Guests ({numGuests})
-today.abc0ea9: Happening now
 today.68edd11: Head back to Home
 today.3534844: Hello, {firstName}!
 today.8fab06d: Hide past events
@@ -27389,12 +27394,10 @@ today.8d886c0: Something went wrong
 today.e61561a: Starred
 today.952f375: Start
 today.87588fb: Start Huddle
-today.db14bf2: Starting {timeAgo}
 today.e835f68: Stay in the loop on important conversations.
 today.2dacf65: Submit
 today.01d94f4: Summaries of your most important unreads.
 today.588c583: Summarize this meeting
-today.23e7c72: The best memories are sometimes created in the calmest moments
 today.d19ceca: Tip
 today.6ce08d6: To-dos
 today.acae6f6: To-dos is the new home for tasks
@@ -27433,8 +27436,6 @@ today.bc67a44: {count} selected
 today.7cd0ac6: {emoji} Action items you might have missed
 today.00a8132: {emoji} Agenda
 today.52f27c3: {emoji} Recent highlights
-today.d11d6cb: {eventTime}
-today.6229e1c: {eventTime} {isImHuddle, plural, =1 {with} other {in}} {channelName}
 today.6d806e6: {icon} Join {meetingName}
 today.d8f2daa: {otherMemberName} and {numMembersMinusOne, plural, =1 {# other is} other {# others are}} in the huddle
 today.c39c537: {otherMemberName} and {numMembersMinusOne} others are invited
