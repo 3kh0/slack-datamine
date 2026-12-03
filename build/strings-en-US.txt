@@ -1038,7 +1038,6 @@ agents.d531d05: Add to Slackbot
 agents.6b2fa0f: Add your first skill
 agents.aa3a255: Added to Slackbot.
 agents.40db3c8: Agent details
-agents.71b61f7: Agent details sections
 agents.8bc3b98: Agentforce Feedback
 agents.4e899ec: Agentforce results
 agents.64acf7e: Agents
@@ -2011,11 +2010,11 @@ app_details.1d06648: {appName} is installed on {teamName}
 app_details.2a4c7f0: ‘{appName}’ will be able to do
 app_details.96cb78d: ‘{appName}’ will be able to view
 app_dialog.b16c7ac: (optional)
-app_dialog.0997bad: Header Icon
-app_dialog.3a4245a: Learn more about {appName}
 app_dialog.2dacf65: Submit
 app_dialog.ab90d9d: This field is required.
 app_dialog.26dc55d: We had some trouble connecting. <a>Try again?</a>
+app_dialog.38ffdb9: You can't enter more than {maxLength, plural, =1 {# character} other {# characters}}.
+app_dialog.d800655: You must enter at least {minLength, plural, =1 {# character} other {# characters}}.
 app_home.f0ee13e: Access restricted
 app_home.378cbbf: Learn More
 app_home.cce7155: Reload
@@ -2159,8 +2158,10 @@ apps.99aaf3a: Don’t Allow
 apps.4731db6: Grant {appName} Access
 apps.4c852b2: Show less
 apps.25911d4: Show more
+apps.3dca670: {appName} would like to do the following in <strong>all channels it’s a member of</strong>:
 apps.798e7d6: {appName} would like to do the following in your direct message with {channelName}:
 apps.28fcf44: {appName} would like to do the following in {channelName}:
+apps.7f5cbfa: {appName} would like to:
 apps_browser.61cc55a: Add
 apps_browser.3ce6301: Add agents and apps to {channelName}
 apps_browser.1ae2c6a: Add app
@@ -3548,7 +3549,6 @@ calendar.83445b6: Add a channel
 calendar.88a84ce: Add meeting to channel
 calendar.df887a1: Adding the meeting to a channel will show everyone a shortcut to join, meeting updates, and post-meeting artifacts.
 calendar.1145743: All day
-calendar.f44f453: All meeting reminders dismissed
 calendar.55e1611: Are you sure you want to cancel?
 calendar.310efbc: Ask Slackbot
 calendar.768cff7: Associating channel
@@ -5236,6 +5236,7 @@ channel_sidebar.610e4cf: Channel invitations
 channel_sidebar.da5d596: Channel or user name
 channel_sidebar.8f4f417: Channel sections keep related conversations close together.
 channel_sidebar.18e03e2: Channels
+channel_sidebar.0688ebf: Channels and direct messages
 channel_sidebar.876d683: Choose what to pin…
 channel_sidebar.130cd7f: Classic
 channel_sidebar.fb99bef: Clear out the clutter and hide {numMutedChannels} {numMutedChannels, plural, =1 {muted channel} other {muted channels}} from view. They’ll only pop up again if someone mentions you.
@@ -5903,7 +5904,6 @@ classic_nav.c47ae15: Help
 classic_nav.c05ea34: Help, with {unreads, plural, =1 {# unread} other {# unreads}}
 classic_nav.eff152e: Hide workspace switcher
 classic_nav.90ccd64: History
-classic_nav.615e0f7: History Navigation
 classic_nav.8c99a8e: How does this impact your current use of Slack or how could it potentially improve your use of Slack in the future?
 classic_nav.2e29f8d: How would you describe the search results you’re seeing?
 classic_nav.a0767c2: Huddle
@@ -9968,7 +9968,6 @@ file_viewer.9b3cbed: Zoom
 file_viewer.5aa0689: {file_name}
 files.29b9a75:  edited this {fileTypeName}
 files.18fc177: (No content)
-files.2163b58: ,P=m?N:M;return l?(0,a.jsx)(u.A,{fileId:e,className:
 files.bc8fe45: <all>Allow all previews from {memberName}</all>, or <single>just show this one</single>.
 files.7ae8ff0: A huddle happened
 files.a85e90f: ALT
@@ -11116,7 +11115,6 @@ huddles.9e85782: (No title)
 huddles.9838569: (Optional) Open your device’s system preferences and grant camera access to Slack. If you’ve already done so, quit and reopen Slack.
 huddles.3f001b6: (Optional) Please enable your camera in your browser’s address bar.
 huddles.1d06e4b: (Optional) Your camera is unavailable. Make sure it`s connected and that you`ve granted permission to share video with Slack.
-huddles.69c3cda: );let qr=
 huddles.02386d9: 1 minute before
 huddles.b1e2cdb: 10 minutes before
 huddles.4bba5a7: 15 minutes before
@@ -12400,6 +12398,9 @@ ia4.c88696b: {todoCount, plural, =1 {# overdue to-do} other {# overdue to-dos}} 
 ia4.3438496: {todoCount, plural, =1 {# overdue to-do} other {# overdue to-dos}} and {notificationCount, plural, =1 {# unread notification} other {# unread notifications}}
 ia4.b66a9ff: {workspaceName}, has new messages
 ia4_peeks.08482ad: Dogfood
+ia4_peeks.7684b09: Past events
+ia4_peeks.6e28c84: See tomorrow
+ia4_peeks.9c93cef: See yesterday
 im_foreword.77dfd21: Cancel
 im_foreword.d6bc57a: Help your new teammate feel welcome. Share a channel where they can get to know the rest of the team.
 im_foreword.b3c8845: Image of a hand holding welcome card
@@ -14307,6 +14308,7 @@ menu.10dad62: Unstar channel
 menu.7c11f7e: Unstar conversation
 menu.419b007: View agent profile
 menu.02fc0cf: View agents & apps
+menu.acdf387: View app details
 menu.fa4fe5f: View channel details
 menu.da9ea9a: View channel insights
 menu.2c07fc7: View conversation details
@@ -14315,6 +14317,7 @@ menu.80b8479: View in Slack Marketplace
 menu.4d66568: View members
 menu.225220d: View paused workflows
 menu.b98795a: View profile
+menu.7f25898: View {quipLabel} details
 menu.d7a4841: Workflow
 menu.9dda926: Workflow options ready
 menu.ee43020: Workflows with Salesforce data
@@ -17484,6 +17487,7 @@ prefs.681b5b5: Availability
 prefs.20ec7e3: A–Z
 prefs.f03b60f: Beta
 prefs.30fdbdc: Blend <strong>Window background</strong> and <strong>Selected items</strong> colors together in window backgrounds.
+prefs.680158c: Blurs sensitive content when you share your screen.
 prefs.a83a52c: Bring emails into Slack
 prefs.057d9b3: By most recent
 prefs.b6803af: Calendar notifications
@@ -17962,6 +17966,7 @@ privacy_mode.6d6234b: Group DM
 privacy_mode.ea948eb: Privacy Mode
 privacy_mode.dd327fa: Privacy Mode is off.
 privacy_mode.ea0b12d: Privacy Mode is on
+privacy_mode.38e8656: Privacy Mode is on for an external demo. All conversations stay blurred. <a>Turn off</a>
 privacy_mode.a584fc5: Privacy Mode is on. Sensitive content stays blurred.
 privacy_mode.6f420cd: Privacy Mode is on. Sensitive content stays blurred. <a>Turn off</a>
 privacy_mode.dcfabac: Private channel
@@ -18636,7 +18641,6 @@ quip_collab.cf05eca: Add reaction
 quip_collab.e30eff9: Alt
 quip_collab.13eb288: Anchor Link Not Copied
 quip_collab.3dcc5ef: Another User
-quip_collab.abde7a7: App icon
 quip_collab.b5fdccd: Applied {style_name}
 quip_collab.befde54: Apr
 quip_collab.a039390: April
@@ -18668,7 +18672,6 @@ quip_collab.8a80d45: Callouts cannot contain columns or other callouts.
 quip_collab.77dfd21: Cancel
 quip_collab.1708dfd: Canvas icon
 quip_collab.6575d3c: Canvas link
-quip_collab.28f526c: Canvas not found
 quip_collab.443c9a4: Canvas preview
 quip_collab.6862eea: Captioned image container
 quip_collab.4d4ce73: Card
@@ -18850,7 +18853,6 @@ quip_collab.442dd36: Links cannot span multiple sections.
 quip_collab.a1fffaa: List
 quip_collab.b8a965c: List icon
 quip_collab.8cad8be: List link
-quip_collab.e18715f: List not found
 quip_collab.9dbe7b6: List preview
 quip_collab.227f6ae: List record icon
 quip_collab.8328e23: List record link
@@ -19028,7 +19030,6 @@ quip_collab.e3bf62b: Trash
 quip_collab.529541b: Tue
 quip_collab.42e43b6: Tuesday
 quip_collab.9cad78e: Type anything…
-quip_collab.fd1ef2a: Type cannot be converted to card view
 quip_collab.9718f75: Type {trigger} to {insert}
 quip_collab.0e2d9b0: URL
 quip_collab.27dbd84: URL Input
@@ -20638,6 +20639,7 @@ search.56b71e8: Videos
 search.69bd4ef: View
 search.a52fc2a: View all results
 search.36d9162: View all {totalCountStr} results
+search.acdf387: View app details
 search.21cffcf: View as dense
 search.12e66ad: View as detailed
 search.22829a6: View full search
@@ -23480,7 +23482,6 @@ slack-docs.6d9e4bc: Browse templates
 slack-docs.1d960ec: By Slack
 slack-docs.77dfd21: Cancel
 slack-docs.a3f80b8: Canvas
-slack-docs.d602266: Canvas restored to the version by {author}, {date} at {time}
 slack-docs.09563a4: Canvas variables
 slack-docs.6102e88: Change Field
 slack-docs.3b81e60: Changes here will apply to all new {templateTypePlural} created from this template.
@@ -23635,7 +23636,6 @@ slack-docs.170eede: Show {replyCount, plural, =1 {# more reply} other {# more re
 slack-docs.09ff5ee: Skills from other organizations can’t be added to Slackbot
 slack-docs.e65df58: Something went wrong. If the problem persists, please <a>drop us a line</a>.
 slack-docs.768cbcb: Summarization is currently not supported in shared channels.
-slack-docs.ecf8cb5: Template restored to the version by {author}, {date} at {time}
 slack-docs.f25b700: Templates
 slack-docs.c3328c3: Text
 slack-docs.f32ffca: Then, create a workflow
@@ -24152,7 +24152,6 @@ slack_docs.99d6336: Last 24 hours
 slack_docs.df833fe: Last 7 days
 slack_docs.28e6f54: Layouts
 slack_docs.378cbbf: Learn More
-slack_docs.b8100f5: Library
 slack_docs.d051707: Link
 slack_docs.a1fffaa: List
 slack_docs.33ce417: Loading…
@@ -24221,15 +24220,12 @@ slack_docs.7f45722: Summarize this canvas
 slack_docs.77c3393: Summarize {channelName} 
 slack_docs.0424f6e: Table
 slack_docs.cbc3b79: This canvas changed, so Slackbot’s suggestions are out of date.
-slack_docs.f7a9e03: This canvas will be updated to match the version last edited by {author} {date} at {time}
-slack_docs.a5a6a73: This template will be updated to match the version last edited by {author} {date} at {time}
 slack_docs.1be58c0: This tool uses AI to generate responses, so some information may be inaccurate.
 slack_docs.8f4977b: To make changes, ask the owner for edit access.
 slack_docs.1e7571c: Transcribing…
 slack_docs.0284d71: Translate the content to the following language: {language}.
 slack_docs.cef2fe0: Try Again
 slack_docs.62873ed: Typing…
-slack_docs.b2e284e: Unable to restore version.
 slack_docs.621521f: Untitled
 slack_docs.fdc7eae: Update suggestions
 slack_docs.8bdf057: Upload
@@ -25400,7 +25396,6 @@ slackbot-mini.17dc9a8: Meeting
 slackbot-mini.470bbc4: Meeting Assistant will record and transcribe audio from your microphone and computer speakers using AI. Please ensure all meeting participants have been informed.
 slackbot-mini.0dc60af: Meeting Notes
 slackbot-mini.f8a8cd8: Meeting assistant
-slackbot-mini.64a6810: Meeting detected
 slackbot-mini.216ddf6: Meeting notes generated
 slackbot-mini.2428053: Microphone
 slackbot-mini.e36f592: More Options
@@ -26787,7 +26782,10 @@ suggested_channel_preview.c1b8def: {count, plural, =1 {# person is} other {# peo
 suggested_channel_preview.77d6f27: {inviterName} {count, plural, =0 {is} =1 {and # other is} other {and # others are}} part of the conversation in 
 surface-draft-pane.bbfa773: Close
 surface-draft-pane.e8dca10: Slackbot is painting a surface for you…
+surface-tab.859005b: Add To-do
 surface-tab.93cccf5: Add a person or channel
+surface-tab.79b2d52: Add a to-do
+surface-tab.92d41f5: Back to Current
 surface-tab.77dfd21: Cancel
 surface-tab.fce06e2: Comments
 surface-tab.8e3df45: Copied
@@ -26800,8 +26798,8 @@ surface-tab.4a2419d: Couldn’t rename this dashboard.
 surface-tab.997e901: Couldn’t rename this report.
 surface-tab.cafe8fd: Couldn’t send the message, so it’s saved as a draft.
 surface-tab.209fe7a: Couldn’t write a draft. You can write your own.
+surface-tab.56b3710: Couldn’t write a to-do. You can write your own.
 surface-tab.4fc0e2b: Current
-surface-tab.6d8211c: Dashboard refreshed
 surface-tab.2fa37cc: Dashboard title
 surface-tab.b7be455: Dashboard updated
 surface-tab.f6fdbe4: Delete
@@ -26813,19 +26811,21 @@ surface-tab.a706abd: Draft saved
 surface-tab.9996af5: Enter a title.
 surface-tab.09fef5d: Failed
 surface-tab.02e3c3e: Generated {dateTime}
+surface-tab.f870973: Last refreshed {ago}
 surface-tab.b8043fa: Loading versions…
+surface-tab.16fd2e0: Make Current
 surface-tab.68f4145: Message
 surface-tab.9cf1b68: Message sent
 surface-tab.86c0a35: More options
 surface-tab.e2d0d4a: No comments on this surface yet.
 surface-tab.9035ed3: No data sources were recorded for this surface.
 surface-tab.d8fcfe9: No earlier versions yet.
+surface-tab.28d886f: Only you can see this. Others see the current version.
 surface-tab.a75732d: Open in new window
 surface-tab.03a322d: Open in split view
 surface-tab.c0a8060: Original
 surface-tab.a618b4b: Query
 surface-tab.56e3bad: Refresh
-surface-tab.ece1eb9: Refreshing dashboard
 surface-tab.d3f4cb8: Rename
 surface-tab.ceb1d6d: Rename dashboard
 surface-tab.fee5595: Rename report
@@ -26857,6 +26857,8 @@ surface-tab.84c3359: This data source’s tool isn’t available.
 surface-tab.983db17: This link can’t be opened from a dashboard.
 surface-tab.ba66621: This version is now current.
 surface-tab.ae79ea1: To
+surface-tab.7939660: To-do
+surface-tab.2e71505: To-dos aren’t available for you yet.
 surface-tab.e5fd9aa: Unknown error
 surface-tab.07b032b: Unread
 surface-tab.6135054: Version deleted.
@@ -26864,7 +26866,9 @@ surface-tab.a239107: Versions
 surface-tab.41034b4: View drafts
 surface-tab.23a6732: View message
 surface-tab.1c8b33a: Writing a draft…
+surface-tab.3d2a70e: Writing a to-do…
 surface-tab.5ff5cd7: Your admins haven’t turned on Slackbot’s AI for you, so write this message yourself.
+surface-tab.a78b438: Your admins haven’t turned on Slackbot’s AI for you, so write this to-do yourself.
 surface-tab.522c3ee: {count, plural, =0 {No replies yet} =1 {# reply} other {# replies}}
 surface-tab.27a52a8: {failed} of {total} data sources didn’t refresh.
 surface-tab.9595c4c: {failed} of {total} data sources didn’t refresh. The dashboard was last fully refreshed {ago}.
@@ -27718,6 +27722,8 @@ toast.bbfa773: Close
 today.854783f: <strong>Missing out on something?</strong> Ask Slackbot to edit your daily briefing.
 today.7cc1d08: A peek at your day
 today.a14a086: AI suggested to-dos are paused.
+today.028ec04: Add Huddle
+today.d8de514: Add huddle to talk with your team right in Slack
 today.243c942: Add messages or write your own to-dos, and get the satisfaction of checking them off your list. Saved is now a separate spot to store things for reference.
 today.140b367: Add to-do
 today.9ce55c1: Added by you
@@ -27770,6 +27776,7 @@ today.804eb5a: Good morning, {firstName}!
 today.c8a4874: Got It
 today.5b8027f: Got it
 today.75b8883: Guests ({numGuests})
+today.abc0ea9: Happening now
 today.68edd11: Head back to Home
 today.3534844: Hello, {firstName}!
 today.8fab06d: Hide past events
@@ -27853,10 +27860,12 @@ today.8d886c0: Something went wrong
 today.e61561a: Starred
 today.952f375: Start
 today.87588fb: Start Huddle
+today.db14bf2: Starting {timeAgo}
 today.e835f68: Stay in the loop on important conversations.
 today.2dacf65: Submit
 today.01d94f4: Summaries of your most important unreads.
 today.588c583: Summarize this meeting
+today.23e7c72: The best memories are sometimes created in the calmest moments
 today.d19ceca: Tip
 today.6ce08d6: To-dos
 today.acae6f6: To-dos is the new home for tasks
@@ -27895,6 +27904,8 @@ today.bc67a44: {count} selected
 today.7cd0ac6: {emoji} Action items you might have missed
 today.00a8132: {emoji} Agenda
 today.52f27c3: {emoji} Recent highlights
+today.d11d6cb: {eventTime}
+today.6229e1c: {eventTime} {isImHuddle, plural, =1 {with} other {in}} {channelName}
 today.6d806e6: {icon} Join {meetingName}
 today.d8f2daa: {otherMemberName} and {numMembersMinusOne, plural, =1 {# other is} other {# others are}} in the huddle
 today.c39c537: {otherMemberName} and {numMembersMinusOne} others are invited
@@ -28564,8 +28575,6 @@ view.a5b79f5: Artifacts
 view.cac5d74: Assigned to you
 view.82542d6: Automations
 view.b52b36b: Back
-view.5999491: Back to Projects
-view.6008cbe: Briefs, tables and drafts your agent makes for this project collect here.
 view.221aafb: CRM Pulse
 view.a3f80b8: Canvas
 view.e2d397a: Canvases
@@ -28621,7 +28630,6 @@ view.c47ae15: Help
 view.1101582: Help Center
 view.d4c2792: Hidden
 view.d7e28b5: Hide tab
-view.40cd1b4: High priority
 view.70f8bb9: Home
 view.7e966cf: Huddle transcript
 view.cfed893: Huddles
@@ -28631,19 +28639,16 @@ view.b6bd42e: In progress
 view.7b23670: Item view
 view.b465751: Keyboard Shortcuts
 view.56e2f5d: Later
-view.b8100f5: Library
 view.d051707: Link
 view.a1fffaa: List
 view.57c9502: Lists
 view.dfe60ca: Load more
 view.80d7e98: Loading the wiki…
-view.dafa118: Low priority
 view.6311650: Managed by you
 view.e954cbb: Mark each fact right or wrong. {agentName} uses your marks to test itself.
 view.13018e3: Marked right
 view.6d263eb: Marked wrong
 view.0c77aee: Media
-view.3045318: Medium priority
 view.b23a193: Meetings
 view.1cb449c: Members
 view.68f4145: Message
@@ -28662,12 +28667,8 @@ view.37a612d: My stuff
 view.55ffd95: My tasks
 view.c1418c2: New Workflow
 view.1ed2e7b: New message
-view.39477af: No date yet
 view.0caea46: No facts about you yet.
 view.cac330d: No projects yet
-view.4e4f313: Nothing has happened here yet
-view.23a0c8c: Nothing here needs you
-view.c7649c9: Nothing needs you
 view.b54a538: Nothing saved yet
 view.8d3fe6b: Nothing written yet
 view.c18f8f2: Notification
@@ -28684,7 +28685,6 @@ view.6e6a6f2: Other
 view.b37554f: People
 view.d06d555: Permissions
 view.8c41ae8: Person
-view.abf2813: Pin to Projects
 view.8bdb8bb: Primary View
 view.12f4c13: Process
 view.ed7308b: Processes
@@ -28692,9 +28692,9 @@ view.dd3b86d: Product
 view.fe0a091: Products
 view.ff4fc02: Profile
 view.f6f4da8: Project
-view.29d6544: Project sections
 view.53e890d: Projects
 view.881e743: Pull request
+view.fc99bf4: Ready for you
 view.a49698c: Recap
 view.fd316b7: Recently viewed
 view.8438010: Recents
@@ -28763,17 +28763,15 @@ view.f19a683: Upgrade to reconnect this shared channel for your organization.
 view.1f0c0fc: Use the arrow keys to move the panel
 view.9f8a238: User
 view.4add952: User groups
+view.edab5b7: Waiting on you
 view.10a47da: What’s New
-view.1cce3cc: When your agent starts on something from the chat, or someone needs an answer from you, it shows up here.
-view.a49dcae: Wiki page
-view.55f70ae: With {members}
 view.00040ba: Work
-view.0eb1fc8: Work in this project that needs you, or that your agent finishes, shows up here.
 view.b3e3b7a: Workflow Builder
 view.e38e3ca: Workflow Creation
 view.5d7024a: Workflow Editor
 view.a5a8719: Workflow details
 view.825ce9e: Workflows
+view.47c0d09: Worth knowing
 view.346a2f5: Wrong
 view.961c830: You and {member} are no longer connected.
 view.3f3c77d: You and {member} are not connected. To message them, you’ll need to send an invitation.
@@ -29325,7 +29323,6 @@ workflow_builder.3871b76: All new connected external orgs will need to be manual
 workflow_builder.ce28036: All skin tones
 workflow_builder.b390ab3: All tools
 workflow_builder.56d4288: Allow Slackbot to continue the workflow
-workflow_builder.b215a96: Allow {toolTitle}
 workflow_builder.d5ee94e: Also include connected, external organizations to find and run. 
 workflow_builder.21024e3: Also send alerts to
 workflow_builder.a62293d: Always notified
@@ -29349,7 +29346,6 @@ workflow_builder.479b61f: Any file type
 workflow_builder.55201ac: Any status
 workflow_builder.8b89522: Anything else you want to add?
 workflow_builder.31c83eb: App ID:
-workflow_builder.abde7a7: App icon
 workflow_builder.7bc477c: Apply conditional filtering so that you’re left with objects that meet your criteria.
 workflow_builder.91db069: Approval requested
 workflow_builder.7b2c7f1: Approve
@@ -29375,6 +29371,7 @@ workflow_builder.b43a246: BUSINESS+
 workflow_builder.b52b36b: Back
 workflow_builder.24295cd: Back to Editing
 workflow_builder.be7e10d: Bad
+workflow_builder.70cb647: Behavior
 workflow_builder.7d44bc4: Blue
 workflow_builder.b76ff49: Boolean
 workflow_builder.8908193: Bottom 10
@@ -29390,6 +29387,8 @@ workflow_builder.c9b21fd: Build adaptable workflows that guide teammates and aut
 workflow_builder.f20b352: Build your own
 workflow_builder.db07f48: Builder user ID:
 workflow_builder.be0982f: Business operations
+workflow_builder.309034b: Button can only be clicked once
+workflow_builder.347b2ac: Button label
 workflow_builder.a127631: By canvas title
 workflow_builder.2efebe9: By channel
 workflow_builder.8db8b1d: CHANGE_LINK_SHARING
@@ -29509,6 +29508,7 @@ workflow_builder.2e2e765: Connector Approval Needed
 workflow_builder.4fff042: Content type should be <strong>application/json</strong>.
 workflow_builder.2e02623: Continue
 workflow_builder.3badba5: Continue buttons are single click, and when one is clicked, all continue buttons disappear
+workflow_builder.1b7688c: Continue or branch workflow
 workflow_builder.cbbebee: Continue workflow
 workflow_builder.46322ff: Copied to clipboard.
 workflow_builder.b7c3ca0: Copied!
@@ -29560,6 +29560,7 @@ workflow_builder.81f83be: Customer support
 workflow_builder.e781c1d: Customize how to start the workflow
 workflow_builder.728298d: Daily
 workflow_builder.c946878: Dang
+workflow_builder.5944e4c: Danger (red)
 workflow_builder.59fa00f: Data Variables
 workflow_builder.196acb8: Data management
 workflow_builder.eb9a4bc: Date
@@ -29580,6 +29581,12 @@ workflow_builder.0e9c746: Define Summary
 workflow_builder.39f3109: Define the outputs you need and AI shapes its response to match
 workflow_builder.ae983f2: Define the specific variables you want Slackbot to respond with
 workflow_builder.6a428ec: Define the specific variables you want the agent to respond with
+workflow_builder.ca4a9f5: Delay must be a valid number.
+workflow_builder.284cb5b: Delay must be at least 1 minute.
+workflow_builder.a8049f2: Delay must be at most 5 weekdays.
+workflow_builder.3649d8a: Delay must be shorter than 7 days (that’s {maxUpperBoundString} hours).
+workflow_builder.65e1f9b: Delay must be shorter than 7 days (that’s {maxUpperBoundString} minutes).
+workflow_builder.c07ab77: Delay must be shorter than 7 days.
 workflow_builder.eea47a1: Delaying this workflow
 workflow_builder.f6fdbe4: Delete
 workflow_builder.9ae0c06: Delete child object
@@ -29690,6 +29697,7 @@ workflow_builder.3fa170e: Example HTTP body
 workflow_builder.3c8c5c9: Example HTTP body copied to clipboard.
 workflow_builder.cf3df62: Example text
 workflow_builder.84f58f2: Example workflow link
+workflow_builder.19ae59a: Example: Continue
 workflow_builder.9e57dea: Exclude ANY of these keywords
 workflow_builder.618a28d: Excluded keywords
 workflow_builder.f0684b3: Expand branch {branchIndex}
@@ -29715,9 +29723,6 @@ workflow_builder.0b40184: Failed to export activity log. Please try again later.
 workflow_builder.138dc19: Failed to load tools.
 workflow_builder.f3d4d2f: Failure alerts
 workflow_builder.6925b79: Failure alerts become available once this workflow is published by someone who has them.
-workflow_builder.b4a100e: Fallback
-workflow_builder.d58a70a: Fallback (already set)
-workflow_builder.6346420: Fallback (cannot add here)
 workflow_builder.97cdbdc: False
 workflow_builder.ae31ad5: Featured
 workflow_builder.c326a46: Field
@@ -29863,6 +29868,7 @@ workflow_builder.ffaa8b6: Learn about managing workflows
 workflow_builder.824d76b: Learn more
 workflow_builder.ba0f7f5: Let people know what your workflow is about. <a>Who can see this?</a>
 workflow_builder.a6d1a1e: Let people using the workflow fill out a form to update the step’s information.
+workflow_builder.ba144ea: Lilypad green
 workflow_builder.24d948e: Limit
 workflow_builder.d7160a7: Limit Results
 workflow_builder.d051707: Link
@@ -29872,7 +29878,6 @@ workflow_builder.bacba5a: List item {itemNumber}
 workflow_builder.57c9502: Lists
 workflow_builder.8f26c65: Loading
 workflow_builder.e159202: Loading conditions
-workflow_builder.1fb7111: Loading servers
 workflow_builder.3534999: Loading tools
 workflow_builder.33ce417: Loading…
 workflow_builder.5d94aec: Local options use your timezone,
@@ -29921,6 +29926,7 @@ workflow_builder.21131c0: Move {stepTitle} down
 workflow_builder.39d9764: Move {stepTitle} step down
 workflow_builder.e06f04e: Move {stepTitle} step up
 workflow_builder.ab3eaf4: Move {stepTitle} up
+workflow_builder.f1443bd: Moves the workflow forward—each button, up to five, can route to a different branch.
 workflow_builder.08b5326: Moving channels by metadata
 workflow_builder.530dc45: Moving channels conditionally
 workflow_builder.740922a: Multiple
@@ -29950,7 +29956,6 @@ workflow_builder.32e90bd: No data sources are available
 workflow_builder.c1dfb1b: No destinations were set then, so only the owners were notified.
 workflow_builder.a45c4ab: No filters. All rows (up to {limit}) will be returned.
 workflow_builder.f4e1241: No items
-workflow_builder.adbadbd: No other branch rules are met
 workflow_builder.86d682c: No outputs defined.
 workflow_builder.ff161bb: No responses yet
 workflow_builder.e9cc6d0: No results found.
@@ -30029,7 +30034,9 @@ workflow_builder.58e54b2: Pin {messageDisplay} to {channelDisplay}
 workflow_builder.1a44cf2: Pinned by {senderName}
 workflow_builder.555cd4e: Pinning a message
 workflow_builder.f977cff: Please add a title for this form.
+workflow_builder.a7648b0: Please choose a different label, this one already exists.
 workflow_builder.5ec5a13: Please enter a reason
+workflow_builder.90466fc: Please enter a valid URL
 workflow_builder.25cb7fe: Please make sure your file is in the expected JSON format and try again.
 workflow_builder.e2356d2: Please replace all placeholder variables with defined variables.
 workflow_builder.bda8d86: Please select a form
@@ -30052,6 +30059,7 @@ workflow_builder.c415ba9: Preview form
 workflow_builder.5f37cd2: Previous Fiscal Year
 workflow_builder.71b8566: Previous Month
 workflow_builder.8d39075: Previous Quarter
+workflow_builder.2ab267d: Primary (green)
 workflow_builder.8137500: Private channels are disabled for this trigger. Contact an admin for access or remove private channels to continue.
 workflow_builder.3cd82eb: Private to Template Managers
 workflow_builder.984b632: Proceed to next step
@@ -30076,6 +30084,7 @@ workflow_builder.c56ee00: Question {questionNumber}
 workflow_builder.9a1fc17: Questions
 workflow_builder.550c713: Quick steps
 workflow_builder.c6c9b67: Radio Buttons
+workflow_builder.f99914a: Raspberry red
 workflow_builder.7f13e22: Reading a list item
 workflow_builder.2ca364d: Reading list items
 workflow_builder.b9aa621: Ready to publish?
@@ -30141,6 +30150,7 @@ workflow_builder.e21466f: Route your workflow based on emoji reactions
 workflow_builder.bf9911c: Row order
 workflow_builder.52d0b35: Rows
 workflow_builder.34a0219: Rows (max {max})
+workflow_builder.ee8c401: Run another workflow
 workflow_builder.6883bd0: Run once on first reaction
 workflow_builder.7c7c501: Run workflow
 workflow_builder.ad77457: Run workflow only for
@@ -30212,6 +30222,8 @@ workflow_builder.d332a20: Select a starting on time
 workflow_builder.30f8cc7: Select a time
 workflow_builder.b1a53ab: Select a type…
 workflow_builder.b5d6b19: Select a value…
+workflow_builder.436f235: Select a workflow
+workflow_builder.ddbc83d: Select a workflow to run
 workflow_builder.aec8a73: Select a workspace
 workflow_builder.7ea198c: Select an AI agent
 workflow_builder.cfbf45d: Select an existing Salesforce data source and object, so your trigger knows what to look for. Then add conditions to your trigger to get even more specific about when it should fire.
@@ -30325,6 +30337,7 @@ workflow_builder.39eb41a: Show more permissions
 workflow_builder.fac0592: Show reasoning trace
 workflow_builder.8c72a70: Sign in to Salesforce in the Salesforce App to publish a workflow using this step.
 workflow_builder.dd11868: Single
+workflow_builder.ff53200: Single-click
 workflow_builder.3aca143: Skip the manual form set up — let us create a form using this step’s data for you.
 workflow_builder.430b38b: Slack
 workflow_builder.b7f1c7b: Slack AI Feedback
@@ -30505,6 +30518,7 @@ workflow_builder.5167fe7: There was an error updating your template.
 workflow_builder.08b9c86: There was an error updating your workflow.
 workflow_builder.9798fc7: There was an error while requesting a configuration. Please try again or let us know if this happens again.
 workflow_builder.69dfcef: There was an issue downloading this file. Give it another try, or you can always <a>contact us</a> to get help.
+workflow_builder.ff3c5b7: These are defined in the {triggerName} workflow trigger. You can map variables from the parent workflow to these inputs.
 workflow_builder.62b15e3: These columns can’t be used as variables: {columnList}.
 workflow_builder.32ce578: They can’t be sent in DMs
 workflow_builder.f64eefb: They can’t post in private channels if their recipient doesn’t have access
@@ -30517,6 +30531,7 @@ workflow_builder.5567eb7: This Salesforce org isn’t available. Choose a differ
 workflow_builder.47eca81: This account lets Slack connect to the external service while you’re building and using the workflow.
 workflow_builder.44ad6c1: This account lets Slack connect to the external service while you’re building, so you can use their steps in the workflow.
 workflow_builder.cb32300: This account lets Slack connect to {providerName} while you’re building, so you can use {providerName} steps in the workflow.
+workflow_builder.208383a: This agent can’t create code channels in this workspace. Select a different workspace.
 workflow_builder.aeeb15d: This agent can’t create code channels. Select a different agent.
 workflow_builder.5773fd2: This condition has missing fields.
 workflow_builder.4918312: This data is available as variables in next steps.
@@ -30524,6 +30539,7 @@ workflow_builder.67c35f5: This feature is available upon renewal.
 workflow_builder.041fb91: This feature is available with an upgrade.
 workflow_builder.2428d19: This field dynamically populates additional fields based on your choice, so variables are not available.
 workflow_builder.ab90d9d: This field is required.
+workflow_builder.7042b91: This is a preview of how your button looks in a message!
 workflow_builder.69e5b82: This is how the workflow will appear in Slack messages and canvases
 workflow_builder.8c6dbd5: This is how your notification will appear in Sales Home
 workflow_builder.887f895: This is just a preview
@@ -30581,6 +30597,7 @@ workflow_builder.5f4ac54: This variable’s type changed and the saved compariso
 workflow_builder.c487d11: This was before you last saved these settings.
 workflow_builder.b24c3e5: This will immediately replace the workflows’s URL with a new one. Regenerating a URL may be needed if it’s no longer secure or accessible.
 workflow_builder.afe0027: This will revert the workflow to the last published version. Any new changes since last publish will be lost.
+workflow_builder.7d9402b: This workflow button refers to a custom input that no longer exists. Please try re-configuring this button.
 workflow_builder.6815850: This workflow cannot be imported because one or more required apps are denied or hidden.
 workflow_builder.a46e7d9: This workflow can’t post to this channel because you don’t have permission to post there. Ask a channel manager for help.
 workflow_builder.50a4fb7: This workflow includes steps that can’t be imported. Remove or replace those steps in the original workflow, then export it again.
@@ -30736,6 +30753,7 @@ workflow_builder.bb7bccf: We will generate a real link here once you publish the
 workflow_builder.b8386b4: Web request URL
 workflow_builder.23408b1: Wed
 workflow_builder.5656b9b: Wednesday
+workflow_builder.ea9a0a2: Weekdays (skip weekends)
 workflow_builder.aafb474: Weekly on {dayOfWeek}
 workflow_builder.5d46544: Weekly on {dayOfWeek}s
 workflow_builder.94ab892: We’ll create a form for this step using the info you’ve already set up.
@@ -30777,6 +30795,7 @@ workflow_builder.7d5e45c: Who can find this workflow?
 workflow_builder.1596e66: Whoops! Template names cannot have emojis.
 workflow_builder.26c6046: Whoops! That name is reserved.
 workflow_builder.10a09b8: Whoops! Workflow names cannot have emojis.
+workflow_builder.4312ef7: With conditional branching, two or more buttons can be mapped to perform specific steps.
 workflow_builder.5cc8b46: With local time
 workflow_builder.8e6be08: Workflow Actions
 workflow_builder.b3e3b7a: Workflow Builder
@@ -30804,6 +30823,7 @@ workflow_builder.712f13e: Workflow management now has a single home. Visit <a>Ma
 workflow_builder.4d9d2f0: Workflow managers
 workflow_builder.a57699d: Workflow managers only
 workflow_builder.089bf9e: Workflow managers, plus specific people, channels, and workspaces
+workflow_builder.5a4a663: Workflow missing. It may have been renamed or deleted.
 workflow_builder.c0ad97c: Workflow names can’t support special characters (i.e. !#$%&).
 workflow_builder.35831a4: Workflow names can’t use punctuation marks and certain special characters, for example: ! ? @ # % + & $ * : " , / [ ]
 workflow_builder.bebb82d: Workflow owners always get a direct message when this workflow fails. You can also send alerts to up to {max} channels.
@@ -30946,6 +30966,7 @@ workflow_builder.182c0d5: has decreased
 workflow_builder.7e91cb2: has increased
 workflow_builder.19f6f63: has not changed for…
 workflow_builder.ef8201e: heart
+workflow_builder.8ece61d: http://www.example.com
 workflow_builder.98d095f: https://{rootDomain}/example-workflow-link
 workflow_builder.b47f363: is
 workflow_builder.b42a472: is after
@@ -31007,6 +31028,7 @@ workflow_builder.94001ff: {appName} was successfully denied
 workflow_builder.720e2d7: {ariaLabel} (optional)
 workflow_builder.30ac489: {branchCount, plural, =1 {# branch} other {# branches}}
 workflow_builder.6f5e26c: {branchName} branch
+workflow_builder.6d8c6f9: {buttonLabel} — {buttonBehavior}
 workflow_builder.14d0f85: {categoryName}
 workflow_builder.d81172d: {category} {type} require admin configuration.
 workflow_builder.961c96f: {category} {type} require configuration. <button>Request help from an admin</button>
