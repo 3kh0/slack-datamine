@@ -3819,14 +3819,11 @@ champion_welcome_dm.f12b92d: Welcome! Here are some tips…
 channel-agent-sessions.a733b80: Active
 channel-agent-sessions.5ce2e6f: Agent
 channel-agent-sessions.05989d8: Agent sessions
-channel-agent-sessions.8d3d657: Agent: {agent}
 channel-agent-sessions.6a5f390: All sessions
 channel-agent-sessions.eddc813: Archived
 channel-agent-sessions.c043160: Clear all
 channel-agent-sessions.dd6947b: Code channels
 channel-agent-sessions.817b79b: Creator
-channel-agent-sessions.9b6f8fb: Creator: You
-channel-agent-sessions.61e19c3: Creator: {name}
 channel-agent-sessions.e9b450d: Done
 channel-agent-sessions.bf5a147: Filter agent sessions
 channel-agent-sessions.35202c4: Filter by agent
@@ -5460,7 +5457,6 @@ channel_sidebar.7654001: Removed {entityLabel} {entityType} from {channelSection
 channel_sidebar.d0c625b: Removed {item} from {section}.
 channel_sidebar.71c287d: Removed {numChannels, plural, =1{conversation} other {# conversations}} from {channelSection}.
 channel_sidebar.a0a74e2: Removed {numEntities, plural, =1{entity} other {# entities}} from {channelSection}.
-channel_sidebar.b9b51f6: Renamed to {channelSection}.
 channel_sidebar.c1ad1c4: Reset section
 channel_sidebar.4a197b0: Reset section changes
 channel_sidebar.299ef4a: Reset to Defaults
@@ -6296,7 +6292,6 @@ code-channels-browser.5ce2e6f: Agent
 code-channels-browser.05989d8: Agent sessions
 code-channels-browser.b2fc5bc: Agent thread · {ago}
 code-channels-browser.ad2571a: Agent threads
-code-channels-browser.8d3d657: Agent: {agent}
 code-channels-browser.6a72085: All
 code-channels-browser.6a5f390: All sessions
 code-channels-browser.6405179: All statuses
@@ -6321,8 +6316,6 @@ code-channels-browser.430175c: Couldn’t load agents. Close this and try again.
 code-channels-browser.6e157c5: Create
 code-channels-browser.8c29271: Created by you
 code-channels-browser.817b79b: Creator
-code-channels-browser.9b6f8fb: Creator: You
-code-channels-browser.61e19c3: Creator: {name}
 code-channels-browser.56db6a4: Describe the task you’d like the agent to help with.
 code-channels-browser.dc3decb: Details
 code-channels-browser.e9b450d: Done
@@ -6411,6 +6404,7 @@ code-channels-browser.8b64d91: Thread in {location} · {ago}
 code-channels-browser.f5216e1: Thread link copied
 code-channels-browser.cef2fe0: Try Again
 code-channels-browser.3deb745: Type
+code-channels-browser.44fe220: Type: {sessionType}
 code-channels-browser.07b032b: Unread
 code-channels-browser.0c77991: View on GitHub
 code-channels-browser.3b4dfc9: Working
@@ -6431,6 +6425,7 @@ code-channels-browser.3ee5ecf: {agent} is no longer available
 code-channels-browser.ded5cc7: {ago} · {count, plural, =1 {# member} other {# members}}
 code-channels-browser.366b768: {count, plural, =1 {# agent session found} other {# agent sessions found}}
 code-channels-browser.0d92cb0: {count, plural, =1 {# code channel found} other {# code channels found}}
+code-channels-browser.8e01e6c: {count, plural, =1 {# more code channel loaded} other {# more code channels loaded}}
 code-channels-browser.6eeabfd: {names} +{count} more
 code-channels-browser.be0f759: {workspace} (Agent unavailable)
 code-comment-composer.3780d9e: Add a comment…
@@ -21422,6 +21417,7 @@ singer.96df1ed: Accessibility: so Slack can confirm you sent the recording note.
 singer.a733b80: Active
 singer.95bf7a4: Active, notifications snoozed
 singer.81c0d91: Activity
+singer.5b1c8a4: Activity dismissed. Messages stay unread.
 singer.2a7a995: Activity has nothing for you right now.
 singer.788afb5: Activity has nothing left for you.
 singer.732a2d8: Activity will fill in as things arrive.
@@ -21457,6 +21453,7 @@ singer.7a5ce8e: All set here.
 singer.2eee0bb: All tasks
 singer.f6fa4c8: Allow Screen & System Audio Recording, or notes will only include your voice.
 singer.a75f4e1: Allow Slack in System Settings › Privacy & Security › Accessibility.
+singer.6b6ac35: Allow Slack in System Settings › Privacy & Security › Device Control and Data Access.
 singer.9c52795: Allow Slack in System Settings › Privacy & Security › Microphone.
 singer.c9a6d3f: Allow Slack in System Settings › Privacy & Security › Screen & System Audio Recording.
 singer.3b4556f: Allow Slack in System Settings, then try again.
@@ -21494,7 +21491,6 @@ singer.b1001b0: Ask before actions
 singer.24ebad7: Ask for any view. Singer builds it.
 singer.696c021: Ask for review
 singer.89559e0: Ask for review…
-singer.f4f02e2: Ask {agent}
 singer.1bb7985: Asked
 singer.29f9bf5: Asking
 singer.b9692bb: Asleep
@@ -21512,7 +21508,6 @@ singer.4fae892: Away
 singer.35f483e: Away, notifications snoozed
 singer.b52b36b: Back
 singer.4855132: Back to Messages
-singer.4e47f50: Back to Now
 singer.3630488: Back to Slackbot
 singer.00e2696: Back to card
 singer.f7b0ca1: Back to catch up
@@ -21555,7 +21550,6 @@ singer.5625817: Can’t turn that recording into text. Try speaking again or typ
 singer.2a7e4be: Card stack
 singer.885b7b6: Cards from Singer
 singer.131cf57: Catch me up
-singer.fad94e1: Catch me up on these unread updates. Highlight what needs my attention and link to the messages. Keep it brief.
 singer.8703a74: Catch up
 singer.7534779: Catching up
 singer.d907d11: Change it…
@@ -21607,7 +21601,6 @@ singer.a14881f: Closing browser…
 singer.adac693: Code
 singer.0595fcd: Code task started. Your other tasks can keep working.
 singer.58fce01: Code tasks
-singer.d2dd181: Code with {agent}
 singer.29ddc4d: Coding agent
 singer.167e114: Coding agent…
 singer.153d7a5: Comment
@@ -21695,6 +21688,8 @@ singer.441bda6: Deleted
 singer.fd14281: Deletes Slackbot’s saved browser profile, including sign-ins and site data for every site.
 singer.f27d86c: Deletes saved sign-ins and site data for every site. Open browsers can stay signed in, but won’t save those sign-ins again. This can’t be undone.
 singer.dc3decb: Details
+singer.e9e9c62: Device Control and Data Access
+singer.618e5cf: Device Control and Data Access: so Slack can confirm you sent the recording note.
 singer.47f0c5a: Dictate a message
 singer.5d3bb50: Did {title} end? Stopping in {countdown}.
 singer.fc7f864: Direct message
@@ -21720,7 +21715,6 @@ singer.95caac6: Draft PR
 singer.d7d6d9c: Draft a reply
 singer.77522ab: Draft a reply to {name}
 singer.32c30b7: Draft added. Review it before sending.
-singer.2e86e91: Draft needs attention
 singer.a706abd: Draft saved
 singer.84e7338: Draft with Slackbot
 singer.a635d1c: Drag Singer anywhere. Bring it near the top and it snaps back home.
@@ -21792,6 +21786,7 @@ singer.f61b384: Hearing your mic only
 singer.f7ff9e8: Hello
 singer.5d1932a: Help me draft a reply.
 singer.8688e1d: Help me find the right person for a question.
+singer.e0e188c: Help with
 singer.1e522e5: Here, take this apple
 singer.b104384: Here, take this: :apple:
 singer.2a70e2a: Here’s a pony.
@@ -21832,10 +21827,12 @@ singer.d773ae9: In 3 hours
 singer.b6bd42e: In progress
 singer.f7a0f9a: In the merge queue
 singer.9359a2b: In this channel
+singer.b4e6a31: Intro
 singer.b136609: Invite
 singer.d98add1: Invite people to your huddle
 singer.3326258: Invited guest
 singer.7573b84: Invited member
+singer.69e5b48: Island activity muted for {minutes, plural, one {# minute} other {# minutes}}. Messages stay unread.
 singer.fc20456: It didn’t start. Your words are still here.
 singer.2bc46a7: It may have started. Check your Speck tasks before you start another.
 singer.e727da6: It may still be on.
@@ -21898,6 +21895,7 @@ singer.c566964: Loading thread…
 singer.0d9b55d: Loading your day…
 singer.33ce417: Loading…
 singer.8bf95ea: Log
+singer.b8db515: Look
 singer.868881e: Look Further Back
 singer.01d1180: Look at you go.
 singer.633201e: Look into this.
@@ -21926,7 +21924,6 @@ singer.58b0531: Meeting notes are off
 singer.fb8d903: Meeting notes are ready
 singer.3e63bfe: Meeting recording
 singer.6289926: Meeting recording continues
-singer.32d7428: Meeting reminder dismissed. You can still find it in Today.
 singer.cf829f1: Meeting reminders
 singer.1a04629: Meeting thread
 singer.7d09a73: Meeting thread with Slackbot
@@ -22032,7 +22029,6 @@ singer.3f8b4e0: Nothing left in Activity.
 singer.199afe0: Nothing moves until you do.
 singer.3298bd1: Nothing new needs you right now.
 singer.373df07: Nothing new right now.
-singer.5a2f5ac: Nothing to chart yet
 singer.cb02233: Nothing to see here
 singer.6146165: Nothing to see. Yet.
 singer.c67a89d: Nothing turned up
@@ -22074,6 +22070,7 @@ singer.30d006c: Or tell Speck what to change…
 singer.6e6a6f2: Other
 singer.17987a6: Other answer…
 singer.e7ca373: Out of this world.
+singer.708374d: Outfit
 singer.c5b96cc: Over $60
 singer.07217c7: Overdue
 singer.d613d88: PDF
@@ -22097,7 +22094,7 @@ singer.6915f76: Pausing…
 singer.e46248a: Peaceful in here.
 singer.96f608c: Pending
 singer.b37554f: People
-singer.eb78686: Percent of total
+singer.1785713: Permission
 singer.77064d5: Phone
 singer.62c00ac: Pick a look
 singer.9c91841: Pin
@@ -22270,8 +22267,6 @@ singer.dec6e32: Shipped
 singer.d97d1ee: Show
 singer.a82b2d5: Show More Skills
 singer.cf0f51d: Show New Activity
-singer.11071cf: Show as chart
-singer.ef38f0f: Show as table
 singer.4c852b2: Show less
 singer.ded0a5d: Show me
 singer.9bfd43e: Show message text when your Slack privacy settings allow it.
@@ -22449,6 +22444,7 @@ singer.b56479d: Time stopped out here.
 singer.018514a: Timeline
 singer.768e0c1: Title
 singer.ae79ea1: To
+singer.7bf27f8: To take meeting notes and read a window you drop Singer on, Slack needs the macOS {permission} permission. Singer works without it.
 singer.6ce08d6: To-dos
 singer.24345a1: Today
 singer.427b26a: Today’s meetings
@@ -22465,7 +22461,9 @@ singer.96f5a7c: Try Stopping Again
 singer.ca62995: Try a reaction.
 singer.042c862: Try again
 singer.f49de84: Try attaching a window
+singer.7ddd66b: Try it
 singer.84d41ec: Try it with your voice
+singer.a5aa418: Turn On
 singer.52188b5: Turn off to keep Singer where you put it. You can still drag it to the notch.
 singer.fb53790: Turned off in System Settings
 singer.3deb745: Type
@@ -22488,7 +22486,6 @@ singer.05dc73d: Use Draft
 singer.eed023d: Use My Mic Only
 singer.b75e1f6: Use This Huddle
 singer.3bb3465: Use a Screenshot Instead
-singer.352af95: Use the arrow keys to move between items, and Enter to ask about one.
 singer.9c7b544: User group
 singer.944b88d: VIP
 singer.b61e603: VIP activity
@@ -22517,6 +22514,9 @@ singer.a86dd4a: Voice with Slackbot
 singer.0ab6291: Wait until the message editor is ready to quote a message.
 singer.33d3063: Waiting
 singer.9afc81c: Waiting for an update
+singer.02c7b60: Want help in meetings and other apps?
+singer.d2bdcf6: Want help in meetings?
+singer.6c49f07: Want help in other apps?
 singer.600ee44: Warm and steady.
 singer.4d6023c: Warm-up round.
 singer.4a35db6: Ways to ask again
@@ -22624,7 +22624,6 @@ singer.2f9a86c: {count, plural, =1 {# person} other {# people}}
 singer.45d5eeb: {count, plural, =1 {# reply} other {# replies}}
 singer.10e31fa: {count, plural, =1 {# result} other {# results}}
 singer.a2c41f9: {count, plural, one {# change since {time}} other {# changes since {time}}}
-singer.8523147: {count, plural, one {# day ago} other {# days ago}}
 singer.0549682: {count, plural, one {# more} other {# more}}
 singer.808dc33: {count, plural, one {# new activity item} other {# new activity items}}
 singer.da61d4b: {count, plural, one {# other} other {# others}}
@@ -22634,7 +22633,6 @@ singer.f1388c2: {count} min ago
 singer.fdc6966: {count} new
 singer.98a8d2b: {head} → {base}
 singer.a7ea830: {hours}h {minutes}m
-singer.ae7ba37: {label}. {prompt}
 singer.09a22c2: {minutes} min
 singer.b1603e9: {minutes}m
 singer.f776ba3: {name}, {when}: {text}
@@ -22644,9 +22642,6 @@ singer.bd51187: {score, plural, one {# point} other {# points}}
 singer.a22da57: {status} until {date}
 singer.8d3026c: {timeRange} · {provider}
 singer.797dfd0: {time} local time
-singer.19b6d8b: {time} · {count, plural, =0 {nothing open} one {# open} other {# open}} · worst {severity}
-singer.a53e9bb: {time}, {count, plural, =0 {nothing open} one {# open} other {# open}}
-singer.e162890: {time}, {count, plural, =0 {nothing open} one {# open} other {# open}}, worst {severity}
 singer.a054d47: {title}, {date}
 singer.97f52ce: {title}. {author}. {status}. Open conversation
 singer.ce07618: {total} passed
@@ -22654,7 +22649,15 @@ singer.e62299e: “{words}”
 singer-file-drop-feedback.5ff5dd8: Adding to your message…
 singer-file-drop-feedback.38abf08: Drop to attach
 singer-window-attachment.1afff01: Attach
+singer-window-attachment.7aba744: Attached window
+singer-window-attachment.77d607f: Attaching window…
+singer-window-attachment.c351af2: Attaching…
+singer-window-attachment.c7310d3: Detach window
+singer-window-attachment.8206bfd: Dismiss window suggestion
+singer-window-attachment.08fb1d0: Finish this request or draft, then try Attach again.
+singer-window-attachment.1f29de7: Use in your next request
 singer-window-attachment.41dfc0a: Window
+singer-window-attachment.097a3f4: Window changed. Move Singer over it again.
 singer-window-conversation.1b29cf6: Allow Editing
 singer-window-conversation.5b2b09d: Allow Screen Recording for Slack, then try your request again.
 singer-window-conversation.218d4be: Apply Edit
