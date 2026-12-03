@@ -2491,6 +2491,7 @@ assistant.34d8b60: Hide
 assistant.f8c2483: Hide details
 assistant.90ccd64: History
 assistant.11cfd24: Hot off the presses
+assistant.42a45c5: Image of Slackbot
 assistant.d6fbc9d: Import
 assistant.be88b3f: Import Memories
 assistant.6762e51: Import memory from other AI tools
@@ -2635,7 +2636,6 @@ assistant.24969b5: Prep your next big meeting
 assistant.56caeef: Preview Your Recap
 assistant.173c092: Preview your daily recap
 assistant.f6f4da8: Project
-assistant.dfc2cb5: Prompt suggestions
 assistant.2d081c9: Proofread this canvas.
 assistant.b9570db: Psst - you don’t need to read every message
 assistant.b2982a8: Pulling it all together…
@@ -2915,7 +2915,6 @@ assistant.a30f913: replied to:
 assistant.bd2c65b: top left
 assistant.c72457b: top right
 assistant.0e00092: {actionItems, plural, =1 {# action item for you} other {# action items for you}}
-assistant.e953399: {categoryLabel} prompts
 assistant.3e84ff6: {channelName} muted
 assistant.a2ce024: {channelName} unmuted
 assistant.eb0d11e: {channelName}, {isChannelSelected, select, selected {selected} other {not selected}}, {isChannelMuted, select, muted {muted} other {not muted}}
@@ -4842,6 +4841,7 @@ channel_details_custom_mcp.6671b02: A valid name for this integration is require
 channel_details_custom_mcp.514e3f4: A valid workspace selection is required.
 channel_details_custom_mcp.1889330: Account identifier (optional)
 channel_details_custom_mcp.327e49a: Acme tools
+channel_details_custom_mcp.7c79b91: Add Custom Server
 channel_details_custom_mcp.d3a0a22: Add a custom MCP server
 channel_details_custom_mcp.c64cae2: Add an MCP server
 channel_details_custom_mcp.d5fc723: Add other apps
@@ -4939,6 +4939,7 @@ channel_details_custom_mcp.ee683b3: Tools loaded.
 channel_details_custom_mcp.042c862: Try again
 channel_details_custom_mcp.ca2767e: Use https:// and point to a compatible server
 channel_details_custom_mcp.8efc323: Use this app instead of adding a custom MCP server
+channel_details_custom_mcp.7e0d9e2: Using this app is recommended, but you can still add a custom MCP server
 channel_details_custom_mcp.4ca0a75: Workspace
 channel_details_custom_mcp.e758dd1: You have successfully connected
 channel_details_custom_mcp.9099b7f: You won’t be able to change this later. Leaving the workspace will remove your ability to access and manage this app.
@@ -12646,7 +12647,6 @@ lists.04f4379: Collaboratively manage projects, prioritize issues, organize requ
 lists.84eb913: Collect responses in a form
 lists.1d0c830: Color
 lists.fce06e2: Comments
-lists.b0678b9: Comments on {recordName}
 lists.c07bfa8: Comments only
 lists.ea96354: Compare Plans
 lists.1f5a1ab: Complete
@@ -18062,7 +18062,6 @@ quip.12706a4: Your admins turned off external sharing so only people from {curre
 quip.a7f8e7c: just now
 quip.8af56de: you
 quip.5ae3e65: {numConnectedTeams, plural, =1 {{firstTeamName}} other {{firstTeamName} and {secondTeamName}}}.
-quip-files-browser.1ace0e0: ),this.rendered_=!1}cleanupLayout_(){this.contentPb_=null,this.rerender_()}copyLayout(e,t){}delegate(){return this.delegate_}editorOptions(){return u$}isEmpty(){return!this.contentPb_||0===this.contentPb_.sectionIdsCount()}layoutDom(){return this.dom_}layoutStyle(){return i8.wG.Style.LAYOUT_BLOCKQUOTE_STYLE}layoutType(){return i8.wG.Type.LAYOUT_BLOCKQUOTE_TYPE}getChildSections(){return this.contentPb_?.sectionIdsArray().map(e=>this.delegate_.getSectionForId(e)).filter(e=>null!==e).sort(rD.j_)??[]}allowsPlaceholderUnfurl(){return!1}addChildSection(e){this.delegate_.mutateContentPb(t=>{t.sectionIdsArray().includes(e.id())||t.addSectionIds(e.id())}),e.setHasLayoutParent(!0)}handleChildSiblingCreation_(e,t){let n=0>iT.UD(t.positionPath(),e.positionPath()),{newChildren:i,sectionsToDelete:o}=this.maybeFlattenNewBlockquoteChildren_(t);if(this.delegate_.mutateContentPb(t=>{let o=t.sectionIdsArray(),r=o.findIndex(t=>t===e.id());o.splice(n?r:r+1,0,...i.map(e=>e.id())),t.clearSectionIds(),o.forEach(e=>t.addSectionIds(e))}),i.forEach(e=>e.setHasLayoutParent(!0)),o.forEach(e=>{(0,rA.tA)(e,0)}),t.isDeleted())return i}maybeFlattenNewBlockquoteChildren_(e){let t=this.delegate_.getSection().blockquoteDepth(),n=this.delegate_.document().editorConfig().maximumNestedBlockquoteLayouts,i=[];function maybeFlattenBlockquoteLayoutSection(e,t){if(e.isBlockquoteLayout()){let o=e.sectionContent().blockquoteLayout().getChildSections(),r=!1,s=o.flatMap(e=>{let n=maybeFlattenBlockquoteLayoutSection(e,t+1);return n[0]!==e&&(r=!0),n});if(t>=n){let t=e.sectionContent().blockquoteLayout();return o.forEach(e=>t.onChildRemoved(e,{ignoreEmptySection:!0})),i.push(e),s}r&&s.forEach(t=>{e.sectionContent().blockquoteLayout().addChildSection(t)})}return[e]}return{newChildren:maybeFlattenBlockquoteLayoutSection(e,t),sectionsToDelete:i}}onChildFocusChanged(e,t){let n=t.layoutParentSection();e&&n?.layoutParentSection()?.isTableLayout()&&n?.layoutParent()?.onChildFocusChanged(e,t)}onChildLoaded(){this.rerender_()}onChildPositionUpdated(){this.rerender_()}onChildRemoved(e,t){let{insertBefore:n,moveBelow:i,ignoreEmptySection:o}=t??{};this.delegate_.mutateContentPb(t=>{let n=t.sectionIdsArray();n.includes(e.id())&&(t.clearSectionIds(),n.filter(t=>t!==e.id()).forEach(e=>t.addSectionIds(e)))});let r=this.delegate_.getSection();e.setHasLayoutParent(!1),n?(0,rG.s6)(r,e,
 quip-files-browser.6a72085: All
 quip-files-browser.31ab08a: All canvases
 quip-files-browser.f7857dc: All files
@@ -18161,6 +18160,7 @@ quip_collab.19e0743: Bold
 quip_collab.6faa896: Bulleted list style
 quip_collab.77edb1c: Calendar icon
 quip_collab.f1647ad: Callout
+quip_collab.c54fc88: Callout Placeholder
 quip_collab.2cc16b0: Callouts cannot contain collapsed sections.
 quip_collab.8a80d45: Callouts cannot contain columns or other callouts.
 quip_collab.77dfd21: Cancel
@@ -18172,6 +18172,7 @@ quip_collab.4d4ce73: Card
 quip_collab.a8f9add: Card View
 quip_collab.5b36c5a: Card view
 quip_collab.d175429: Channel icon
+quip_collab.fc70a99: Channel link
 quip_collab.66c7734: Chart
 quip_collab.8fbe23d: Check a list item
 quip_collab.9f6811e: Checkbox checked
@@ -18251,6 +18252,8 @@ quip_collab.b5922cb: Embed view
 quip_collab.1e95187: Empty quote
 quip_collab.a2bb9d3: End
 quip_collab.2b9eceb: Enter
+quip_collab.64e6dd6: Entering blockquote
+quip_collab.65e80dd: Entering {background_color_name} color callout
 quip_collab.b4cfe1f: Escape
 quip_collab.28140a8: Excel file icon
 quip_collab.8d10c69: External
@@ -18294,6 +18297,7 @@ quip_collab.284e208: Green5
 quip_collab.c909e4f: Green50
 quip_collab.1fb464d: Green60
 quip_collab.964f97b: Green70
+quip_collab.abff5d0: Group link
 quip_collab.a3089b7: Heading
 quip_collab.fdc7d47: Heading 1
 quip_collab.b57d266: Heading 1 style
@@ -18361,6 +18365,7 @@ quip_collab.b5148a6: Magenta40
 quip_collab.98d9de2: Magenta5
 quip_collab.f2008a7: Magenta60
 quip_collab.6384162: Magenta70
+quip_collab.d4c2398: Magic Wand Icon
 quip_collab.c4ba082: Mar
 quip_collab.433632e: March
 quip_collab.23e67fc: Markdown
@@ -18382,6 +18387,7 @@ quip_collab.103101b: Next Result
 quip_collab.56b5224: Next line
 quip_collab.fac121f: No primary action available for this content
 quip_collab.8d942cd: No secondary action available for this content
+quip_collab.fc276bd: Nonmember user link
 quip_collab.bb9bfef: Nov
 quip_collab.3c5bf77: November
 quip_collab.ed09a58: Numbered list style
@@ -18400,6 +18406,8 @@ quip_collab.955ea76: Orange5
 quip_collab.c20f058: Orange50
 quip_collab.62e6723: Orange60
 quip_collab.d41f5cb: Orange70
+quip_collab.0e73e58: Out of blockquote
+quip_collab.d3ff682: Out of callout
 quip_collab.4798207: PDF file icon
 quip_collab.c862c67: Page Break
 quip_collab.4aeab6c: Page Title
@@ -18420,6 +18428,7 @@ quip_collab.57a82c7: Previous Result
 quip_collab.decd52e: Previous line
 quip_collab.01e0a1f: Private canvas
 quip_collab.dcfabac: Private channel
+quip_collab.982b29c: Private file
 quip_collab.4e5fa24: Private list
 quip_collab.79f2c96: Pull Quote
 quip_collab.d20f37c: Purple10
@@ -18540,6 +18549,7 @@ quip_collab.63e0d46: Upload an image
 quip_collab.ad0d060: Upload failed
 quip_collab.3eaba21: Uploading file
 quip_collab.3991874: Use Up and Down arrow keys to change the position of the image. Press Enter or Space to save position changes. Press Escape to cancel position changes.
+quip_collab.d1ba083: User link
 quip_collab.bfe07e1: User profile preview
 quip_collab.19de69c: Variable
 quip_collab.bc17c1f: Video
@@ -18570,6 +18580,7 @@ quip_collab.9bd4fb7: anchor link
 quip_collab.cffa50a: and
 quip_collab.7aa1583: canvas
 quip_collab.fbe7d7b: channel
+quip_collab.5ff5d33: create a list
 quip_collab.49f033e: date button
 quip_collab.aa1f83f: date button with reminder set
 quip_collab.f1c573b: date button with reminder set for {reminder_text}
@@ -18584,6 +18595,7 @@ quip_collab.085f484: reader view
 quip_collab.5e69dfc: salesforce data
 quip_collab.12dea96: user
 quip_collab.00bc16f: view only
+quip_collab.d4c4dfc: {background_color_name} color callout
 quip_collab.111222e: {bg_color} highlight
 quip_collab.261b4ba: {count, plural, one {<b>1 match</b> found} other {<b>{count} matches</b> found}}
 quip_collab.c7fa526: {count, plural, one {<b>{position} of {count}</b> match} other {<b>{position} of {count}</b> matches}}
@@ -21740,7 +21752,6 @@ singer.1d788ea: Arc Lamp, $54
 singer.98d3f67: Arc · $54 · 4.7★
 singer.2621c6f: Archive
 singer.e4ad77c: Archive #{channel}?
-singer.b4c98f3: Archive the channel
 singer.eddc813: Archived
 singer.567e73a: Are you still on this? Tell me where you’re stuck.
 singer.7c858af: As of {time}
@@ -21877,10 +21888,8 @@ singer.61abb0c: Computer audio is unavailable. Recording your mic only.
 singer.66b2c0b: Computer audio is working.
 singer.87c3324: Concise
 singer.04a2122: Confirm
-singer.7b479a8: Confirm archive
 singer.25aca65: Confirm merge
 singer.834b2bb: Confirm stop
-singer.8655be2: Confirm the press
 singer.b65463c: Connect
 singer.704c3a4: Connect GitHub so Speck can open the PR as you. Speck can start without it.
 singer.bd8efdc: Connect an account to continue
@@ -22094,8 +22103,6 @@ singer.d98add1: Invite people to your huddle
 singer.3326258: Invited guest
 singer.7573b84: Invited member
 singer.fc20456: It didn’t start. Your words are still here.
-singer.eb4cd82: It keeps the branch and its commits. Anyone in the channel sees who stopped it.
-singer.5c04227: It leaves everyone’s sidebar. You can unarchive it in Slack.
 singer.2bc46a7: It may have started. Check your Speck tasks before you start another.
 singer.e727da6: It may still be on.
 singer.ecdda59: Item
@@ -22118,6 +22125,7 @@ singer.12a4498: Keep Slackbot or Speck selected after you send.
 singer.7d740fb: Keep holding to play Astro Singer, or press Shift+Space.
 singer.16761fc: Kindness always comes around
 singer.738fd1d: Large
+singer.2e16e7c: Large card
 singer.56e2f5d: Later
 singer.db5c797: Later duration
 singer.4ad48a0: Launch
@@ -22161,11 +22169,9 @@ singer.868881e: Look Further Back
 singer.01d1180: Look at you go.
 singer.633201e: Look into this.
 singer.f71edd8: Lovely!
-singer.6535edc: Make larger
 singer.8b8ec14: Make me a kanban board of my open asks in Slack
 singer.ecb7e36: Make panel larger
 singer.7769590: Make panel smaller
-singer.3276836: Make smaller
 singer.f03a88b: Manage in huddle
 singer.4b38b55: Mark Unread
 singer.1b83163: Mark all as read
@@ -22618,7 +22624,6 @@ singer.a1dfca0: Start voice ask
 singer.8a84900: Start, current step
 singer.dda6cce: Start, locked until your note is verified
 singer.7725e05: Starting
-singer.710f840: Starting in {repo}.
 singer.81efe7d: Starting recording. Meeting controls
 singer.4ad461a: Starting. Meeting thread opened.
 singer.e5f5809: Starting…
@@ -22633,8 +22638,6 @@ singer.46511a4: Still listening.
 singer.e2b6f61: Still respects Slack’s Do Not Disturb and VIP settings.
 singer.fc3bb0e: Still waiting for Slackbot. Your message is saved here.
 singer.9e25347: Stop
-singer.df33b80: Stop Speck?
-singer.bf2a4af: Stop Speck…
 singer.80c5e79: Stop Task
 singer.962101f: Stop and hide
 singer.ee0d9dc: Stop recording
@@ -22669,7 +22672,6 @@ singer.7c798d5: Talk to Singer
 singer.8b41273: Talk to Slackbot is using your mic.
 singer.1a6ba58: Talk with Slackbot
 singer.2151950: Tap and say it
-singer.82d8143: Task actions
 singer.1cc0805: Task output
 singer.090ec5f: Tasks
 singer.31f2ce0: Tell me about this window.
@@ -22726,8 +22728,6 @@ singer.ca62995: Try a reaction.
 singer.042c862: Try again
 singer.f49de84: Try attaching a window
 singer.84d41ec: Try it with your voice
-singer.e5bcc3c: Tuck away
-singer.2a49050: Tuck into the task notification
 singer.fb53790: Turned off in System Settings
 singer.3deb745: Type
 singer.62e8cdf: Type it instead
@@ -24768,7 +24768,6 @@ slackbot-home.4cf1aa1: Help me organize my sidebar
 slackbot-home.80b8025: Help me prep for my meetings tomorrow
 slackbot-home.31c822e: Help me set up an automation
 slackbot-home.b90b3ae: Help me write a follow-up for my last meeting
-slackbot-home.ba5b467: Hey, {firstName} — Slackbot skills are here.
 slackbot-home.a3889b9: Hi, I’m Slackbot!
 slackbot-home.c190c72: How can I use Slackbot to work faster with Salesforce?
 slackbot-home.34acade: How do I use Slack?
@@ -24822,7 +24821,6 @@ slackbot-home.f421414: Slackbot will no longer use your view as context
 slackbot-home.8d712d0: Slackbot will use your view as context again
 slackbot-home.8d886c0: Something went wrong
 slackbot-home.78b93c5: Starting conversation with Slackbot
-slackbot-home.63f1fea: Status: ready when you are!
 slackbot-home.a7137fd: Stop focusing on your sidebar
 slackbot-home.84bcfb3: Stop using this as context
 slackbot-home.1004020: Stop using this canvas as context
@@ -24867,7 +24865,6 @@ slackbot-home.ad4e269: You have {unreadCount, plural, =1 {# unread} other {# unr
 slackbot-home.ad043f3: Your AI teammate has a new home
 slackbot-home.ec5a54d: Your Slackbot history lives here
 slackbot-home.2ea4229: Your day, summarized in seconds
-slackbot-home.246ea29: Your favorite coworker is ready!
 slackbot-home.8b4ca3d: Your sidebar is tucked away while you work side by side. Bring it back anytime with this button.
 slackbot-home.27e90df: at
 slackbot-home.495d18e: listItemAvatar__umF2Q
@@ -25001,12 +24998,13 @@ slackbot_channel.6a9d57a: Couldn’t remove this response. Please try again.
 slackbot_channel.0d975f9: Couldn’t restore this response. Only the person who removed it, a channel manager, or an admin of this channel’s workspace can restore it.
 slackbot_channel.cff04a7: Response removed.
 slackbot_channel.39fc721: Undo
-slackbot_nux_carousel.f995b13: Added to your todo list
 slackbot_nux_carousel.25342fe: Any other priorities I should be aware of?
 slackbot_nux_carousel.2fd0950: Anything else I should know? Share more about yourself…
 slackbot_nux_carousel.eb758b2: Couldn’t load this right now.
 slackbot_nux_carousel.e9b450d: Done
 slackbot_nux_carousel.6b51c3f: From Slackbot onboarding
+slackbot_nux_carousel.84b4eb6: Hey {firstName}, I’m Slackbot!
+slackbot_nux_carousel.25800a2: I can help you stay on top of messages, prep for meetings, and get answers fast. I’ve been learning how you work — here’s what stands out.
 slackbot_nux_carousel.bc98198: Next
 slackbot_nux_carousel.a4cf971: Next slide
 slackbot_nux_carousel.6d745b3: No thanks
@@ -25021,6 +25019,7 @@ slackbot_nux_carousel.e15779c: Slackbot onboarding
 slackbot_nux_carousel.b0d2ef9: Step {step} of {total}
 slackbot_nux_carousel.042c862: Try again
 slackbot_nux_carousel.7b0d81e: Yep
+slackbot_nux_carousel.268a7b0: Your Slack personality
 slackbot_nux_carousel.490528f: there
 slackbotpagesidebarlink.2b166e1: Meet Slackbot
 slackforce.d35fd9d: (no content)
@@ -25510,7 +25509,6 @@ slackforce.60e7e80: Sync list
 slackforce.81131f4: Taking you there in {countdown}…
 slackforce.8218eb8: Taking you to the Sales Tracker now…
 slackforce.7bb0ddf: Task
-slackforce.82d8143: Task actions
 slackforce.1999ee3: Task marked complete.
 slackforce.090ec5f: Tasks
 slackforce.1b8b2f5: The <b>#{recordName}</b> channel will not be impacted. The channel can be archived or renamed by one of its channel managers.
@@ -27638,6 +27636,7 @@ trial_plan_choice.12e8686: unlimited apps
 trial_plan_choice.0f1645a: unlimited message history
 trial_slack_connect_awareness.4def890: As part of your trial, Admins can test features to customize Slack Connect for their team’s needs. <learnMoreLink>Learn more</learnMoreLink>
 trial_slack_connect_awareness.17fb08a: Bring both your teams into the same room
+trial_slack_connect_awareness.a9d3c6a: Create Slack Connect Channel
 trial_slack_connect_awareness.1a3457f: Create a Channel
 trial_slack_connect_awareness.a2b0a12: Find links to viewing channel requests, revoking invitations, and organization settings—all in one place.
 trial_slack_connect_awareness.378cbbf: Learn More
@@ -27650,12 +27649,15 @@ trial_slack_connect_awareness.351d0c4: Start a free trial to use channels with S
 trial_slack_connect_awareness.c273c43: Ta-da! Your trial’s started
 trial_slack_connect_awareness.ee58e2d: Try It Free
 trial_slack_connect_awareness.d2d54d6: Use Slack Connect for channels and loop everyone in to the conversation, no matter where they work. <learnMoreLink>Learn more</learnMoreLink>
+trial_slack_connect_awareness.dd13d22: Use Slack Connect for channels and loop everyone in to the conversation, no matter where they work. Give it a try while your team is on a trial.
 trial_slack_connect_awareness.a11cf63: With a free, {trialDuration}-day trial of a Slack’s Pro plan, you can work with external people not just one-on-one, but also as a team in channels. Give it a go — no credit card required.
 trial_slack_connect_awareness.015dbb7: With a free, {trialDuration}-day trial of a Slack’s Pro plan, you can work with external people not just one-on-one, but also as a team in channels. Give it a go.
 trial_slack_connect_awareness.126ef94: Work with entire teams outside {currentTeamName}
 trial_slack_connect_awareness.43e3d77: Work with entire teams outside {currentTeamName}. On a paid plan, you can use Slack Connect for channels — so you can loop everyone in to the conversation, no matter where they work.
 trial_slack_connect_awareness.b161484: Work with entire teams outside {currentTeamName}. Start a free trial to use channels with Slack Connect — so you can loop everyone in to the conversation, no matter where they work.
 trial_slack_connect_awareness.934ba19: Work with entire teams outside {currentTeamName}. Use Slack Connect for channels and loop everyone in to the conversation, no matter where they work.
+trial_slack_connect_awareness.5c36fa3: Work with entire teams outside {teamName}
+trial_slack_connect_awareness.9146bc1: You’re all set to start working with teams at other companies in channels. Want to do this later? Just go to Slack Connect in your sidebar to get started.
 trials.f402d1a: 1:1 external messages
 trials.d738853: AI conversation summaries
 trials.5faa154: AI file summaries
