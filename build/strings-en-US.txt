@@ -1022,7 +1022,11 @@ agentforce.df75331: Review Status
 agentforce.92ebd91: View Message History
 agentforce.19ec917: Visit Agent Builder
 agents.c20ef61: "{setName}" removed from Slackbot
+agents.dd30925: "{skillName}" added to Slackbot.
 agents.c7fdb45: "{skillName}" duplicated
+agents.0736c21: "{skillName}" has been turned off
+agents.68bbc5b: "{skillName}" has been turned on
+agents.376b51d: "{skillName}" removed from Slackbot
 agents.b6e8be0: "{skillSetName}" copied
 agents.a3e0872: +{count}
 agents.a043f53: A scan found potentially unsafe instructions in this skill. Review the full instructions carefully before making a copy.
@@ -1070,6 +1074,7 @@ agents.1d960ec: By Slack
 agents.e13a27d: By {name}
 agents.77dfd21: Cancel
 agents.a3f80b8: Canvas
+agents.717a962: Can’t turn on more than 100 skills for this agent. Turn one off to add another.
 agents.a3c686e: Category
 agents.0bbe9ed: Changes saved
 agents.9fc1b7d: Choose a markdown file to upload
@@ -1150,6 +1155,7 @@ agents.2971751: Example prompt
 agents.b718f8c: Experimental
 agents.8d10c69: External
 agents.722130b: External Skill
+agents.2856a4c: External links revoked
 agents.bdfa7dc: Failed to add skill set. Please try again.
 agents.6d2ddee: Failed to add skill. Please try again.
 agents.88d7798: Failed to copy link. Please try again.
@@ -1158,7 +1164,9 @@ agents.ae413b7: Failed to create skill. Please try again.
 agents.1dfd031: Failed to duplicate skill. Please try again.
 agents.96f5f37: Failed to load skill details.
 agents.dbd3de0: Failed to remove skill. Please try again.
+agents.c2aa149: Failed to revoke external links. Please try again.
 agents.b68b7e7: Failed to save. Please try again.
+agents.bf317eb: Failed to update skill. Please try again.
 agents.ec4d659: Failed to upload skill. Please try again.
 agents.7a3217b: Featured Skill{s}
 agents.43c1c65: Files to import
@@ -1202,11 +1210,13 @@ agents.9110744: More actions for {skillName}
 agents.e3904de: More actions for {skillSetName}
 agents.61ef448: More results loaded
 agents.5adbdd0: Most popular
+agents.88ac2cf: Most recent
 agents.71b35d4: Most relevant
-agents.8b11f91: Needs your input
+agents.a126722: Needs attention
 agents.bb1fb35: New Conversation
 agents.7f031b1: New conversation
 agents.a7b4904: New skill
+agents.5422db6: New skill created
 agents.472d469: No available apps
 agents.1756acc: No one at your organization will be able to use this skill unless you reactivate it.
 agents.c2e3ac1: No results for "{query}"
@@ -1249,7 +1259,6 @@ agents.1679e6f: Reactivation Requested
 agents.20c7c55: Ready
 agents.99a016f: Reason for deactivating
 agents.f147508: Reason: {reason}
-agents.76eec76: Recent
 agents.202fbc0: Recent agents
 agents.5f0500c: Recently updated
 agents.9ef9375: Recommended
@@ -1328,6 +1337,7 @@ agents.256c1eb: This link expires on {date}.
 agents.9d88040: This prompt uses skills you haven’t added yet. Add them to your library to get the best results.
 agents.bfbf203: This skill is already back on.
 agents.f69b286: This skill is already on for another agent. Turn it off there first.
+agents.5b47fa7: This skill is already on for {agentNames}. Turn it off there first.
 agents.c7f7d56: This skill is built by Slack.
 agents.391317c: This skill is deactivated
 agents.69b6aef: This skill is from outside your organization and hasn’t been verified by Slack.
@@ -1375,6 +1385,7 @@ agents.519fd31: View profile for {name}
 agents.ca42112: View skill
 agents.ee0c10d: View skill set
 agents.e9901dc: View version history
+agents.f88b55b: View your skills
 agents.38c7397: Want to share your own prompt?
 agents.66246ea: Websites and links mentioned in this skill
 agents.a286b55: Weekly stats hidden
@@ -2714,7 +2725,6 @@ assistant.4dad561: Slack picked channels to summarize daily that you like to kee
 assistant.9fbb94b: Slackbot
 assistant.f7dce0d: Slackbot ended the call
 assistant.df95455: Slackbot is listening
-assistant.ce56418: Slackbot is speaking
 assistant.88ac2d5: Slackbot needs you to connect an account to continue
 assistant.e88e0b7: Slackbot needs your okay
 assistant.5b870dc: Slackbot needs your okay to continue
@@ -2946,7 +2956,6 @@ assistant.6b0eea3: {numMessages, plural, =1 {{numMessages} message} other {{numM
 assistant.71d40fd: {numPeople, plural, =1 {{numPeople} person} other {{numPeople} people}} sent {numMessages, plural, =1 {{numMessages} message} other {{numMessages} messages}}
 assistant.4bf727b: {numberOfUnlistedFeatures} more features
 assistant.a36ba8e: {recapChannelCount, plural, =1 {# recap channel} other {# recap channels}} have summaries ready to roll.  Refresh to see the latest from {channelCount} more.
-assistant.9aaee87: {speed, number}x
 assistant.aaf9b41: {startDate} from {startTime} to {stopDate} at {stopTime}
 assistant.d03fa79: {startDate} from {startTime} to {stopTime}
 assistant.e22d643: {startTime} to {stopTime}
@@ -4850,6 +4859,7 @@ channel_details_custom_mcp.618a3a0: Dynamic Client Registration
 channel_details_custom_mcp.179c5e6: Dynamic Client Registration (DCR) was unsuccessful. This may mean the server doesn’t support DCR, or an error occurred.
 channel_details_custom_mcp.797420b: Dynamic Client Registration settings
 channel_details_custom_mcp.925c998: Dynamic client registration isn’t supported by this server.
+channel_details_custom_mcp.b2a0750: Enter the details for your custom server.
 channel_details_custom_mcp.8e5e6b5: Enter the server URL
 channel_details_custom_mcp.a5a390a: Everyone in your org will be able to add this to their Slackbot, so an admin must approve it first.
 channel_details_custom_mcp.61f43b7: Finish signing in from your browser
@@ -6300,8 +6310,6 @@ code-channels-browser.eddc813: Archived
 code-channels-browser.219f1f8: Can only be viewed or joined by an invitation
 code-channels-browser.77dfd21: Cancel
 code-channels-browser.a3f80b8: Canvas
-code-channels-browser.8d83e64: Can’t load code channels
-code-channels-browser.a0c8505: Can’t load more code channels.
 code-channels-browser.5b121ce: Channel link copied
 code-channels-browser.c043160: Clear all
 code-channels-browser.adac693: Code
@@ -6313,6 +6321,8 @@ code-channels-browser.b81a27c: Copy channel link
 code-channels-browser.2f84eea: Copy link
 code-channels-browser.8fc7e38: Copy thread link
 code-channels-browser.430175c: Couldn’t load agents. Close this and try again.
+code-channels-browser.04873b6: Couldn’t load code channels
+code-channels-browser.e89b20b: Couldn’t load more code channels.
 code-channels-browser.6e157c5: Create
 code-channels-browser.8c29271: Created by you
 code-channels-browser.817b79b: Creator
@@ -7615,7 +7625,6 @@ current_status.7704fd6: {mockedMemberName}
 current_status.dc8cbc1: {num} characters maximum
 current_status.a4d5aa4: {startDate} {startTime} – {endDate} {endTime}
 current_status.7517f6a: {startDate}, {startTime} – {endTime}
-current_status.63bb094: };var dr=a(
 current_status.bdc9da0: ⌘
 custom_emoji_list.da7c5c4: Add custom emoji
 custom_emoji_list.b68734c: Added
@@ -8567,7 +8576,6 @@ emoji_keywords.6c6bb34: xmas
 emoji_keywords.6b3bebb: yoga
 emoji_keywords.8af56de: you
 emoji_keywords.9229881: zoom
-emoji_keywords.63bb094: };var dr=a(
 emoji_names.310b86e: 100
 emoji_names.32e6c5c: airplane
 emoji_names.4f468a6: art
@@ -11225,6 +11233,7 @@ huddles.e52ecee: Start huddle in {channelName}
 huddles.5aba7b0: Start huddle with {dmPersons}
 huddles.88d8206: Start time
 huddles.f36f789: Start transcription automatically for every huddle in {channelDisplayName}?
+huddles.68c1c5a: Start typing a name…
 huddles.df08177: Starting a huddle?
 huddles.29fddb6: Stop Sharing
 huddles.e5580a1: Stop drawing on your own screen
@@ -21089,6 +21098,7 @@ shortcuts_flexpane.f9c5942: toggle
 shortcuts_flexpane.e618eed: {count, plural, =0 {No shortcuts found} =1 {# shortcut found} other {# shortcuts found}}
 shortcuts_flexpane.fe1db26: {emoji} {title}
 shortcuts_flexpane.2521de8: {headerCmdButton}{headerSlashButton} to {verb} this panel
+shortcuts_flexpane.84c508a: };let sM=(0,r.fs)([sN.A],sE);var sR=a(
 shortcuts_gallery.d408f26: <span className="p-browse_workflow_templates_view__tooltip_title">Templates</span><span>This is a paid feature, available with an upgrade</span>
 shortcuts_gallery.3ae085e: A to Z
 shortcuts_gallery.4d06472: Advanced
@@ -22739,6 +22749,7 @@ slack-docs.6d9e4bc: Browse templates
 slack-docs.1d960ec: By Slack
 slack-docs.77dfd21: Cancel
 slack-docs.a3f80b8: Canvas
+slack-docs.d602266: Canvas restored to the version by {author}, {date} at {time}
 slack-docs.09563a4: Canvas variables
 slack-docs.6102e88: Change Field
 slack-docs.3b81e60: Changes here will apply to all new {templateTypePlural} created from this template.
@@ -22895,6 +22906,7 @@ slack-docs.170eede: Show {replyCount, plural, =1 {# more reply} other {# more re
 slack-docs.09ff5ee: Skills from other organizations can’t be added to Slackbot
 slack-docs.e65df58: Something went wrong. If the problem persists, please <a>drop us a line</a>.
 slack-docs.768cbcb: Summarization is currently not supported in shared channels.
+slack-docs.ecf8cb5: Template restored to the version by {author}, {date} at {time}
 slack-docs.f25b700: Templates
 slack-docs.c3328c3: Text
 slack-docs.f32ffca: Then, create a workflow
@@ -23478,12 +23490,15 @@ slack_docs.7f45722: Summarize this canvas
 slack_docs.77c3393: Summarize {channelName} 
 slack_docs.0424f6e: Table
 slack_docs.cbc3b79: This canvas changed, so Slackbot’s suggestions are out of date.
+slack_docs.f7a9e03: This canvas will be updated to match the version last edited by {author} {date} at {time}
+slack_docs.a5a6a73: This template will be updated to match the version last edited by {author} {date} at {time}
 slack_docs.1be58c0: This tool uses AI to generate responses, so some information may be inaccurate.
 slack_docs.8f4977b: To make changes, ask the owner for edit access.
 slack_docs.1e7571c: Transcribing…
 slack_docs.0284d71: Translate the content to the following language: {language}.
 slack_docs.cef2fe0: Try Again
 slack_docs.62873ed: Typing…
+slack_docs.b2e284e: Unable to restore version.
 slack_docs.621521f: Untitled
 slack_docs.fdc7eae: Update suggestions
 slack_docs.8bdf057: Upload
@@ -24719,12 +24734,15 @@ slackbot_ai.66300e0: Share to channel
 slackbot_ai.e04a3f6: Share to channel, {channel}
 slackbot_ai.ec9f630: Skill
 slackbot_ai.027c57a: Slackbot can now collaborate in channels
+slackbot_ai.20f2aa6: Slackbot couldn’t load that dashboard view. Ask Slackbot your question here.
 slackbot_ai.2a266e6: Summarize what you missed
 slackbot_ai.8da679c: Summarize what you missed with Slackbot
 slackbot_ai.62dcf5c: System messages are now from @Slack
 slackbot_ai.aa8d090: Take Slackbot wherever you go
+slackbot_ai.73bef5d: That link has expired. Ask Slackbot your question here.
 slackbot_ai.dc90a05: Try it with Slackbot Mini
 slackbot_ai.68e0cd5: Unable to share to the channel. Please try again.
+slackbot_ai.64b9421: You don’t have access to that data anymore. Ask Slackbot your question here.
 slackbot_ai.440cf25: this thread
 slackbot_ai.d8434bf: {inviter} added you to {channel}.
 slackbot_ai.b56cd20: {label}, {verifiedLabel}
@@ -24830,9 +24848,6 @@ slackforce.0a19b7e: Calls
 slackforce.77dfd21: Cancel
 slackforce.bd2615c: Can’t load email
 slackforce.f7cbc69: Can’t load email.
-slackforce.592f46e: Can’t load your activity.
-slackforce.d406fe7: Can’t load your pipeline.
-slackforce.78bb8db: Can’t load your tasks.
 slackforce.75e8b24: Can’t open Slackbot. Try again.
 slackforce.b3dd54a: Catch up on this past week
 slackforce.732c212: Change Owner
@@ -24889,6 +24904,9 @@ slackforce.730de4f: Couldn’t load objects.
 slackforce.84cafa9: Couldn’t load preview
 slackforce.749b73f: Couldn’t load records.
 slackforce.1dabd38: Couldn’t load related fields.
+slackforce.8200e5e: Couldn’t load your pipeline.
+slackforce.1765828: Couldn’t load your recent updates.
+slackforce.729ef7a: Couldn’t load your tasks.
 slackforce.f5ed2fb: Couldn’t mark task complete. Try again.
 slackforce.3f4bfac: Couldn’t reopen task. Try again.
 slackforce.1b54b3b: Create a Slack surface of my current pipeline
@@ -28409,6 +28427,7 @@ workflow_builder.a45046f: (first matching branch will run)
 workflow_builder.b16c7ac: (optional)
 workflow_builder.c99c13b: ))&&(z=Y.createElement(H),Y.head.insertBefore(z,Y.querySelector(
 workflow_builder.ce5457e: )))}}logDependencies(){if(this.logger.getLogLevel()>n.default.INFO||!this.dependencies)return;let e=this.dependencies.filter(e=>e).map(e=>e.name()).join(", ");this.logger.info(
+workflow_builder.d86b5f3: ),uK=a(
 workflow_builder.3aa00ef: **ROLE:**\nAct as a Knowledge Base Specialist. Use a conversational, helpful, and non-technical tone.\n\n**TASK:**\nI need you to help me provide clear answers to user FAQs by synthesizing internal data and general knowledge. This is important because users need jargon-free answers that prioritize our internal company truth.\n\n**DATA:**\n[[question_variable]]\n\n**STEPS:**\n1. Search and prioritize the provided internal resources (Slack, Canvases, Lists) first.\n1. Draft a direct answer to the query immediately.\n1. Add a "Supporting Details" section for extra context.\n\n**RULES:**\n- **DO NOT:** Explain your internal reasoning process ("thought leak"). Do not ask follow-up questions or prolong the conversation.\n- **ALWAYS:** If using info NOT found in internal resources, start that sentence with: "Based on general knowledge beyond the provided resources…"\n- **ALWAYS:** If resources conflict, state: "Resource A says X, but Resource B says Y, so you should understand that there is no definite answer."\n\n**OUTPUT FORMAT:**\n**Answer**\n[Direct, concise answer]\n**Supporting Details**\n- [Detail 1]\n- [Detail 2]\n- [Source citations]
 workflow_builder.8513bfd: **ROLE:**\nAct as a Project Manager. Use a neutral, professional, and objective tone.\n\n**TASK:**\nI need you to help me distill raw internal project updates into a high-level executive briefing for leadership. This is important because stakeholders need to quickly understand progress and obstacles without reading through chat logs.\n\n**DATA:**\n[[text_variable]]\n\n**STEPS:**\n1. Review the data for "Key Updates" (overarching milestones) and "Blockers" (issues preventing work).\n1. Summarize the progress into a list of meaningful updates.\n1. Identify all critical blockers or issues mentioned.\n\n**RULES:**\n- **DO NOT:** Use more than one sentence per bullet point. Do not exceed 5 bullet points per section.\n- **ALWAYS:** Focus on high-level progress rather than granular tasks. If no blockers exist, write "No blockers reported."\n\n**OUTPUT FORMAT:**\nTwo sections with the headers "Summary" and "Blockers" using bulleted lists.
 workflow_builder.c157497: **ROLE:**\nAct as a Senior Site Reliability Engineer (SRE) and Incident Lead. Use a technical, precise, and analytical tone.\n\n**TASK:**\nI need you to help me generate a comprehensive incident postmortem report by analyzing Slack messages. This is important because we need an accurate, unbiased record to prevent future outages and improve our response.\n\n**DATA:**\n[[channel_variable]]\n\n**STEPS:**\n1. Analyze the logs to identify discovery, impact, root cause, and the chronological timeline.\n1. Convert all timestamps to PST.\n1. Extract the "Three Perspectives": what went well, what went wrong, and how we got lucky.\n1. Map out remediation items, distinguishing between what was explicitly committed to and what remains uncommitted.\n\n**RULES:**\n- **DO NOT:** Use outside knowledge; rely strictly on the provided data. Do not exceed 15 timeline events unless absolutely critical.\n- **ALWAYS:** Cite every claim using <link to key event|[citation_number]>. Use @mentions for usernames. If info is missing for a section, write "Insufficient information."\n\n**OUTPUT FORMAT:**\nUse these exact headers and structures:\n- Incident Summary: An ordered list for Discovery, Impact type, Users impacted, and Root Cause.\n- Incident Timeline: [HH:MM AM/PM PST]: [1-sentence description] <citation>.\n- What Went Well / Wrong / How We Got Lucky: [Point]: [1-sentence context] <citation>.\n- Remediation Actions / Committed / Uncommitted: [Action/Idea]: [1-sentence context/status].
