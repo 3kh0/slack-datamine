@@ -11,6 +11,7 @@
  There is an issue accessing a knowledge source.
  Use the Call summary skill.
  YAML type.
+ and can no longer be edited here.
  and enter it.
  are already in the huddle.
  as a string.
@@ -90,7 +91,7 @@
 %cTip: This selector is causing unnecessary re-renders. Consider using a shallow equality check or empty constants. Note that deeper equality checks come with added performance cost.
 ) are ignored.
 ) that performed expensive computation.
-)&&(eH(!1),ou(void 0),eW(oC?
+)&&(eH(!1),ou(void 0),eO(oC?
 ))),e((0,m.R3)(g)),e((0,m.p4)(g?a:void 0)),_(g?
 ). If you meant to render a collection of children, use an array instead.
 )??new Set;y.current.clear(),y.current.set(o??
@@ -125,9 +126,9 @@
 1 or more enterprise search apps need setup. Select Configure to finish.
 2. Paste the response below, or paste your exported memory file.
 30 seconds left. Dictation will auto-submit.
-:(F?(0,x.SR)(t,D):void 0)??
+:(D?(0,k.SR)(i,P):void 0)??
+:(F?(0,x.SR)(t,O):void 0)??
 :(L?(0,S.SR)(t,!1):void 0)??
-:(O?(0,k.SR)(i,P):void 0)??
 :(ad?(0,eL.SR)(ej,ac):void 0)??
 :_ instanceof RegExp?
 :a.buttonDataQa??void 0,onClick:a.buttonOnClick??this.onCloseButtonClicked,type:a.buttonType??
@@ -136,7 +137,7 @@
 :e instanceof Set?
 :point_up: I found an existing summary for this file.
 :v??(t?S:void 0)??
-:void 0),i.current?.info(ep,e?
+:void 0),i.current?.info(em,e?
 :void 0)||(y?
 :void 0,className:e?
 :void 0,credentialless:ec?
@@ -2888,6 +2889,7 @@ Connect Google Drive
 Connect Google Drive (opens in a new tab)
 Connect Google Mail
 Connect Google Workspace
+Connect OneDrive
 Connect Outlook
 Connect Outlook (opens in a new tab)
 Connect Salesforce records (such as accounts, cases, opportunities, leads, etc.) to dedicated Slack channels so customer conversations, context, and data are all side-by-side.
@@ -2942,6 +2944,7 @@ Connect your Gmail account?
 Connect your Gmail and log emails with your contacts and leads.
 Connect your Google Drive account to export this canvas.
 Connect your One Drive account
+Connect your OneDrive account to export this canvas.
 Connect your SSO to any identity provider.
 Connect your Salesforce account to add this agent.
 Connect your account
@@ -3224,6 +3227,7 @@ Could not create document
 Could not create the sandbox. Try again.
 Could not decode the id of the request a Request Again filed
 Could not delete role
+Could not delete the encrypted cache
 Could not determine transition duration for
 Could not display table.
 Could not enqueue request
@@ -3323,6 +3327,7 @@ Could not set initPTS
 Could not start camera video because max video resolution was set to None
 Could not start content because max content resolution was set to None
 Could not start huddle
+Could not start the unencrypted cache
 Could not store endpoints
 Could not switch Message by email to a direct message
 Could not switch focused workspace to handle deeplink
@@ -3478,6 +3483,7 @@ Created horizontal rule
 Created with
 Created with Slackbot
 Creates a Google Doc in your Google Drive
+Creates a Word document in your OneDrive
 Creates a draft locally and via API
 Creates a new canvas channel tab
 Creates a new list channel tab
@@ -4864,6 +4870,7 @@ Export canvas
 Export full member list
 Export to CSV
 Export to Google Docs
+Export to OneDrive
 Export un-migrated users list
 Export workflow
 Exporting canvas
@@ -9692,6 +9699,7 @@ Open conversation details
 Open developer tools
 Open discussion
 Open discussion, unread replies
+Open document
 Open email
 Open express template modal
 Open file
@@ -9709,6 +9717,7 @@ Open in Google Drive (opens in a new tab)
 Open in Home
 Open in Hubble (opens in new tab)
 Open in Main Window
+Open in OneDrive
 Open in Salesforce
 Open in Salesforce (opens in new tab)
 Open in Singer
@@ -14069,7 +14078,6 @@ The real-time API failed. This status code might indicate that the callback you 
 The received response has neither a result nor an error property.
 The record could not be updated. Try again later.
 The record doesn
-The request was aborted.
 The resources in this channel are AI generated and visible to everyone who joins the channel. Feel free to personalize it to your team.
 The same day
 The scheduled time must be in the future.
@@ -14247,10 +14255,14 @@ This canvas is owned by a different organization. Only they can add the canvas a
 This canvas is popular! Unfortunately, it might take a while to show changes made by others.
 This canvas is restricted from use with AI steps.
 This canvas is shared with too many people to share the Google Doc with all of them.
+This canvas is shared with too many people to share the OneDrive file with all of them.
 This canvas is too large to load or update. To fix this, reduce the canvas size by removing content, or create a new canvas.
 This canvas was already moved to Google Docs.
+This canvas was already moved.
 This canvas was deleted.
+This canvas was moved on 
 This canvas was moved to Google Docs on 
+This canvas was moved to OneDrive on 
 This canvas was not found.
 This canvas was retired
 This changed just now. Open Versions and pick again.
@@ -14911,7 +14923,6 @@ Trying to fetch a module that does not exist
 Trying to fix table layout for local history 
 Trying to nudge playhead over buffer-hole
 Trying to save an Error which is not a RecognitionException
-Trying to wrap non-literal object
 Tuck away
 Tuck into the task notification
 Tucson Electric
@@ -16564,6 +16575,7 @@ Your calendar has a focus block
 Your calendar, in Slack
 Your camera is unavailable. Try closing other apps that may be using it, switching to a different camera, or restarting Slack.
 Your canvas is now in Google Docs.
+Your canvas is now in OneDrive.
 Your canvas title
 Your canvas, list, and workflows are always here so your team can easily find what they need.
 Your change triggered multiple validation rules
@@ -16765,7 +16777,7 @@ how did this happen?
 in a?a.layouts?.compact?.title?.text:void 0)??
 in e&&e.disallowedFiles?
 in e.insert?
-in e?!!(i&&((0,P.A)(e.url)||(0,_.VH)(e?.url??
+in e?!!(i&&((0,P.A)(e.url)||(0,b.VH)(e?.url??
 in p&&p.is_shared?
 in t?t.msg??
 in t?t.skill_ref:t.skillRef,fallbackLabel:t.fallback?.text??
