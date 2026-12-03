@@ -3550,6 +3550,7 @@ calendar.83445b6: Add a channel
 calendar.88a84ce: Add meeting to channel
 calendar.df887a1: Adding the meeting to a channel will show everyone a shortcut to join, meeting updates, and post-meeting artifacts.
 calendar.1145743: All day
+calendar.f44f453: All meeting reminders dismissed
 calendar.55e1611: Are you sure you want to cancel?
 calendar.310efbc: Ask Slackbot
 calendar.768cff7: Associating channel
@@ -5971,6 +5972,7 @@ classic_nav.805eeb5: Start a video or audio chat
 classic_nav.3876de2: Start trial
 classic_nav.86d6db3: Status cleared
 classic_nav.2dacf65: Submit
+classic_nav.b3da274: Switch workspaces… ({currentWorkSpace}) {description}
 classic_nav.7e0d778: Tell us details about your feedback
 classic_nav.8e820e7: Thank you! You’re helping us make Slack better.
 classic_nav.386167c: The results are helpful
@@ -5987,6 +5989,7 @@ classic_nav.a6f47e0: Upgrade
 classic_nav.935af2c: Upgrade Now
 classic_nav.09a80c7: Upgrade now
 classic_nav.43f9a07: Upgrade {teamDisplayName}
+classic_nav.62fc3f0: Use {WorkspaceNotificationSummaryShortcut} from anywhere in Slack to get a summary of workspace notifications
 classic_nav.883bde4: User menu: {displayName}
 classic_nav.5222746: User: {displayName}
 classic_nav.68872b6: VIPs only
@@ -6022,6 +6025,9 @@ client.d1a7fa4: *{command}* failed because the app did not respond. Please try a
 client.8f41805: *{command}* failed with an unknown error.
 client.2060c34: *{command}* failed with the error "{reason}"
 client.04da529: *{command}* is not supported in threads. Sorry!
+client.780d780: <b>Shift+esc</b> will clear all unread messages and notifications in <b>{orgName}</b>. Are you sure you want to do this?
+client.b3919f6: <b>Shift+esc</b> will clear all unread messages and notifications in this workspace you are currently filtered to (<b>{workspaceName}</b>). Are you sure you want to do this?
+client.e9213f2: <b>Shift+esc</b> will clear all unread messages and notifications in this workspace. Are you sure you want to do this?
 client.fb6510d: <b>Something went wrong.</b> Try typing the email again.
 client.cde3c02: About {userGroupName}
 client.81c0d91: Activity
@@ -6043,6 +6049,7 @@ client.94dadf0: Channel Templates
 client.164ed0a: Channel options
 client.3a71495: Channel {channelName}
 client.4550f68: Choose a plan
+client.eb0a8ac: Clear all unreads?
 client.db62f1e: Conversation options
 client.3d3a59c: Couldn’t reach the agent. Your message wasn’t sent.
 client.b396d1e: Couldn’t send message. You may need to remove formatting or retype your message.
@@ -6050,6 +6057,7 @@ client.0e8e35d: DMs
 client.c10e83c: Data residency
 client.68a4194: Docs
 client.c97501d: Don’t ask me again
+client.f59a59f: Don’t ask me again, please
 client.22a31d8: Drafts
 client.50f1964: Drafts & sent
 client.bd86ebf: Drafts and sent
@@ -6130,9 +6138,12 @@ client.e38e3ca: Workflow Creation
 client.5d7024a: Workflow Editor
 client.825ce9e: Workflows
 client.eff15f6: Workflows managed by you
+client.326802d: Yes, Clear All!
 client.47b649e: You don’t have permission to start a huddle. You can use /huddle to join an active huddle.
 client.289f364: Your workflow templates
+client.4d72d0e: {tabLabel}, tab panel.
 client.27129a2: {viewName} collapsed
+client.ae7732e: {workspaceName}, tab panel.
 client_error_screens.c828370: <a>Check the Slack service</a> to make sure it’s not a Slack issue.
 client_error_screens.1cfdfef: <a>Restart Slack</a>. Sometimes that’s all it takes.
 client_error_screens.bcb2fef: <a>Try our suggestions for troubleshooting</a> connection issues.
@@ -9669,7 +9680,6 @@ file.140b367: Add to-do
 file.263194b: Added <b>{fileName}</b> as a <link>tab</link>
 file.9e7cd80: Adding <b>{fileName}</b> as a <link>tab</link>…
 file.310efbc: Ask Slackbot
-file.59b5d4d: Ask Slackbot about {fileTitle}
 file.430dc9d: Bookmark to channel
 file.4f32719: Canvas options
 file.dcf0784: Card options
@@ -9680,7 +9690,6 @@ file.97f5e28: Click to open in {appName}
 file.bbfa773: Close
 file.9cf188d: Collapse
 file.4da8906: Collapse heading
-file.dea8ddc: Collapse {fileTitle}
 file.50920a2: Convert to canvas
 file.9da6572: Converting to canvas
 file.883f2df: Copy image
@@ -9834,7 +9843,6 @@ file.f334cf9: View transcript
 file.89a286c: Workflow options
 file.870984d: {date} at {time}
 file.26d4d69: {name} (you)
-file.6c2a2fd: {title} deleted.
 file.7cbc1b0: ⌘ Click
 file.362e018: ⌘ Opt Click
 file-collection.50d6325: A-Z
@@ -10567,6 +10575,7 @@ gif-picker-ctas.eb66723: Review additional terms.
 gif-picker-ctas.a3b0578: This feature is powered by Giphy, a third-party service. 
 global_create.6e157c5: Create
 global_create.084e623: Message a person or channel
+global_nav.53b5158: Clear history
 global_nav.90ccd64: History
 global_nav.76eec76: Recent
 global_nav.25911d4: Show more
@@ -12238,6 +12247,7 @@ ia4.faead10: Get access to multiple workspaces and advanced search with Enterpri
 ia4.0997db9: Get access to the Beta
 ia4.086158f: Give feedback
 ia4.ad4266d: Give feedback on Slack
+ia4.6df46b3: Give feedback on the Slack 6 Preview
 ia4.383e248: Hide sidebar
 ia4.eff152e: Hide workspace switcher
 ia4.8f5d26b: Including external people
@@ -12332,6 +12342,7 @@ ia4.7ca4f21: Showing only conversations <strong>without external people</strong>
 ia4.ee217b8: Showing only conversations that <strong>include external people</strong>
 ia4.ada2e9e: Sign in
 ia4.dc1649a: Sign out
+ia4.f2baa0c: Slack 6 Preview
 ia4.142bf01: Slack 6 didn’t work for you? <a>Tell us what would bring you back</a>.
 ia4.c73934a: Slack Connect channels
 ia4.ae7d0fb: Slack Connect invitations
@@ -12345,8 +12356,12 @@ ia4.49716ab: Slackbot is thinking…
 ia4.78501f9: Slackbot replied.
 ia4.f421414: Slackbot will no longer use your view as context
 ia4.108b931: Sort conversations by:
+ia4.d96e5b2: Stable
 ia4.dbec140: Suggested channel sections
 ia4.22b4b0c: Surfaces
+ia4.2e997c8: Switch back to classic Slack
+ia4.e79af41: Switch to Experimental
+ia4.953dccb: Switch to Stable
 ia4.6d00569: Switch workspace
 ia4.d10d288: Switch workspace, other workspaces have new messages
 ia4.50405cb: Thanks for your feedback!
@@ -12360,10 +12375,16 @@ ia4.4fa8cc8: Tools
 ia4.3b3ca9e: Tools & settings
 ia4.6260d1c: Try Business+ at no extra cost
 ia4.69f95df: Try Business+ for the price of Pro
+ia4.b00898f: Try it out
+ia4.6cfb4be: Try it out: Slack 6 Preview, Beta
+ia4.a587d7d: Turn off Product Demo Mode
+ia4.2be796d: Turn on Product Demo Mode
 ia4.e1b23f4: Unleash your team’s potential
 ia4.73cf756: Unlock CRM, advanced security and AI features
 ia4.c32f0ec: Unlock SSO, automated user management, data exports, channel management and more.
 ia4.1174433: Untitled meeting
+ia4.2da600b: Version
+ia4.73dc289: Version: {version}
 ia4.01e84c8: View app requests
 ia4.aab123b: View full day
 ia4.503e6f2: What area of the product are you sharing feedback about?
@@ -15054,6 +15075,7 @@ messages.6c03132: Summarize {count, plural, =1 {#{certainty} new message} other 
 messages.44b3a3a: They are from {teamName}
 messages.68f40ec: They will see your messages when they’re back.
 messages.e7b65ab: Thread: {preview}
+messages.347f0fe: Translating message…
 messages.8075078: Unread mention
 messages.b331485: Unread thread reply
 messages.d4e1334: Your message will be sent on {date} at {time}.
@@ -17956,8 +17978,13 @@ priority_manage.8b55f8b: Add {memberName}
 priority_manage.8374304: Hmm, something went wrong. Try again?
 priority_manage.e963907: Remove
 priority_manage.8654e9f: Remove {memberName}
+privacy_mode.f75504b: Automatically turn on when I share or record my screen
 privacy_mode.c90bd15: Blur again
+privacy_mode.09f931a: Blur all conversations, including public channels
 privacy_mode.fc7f864: Direct message
+privacy_mode.ff1ca22: Enable keyboard shortcut
+privacy_mode.28a5e9b: Enable keyboard shortcut, {shortcut}
+privacy_mode.fa6f12a: External demo
 privacy_mode.6d6234b: Group DM
 privacy_mode.ea948eb: Privacy Mode
 privacy_mode.dd327fa: Privacy Mode is off.
@@ -17965,6 +17992,7 @@ privacy_mode.ea0b12d: Privacy Mode is on
 privacy_mode.38e8656: Privacy Mode is on for an external demo. All conversations stay blurred. <a>Turn off</a>
 privacy_mode.a584fc5: Privacy Mode is on. Sensitive content stays blurred.
 privacy_mode.6f420cd: Privacy Mode is on. Sensitive content stays blurred. <a>Turn off</a>
+privacy_mode.a4fa31c: Privacy Mode settings
 privacy_mode.dcfabac: Private channel
 privacy_mode.569d597: Unblur this channel for now
 privacy_mode.2ae9907: Unblur this conversation for now
@@ -18505,10 +18533,6 @@ promotions.475adc7: {numDays, plural, =1 {# day} other {# days}} left in trial
 promotions.102201a: {numDays, plural, =1 {# day} other {# days}} left in trial. A gift to you.
 promotions.0528237: {price} per person per month with a qualifying educational email address
 promotions.76dfa4b: {title}, completed
-quick_reactions.f5c35be: Customize reactions
-quick_reactions.403516e: Press enter to hide this tip.
-quick_reactions.f02ad40: Swap these for your favorites
-quick_reactions.1cf70a8: Swap these for your favorites. Press enter to customize your reactions now.
 quick_reactions.7ce8ab5: lightbulb icon
 quip.795b770: <span1>{textMatch}</span1>
 quip.4146894: <strong>{orgCount} organizations.</strong>
@@ -24538,6 +24562,7 @@ slackbot-ai.1e70a9e: @Slackbot
 slackbot-ai.ac846e2: About {seconds}s left
 slackbot-ai.93ca308: Action plan · {date}
 slackbot-ai.61cc55a: Add
+slackbot-ai.fea7402: Add MCP server
 slackbot-ai.44e578a: Add Task
 slackbot-ai.dd0e370: Add a task to have this agent run a prompt on a schedule.
 slackbot-ai.5e71592: Add canvases
@@ -24822,6 +24847,7 @@ slackbot-ai.f2b5df5: Remove {fileName}
 slackbot-ai.d3f4cb8: Rename
 slackbot-ai.30da41b: Rename conversation
 slackbot-ai.ee45c30: Report
+slackbot-ai.7ea570c: Request MCP server
 slackbot-ai.e1035fb: Request Upgrade
 slackbot-ai.db0f9db: Request upgrade
 slackbot-ai.6030759: Restart task
@@ -28377,6 +28403,8 @@ unified_file_picker.3b09bdb: OneDrive, meet Slack
 unread.a863c67: Loading messages…
 unread.c636c58: Still loading… sorry for the long wait!
 unread.39fc721: Undo
+upgrade_emails.2d43f6b: AI summaries are turned off for your workspace. Please contact your workspace admin for assistance.
+upgrade_emails.34ee2fa: Recap is turned off for your workspace. Please contact your workspace admin for assistance.
 upgrades_kit.70afe9e: Dismiss
 upgrades_kit.44e5c34: Explore Your Plan
 upgrades_kit.c31ee93: Welcome to Business+
@@ -28819,6 +28847,7 @@ whats_new.5ed1125: Sorry, we’re having trouble loading that one.
 whats_new.10a47da: What’s New
 wizard_modal.a05cde3: Are you sure you want to leave?
 wizard_modal.b52b36b: Back
+wizard_modal.e101843: It looks like you’re still working on this. You may lose the info you've entered so far if you leave now.
 wizard_modal.ced7d4a: Keep Editing
 wizard_modal.7e3520a: Leave
 wizard_modal.bc98198: Next
@@ -31625,6 +31654,18 @@ workspace_directory.fda55dd: {memberName} is in {workspaceCount, plural, =1 {# w
 workspace_directory.18f628e: {name}
 workspace_directory.956b06a: {workspaceCount, plural, =1 {# workspace} other {# workspaces}} matching “{searchQuery}”
 workspace_directory.cebcd80: {workspaceCount, plural, =1 {# workspace} other {# workspaces}} matching “{workspaceName}”
+workspace_notification_summary.cdfb4b2: No notifications in any workspaces.
+workspace_notification_summary.1ce723e: No notifications in {currentTeamDisplayName}
+workspace_notification_summary.ca53d71: {activeWorkspaceMessage} but {otherWorkspacesMessage}.
+workspace_notification_summary.c7a18be: {activeWorkspaceMessage}. More notifications in {teamListFormatted}.
+workspace_notification_summary.e4639dc: {channelUnreadSum, plural, =1 {{channelUnreadSum} unread channel message} other {{channelUnreadSum} unread channel messages}}
+workspace_notification_summary.16f3771: {count, plural, =1 {{teamsListFormatted} has notifications} other {{teamsListFormatted} have notifications}}
+workspace_notification_summary.a607501: {notificationInfo} and {unreadChannelInfo} in {currentTeamDisplayName}
+workspace_notification_summary.66ed717: {notificationInfo} in {currentTeamDisplayName}
+workspace_notification_summary.6ff95a7: {notificationSum, plural, =1 {{notificationSum} notification} other {{notificationSum} notifications}}
+workspace_notification_summary.415bb58: {teamsListFormatted}
+workspace_notification_summary.4fbbb42: {teamsList} and {last}
+workspace_notification_summary.fb1f1e7: {unreadChannelInfo} in {currentTeamDisplayName}
 xws.fddc3e8: Now when you check <strong>All unreads</strong>, <strong>Threads</strong>, and <strong>Mentions & reactions</strong>, you’ll see activity from all of your workspaces. Want to see activity from one workspace at a time? <prefs>Adjust your preferences</prefs>
 xws.a6eac42: Now when you check <strong>All unreads</strong>, <strong>Threads</strong>, and <strong>Mentions & reactions</strong>, you’ll see activity from all {n} of your workspaces. Want to see activity from one workspace at a time? <prefs>Adjust your preferences</prefs>
 xws.95957c3: See what’s happening across {org}
