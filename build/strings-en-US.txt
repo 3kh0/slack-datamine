@@ -556,7 +556,6 @@ activity.dc3decb: Details
 activity.c1e9003: Direct Message
 activity.92bd46d: Direct Message with {channelName}
 activity.fc7f864: Direct message
-activity.d345254: Direct message with {name}
 activity.f58418e: Direct message with {name}, {count, plural, =1 {# unread message} other {# unread messages}}
 activity.e7596a0: Direct messages
 activity.36fff63: Discard
@@ -727,6 +726,7 @@ activity.ae7b3fb: Scheduled to reply in {location}
 activity.d17da5e: Scrolling for something you might have missed?
 activity.bce0641: Search
 activity.7087888: Search conversations
+activity.992188e: Search debug
 activity.d64ed64: Search pull requests
 activity.787447b: Search: {query}
 activity.aa9f072: See all your unreads in one place
@@ -789,7 +789,6 @@ activity.6ce08d6: To-dos
 activity.ecbef92: To: Thread in {recipient}
 activity.823919e: To: {recipient}
 activity.20550df: Toggle between dense and detailed layouts to review in bulk or dive into the specifics.
-activity.9d2d85e: Toggle between dense and detailed layouts to scan unread messages en masse or dive into the specifics.
 activity.3dc28d3: Toggle mention sub-filters
 activity.1948bf2: Tomorrow
 activity.d11556e: Turn off notifications for replies
@@ -1480,6 +1479,7 @@ ai_apps.156b60d: About {agentName}
 ai_apps.bbd3e6e: About {appName}
 ai_apps.51b5c8d: Active in {count, plural, one {# channel or DM} other {# channels and DMs}}
 ai_apps.61cc55a: Add
+ai_apps.70e99c7: Add Agents
 ai_apps.2fd97f5: Add agent
 ai_apps.1f7f16d: Add an Agent
 ai_apps.5ce2e6f: Agent
@@ -1578,6 +1578,7 @@ ai_apps.bb1f603: Open {appName}
 ai_apps.1718e55: Open {name} agent
 ai_apps.5a281e6: Opening a sandbox signs you in with your confirmed email.
 ai_apps.3ae9cb0: Pin {name} to top bar
+ai_apps.28efb42: Pinned by admin
 ai_apps.86b41d6: Pinned by you
 ai_apps.9bef397: Pinned by your admin
 ai_apps.6fe36ed: Popular agents
@@ -1613,6 +1614,7 @@ ai_apps.ea86ba7: There aren’t any sidekicks matching your search criteria.
 ai_apps.196ce5f: There was a problem loading agents. Please try again.
 ai_apps.06245fe: This app hasn’t shared a privacy policy link. Contact the developer directly for more information.
 ai_apps.2b76d52: This tool uses generative AI, which can produce inaccurate or harmful responses. Review for accuracy and safety before using.
+ai_apps.35c58ac: Toggle all agents
 ai_apps.2c37bbe: Try these prompts:
 ai_apps.c21b577: Unpin {name}
 ai_apps.621521f: Untitled
@@ -1640,6 +1642,7 @@ ai_apps.2f2bbaa: {isConnecting, select, true {Connecting…} other {Connect}}
 ai_apps.a2629ba: {name}, pinned
 ai_apps.0c8333b: {sandboxName} and everything in it will be deleted. This can’t be undone.
 ai_apps.cc1489e: {used} of {max} used
+ai_apps.60a9601: {visible} of {total} Agents
 ai_workspace_setup.e450199:  Welcome to #{name}
 ai_workspace_setup.2e8bbf3: Advanced settings
 ai_workspace_setup.77dfd21: Cancel
@@ -2158,10 +2161,8 @@ apps.99aaf3a: Don’t Allow
 apps.4731db6: Grant {appName} Access
 apps.4c852b2: Show less
 apps.25911d4: Show more
-apps.3dca670: {appName} would like to do the following in <strong>all channels it’s a member of</strong>:
 apps.798e7d6: {appName} would like to do the following in your direct message with {channelName}:
 apps.28fcf44: {appName} would like to do the following in {channelName}:
-apps.7f5cbfa: {appName} would like to:
 apps_browser.61cc55a: Add
 apps_browser.3ce6301: Add agents and apps to {channelName}
 apps_browser.1ae2c6a: Add app
@@ -12398,9 +12399,6 @@ ia4.c88696b: {todoCount, plural, =1 {# overdue to-do} other {# overdue to-dos}} 
 ia4.3438496: {todoCount, plural, =1 {# overdue to-do} other {# overdue to-dos}} and {notificationCount, plural, =1 {# unread notification} other {# unread notifications}}
 ia4.b66a9ff: {workspaceName}, has new messages
 ia4_peeks.08482ad: Dogfood
-ia4_peeks.7684b09: Past events
-ia4_peeks.6e28c84: See tomorrow
-ia4_peeks.9c93cef: See yesterday
 im_foreword.77dfd21: Cancel
 im_foreword.d6bc57a: Help your new teammate feel welcome. Share a channel where they can get to know the rest of the team.
 im_foreword.b3c8845: Image of a hand holding welcome card
@@ -14308,7 +14306,6 @@ menu.10dad62: Unstar channel
 menu.7c11f7e: Unstar conversation
 menu.419b007: View agent profile
 menu.02fc0cf: View agents & apps
-menu.acdf387: View app details
 menu.fa4fe5f: View channel details
 menu.da9ea9a: View channel insights
 menu.2c07fc7: View conversation details
@@ -14317,7 +14314,6 @@ menu.80b8479: View in Slack Marketplace
 menu.4d66568: View members
 menu.225220d: View paused workflows
 menu.b98795a: View profile
-menu.7f25898: View {quipLabel} details
 menu.d7a4841: Workflow
 menu.9dda926: Workflow options ready
 menu.ee43020: Workflows with Salesforce data
@@ -19522,6 +19518,7 @@ salesforce_connections.10607ec: Request denied.
 salesforce_connections.168996e: Request sent
 salesforce_connections.5f4b3e9: Salesforce
 salesforce_connections.a004904: Salesforce connection settings
+salesforce_connections.f121c3c: Salesforce isn’t accepting Slack for this org right now. Contact your Salesforce admin.
 salesforce_connections.6d5a503: Salesforce organizations status
 salesforce_connections.41f7068: Select an org you’d like access to in Slack.
 salesforce_connections.efd4fd5: Select an org you’d like access to in Slack. After you sign in to the first org, you’ll have the chance to sign in to another one.
@@ -19882,7 +19879,6 @@ search.3dee1ee: All channel types
 search.844df14: All channels
 search.f7857dc: All files
 search.5a3bbbe: All folders
-search.a5c9713: All huddles
 search.54dd8f4: All installed agents & apps
 search.5a9131b: All invitations
 search.b72720e: All organizations
@@ -19962,6 +19958,7 @@ search.29d6f91: Choose reaction from anyone
 search.1dac63d: Choose reaction from you
 search.719ea39: Clear
 search.c043160: Clear all
+search.4122267: Clear filters
 search.67300d0: Clear search
 search.247fd63: Clear selection
 search.2305f59: Click the ⭐ star on any canvas or list to add it here for later.
@@ -20029,8 +20026,6 @@ search.8961153: Did you find what you were looking for?
 search.56a03a2: Direct Message with you
 search.9870d7d: Direct Message with {name}
 search.fc7f864: Direct message
-search.d345254: Direct message with {name}
-search.e7596a0: Direct messages
 search.9a7d4e0: Disable
 search.f4f4473: Disabled
 search.529dba0: Display as
@@ -20130,7 +20125,6 @@ search.3f66052: From
 search.2da47d9: From huddles
 search.8fa46b4: Frontline
 search.086158f: Give feedback
-search.aeb4d6f: Give it another try in a few minutes.
 search.b9065b7: Go to full search (CTRL G)
 search.b838323: Go to full search (⌘G)
 search.61dedcf: Good
@@ -20142,7 +20136,6 @@ search.4752a8c: Has a link
 search.84fd4e7: Has action
 search.9e28547: Has file
 search.4f08557: Has pin
-search.fed3a0a: Has unread replies
 search.308a882: Help me find a file
 search.7afa7ca: Help me find the channel(s). Try related terms or a broader search if needed.
 search.23b2035: Help me find the direct message(s). Try related terms or a broader search if needed.
@@ -20157,7 +20150,6 @@ search.9a3eb2d: Hide search history
 search.ac90094: Hot highlight
 search.9bdf032: Huddle AI Notes
 search.2e4c8c4: Huddle in {channelName}
-search.cfed893: Huddles
 search.eee102c: I had a general idea, but wasn’t sure it existed
 search.2d5b7b0: I had seen it before, but didn’t remember the details
 search.5d0abe6: I knew exactly what I was looking for and where it was
@@ -20265,7 +20257,6 @@ search.96836a4: Newest channel
 search.bc98198: Next
 search.d2f0cc5: Next result
 search.a6fd981: No agents or apps are available in this workspace.
-search.7fee04a: No direct messages match your search.
 search.c01dff5: No files in {sectionName} match “{query}”
 search.11afd03: No matches in this channel. <link>Search everywhere</link>
 search.df0c52e: No matches in this conversation. <link>Search everywhere</link>
@@ -20396,6 +20387,7 @@ search.37929a0: Reply in a thread
 search.c0cbe00: Request to Unlock AI Search
 search.eed6bfb: Required
 search.44c57ab: Reset
+search.39c90eb: Reset to default
 search.612e12d: Results
 search.f2d60b2: Results are sorted by relevance provided by each third party app
 search.cd2f489: Results feel off?
@@ -20438,7 +20430,6 @@ search.fae79ee: Search for canvases
 search.deb61df: Search for everything in one place. Connect all your work tools so the information you need is just one Slack search away.
 search.d03c9d7: Search for this type is not available yet.
 search.1bad8f5: Search groups
-search.a2132d3: Search huddles
 search.b3ab002: Search in DM ({shortcut})
 search.fcb367b: Search in channel
 search.5355946: Search in channel ({shortcut})
@@ -20498,7 +20489,6 @@ search.90e9899: Share your top Channels
 search.a5fe3b3: Shared by
 search.3764e18: Shared in
 search.f40ca84: Shared with me
-search.83454bd: Show all threads
 search.0bd80a1: Show as a left sidebar
 search.d94dfbe: Show fewer
 search.4c852b2: Show less
@@ -20537,7 +20527,6 @@ search.8d886c0: Something went wrong
 search.1f46378: Something went wrong generating an answer
 search.5e88600: Something went wrong searching {appName}
 search.d1c71ed: Something went wrong! Please try again in a few minutes.
-search.d0c8ec9: Something’s fishy! Slack can’t seem to load your threads.
 search.adc4e96: Sort
 search.1050c4a: Sort canvases
 search.ae492a0: Sort channels
@@ -20552,7 +20541,6 @@ search.e8a0fe9: Spreadsheets
 search.85a7de6: Star
 search.952f375: Start
 search.dc3c6d2: Start Over
-search.e0a80c8: Start a direct message
 search.ccdaf21: Start date (ex. {dateExample})
 search.a725020: State
 search.bae7d5b: Status
@@ -20570,9 +20558,7 @@ search.60b9e9d: Tableau Metric
 search.cb53e19: Talks about 
 search.090ec5f: Tasks
 search.f25b700: Templates
-search.14291f4: Tend to your threads
 search.7e81cc0: That’s it — thanks for taking the time!
-search.48eb45a: There was a problem loading direct messages
 search.c15eb1b: There was a problem searching Salesforce. Try again in a few minutes, or contact your administrator.
 search.3de21ba: There’s no channel to search here.
 search.b31315f: Things you visit will show up here
@@ -20595,7 +20581,6 @@ search.62198fb: Thread in {channel_name}
 search.ef2bfbe: Thread in {channel_name}: {thread_title}
 search.bb12e8a: Threads
 search.a59e054: Threads only
-search.00f4104: Threads you’re involved in will be collected right here.
 search.76031dd: Thursday
 search.d19ceca: Tip
 search.768e0c1: Title
@@ -20631,7 +20616,6 @@ search.c99407b: Untitled conversation
 search.8954a5c: Untitled item
 search.648291c: Use Slackbot to search Slack for relevant info
 search.3056b10: User Groups
-search.944b88d: VIP
 search.8dce170: Value
 search.0750f73: Very dissatisfied
 search.7b44610: Very satisfied
@@ -20639,7 +20623,6 @@ search.56b71e8: Videos
 search.69bd4ef: View
 search.a52fc2a: View all results
 search.36d9162: View all {totalCountStr} results
-search.acdf387: View app details
 search.21cffcf: View as dense
 search.12e66ad: View as detailed
 search.22829a6: View full search
@@ -20661,7 +20644,6 @@ search.2255523: What was your signature emoji?
 search.25ec046: What were you looking for in your last navigation?
 search.0de8d29: What would you like us to know?
 search.7352d96: When people assign tasks to you, you’ll track them here
-search.cbd3b34: When you reply to a conversation with a VIP, you’ll see the thread here.
 search.b8d9c3e: Whether year {currentYear} was great or a grind, we hope you’re feeling proud. Now, let Slackbot help you get a jump on year {nextYear} — you deserve a hand:
 search.525cada: Which best describes your last search?
 search.564f8c6: With
@@ -20681,14 +20663,12 @@ search.da24830: Yesterday
 search.905cb32: You
 search.3a425cd: You are previewing AI search
 search.70eecbc: You can search for information from this source right in Slack if you’d like.
-search.5caecd4: You don’t have any threads with VIPs
 search.abd3e82: You made it
 search.e5dac54: You made it!
 search.8556c96: You may want to adjust your search.<br></br><slackbotIcon></slackbotIcon> Or try asking <b>Slackbot:</b>
 search.e800137: You may want to try adjusting your filters.
 search.832f775: You may want to try different keywords or check for typos.
 search.adb24d0: You may want to try different keywords, check for typos, or adjust your filters.
-search.5c4f13e: You may want to try different keywords, check for typos, or adjust your filters. Slack can show up to 50 external results in search, so there might be results that match your search but aren’t shown here.
 search.a1df83a: You may want to try using different keywords, check for typos, or adjust filters.
 search.3f0684e: You may want to try using different keywords, check for typos, or adjust filters. Or try asking <b>Slackbot:</b>
 search.1548114: You may want to try using different keywords, checking for typos, or adjusting filters.
@@ -20704,7 +20684,6 @@ search.fc16780: Your closest collabs
 search.9826b2b: Your day, organized
 search.3f5ed76: Your navigation experience
 search.210ea0b: Your navigation query will be included with your survey responses to help Slack improve navigation.
-search.64bc097: Your one-on-one and group conversations show up here.
 search.6efa353: Your organization requires everyone to be in it, so no one misses important info.
 search.2b2f8b9: Your pull requests
 search.724b62a: Your search experience
@@ -20712,7 +20691,6 @@ search.ec823d5: Your search query will be included with your survey responses to
 search.a83e54b: Your signature emoji
 search.961334d: Your tasks and task lists
 search.737b20e: Your templates (internal)
-search.e077bfd: Your threads
 search.717e343: Your top MCP connectors
 search.48d58d1: Your workspaces
 search.8f82f9f: You’re about to forward AI-generated content. As a reminder, make sure you’re not forwarding sensitive info before sending because it may include info that not everyone has access to.
@@ -20752,6 +20730,7 @@ search.45d5eeb: {count, plural, =1 {# reply} other {# replies}}
 search.10e31fa: {count, plural, =1 {# result} other {# results}}
 search.ddc0da3: {count, plural, =1 {# result} other {# results}} found
 search.768f9e5: {count, plural, =1 {Direct} other {# messages from a direct}} message with {conversationName} on {date}:
+search.991279f: {count, plural, =1 {Filters, # applied} other {Filters, # applied}}
 search.f2c2800: {count, plural, =1 {From} other {# messages in}} {conversationName} in {workspaceName} on {date}:
 search.24e3b2c: {count, plural, =1 {From} other {# messages in}} {conversationName} on {date}:
 search.24663e6: {count, plural, =1 {From} other {# messages in}} {conversationName}, a shared channel, on {date}:
@@ -20768,7 +20747,8 @@ search.8951b81: {displayString} {count, plural, =1 {result} other {results}}
 search.5a588fb: {label}, Canvas
 search.7e06c85: {label}, Folder
 search.d37043d: {label}, List
-search.468ddec: {label}: {value}
+search.66071ef: {label}, {count} selected
+search.c4a0bf4: {label}, {summary}
 search.ae02600: {name} (Deactivated)
 search.fb39e42: {queryLabel} <b>{searchText}</b>
 search.b80ac7a: {replies} · last reply {ago}
@@ -22133,7 +22113,6 @@ signout.765500c: You’ll no longer be a member of this workspace. To rejoin, yo
 silent_sidebar.f030c3d: 1 hour
 silent_sidebar.2046e49: 2 hours
 silent_sidebar.31bbe88: 30 minutes
-silent_sidebar.1777f28: A new way to pause notifications
 silent_sidebar.8278b58: Continue to get notifications from VIPs
 silent_sidebar.081ae3f: Custom
 silent_sidebar.eb9a4bc: Date
@@ -22145,7 +22124,6 @@ silent_sidebar.625d25d: Enjoy the quiet time
 silent_sidebar.76fcc2a: Exit focus mode
 silent_sidebar.6d6d6f8: Focus mode preferences
 silent_sidebar.6877742: Focus mode started from your calendar. Notifications are paused.
-silent_sidebar.1b2d1be: Focus mode temporarily mutes your sidebar, pauses notifications, and lets people know you might be slow to respond.
 silent_sidebar.b00424b: Gaze up to the sky
 silent_sidebar.d72af42: May you avoid all distractions
 silent_sidebar.53e51bb: Notifications paused
@@ -22350,6 +22328,7 @@ singer.d2d135c: Choose a skill, then add your context.
 singer.130cd7f: Classic
 singer.0f82e1f: Clean sweep.
 singer.895ce74: Clear Status
+singer.4122267: Clear filters
 singer.1c18173: Clear skies ahead.
 singer.67bb417: Click Singer anytime to ask.
 singer.4b869a6: Click Singer anytime to ask. Here are a few to start with.
@@ -23787,6 +23766,7 @@ slack_connect.1055dea: Invitation no longer active
 slack_connect.9e0807e: Invitation not sent to
 slack_connect.614e86b: Invitation not yet sent to
 slack_connect.988ba74: Invitation sent
+slack_connect.edea330: Invitations to review
 slack_connect.2821ed1: Invite to DM
 slack_connect.8e710dc: Invited to
 slack_connect.65670d8: Invited to direct message:
@@ -23853,6 +23833,7 @@ slack_connect.69bd4ef: View
 slack_connect.efd8355: View All
 slack_connect.6a77416: View All Invitations
 slack_connect.23a6732: View message
+slack_connect.1345c48: View {count} more {count, plural, =1 {invitation} other {invitations}}
 slack_connect.dd90008: We noticed there are more Slack Connect channels in <strong>{remainingSuggestedWorkspacesCount, plural, =1 {# other workspace} other {# other workspaces}}</strong> than there are in this one. Do you want to add this channel to another workspace?
 slack_connect.6e288e7: We noticed there are more Slack Connect channels in your <strong>{suggestedWorkspaceName}</strong> workspace than there are in this one. Do you want to add this channel there instead?
 slack_connect.03b6629: Which workspace should this channel live in?
@@ -24555,6 +24536,7 @@ slackbot-ai.18fc177: (No content)
 slackbot-ai.2f1f27d: (No subject)
 slackbot-ai.1e70a9e: @Slackbot
 slackbot-ai.ac846e2: About {seconds}s left
+slackbot-ai.93ca308: Action plan · {date}
 slackbot-ai.61cc55a: Add
 slackbot-ai.44e578a: Add Task
 slackbot-ai.dd0e370: Add a task to have this agent run a prompt on a schedule.
@@ -24983,7 +24965,6 @@ slackbot-ai.dd9c8c1: You can’t add {canvasTitle}. Check that you can still vie
 slackbot-ai.a3d6efd: You can’t enter more than {maxLength} characters.
 slackbot-ai.ecfe725: You have unsaved changes that will be lost.
 slackbot-ai.78f2b9a: You need to update your permissions
-slackbot-ai.75c650a: Your action-plan
 slackbot-ai.3077ead: Your admin hasn’t made any app connectors available for Slackbot. Check back soon.
 slackbot-ai.329f3ea: Your calendar’s already connected, so here’s your day:
 slackbot-ai.b01bfc1: Your calendar’s connected, here’s your day:
@@ -27448,6 +27429,7 @@ team_creation.7ce01f6: Success!
 team_creation.07c7e76: That code’s no longer valid. <a>Request a new code</a> and try again.
 team_creation.a20f57d: There were too many attempts to submit an email address. Try again in a few minutes.
 team_creation.8a6783f: digit {inputIndex} of {numberOfInputs}
+team_creation_setup.78c44c5: Hi everyone. Here’s a space for our {channelName} conversations!
 team_picker.e27938a: &Finish signing in
 team_picker.b332843: &Leave
 team_picker.763c2eb: &Remove
@@ -27573,9 +27555,11 @@ threads.0162991: Choose this if you’d like your reply to post in the channel, 
 threads.2028d6b: Choose this if you’d like your reply to post in the main conversation, too
 threads.0906f92: Close search
 threads.cbbebee: Continue workflow
+threads.7e9d089: Couldn’t load thread
 threads.f79e1b5: Direct message with {count} others
 threads.281f84a: Edit thread name
 threads.70c9082: File sharing is turned off in external huddles.
+threads.2167778: Find in thread
 threads.4fc1e5b: Go online to get the latest threads.
 threads.1f273e8: Has new replies
 threads.34d8b60: Hide
@@ -27668,6 +27652,7 @@ threads.944b88d: VIP
 threads.53fb218: View comments
 threads.f8a3b35: View last reply {time_ago}
 threads.39eb5cd: View thread
+threads.6779c00: Viewing thread in {channel}
 threads.cbd3b34: When you reply to a conversation with a VIP, you’ll see the thread here.
 threads.c49a07d: When you turn replies off, new messages or emoji reactions can’t be added to the thread. You can turn replies back on at any time.
 threads.dd0b989: When you turn replies on, new messages or emoji reactions can be added to the thread. You can turn replies off at any time.
@@ -27722,8 +27707,6 @@ toast.bbfa773: Close
 today.854783f: <strong>Missing out on something?</strong> Ask Slackbot to edit your daily briefing.
 today.7cc1d08: A peek at your day
 today.a14a086: AI suggested to-dos are paused.
-today.028ec04: Add Huddle
-today.d8de514: Add huddle to talk with your team right in Slack
 today.243c942: Add messages or write your own to-dos, and get the satisfaction of checking them off your list. Saved is now a separate spot to store things for reference.
 today.140b367: Add to-do
 today.9ce55c1: Added by you
@@ -27776,7 +27759,6 @@ today.804eb5a: Good morning, {firstName}!
 today.c8a4874: Got It
 today.5b8027f: Got it
 today.75b8883: Guests ({numGuests})
-today.abc0ea9: Happening now
 today.68edd11: Head back to Home
 today.3534844: Hello, {firstName}!
 today.8fab06d: Hide past events
@@ -27860,12 +27842,10 @@ today.8d886c0: Something went wrong
 today.e61561a: Starred
 today.952f375: Start
 today.87588fb: Start Huddle
-today.db14bf2: Starting {timeAgo}
 today.e835f68: Stay in the loop on important conversations.
 today.2dacf65: Submit
 today.01d94f4: Summaries of your most important unreads.
 today.588c583: Summarize this meeting
-today.23e7c72: The best memories are sometimes created in the calmest moments
 today.d19ceca: Tip
 today.6ce08d6: To-dos
 today.acae6f6: To-dos is the new home for tasks
@@ -27904,8 +27884,6 @@ today.bc67a44: {count} selected
 today.7cd0ac6: {emoji} Action items you might have missed
 today.00a8132: {emoji} Agenda
 today.52f27c3: {emoji} Recent highlights
-today.d11d6cb: {eventTime}
-today.6229e1c: {eventTime} {isImHuddle, plural, =1 {with} other {in}} {channelName}
 today.6d806e6: {icon} Join {meetingName}
 today.d8f2daa: {otherMemberName} and {numMembersMinusOne, plural, =1 {# other is} other {# others are}} in the huddle
 today.c39c537: {otherMemberName} and {numMembersMinusOne} others are invited
@@ -28786,7 +28764,6 @@ view.adcfed3: Your templates
 view.732f940: Your two organizations are no longer connected.
 view.86a3db1: {app_name} has turned off direct messaging, so you won’t be able to respond to these messages.
 view.45f4a1c: {channel_or_group} was moved to another workspace.
-view.468ddec: {label}: {value}
 view.02612bf: {listTitle}, List template
 view.9af6499: {teamName} templates
 view.5f6c4fd: {totalUnreadHighlights, plural, =1 {# new item} other {# new items}}
