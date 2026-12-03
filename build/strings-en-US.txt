@@ -1504,7 +1504,6 @@ ai_apps.156b60d: About {agentName}
 ai_apps.bbd3e6e: About {appName}
 ai_apps.51b5c8d: Active in {count, plural, one {# channel or DM} other {# channels and DMs}}
 ai_apps.61cc55a: Add
-ai_apps.70e99c7: Add Agents
 ai_apps.2fd97f5: Add agent
 ai_apps.1f7f16d: Add an Agent
 ai_apps.5ce2e6f: Agent
@@ -1605,7 +1604,6 @@ ai_apps.bb1f603: Open {appName}
 ai_apps.1718e55: Open {name} agent
 ai_apps.5a281e6: Opening a sandbox signs you in with your confirmed email.
 ai_apps.3ae9cb0: Pin {name} to top bar
-ai_apps.28efb42: Pinned by admin
 ai_apps.86b41d6: Pinned by you
 ai_apps.9bef397: Pinned by your admin
 ai_apps.6fe36ed: Popular agents
@@ -1641,7 +1639,6 @@ ai_apps.ea86ba7: There aren’t any sidekicks matching your search criteria.
 ai_apps.196ce5f: There was a problem loading agents. Please try again.
 ai_apps.06245fe: This app hasn’t shared a privacy policy link. Contact the developer directly for more information.
 ai_apps.2b76d52: This tool uses generative AI, which can produce inaccurate or harmful responses. Review for accuracy and safety before using.
-ai_apps.35c58ac: Toggle all agents
 ai_apps.2c37bbe: Try these prompts:
 ai_apps.c21b577: Unpin {name}
 ai_apps.621521f: Untitled
@@ -1670,7 +1667,6 @@ ai_apps.2f2bbaa: {isConnecting, select, true {Connecting…} other {Connect}}
 ai_apps.a2629ba: {name}, pinned
 ai_apps.0c8333b: {sandboxName} and everything in it will be deleted. This can’t be undone.
 ai_apps.cc1489e: {used} of {max} used
-ai_apps.60a9601: {visible} of {total} Agents
 ai_workspace_setup.e450199:  Welcome to #{name}
 ai_workspace_setup.2e8bbf3: Advanced settings
 ai_workspace_setup.77dfd21: Cancel
@@ -2042,8 +2038,12 @@ app_details.1d06648: {appName} is installed on {teamName}
 app_details.2a4c7f0: ‘{appName}’ will be able to do
 app_details.96cb78d: ‘{appName}’ will be able to view
 app_dialog.b16c7ac: (optional)
+app_dialog.0997bad: Header Icon
 app_dialog.2dacf65: Submit
 app_dialog.ab90d9d: This field is required.
+app_dialog.26dc55d: We had some trouble connecting. <a>Try again?</a>
+app_dialog.38ffdb9: You can't enter more than {maxLength, plural, =1 {# character} other {# characters}}.
+app_dialog.d800655: You must enter at least {minLength, plural, =1 {# character} other {# characters}}.
 app_home.f0ee13e: Access restricted
 app_home.378cbbf: Learn More
 app_home.cce7155: Reload
@@ -2184,6 +2184,7 @@ app_view.77dfd21: Cancel
 app_view.bbfa773: Close
 app_view.2e02623: Continue
 app_view.9ce3bd4: OK
+app_views.26dc55d: We had some trouble connecting. <a>Try again?</a>
 app_views.e5b8f14: We had some trouble connecting. Please try again.
 apps.3ad0e36: Allow
 apps.bbfa773: Close
@@ -3330,9 +3331,7 @@ block_kit.a8690de: 😕 No member found
 block_kit.258833b: 😕 No member matches these keywords.
 block_kit.0ab6f42: 😕 No result
 block_kit.e6348d6: 😕 Nothing could be found.
-block_kit_renderer.8774147: Block selection cleared
 block_kit_renderer.912fc14: Divider
-block_kit_renderer.869b463: {count, plural, one {# block selected} other {# blocks selected}}
 bookmark-workflow-redirect.c00f2f3: Trying to bookmark a workflow?
 bookmark-workflow-redirect.ec0c5f5: Workflows have their own channel tab for even easier access.
 bookmark-workflow-redirect.9ba0ff8: preview of workflows tab
@@ -4610,7 +4609,7 @@ channel_details.833b3c6: There’s a few automations that will make your life ea
 channel_details.97d4661: They can read and reply in this conversation when mentioned.
 channel_details.9966ce4: They will also be able to add apps and workflows and will get an archived copy of the channel’s contents. <a>Learn more about permissions</a>
 channel_details.01f1ed3: They won’t be notified, and they can ask to join again.
-channel_details.4bcfe27: They’ll be added to {channelName} and see all of its messages and files.
+channel_details.48809d7: They’ll be added to {channelName} and can see its messages and files.
 channel_details.eb88b8a: This agent is already in the channel
 channel_details.dacc04a: This agent is not in the {workspace_name} workspace. Contact a Slack Admin to request they add it.
 channel_details.e0f7b05: This agent is temporarily unavailable, but should be back online soon.
@@ -9696,6 +9695,7 @@ files.9dbe7b6: List preview
 files.01321f8: List results
 files.061f885: List templates
 files.57c9502: Lists
+files.6f83d0f: Load more files and links from this huddle
 files.33ce417: Loading…
 files.46ac34a: Looks like you’re trying to add a Google Drive file — first you’ll need to connect <a-connect>Google Drive to Slack</a-connect>. Once your account is connected, you’ll be able to easily share files, see file previews, and even find your files later as you search in Slack. <a-learn>Learn more about using Google Drive in Slack</a-learn>.
 files.fc5a7bd: Looks like you’re trying to add a OneDrive file — first you’ll need to connect <a-connect>OneDrive to Slack</a-connect>. Once your account is connected, you’ll be able to easily share files, see file previews, and even find your files later as you search in Slack. <a-learn>Learn more about using OneDrive in Slack</a-learn>.
@@ -10807,6 +10807,7 @@ huddles.af74f7c: Copy
 huddles.2a4dc3f: Copy Huddle Link
 huddles.d4dc4ab: Copy huddle link
 huddles.15982c0: Couldn’t delete AI notes
+huddles.412d68c: Couldn’t load this huddle’s files and links
 huddles.d659abb: Couldn’t resume AI notes
 huddles.5a37c7f: Couldn’t start AI notes
 huddles.45500da: Couldn’t stop AI notes
@@ -11918,6 +11919,9 @@ ia4.c88696b: {todoCount, plural, =1 {# overdue to-do} other {# overdue to-dos}} 
 ia4.3438496: {todoCount, plural, =1 {# overdue to-do} other {# overdue to-dos}} and {notificationCount, plural, =1 {# unread notification} other {# unread notifications}}
 ia4.b66a9ff: {workspaceName}, has new messages
 ia4_peeks.08482ad: Dogfood
+ia4_peeks.7684b09: Past events
+ia4_peeks.6e28c84: See tomorrow
+ia4_peeks.9c93cef: See yesterday
 im_foreword.77dfd21: Cancel
 im_foreword.d6bc57a: Help your new teammate feel welcome. Share a channel where they can get to know the rest of the team.
 im_foreword.b3c8845: Image of a hand holding welcome card
@@ -13816,7 +13820,6 @@ menu.10dad62: Unstar channel
 menu.7c11f7e: Unstar conversation
 menu.419b007: View agent profile
 menu.02fc0cf: View agents & apps
-menu.acdf387: View app details
 menu.fa4fe5f: View channel details
 menu.da9ea9a: View channel insights
 menu.2c07fc7: View conversation details
@@ -13825,7 +13828,6 @@ menu.80b8479: View in Slack Marketplace
 menu.4d66568: View members
 menu.225220d: View paused workflows
 menu.b98795a: View profile
-menu.7f25898: View {quipLabel} details
 menu.d7a4841: Workflow
 menu.9dda926: Workflow options ready
 menu.ee43020: Workflows with Salesforce data
@@ -19408,7 +19410,6 @@ search.ec79d8b: I searched for messages about {query} and didn’t find any.
 search.5abddef: I searched for people matching {query} and didn’t find anyone.
 search.b36078b: I searched for {query} and didn’t find any results.
 search.adfb597: I was looking for something completely new to me
-search.83bdaa8: If you’re looking for an external file shared in Slack, heads up that search displays a max of 50.
 search.09e871c: Images
 search.aef3650: In
 search.334b838: In Activity
@@ -19660,7 +19661,6 @@ search.7649b74: Saved preferences
 search.a9d1682: Scroll to AI answer
 search.0dfd9b0: Scroll to Slackbot’s answer
 search.bce0641: Search
-search.10cd04a: Search Across Slack
 search.4bbd163: Search DMs
 search.97e32d1: Search DMs at {teamName}
 search.8a4c571: Search across people, channels, files, workflows, and more
@@ -19876,7 +19876,6 @@ search.56b71e8: Videos
 search.69bd4ef: View
 search.a52fc2a: View all results
 search.36d9162: View all {totalCountStr} results
-search.acdf387: View app details
 search.21cffcf: View as dense
 search.12e66ad: View as detailed
 search.22829a6: View full search
@@ -19921,8 +19920,8 @@ search.70eecbc: You can search for information from this source right in Slack i
 search.e5dac54: You made it!
 search.8556c96: You may want to adjust your search.<br></br><slackbotIcon></slackbotIcon> Or try asking <b>Slackbot:</b>
 search.e800137: You may want to try adjusting your filters.
-search.832f775: You may want to try different keywords or check for typos.
 search.adb24d0: You may want to try different keywords, check for typos, or adjust your filters.
+search.5c4f13e: You may want to try different keywords, check for typos, or adjust your filters. Slack can show up to 50 external results in search, so there might be results that match your search but aren’t shown here.
 search.a1df83a: You may want to try using different keywords, check for typos, or adjust filters.
 search.3f0684e: You may want to try using different keywords, check for typos, or adjust filters. Or try asking <b>Slackbot:</b>
 search.1548114: You may want to try using different keywords, checking for typos, or adjusting filters.
@@ -24076,7 +24075,7 @@ slackbot-ai.0efc2e6: Overview
 slackbot-ai.cd5d07c: PAUSED
 slackbot-ai.82a85ed: Pause task
 slackbot-ai.c7dfb6f: Paused
-slackbot-ai.96f608c: Pending
+slackbot-ai.25d1b4b: Pending approval
 slackbot-ai.0f6e252: Pending apps
 slackbot-ai.d06d555: Permissions
 slackbot-ai.5ef5732: Preparing your briefing…
@@ -25298,6 +25297,7 @@ slackforce.f41c0b0: To set up the Sales Tracker, I’ll add info about your pote
 slackforce.7e7fbc8: To:
 slackforce.01d44a1: Today’s agenda
 slackforce.eb05f65: Toggle {workflowTitle} notifications
+slackforce.f520bc9: Top of mind
 slackforce.ab7d7d7: Track the follow-ups, next steps and tasks that need doing to move your sales cycle forward.
 slackforce.7940363: Track your customer accounts together
 slackforce.cef2fe0: Try Again
@@ -25376,6 +25376,7 @@ slackforce.267dc60: Your team has a Salesforce integration to make viewing data 
 slackforce.f19e382: You’ll get its messages from now on.
 slackforce.de97cfe: You’ll need to upgrade your plan to access Sales Hub.
 slackforce.c14f755: You’ll need to upgrade your plan to be able to access this list.
+slackforce.f6037ce: You’re all caught up. New things that need you will show up here.
 slackforce.78d93b7: bcc: {bcc}
 slackforce.c0a5f83: cc: {cc}
 slackforce.a1f13b3: files
@@ -27008,6 +27009,8 @@ toast.bbfa773: Close
 today.854783f: <strong>Missing out on something?</strong> Ask Slackbot to edit your daily briefing.
 today.7cc1d08: A peek at your day
 today.a14a086: AI suggested to-dos are paused.
+today.028ec04: Add Huddle
+today.d8de514: Add huddle to talk with your team right in Slack
 today.243c942: Add messages or write your own to-dos, and get the satisfaction of checking them off your list. Saved is now a separate spot to store things for reference.
 today.140b367: Add to-do
 today.9ce55c1: Added by you
@@ -27060,6 +27063,7 @@ today.804eb5a: Good morning, {firstName}!
 today.c8a4874: Got It
 today.5b8027f: Got it
 today.75b8883: Guests ({numGuests})
+today.abc0ea9: Happening now
 today.68edd11: Head back to Home
 today.3534844: Hello, {firstName}!
 today.8fab06d: Hide past events
@@ -27143,10 +27147,12 @@ today.8d886c0: Something went wrong
 today.e61561a: Starred
 today.952f375: Start
 today.87588fb: Start Huddle
+today.db14bf2: Starting {timeAgo}
 today.e835f68: Stay in the loop on important conversations.
 today.2dacf65: Submit
 today.01d94f4: Summaries of your most important unreads.
 today.588c583: Summarize this meeting
+today.23e7c72: The best memories are sometimes created in the calmest moments
 today.d19ceca: Tip
 today.6ce08d6: To-dos
 today.acae6f6: To-dos is the new home for tasks
@@ -27185,6 +27191,8 @@ today.bc67a44: {count} selected
 today.7cd0ac6: {emoji} Action items you might have missed
 today.00a8132: {emoji} Agenda
 today.52f27c3: {emoji} Recent highlights
+today.d11d6cb: {eventTime}
+today.6229e1c: {eventTime} {isImHuddle, plural, =1 {with} other {in}} {channelName}
 today.6d806e6: {icon} Join {meetingName}
 today.d8f2daa: {otherMemberName} and {numMembersMinusOne, plural, =1 {# other is} other {# others are}} in the huddle
 today.c39c537: {otherMemberName} and {numMembersMinusOne} others are invited
@@ -27395,7 +27403,6 @@ trial_plan_choice.12e8686: unlimited apps
 trial_plan_choice.0f1645a: unlimited message history
 trial_slack_connect_awareness.4def890: As part of your trial, Admins can test features to customize Slack Connect for their team’s needs. <learnMoreLink>Learn more</learnMoreLink>
 trial_slack_connect_awareness.17fb08a: Bring both your teams into the same room
-trial_slack_connect_awareness.a9d3c6a: Create Slack Connect Channel
 trial_slack_connect_awareness.1a3457f: Create a Channel
 trial_slack_connect_awareness.a2b0a12: Find links to viewing channel requests, revoking invitations, and organization settings—all in one place.
 trial_slack_connect_awareness.378cbbf: Learn More
@@ -27408,15 +27415,12 @@ trial_slack_connect_awareness.351d0c4: Start a free trial to use channels with S
 trial_slack_connect_awareness.c273c43: Ta-da! Your trial’s started
 trial_slack_connect_awareness.ee58e2d: Try It Free
 trial_slack_connect_awareness.d2d54d6: Use Slack Connect for channels and loop everyone in to the conversation, no matter where they work. <learnMoreLink>Learn more</learnMoreLink>
-trial_slack_connect_awareness.dd13d22: Use Slack Connect for channels and loop everyone in to the conversation, no matter where they work. Give it a try while your team is on a trial.
 trial_slack_connect_awareness.a11cf63: With a free, {trialDuration}-day trial of a Slack’s Pro plan, you can work with external people not just one-on-one, but also as a team in channels. Give it a go — no credit card required.
 trial_slack_connect_awareness.015dbb7: With a free, {trialDuration}-day trial of a Slack’s Pro plan, you can work with external people not just one-on-one, but also as a team in channels. Give it a go.
 trial_slack_connect_awareness.126ef94: Work with entire teams outside {currentTeamName}
 trial_slack_connect_awareness.43e3d77: Work with entire teams outside {currentTeamName}. On a paid plan, you can use Slack Connect for channels — so you can loop everyone in to the conversation, no matter where they work.
 trial_slack_connect_awareness.b161484: Work with entire teams outside {currentTeamName}. Start a free trial to use channels with Slack Connect — so you can loop everyone in to the conversation, no matter where they work.
 trial_slack_connect_awareness.934ba19: Work with entire teams outside {currentTeamName}. Use Slack Connect for channels and loop everyone in to the conversation, no matter where they work.
-trial_slack_connect_awareness.5c36fa3: Work with entire teams outside {teamName}
-trial_slack_connect_awareness.9146bc1: You’re all set to start working with teams at other companies in channels. Want to do this later? Just go to Slack Connect in your sidebar to get started.
 trials.f402d1a: 1:1 external messages
 trials.d738853: AI conversation summaries
 trials.5faa154: AI file summaries
@@ -27903,6 +27907,7 @@ view.5f3c026: Facts used ({count})
 view.c8d7677: Feedback
 view.6ce6c51: Files
 view.eaa79f3: Files & directories
+view.4f13998: Files & links
 view.4bf0c7c: Find in channel
 view.30baa24: Folder
 view.19adc47: Folders

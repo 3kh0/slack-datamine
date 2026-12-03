@@ -344,6 +344,8 @@ conversations.inviteShared: channel, external_limited, tracking_id
 conversations.join: channel, request_in_background
 conversations.joinConnectedShared: invite_id, sig
 conversations.joinPendingShared: invite_id, sig
+conversations.joinRequests.approveAll: channel_id, run_in_background, until
+conversations.joinRequests.denyAll: channel_id, run_in_background, until
 conversations.joinRequests.list: channel_id, cursor
 conversations.kick: channel, user
 conversations.leave.recommendations: max_ts
@@ -608,6 +610,7 @@ media.reactions.remove: channel, file, message_timestamp, name, offset_ms
 meetings.processRecording: canvas_file_id, create_thread, file_id, meeting_title, notify_only, speaker_attribution
 meetings.removeChannel: meeting_id
 meetings.resolve: allow_create, event_link_id
+meetings.sharedContent.check: channel_id, meeting_ids
 meetings.update: channel_id, event_link_id, files, meeting_id
 meetings.usersetdata: event_link_id, insights_thread_ts, meeting_id, slackbot_thread_ts
 megaphone.journeys.dismiss: journey_key, notification
