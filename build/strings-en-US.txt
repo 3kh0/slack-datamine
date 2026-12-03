@@ -1504,6 +1504,7 @@ ai_apps.8d85c32: AgentExchange
 ai_apps.1261084: AgentExchange results
 ai_apps.2fb458a: Agentforce
 ai_apps.64acf7e: Agents
+ai_apps.5d49f85: Agents aren’t available to you
 ai_apps.ae810fe: All Salesforce Orgs
 ai_apps.b94d6cc: All agents
 ai_apps.22e3fb7: All workspaces
@@ -1644,6 +1645,7 @@ ai_apps.e59f2b8: You have used all your sandboxes. Delete one to create another.
 ai_apps.eb862e4: You may want to try adjusting search criteria.
 ai_apps.e800137: You may want to try adjusting your filters.
 ai_apps.08523fe: You or your organization have created the most agent sandboxes allowed this month.
+ai_apps.456fbfe: Your admin hasn’t allowed guests to use agents.
 ai_apps.964694b: Your org doesn’t have any agents yet
 ai_apps.7807e2f: Your organization cannot create agent sandboxes.
 ai_apps.844be88: Your organization has no room for more agent sandboxes.
@@ -5283,6 +5285,7 @@ channel_sidebar.37a25a1: Couldn’t update the section.
 channel_sidebar.3ac4864: Create a channel
 channel_sidebar.b2feca2: Create a new channel
 channel_sidebar.330c574: Create a section
+channel_sidebar.337d3f1: Create a section.
 channel_sidebar.7d3bd16: Created by me
 channel_sidebar.e00aa5d: Created {channelSection}.
 channel_sidebar.b93c63f: Currently in <span>Starred</span>
@@ -5482,6 +5485,7 @@ channel_sidebar.7654001: Removed {entityLabel} {entityType} from {channelSection
 channel_sidebar.d0c625b: Removed {item} from {section}.
 channel_sidebar.71c287d: Removed {numChannels, plural, =1{conversation} other {# conversations}} from {channelSection}.
 channel_sidebar.a0a74e2: Removed {numEntities, plural, =1{entity} other {# entities}} from {channelSection}.
+channel_sidebar.b9b51f6: Renamed to {channelSection}.
 channel_sidebar.c1ad1c4: Reset section
 channel_sidebar.4a197b0: Reset section changes
 channel_sidebar.299ef4a: Reset to Defaults
@@ -5624,7 +5628,6 @@ channel_sidebar.f9ecef2: shared channel
 channel_sidebar.8af56de: you
 channel_sidebar.6e201aa: {agentName} conversations
 channel_sidebar.879b0c2: {agentName} needs input
-channel_sidebar.6db181e: {authorName}: {preview}
 channel_sidebar.c2c005b: {badgeCount} unread {badgeCount, plural, =1 {invite} other {invites}}
 channel_sidebar.2d891d6: {channel}, failed to send message
 channel_sidebar.57c546d: {count, plural, =1 {# file} other {# files}}
@@ -9251,6 +9254,7 @@ file.140b367: Add to-do
 file.263194b: Added <b>{fileName}</b> as a <link>tab</link>
 file.9e7cd80: Adding <b>{fileName}</b> as a <link>tab</link>…
 file.310efbc: Ask Slackbot
+file.59b5d4d: Ask Slackbot about {fileTitle}
 file.430dc9d: Bookmark to channel
 file.4f32719: Canvas options
 file.dcf0784: Card options
@@ -9261,6 +9265,7 @@ file.97f5e28: Click to open in {appName}
 file.bbfa773: Close
 file.9cf188d: Collapse
 file.4da8906: Collapse heading
+file.dea8ddc: Collapse {fileTitle}
 file.50920a2: Convert to canvas
 file.9da6572: Converting to canvas
 file.883f2df: Copy image
@@ -9414,6 +9419,7 @@ file.f334cf9: View transcript
 file.89a286c: Workflow options
 file.870984d: {date} at {time}
 file.26d4d69: {name} (you)
+file.6c2a2fd: {title} deleted.
 file.7cbc1b0: ⌘ Click
 file.362e018: ⌘ Opt Click
 file-collection.50d6325: A-Z
@@ -9658,6 +9664,7 @@ files.a1ebff8: Delete list
 files.8e65b76: Delete skill
 files.3936c54: Delete skill set
 files.399bf72: Delete template
+files.ee4d875: Delete {fileName}
 files.441bda6: Deleted
 files.2424529: Deleted canvas
 files.3876d76: Deleted file
@@ -9841,6 +9848,7 @@ files.6e4a2bf: Remove list?
 files.e7eaff7: Remove section
 files.1bb5e48: Remove skill?
 files.3be626d: Remove to-do
+files.f628bfa: Remove {fileName} from message
 files.96d3ea5: Remove {name} from selection
 files.2163b58: Removed from message
 files.d01c223: Rename this section
@@ -10025,12 +10033,8 @@ files.976e5d8: {count, plural, =1 {# attachment} other {# attachments}}
 files.cdc180c: {count, plural, one {# skill selected} other {# skills selected}}
 files.870984d: {date} at {time}
 files.4de2953: {fileCount, plural, =1 {Attachment} other {# attachments}} available to download
-files.dec81d0: {fileCount, plural, =1 {File} other {# files}} available to download
-files.72e9b9d: {fileCount, plural, =1 {Remove file} other {Remove files}}
 files.e43f4df: {fileCount, plural, =1 {Toggle attachment} other {Toggle # attachments}}
-files.5b5ef81: {fileCount, plural, =1 {Toggle file} other {Toggle # files}}
 files.917fbf2: {fileCount, plural, =1 {attachment} other {# attachments}}
-files.f3edea8: {fileCount, plural, =1 {file} other {# files}}
 files.3a22e95: {fileName}, {fileType}, {fileAltText}.
 files.903ee9d: {fileName}, {fileType}.
 files.8209404: {fileType}
@@ -10829,7 +10833,6 @@ huddles.c775a48: Automatic AI notes and transcription are on in all huddles in {
 huddles.caec1e5: Automatic AI notes are on in all huddles in {channelDisplayName}.
 huddles.a1c3d76: Automatic transcription is on in all huddles in {channelDisplayName}.
 huddles.b52b36b: Back
-huddles.f9b0334: Back to grid
 huddles.be7e10d: Bad
 huddles.3f16022: Be right back
 huddles.15f4023: Be there soon
@@ -10850,6 +10853,7 @@ huddles.02ebb90: Can’t access microphone
 huddles.62240de: Can’t be invited to channel
 huddles.e2b9fe7: Can’t join the huddle
 huddles.1201f5b: Captions
+huddles.aeea6ef: Captions have been turned on.
 huddles.879f0b1: Channel
 huddles.466a509: Channel suggestions
 huddles.18e03e2: Channels
@@ -10983,12 +10987,10 @@ huddles.31341c6: Header
 huddles.47f3dab: Heading to another meeting
 huddles.5d977f5: Heads up — this huddle began in a private conversation, so you won’t be able to see messages sent in thread.
 huddles.99f9bf6: Hearts
-huddles.b54f0ae: Hide canvas
 huddles.a7ed2d5: Hide thread
 huddles.b1a5954: High
 huddles.70f8bb9: Home
 huddles.0234bb6: Host a team brainstorm from anywhere
-huddles.7d52c67: How is your huddle?
 huddles.1f29fd6: How was the audio and video?
 huddles.a0767c2: Huddle
 huddles.9bdf032: Huddle AI Notes
@@ -11178,7 +11180,6 @@ huddles.8c0c97b: Other media options
 huddles.b3cb3a7: Others couldn’t hear me
 huddles.f4d6b59: Outlook
 huddles.fc23278: Outlook Calendar
-huddles.ebb05a6: Page {pageNumber}
 huddles.a279d13: Page {pageNumber} of {totalPages}, View next page
 huddles.c8c6c7a: Page {pageNumber} of {totalPages}, View previous page
 huddles.cd56e08: Participants
@@ -13738,8 +13739,6 @@ menu.c0774ce: Browse apps
 menu.2190a3b: Browse channels
 menu.124c499: Browse external connections
 menu.524932e: Browse files
-menu.057d9b3: By most recent
-menu.d3a672b: By most recent (Default)
 menu.7bd6043: Canvas details
 menu.c1ecc60: Change to a private channel
 menu.c24b99e: Channel details
@@ -13832,7 +13831,6 @@ menu.c1bfe35: Mute all conversations
 menu.3a4727a: Mute channel
 menu.d261547: Mute conversation
 menu.ec5a2c9: Muted conversations
-menu.a22cfe2: New activity within the last 3 days
 menu.09c8ea4: New activity within the last 30 days
 menu.a388818: New window
 menu.522fe5b: No messages in at least 30 days
@@ -16977,7 +16975,6 @@ prefs.f03b60f: Beta
 prefs.30fdbdc: Blend <strong>Window background</strong> and <strong>Selected items</strong> colors together in window backgrounds.
 prefs.680158c: Blurs sensitive content when you share your screen.
 prefs.a83a52c: Bring emails into Slack
-prefs.057d9b3: By most recent
 prefs.b6803af: Calendar notifications
 prefs.3284641: Can be reordered, but not turned off.
 prefs.77dfd21: Cancel
@@ -18640,11 +18637,8 @@ quip_shortcut_handlers.05535ec: summary
 quip_shortcut_handlers.12dea96: user
 quip_view.b5bb2f9: Canvas Actions
 quip_view.bbfa773: Close
-quote_reply.83a5624: Attachment
-quote_reply.50e19fd: Image
 quote_reply.f247ef5: Quote removed
 quote_reply.99d615e: Remove quote reply
-quote_reply.0424f6e: Table
 quote_reply.d7600d9: Unknown author
 r2p_upvote.7ba5b73: I Want More
 r2p_upvote.f64cb9f: I Want This
@@ -19378,6 +19372,7 @@ search.64acf7e: Agents
 search.2e98813: Agents & Apps
 search.0124bb7: Agents & tools
 search.d377104: Agents and apps
+search.b47983c: Agents aren’t available to you. Your admin hasn’t allowed guests to use agents.
 search.6a72085: All
 search.edaa72a: All MCP connectors
 search.b94d6cc: All agents
@@ -21748,6 +21743,7 @@ singer.1d788ea: Arc Lamp, $54
 singer.98d3f67: Arc · $54 · 4.7★
 singer.2621c6f: Archive
 singer.e4ad77c: Archive #{channel}?
+singer.b4c98f3: Archive the channel
 singer.eddc813: Archived
 singer.567e73a: Are you still on this? Tell me where you’re stuck.
 singer.7c858af: As of {time}
@@ -21822,7 +21818,6 @@ singer.5625817: Can’t turn that recording into text. Try speaking again or typ
 singer.2a7e4be: Card stack
 singer.885b7b6: Cards from Singer
 singer.131cf57: Catch me up
-singer.fad94e1: Catch me up on these unread updates. Highlight what needs my attention and link to the messages. Keep it brief.
 singer.8703a74: Catch up
 singer.7534779: Catching up
 singer.d907d11: Change it…
@@ -21884,8 +21879,10 @@ singer.61abb0c: Computer audio is unavailable. Recording your mic only.
 singer.66b2c0b: Computer audio is working.
 singer.87c3324: Concise
 singer.04a2122: Confirm
+singer.7b479a8: Confirm archive
 singer.25aca65: Confirm merge
 singer.834b2bb: Confirm stop
+singer.8655be2: Confirm the press
 singer.b65463c: Connect
 singer.704c3a4: Connect GitHub so Speck can open the PR as you. Speck can start without it.
 singer.bd8efdc: Connect an account to continue
@@ -22099,6 +22096,8 @@ singer.d98add1: Invite people to your huddle
 singer.3326258: Invited guest
 singer.7573b84: Invited member
 singer.fc20456: It didn’t start. Your words are still here.
+singer.eb4cd82: It keeps the branch and its commits. Anyone in the channel sees who stopped it.
+singer.5c04227: It leaves everyone’s sidebar. You can unarchive it in Slack.
 singer.2bc46a7: It may have started. Check your Speck tasks before you start another.
 singer.e727da6: It may still be on.
 singer.ecdda59: Item
@@ -22165,9 +22164,11 @@ singer.868881e: Look Further Back
 singer.01d1180: Look at you go.
 singer.633201e: Look into this.
 singer.f71edd8: Lovely!
+singer.6535edc: Make larger
 singer.8b8ec14: Make me a kanban board of my open asks in Slack
 singer.ecb7e36: Make panel larger
 singer.7769590: Make panel smaller
+singer.3276836: Make smaller
 singer.f03a88b: Manage in huddle
 singer.4b38b55: Mark Unread
 singer.1b83163: Mark all as read
@@ -22296,7 +22297,6 @@ singer.3f8b4e0: Nothing left in Activity.
 singer.199afe0: Nothing moves until you do.
 singer.3298bd1: Nothing new needs you right now.
 singer.373df07: Nothing new right now.
-singer.5a2f5ac: Nothing to chart yet
 singer.cb02233: Nothing to see here
 singer.6146165: Nothing to see. Yet.
 singer.c67a89d: Nothing turned up
@@ -22360,7 +22360,6 @@ singer.6915f76: Pausing…
 singer.e46248a: Peaceful in here.
 singer.96f608c: Pending
 singer.b37554f: People
-singer.eb78686: Percent of total
 singer.77064d5: Phone
 singer.62c00ac: Pick a look
 singer.9c91841: Pin
@@ -22461,7 +22460,9 @@ singer.b2df8a0: Resume notifications
 singer.fa7f141: Resume recording
 singer.ab0bec1: Resuming…
 singer.9f5cd8a: Retry
+singer.8e1d80e: Return to the notch after
 singer.1939fc6: Return to the notch when idle
+singer.d2d8541: Return to the top center after 5 minutes. Turn off to keep Singer where you put it. You can still drag it to the notch.
 singer.e29a79f: Review
 singer.d49825d: Review and edit before sending
 singer.657d274: Review in Chat
@@ -22530,8 +22531,6 @@ singer.dec6e32: Shipped
 singer.d97d1ee: Show
 singer.a82b2d5: Show More Skills
 singer.cf0f51d: Show New Activity
-singer.11071cf: Show as chart
-singer.ef38f0f: Show as table
 singer.4c852b2: Show less
 singer.ded0a5d: Show me
 singer.9bfd43e: Show message text when your Slack privacy settings allow it.
@@ -22585,6 +22584,7 @@ singer.09a52d3: Soft and thoughtful.
 singer.cc8baf8: Some audio didn’t transcribe.
 singer.0488529: Some audio didn’t transcribe. Live answers may have gaps.
 singer.ec41d26: Some cards update on their own. The island shows what Singer is working on, so you can keep going.
+singer.f56c292: Some files couldn’t be attached.
 singer.d591a93: Some files couldn’t be attached. Check the message and try again.
 singer.48f88ac: Something else
 singer.81d81f0: Sometimes, it’s easier to say it.
@@ -22620,6 +22620,7 @@ singer.a1dfca0: Start voice ask
 singer.8a84900: Start, current step
 singer.dda6cce: Start, locked until your note is verified
 singer.7725e05: Starting
+singer.710f840: Starting in {repo}.
 singer.81efe7d: Starting recording. Meeting controls
 singer.4ad461a: Starting. Meeting thread opened.
 singer.e5f5809: Starting…
@@ -22634,6 +22635,8 @@ singer.46511a4: Still listening.
 singer.e2b6f61: Still respects Slack’s Do Not Disturb and VIP settings.
 singer.fc3bb0e: Still waiting for Slackbot. Your message is saved here.
 singer.9e25347: Stop
+singer.df33b80: Stop Speck?
+singer.bf2a4af: Stop Speck…
 singer.80c5e79: Stop Task
 singer.962101f: Stop and hide
 singer.ee0d9dc: Stop recording
@@ -22668,6 +22671,7 @@ singer.7c798d5: Talk to Singer
 singer.8b41273: Talk to Slackbot is using your mic.
 singer.1a6ba58: Talk with Slackbot
 singer.2151950: Tap and say it
+singer.82d8143: Task actions
 singer.1cc0805: Task output
 singer.090ec5f: Tasks
 singer.31f2ce0: Tell me about this window.
@@ -22724,6 +22728,9 @@ singer.ca62995: Try a reaction.
 singer.042c862: Try again
 singer.f49de84: Try attaching a window
 singer.84d41ec: Try it with your voice
+singer.e5bcc3c: Tuck away
+singer.2a49050: Tuck into the task notification
+singer.52188b5: Turn off to keep Singer where you put it. You can still drag it to the notch.
 singer.fb53790: Turned off in System Settings
 singer.3deb745: Type
 singer.62e8cdf: Type it instead
@@ -22745,7 +22752,6 @@ singer.05dc73d: Use Draft
 singer.eed023d: Use My Mic Only
 singer.b75e1f6: Use This Huddle
 singer.3bb3465: Use a Screenshot Instead
-singer.352af95: Use the arrow keys to move between items, and Enter to ask about one.
 singer.9c7b544: User group
 singer.944b88d: VIP
 singer.b61e603: VIP activity
@@ -22836,7 +22842,6 @@ singer.6a94b2a: Your note is in this screenshot. Confirm and Start Listening is 
 singer.c147c29: Your notes are ready
 singer.b0194a7: Your notes are saved in a Slack canvas.
 singer.c400a94: Your notes will be ready in a few minutes.
-singer.36d923a: Your private conversation with {agent} is ready
 singer.85da834: Your recording has stopped. Slack is transcribing the audio and preparing your canvas.
 singer.60b3ab6: Your sign-in was saved for future tasks.
 singer.541f836: Your skills
@@ -22882,16 +22887,16 @@ singer.e553892: {count, plural, =1 {# other} other {# others}}
 singer.2f9a86c: {count, plural, =1 {# person} other {# people}}
 singer.45d5eeb: {count, plural, =1 {# reply} other {# replies}}
 singer.10e31fa: {count, plural, =1 {# result} other {# results}}
-singer.8523147: {count, plural, one {# day ago} other {# days ago}}
+singer.a2c41f9: {count, plural, one {# change since {time}} other {# changes since {time}}}
 singer.0549682: {count, plural, one {# more} other {# more}}
 singer.808dc33: {count, plural, one {# new activity item} other {# new activity items}}
 singer.da61d4b: {count, plural, one {# other} other {# others}}
 singer.4492438: {count, plural, one {# task update} other {# task updates}}
+singer.162ce25: {count, plural, one {# update in Activity} other {# updates in Activity}}
 singer.f1388c2: {count} min ago
 singer.fdc6966: {count} new
 singer.98a8d2b: {head} → {base}
 singer.a7ea830: {hours}h {minutes}m
-singer.ae7ba37: {label}. {prompt}
 singer.09a22c2: {minutes} min
 singer.b1603e9: {minutes}m
 singer.f776ba3: {name}, {when}: {text}
@@ -22901,7 +22906,6 @@ singer.bd51187: {score, plural, one {# point} other {# points}}
 singer.a22da57: {status} until {date}
 singer.8d3026c: {timeRange} · {provider}
 singer.797dfd0: {time} local time
-singer.19b6d8b: {time} · {count, plural, =0 {nothing open} one {# open} other {# open}} · worst {severity}
 singer.a054d47: {title}, {date}
 singer.97f52ce: {title}. {author}. {status}. Open conversation
 singer.ce07618: {total} passed
@@ -25505,6 +25509,7 @@ slackforce.60e7e80: Sync list
 slackforce.81131f4: Taking you there in {countdown}…
 slackforce.8218eb8: Taking you to the Sales Tracker now…
 slackforce.7bb0ddf: Task
+slackforce.82d8143: Task actions
 slackforce.1999ee3: Task marked complete.
 slackforce.090ec5f: Tasks
 slackforce.1b8b2f5: The <b>#{recordName}</b> channel will not be impacted. The channel can be archived or renamed by one of its channel managers.
@@ -26055,8 +26060,13 @@ stories_av.2c08c46: Audio clip from {memberName}
 stories_av.3d4c644: Audio playing in docked player
 stories_av.8752778: Audio recorder
 stories_av.b52b36b: Back
+stories_av.b843da0: Background effect is off because blur and backgrounds aren’t available on this device.
+stories_av.d58c8f6: Background effect is off because hardware acceleration is turned off in your preferences.
+stories_av.74747d8: Background effect is off because your organization turned off hardware acceleration.
 stories_av.be7e10d: Bad
 stories_av.900aa99: Blur
+stories_av.fc5bc1f: Blur and backgrounds aren’t available on this device.
+stories_av.463068a: Blur and backgrounds need hardware acceleration, which your organization has turned off.
 stories_av.52de9ca: Blur background
 stories_av.4da9c9a: Camera
 stories_av.77dfd21: Cancel
@@ -26150,11 +26160,13 @@ stories_av.cb0f445: Missing words or phrases
 stories_av.a1e34f9: More actions
 stories_av.0f09734: Mute
 stories_av.166ad4b: Mute volume
+stories_av.ebb1e83: Needs hardware acceleration
 stories_av.eee2be0: New!
 stories_av.bc98198: Next
 stories_av.49ed495: Next media item
 stories_av.5fee482: No transcript available
 stories_av.6eef664: None
+stories_av.001a53b: Not available on this device
 stories_av.7d5e6fc: Not what you expected? <feedback>Give feedback</feedback> or <language>change language</language>
 stories_av.459812b: Oops! Something went wrong
 stories_av.f03b6f6: Open in
@@ -26255,6 +26267,7 @@ stories_av.f35dec5: Upload image
 stories_av.d921a79: Uploading…
 stories_av.ada331d: Use arrow keys to move the docked player between corners
 stories_av.bc17c1f: Video
+stories_av.40a91e4: Video blur and backgrounds require hardware acceleration. <link>Enable it in your preferences</link>, then restart Slack.
 stories_av.0b22d3c: Video clip
 stories_av.8ad3400: Video clip from {memberName}
 stories_av.ba2ebb8: Video playing in docked player
@@ -29243,6 +29256,7 @@ workflow_builder.f3d4d2f: Failure alerts
 workflow_builder.6925b79: Failure alerts become available once this workflow is published by someone who has them.
 workflow_builder.97cdbdc: False
 workflow_builder.ae31ad5: Featured
+workflow_builder.5585dcf: Featured workflow steps
 workflow_builder.c326a46: Field
 workflow_builder.d2a01cc: Field type
 workflow_builder.b1567f0: Fields to update
