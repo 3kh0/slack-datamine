@@ -1044,6 +1044,8 @@ agents.1748943: Agents for {skillName}
 agents.6a72085: All
 agents.b94d6cc: All agents
 agents.5a6f43a: All sidekicks
+agents.6ca5530: An admin deactivated this skill, so Slackbot won’t use it.
+agents.697f53d: An admin deactivated this skill, so Slackbot won’t use it. You can still edit it to fix the issue, then ask an admin or Skill Manager to reactivate it.
 agents.3331cd8: Analyzing…
 agents.1d9663e: Anyone with this link can add a copy of {skill} to their own Slackbot, including people outside your organization. You can revoke the link later.
 agents.8b89522: Anything else you want to add?
@@ -1238,8 +1240,12 @@ agents.a817d7e: Prompt
 agents.797cf15: Prompt for {agentRealName}
 agents.071b825: Prompts that start with a slash command can’t be shared
 agents.7bba1f0: Putting it all together…
+agents.b0c4512: Reactivate Skill
+agents.51088cc: Reactivating skill
+agents.1679e6f: Reactivation Requested
 agents.20c7c55: Ready
 agents.99a016f: Reason for deactivating
+agents.f147508: Reason: {reason}
 agents.76eec76: Recent
 agents.202fbc0: Recent agents
 agents.5f0500c: Recently updated
@@ -1249,6 +1255,7 @@ agents.304b14b: Remove file
 agents.33d3066: Remove from Slackbot
 agents.f2b5df5: Remove {fileName}
 agents.c551b66: Report to Slack
+agents.b67e629: Request Reactivation
 agents.64f4f2c: Review these links before making a copy. Be cautious with unfamiliar websites or unexpected destinations.
 agents.dfb674a: Reviewing findings…
 agents.0be7207: Revoke
@@ -1265,6 +1272,7 @@ agents.1a6a5ba: Searching…
 agents.72b68db: See {agentName}’s info, sessions, and settings
 agents.2311486: Send prompt
 agents.4b5e201: Send to {agentName}
+agents.b13d58b: Sending request
 agents.e11e37a: Sessions
 agents.c7f73bb: Settings
 agents.09ca55c: Share
@@ -1300,6 +1308,7 @@ agents.0bf3639: Slackbot skill
 agents.89f84c0: Slackbot skills aren’t available in this workspace, so this skill can’t be added.
 agents.419e9c4: Slackbot will use these skills to respond to relevant prompts.
 agents.698a7e6: Slackbot will use this skill to respond to relevant prompts.
+agents.d9e043a: Slackbot won’t use it for anyone. Any admin or Skill Manager can reactivate it.
 agents.3193ebe: Something went wrong creating this prompt.
 agents.e7316cb: Start a conversation with an agent
 agents.be763e9: Stats
@@ -1317,6 +1326,7 @@ agents.9d88040: This prompt uses skills you haven’t added yet. Add them to you
 agents.bfbf203: This skill is already back on.
 agents.f69b286: This skill is already on for another agent. Turn it off there first.
 agents.c7f7d56: This skill is built by Slack.
+agents.391317c: This skill is deactivated
 agents.69b6aef: This skill is from outside your organization and hasn’t been verified by Slack.
 agents.9ee3f4c: This skill may no longer be available, or the link may be incorrect.
 agents.580230d: This skill works best with these integrations. Connect them to get the full experience.
@@ -10049,6 +10059,7 @@ flexpane.1e80870: Expand view
 flexpane.1c59135: Primary view actions
 flexpane.95d06fe: Secondary view actions
 flexpane.a09052c: View options
+flexpane.6d95836: You do not have access to this channel
 form.f4e1241: No items
 form.47719d7: No items matched <strong>{filterQuery}</strong>
 form.6e913a6: Search workspaces
@@ -11298,6 +11309,7 @@ huddles.8d007ad: They can join the huddle, but since you are not allowed to invi
 huddles.de7e3ec: They can join the huddle, but since you are not allowed to invite people from {org} to this channel, they won’t be able to see messages or reply to the thread.
 huddles.5705659: They can join the huddle, but since you are not allowed to invite people to this channel, they won’t be able to see messages or reply to the thread.
 huddles.f355747: They will be disconnected right away and won’t be able to rejoin this huddle.
+huddles.908146d: This conversation is private
 huddles.ba86d6f: This huddle already has as many agents as it allows. Try again after one leaves.
 huddles.21d6e3c: This huddle already has {maxAmount} people, which is the maximum allowed.
 huddles.26a663d: This huddle couldn’t be set up
@@ -11477,6 +11489,7 @@ huddles.86b9c33: You missed a huddle
 huddles.3965b5b: You were in the huddle by yourself for {duration}. A nice, meditative session {emoji}
 huddles.3ab8f71: You were in the huddle by yourself for {duration}. A nice, meditative session.
 huddles.4cc33fb: You were in the huddle by yourself for {duration}. A nice, meditative session. Notes have been added to {channelCanvasLabel}.
+huddles.3612bf9: You`re seeing this conversation because you were in a calendar huddle, but there is no content here! This is our mistake. Please let us know how you got here.
 huddles.ccd4132: Your calendar, in Slack
 huddles.e9a15d7: Your camera can`t currently be used with Slack. Try switching to a different camera.
 huddles.8d19d70: Your camera is unavailable. Make sure it`s connected and that you`ve granted permission to share video with Slack.
@@ -16480,134 +16493,27 @@ page_client.9f5cd8a: Retry
 page_client.f1ec2b1: Show in Finder
 page_client.3f7c503: View all downloads
 page_client.f463ac5: You can’t download a canvas, but you can always <a>find them saved</a> in Slack
-page_pricing.9f1bcea: 1 - 15
-page_pricing.1da6c47: 1-800-522-7997
-page_pricing.d975ce2: 1001+
-page_pricing.92767dc: 101 - 500
-page_pricing.7fc1be7: 16 - 100
 page_pricing.f402d1a: 1:1 external messages
 page_pricing.0ae406f: 1:1 meetings
-page_pricing.c78acfa: 501 - 1000
 page_pricing.4a275f9: 90 days of message history
 page_pricing.d738853: AI conversation summaries
-page_pricing.d1f92d7: Alabama
-page_pricing.7288f7f: Alaska
-page_pricing.1dc61b1: Alberta
-page_pricing.104fd3f: Arizona
-page_pricing.2f717ff: Arkansas
-page_pricing.fc5ee47: British Columbia
-page_pricing.207852c: By registering, you confirm that you agree to the processing of your personal data by Salesforce as described in the <a>Privacy Statement</a>.
-page_pricing.84e465a: By submitting this form, you acknowledge and agree that your personal data may be transferred to, stored, and processed on servers located outside of the People’s Republic of China and that your personal data will be processed by Salesforce in accordance with the <a>Privacy Statement</a>.
-page_pricing.7448ca3: CXO
-page_pricing.cf386e5: California
-page_pricing.d288179: Colorado
-page_pricing.7a19949: Company
-page_pricing.ec4da38: Connecticut
 page_pricing.7a0a9bd: Contact Sales
-page_pricing.eab0e95: Contributor
-page_pricing.d523ebb: Country
-page_pricing.5861e4e: Delaware
-page_pricing.12a447b: Director
-page_pricing.84add5b: Email
 page_pricing.cba3a11: Enterprise search
-page_pricing.b6ea992: First Name
-page_pricing.7e568a9: First name
-page_pricing.30c2d05: Florida
 page_pricing.d790b40: Frequently Asked Questions
-page_pricing.9113c6c: Georgia
 page_pricing.7e835f6: Get more information on <a1>billing at Slack</a1> and <a2>Slackbot Plan limits</a2>.
 page_pricing.f3cc9fa: Group external messages
 page_pricing.801d002: Group meetings
-page_pricing.a1be950: Hawaii
-page_pricing.4c8ef27: Hi {teamName}
-page_pricing.d3a5a98: I agree to the <a1>Privacy Statement</a1> and to the <a2>handling of my personal information</a2>. In particular, I consent to the transfer of my personal information to other countries, including the United States, for the purpose of hosting and processing the information as set forth in the Privacy Statement.
-page_pricing.18334cc: Idaho
-page_pricing.31b9d2e: Illinois
-page_pricing.5d00be2: Indiana
-page_pricing.08a48bb: Iowa
-page_pricing.e157e1a: I’m interested in adding Slack to my current Salesforce contract to use it for Salesforce Channels
-page_pricing.48303ff: Kansas
-page_pricing.e3b665d: Kentucky
-page_pricing.863cb39: Last Name
-page_pricing.adec36a: Last name
-page_pricing.f2c3516: Let’s connect you with our sales team
-page_pricing.b158e01: Louisiana
-page_pricing.8dc0244: Maine
-page_pricing.babe305: Manager
-page_pricing.c1a3864: Manitoba
-page_pricing.1ac1075: Maryland
-page_pricing.d429907: Massachusetts
-page_pricing.5110b35: Michigan
-page_pricing.60590f7: Minnesota
-page_pricing.cba2673: Mississippi
-page_pricing.d961c47: Missouri
-page_pricing.8d274fd: Montana
 page_pricing.d6cad72: More questions? Let us help. <a>Contact Us</a>.
 page_pricing.0f2ce57: Multiple SAML configurations
-page_pricing.e9c60bb: Nebraska
-page_pricing.b93191c: Nevada
-page_pricing.33db135: New Brunswick
-page_pricing.4faca66: New Hampshire
-page_pricing.4b17329: New Jersey
-page_pricing.596d311: New Mexico
-page_pricing.3dddf7f: New York
-page_pricing.2614186: Newfoundland
-page_pricing.8ddbb9f: North Carolina
-page_pricing.3de75cf: North Dakota
-page_pricing.030782b: Northwest Territories
-page_pricing.59a057a: Nova Scotia
-page_pricing.1ecc658: Nunavut
-page_pricing.d318c17: Ohio
-page_pricing.86daa48: Oklahoma
-page_pricing.f9f742e: Ontario
-page_pricing.75dd53a: Oops! That looks like an invalid email address.
-page_pricing.bb062e3: Or give us a call
-page_pricing.07719ac: Oregon
-page_pricing.dff756e: Pennsylvania
-page_pricing.8961d3b: Phone number
-page_pricing.c08e1ad: Please enter a valid phone number.
-page_pricing.1850ae3: Please enter your comment.
-page_pricing.b365410: Please enter your company name.
-page_pricing.7311e71: Please enter your first name.
-page_pricing.1e148cc: Please enter your last name.
-page_pricing.58d2ec9: Please enter your phone number.
-page_pricing.c61a2c3: Please provide an email.
-page_pricing.dd256f1: Please select your company size.
-page_pricing.cc54c97: Please select your country.
-page_pricing.7a8cf79: Please select your role.
-page_pricing.b9d775f: Please select your state.
-page_pricing.c5d072a: Prince Edward Island
-page_pricing.51603ed: Quebec
-page_pricing.26da45e: Rhode Island
-page_pricing.c3f104d: Role
 page_pricing.754843b: SAML-based single sign-on
-page_pricing.59faf25: Saskatchewan
 page_pricing.a018d39: Slackbot (personal AI companion)
-page_pricing.48faa2a: Sorry! Something went wrong. Please try again.
-page_pricing.ac6a600: South Carolina
-page_pricing.d9a46c5: South Dakota
 page_pricing.0852122: Start with Business+
 page_pricing.20ffc4d: Start with Pro
-page_pricing.a725020: State
-page_pricing.2dacf65: Submit
-page_pricing.f709a1b: Success! You’ll hear back from us soon.
-page_pricing.1f4d4cf: Tennessee
-page_pricing.98125dc: Texas
 page_pricing.dfe8d5f: Unlimited app integrations
 page_pricing.f0b81df: Unlimited message history
 page_pricing.a6f47e0: Upgrade
 page_pricing.935af2c: Upgrade Now
 page_pricing.c8ad87f: Upgrade to {planName}
-page_pricing.2ff606f: Utah
-page_pricing.f255860: VP
-page_pricing.835aef5: Vermont
-page_pricing.027fb4b: Virginia
-page_pricing.a27a664: Washington
-page_pricing.f59b051: West Virginia
-page_pricing.52b2489: Wisconsin
-page_pricing.ed190c7: Wyoming
-page_pricing.bf963a0: Yes, I would like to receive marketing communications about the Salesforce family of companies' products, services, and events. I can unsubscribe at any time.
-page_pricing.581b4de: Yukon
 page_pricing.d4db845: {freeLimit} app integrations
 pages_downloads.bbfa773: Close
 pages_downloads.e9b450d: Done
@@ -16968,7 +16874,6 @@ pnp_salesforce_embed_growth.2411204: Scale and connect globally
 pnp_salesforce_embed_growth.02fdaac: Scale securely with Business+
 pnp_salesforce_embed_growth.8d886c0: Something went wrong
 pnp_salesforce_embed_growth.6464ce3: Stay data compliant and audit-ready
-pnp_salesforce_embed_growth.ecd740b: Success! Your request will be shared with your team owner.
 pnp_salesforce_embed_growth.2b91ae1: Summarize in seconds
 pnp_salesforce_embed_growth.133978b: Take back your time with powerful AI tools
 pnp_salesforce_embed_growth.284bbf6: Team governance
@@ -21590,6 +21495,7 @@ sidekicks.9e7621a: Add a prompt to test your sidekick.
 sidekicks.44da555: Add instructions to test your agent
 sidekicks.a397ce6: Add instructions to test your sidekick
 sidekicks.5ce2e6f: Agent
+sidekicks.c33399d: Agent test channel
 sidekicks.e26c4f0: Agent type
 sidekicks.6a72085: All
 sidekicks.2145086: All custom agents
@@ -21611,6 +21517,8 @@ sidekicks.1986fb9: Draft Agent
 sidekicks.465edcd: Draft ready. Review the form before you create the agent.
 sidekicks.65159d1: Drafting your agent
 sidekicks.d0cf3ff: Edit Sidekick
+sidekicks.9d0e05d: Edit Task
+sidekicks.d59144d: Error loading memory canvas: {error}
 sidekicks.e818193: Everyone internal in {teamName}
 sidekicks.0ce943b: Failed to auto-enhance instructions fancy. <retry>Try again</retry> or <dismiss>dismiss</dismiss>.
 sidekicks.6ce6c51: Files
@@ -21618,28 +21526,38 @@ sidekicks.f565a91: For example: Answer questions about our on-call rotation from
 sidekicks.ed58f29: Instructions
 sidekicks.dec1fcc: Knowledge
 sidekicks.5168708: Memories
+sidekicks.d289a00: Mention {agentName} to test it here. You can <edit>edit it</edit> anytime, and <ship>ship it to #{channelName}</ship> when it’s ready.
 sidekicks.0e36f81: Message agent…
 sidekicks.455b863: Message sidekick…
 sidekicks.709a232: Name
 sidekicks.05f1c86: Name cannot contain special characters.
 sidekicks.b4fdc42: No channels found
+sidekicks.8bc9b3f: No memory canvas available for this channel.
 sidekicks.6087e38: Pick a different default avatar.
 sidekicks.c74da09: Pick a random default avatar. The current avatar will be replaced.
+sidekicks.c44d0d4: Please try refreshing the tab.
 sidekicks.f1fbb2b: Preview
 sidekicks.b6d6841: Private channels are only included in 1:1 DMs with a user that has access to those channels.
 sidekicks.e963907: Remove
+sidekicks.9d1a690: Remove Task
+sidekicks.b6210fc: Remove task?
 sidekicks.defdba4: Reply…
+sidekicks.4b014fa: Run Task
 sidekicks.efc007a: Save
 sidekicks.88dc359: Select people and user groups
 sidekicks.1b92b5f: Sidekicks results
 sidekicks.26ef61b: Slack AI fills in the name, instructions, knowledge, and tools. You can change anything before you create the agent.
 sidekicks.48faa2a: Sorry! Something went wrong. Please try again.
+sidekicks.6e3cf2f: Task enqueued! You will receive a response soon.
+sidekicks.f6dc8a5: Tell {agentName} what it should know about you. You can also ask {agentName} to remember things during conversations, and they’ll show up here.
 sidekicks.d7e0376: Test in Private Channel
 sidekicks.91b8a1c: Testing <@{agentUserId}> before it joins <#{targetChannelId}>.
+sidekicks.f36fe62: This task will be removed and no longer run
 sidekicks.c1a01a8: Untitled Sidekick
 sidekicks.8bdf057: Upload
 sidekicks.4e7015b: Your agents
 sidekicks.36092cb: test-{agentName}
+sidekicks.a7c6078: {agentName} was added to #{channelName}, but there was a problem archiving its test channel.
 sidekicks.c419024: {agentName} was created, but there was a problem setting up a private channel to test it.
 sign_in.285cc7f: An unknown error occurred.
 sign_in.bff237b: Check the list of emergency backup codes provided when setting up 2FA.
@@ -23012,6 +22930,7 @@ slack-docs.140b367: Add to-do
 slack-docs.725347a: Add variables to automate your template
 slack-docs.891e9d6: Agenda
 slack-docs.1225c9b: All comments
+slack-docs.6ca5530: An admin deactivated this skill, so Slackbot won’t use it.
 slack-docs.5e86d85: Anyone in your organization can view
 slack-docs.2a152d9: Anyone with access to the Sales tab in {teamName} can view
 slack-docs.310efbc: Ask Slackbot
@@ -24599,6 +24518,8 @@ slackbot-ai-nux.c95fe7b: Surprise me!
 slackbot-ai-nux.d37f208: Tell me about what you can do.
 slackbot-ai-nux-splash.deefbca: Hey there! I’m Slackbot.
 slackbot-ai-nux-splash.3a98093: Let me reintroduce myself…
+slackbot-ai-nux-splash.c6f4982: Let me show you what I can do.
+slackbot-ai-nux-splash.7e11425: You now have access to the new Slackbot
 slackbot-ai-paywall.3630488: Back to Slackbot
 slackbot-ai-paywall.b7540d2: Brainstorm talking points for my next meeting.
 slackbot-ai-paywall.ea96354: Compare Plans
@@ -24615,7 +24536,6 @@ slackbot-ai-paywall.b8054cd: Hey, I’m Slackbot!
 slackbot-ai-paywall.91783fb: Hi there, want to see more Slackbot?
 slackbot-ai-paywall.ef6490b: Hi {firstName}, here’s your Slackbot preview
 slackbot-ai-paywall.5d31774: Hide Slackbot in the navigation bar
-slackbot-ai-paywall.dbfd11f: Higher limit requested
 slackbot-ai-paywall.f64cb9f: I Want This
 slackbot-ai-paywall.00a269e: I can help you do your best work in Slack.
 slackbot-ai-paywall.c147f48: I have some cool new AI-powered capabilities, but they’re only available on some paid plans.
@@ -24639,9 +24559,7 @@ slackbot-ai-paywall.e1f1267: No thanks, take me to basic Slackbot
 slackbot-ai-paywall.fc23278: Outlook Calendar
 slackbot-ai-paywall.3254c8b: Prep me for my next meeting
 slackbot-ai-paywall.f1fbb2b: Preview
-slackbot-ai-paywall.f90d117: Request Sent
 slackbot-ai-paywall.e1035fb: Request Upgrade
-slackbot-ai-paywall.b097708: Request a Higher Limit
 slackbot-ai-paywall.4a49abd: Request an Upgrade
 slackbot-ai-paywall.adb92a3: Search for and find things
 slackbot-ai-paywall.ffd5a0b: Show Slackbot in the navigation bar
@@ -24661,7 +24579,6 @@ slackbot-ai-paywall.2736f86: Slackbot’s AI isn’t available to guests. To use
 slackbot-ai-paywall.1102293: Slackbot’s AI isn’t included in your plan. <learnMoreLink>Learn more</learnMoreLink>
 slackbot-ai-paywall.f2a405d: Slackbot’s full AI abilities are available with Business+.
 slackbot-ai-paywall.22c637a: Start Free Trial
-slackbot-ai-paywall.ecd740b: Success! Your request will be shared with your team owner.
 slackbot-ai-paywall.b1e83de: Tasks not available
 slackbot-ai-paywall.d61b451: Tasks, locked
 slackbot-ai-paywall.c4f5748: Today not available
@@ -24678,10 +24595,10 @@ slackbot-ai-paywall.274720f: Upgrade to Business+ to set up recurring jobs for S
 slackbot-ai-paywall.c8b0b9a: Upgrade to Business+ to start your own conversations with Slackbot.
 slackbot-ai-paywall.29778a4: Upgrade to use Slackbot’s AI abilities
 slackbot-ai-paywall.7e0f78b: Upgrade to use the full range of my AI abilities, like finding something, summarizing what needs your attention, or prepping for a meeting.
+slackbot-ai-paywall.7b8ab46: Upgrade your plan for higher limits.
 slackbot-ai-paywall.7de5ef2: Upgraded
 slackbot-ai-paywall.97819db: Want More?
 slackbot-ai-paywall.e194aac: Want access to Slackbot’s AI abilities?
-slackbot-ai-paywall.9489954: Want higher Slackbot limits? I can send your team owner a friendly nudge to upgrade.
 slackbot-ai-paywall.27688e7: Want higher usage limits? Upgrade your plan.
 slackbot-ai-paywall.7b10966: What needs my attention today?
 slackbot-ai-paywall.5f3744c: What were my biggest wins so far this year?
@@ -24693,12 +24610,10 @@ slackbot-ai-paywall.b637083: Your admins have not yet turned on Slackbot’s new
 slackbot-ai-paywall.62ce30d: Your admins have turned off Slackbot’s AI for your organization. <helpLink>Learn how to find your admin</helpLink>
 slackbot-ai-paywall.b7ff999: Your admins haven’t turned on Slackbot’s AI for you. <helpLink>Learn how to find your admin</helpLink>
 slackbot-ai-paywall.bc18146: Your team has been upgraded.
+slackbot-ai-paywall.c013fba: You’re nearing this week’s Slackbot overuse guardrail.
+slackbot-ai-paywall.15f44c1: You’re nearing your Slackbot limit for the week.
 slackbot-ai-paywall.f849265: You’re testing out Slackbot
 slackbot-ai-paywall.bec19ac: You’ve hit your usage limit
-slackbot-ai-paywall.952a155: You’ve hit your usage limit.
-slackbot-ai-paywall.9327172: You’ve hit your usage limit. Come back later today or <link>request a higher limit</link>.
-slackbot-ai-paywall.b1aba55: You’ve hit your usage limit. Come back on {day} or <link>request a higher limit</link>.
-slackbot-ai-paywall.ced116a: You’ve hit your usage limit. Come back tomorrow or <link>request a higher limit</link>.
 slackbot-ai-paywall.30a263b: You’ve reached Slackbot’s overuse guardrail for this week.
 slackbot-ai-paywall.077bc5d: You’ve reached Slackbot’s overuse guardrail for this week. Come back later today.
 slackbot-ai-paywall.ad72722: You’ve reached Slackbot’s overuse guardrail for this week. Come back on {day}.
@@ -24708,13 +24623,10 @@ slackbot-ai-paywall.deaf668: You’ve reached this week’s Slackbot overuse gua
 slackbot-ai-paywall.53bf5e4: You’ve reached this week’s Slackbot overuse guardrail. Come back on {day}.
 slackbot-ai-paywall.48a586f: You’ve reached this week’s Slackbot overuse guardrail. Come back tomorrow.
 slackbot-ai-paywall.97336d4: You’ve reached your Slackbot limit for this week.
-slackbot-ai-paywall.e9257a1: You’ve reached your Slackbot limit for this week. Come back later today or <link>request a higher limit</link>.
 slackbot-ai-paywall.d2ec409: You’ve reached your Slackbot limit for this week. Come back later today or <link>upgrade your plan</link>.
 slackbot-ai-paywall.c901664: You’ve reached your Slackbot limit for this week. Come back later today.
-slackbot-ai-paywall.5c58c3a: You’ve reached your Slackbot limit for this week. Come back on {day} or <link>request a higher limit</link>.
 slackbot-ai-paywall.47b4b58: You’ve reached your Slackbot limit for this week. Come back on {day} or <link>upgrade your plan</link>.
 slackbot-ai-paywall.163c3b2: You’ve reached your Slackbot limit for this week. Come back on {day}.
-slackbot-ai-paywall.7c40771: You’ve reached your Slackbot limit for this week. Come back tomorrow or <link>request a higher limit</link>.
 slackbot-ai-paywall.4929d02: You’ve reached your Slackbot limit for this week. Come back tomorrow or <link>upgrade your plan</link>.
 slackbot-ai-paywall.58b94e3: You’ve reached your Slackbot limit for this week. Come back tomorrow.
 slackbot-ai-paywall.9f49163: You’ve reached your Slackbot limit for this week. Upgrade for higher limits.
@@ -24722,6 +24634,7 @@ slackbot-ai-paywall.1e82a06: You’ve reached your Slackbot limit.
 slackbot-ai-sampling-nux-zero-state.a3889b9: Hi, I’m Slackbot!
 slackbot-ai-sampling-nux-zero-state.3cd17dc: I’m all set up with context from your team, so I can be your trusty guide for just about anything.
 slackbot-ai-sampling-nux-zero-state.505be18: Suggested prompts
+slackbot-ai-sampling-nux-zero-state.50cf376: Think of me as your personal AI assistant. I’m all set up with context from your docs and channels and ready to jump in with you.
 slackbot-ai-sampling-nux-zero-state.325b56e: What happened in Slack this week?
 slackbot-ai-sampling-nux-zero-state.7b10966: What needs my attention today?
 slackbot-ai-thread-zero-state.ac9080f: Declutter your channel list to find stuff faster.
@@ -27002,6 +26915,7 @@ team_creation.7ce01f6: Success!
 team_creation.07c7e76: That code’s no longer valid. <a>Request a new code</a> and try again.
 team_creation.a20f57d: There were too many attempts to submit an email address. Try again in a few minutes.
 team_creation.8a6783f: digit {inputIndex} of {numberOfInputs}
+team_creation_setup.78c44c5: Hi everyone. Here’s a space for our {channelName} conversations!
 team_picker.e27938a: &Finish signing in
 team_picker.b332843: &Leave
 team_picker.763c2eb: &Remove
@@ -28409,6 +28323,7 @@ work-objects.f7f9e16: About this app
 work-objects.8152e23: About this content
 work-objects.61a0572: Accepted
 work-objects.306a7cc: Across Slack
+work-objects.8d72694: Add a task
 work-objects.a532988: Add as tab
 work-objects.bfad960: Add to folder
 work-objects.a39dd6d: Add to section
@@ -28618,7 +28533,9 @@ work-objects.042c862: Try again
 work-objects.c3b4938: Unable to load preview
 work-objects.b47d167: Unable to save preview click preference, please try again
 work-objects.2a03a4b: Undecided
+work-objects.9f11d81: Untitled task
 work-objects.61dcf34: Update Password
+work-objects.1215413: Update a task
 work-objects.23d127a: Update your password
 work-objects.61c8f71: Updated just now
 work-objects.0c015fc: Updated on {date}
