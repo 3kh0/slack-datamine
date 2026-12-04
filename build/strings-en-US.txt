@@ -2390,16 +2390,6 @@ app_view.bbfa773: Close
 app_view.2e02623: Continue
 app_view.9ce3bd4: OK
 app_views.e5b8f14: We had some trouble connecting. Please try again.
-apps.3ad0e36: Allow
-apps.bbfa773: Close
-apps.99aaf3a: Don’t Allow
-apps.4731db6: Grant {appName} Access
-apps.4c852b2: Show less
-apps.25911d4: Show more
-apps.3dca670: {appName} would like to do the following in <strong>all channels it’s a member of</strong>:
-apps.798e7d6: {appName} would like to do the following in your direct message with {channelName}:
-apps.28fcf44: {appName} would like to do the following in {channelName}:
-apps.7f5cbfa: {appName} would like to:
 apps_browser.61cc55a: Add
 apps_browser.3ce6301: Add agents and apps to {channelName}
 apps_browser.1ae2c6a: Add app
@@ -6443,7 +6433,6 @@ cmd_handlers.6136956: *{user}* is a Single-Channel Guest and can’t be added to
 cmd_handlers.f79fa90: *{user}* is already in {maxChannels} channels, the limit for Frontline members.
 cmd_handlers.1445fa3: *{user}* is not a member of any workspaces associated with this channel.
 cmd_handlers.1b0cf3b: *{user}* is not a member of this {channel}.
-cmd_handlers.40cb978: *{user}* is not a member of {team_name}.
 cmd_handlers.90bc356: *{user}* is not a member of {workspaces}.
 cmd_handlers.0f23d79: @user
 cmd_handlers.3ddd73e: A GIF is worth a thousand words
@@ -6451,7 +6440,6 @@ cmd_handlers.04f117d: A valid 6 character hex code is required, like `FF0000`.
 cmd_handlers.760ffa6: A valid channel name is required.
 cmd_handlers.965d031: A valid member name is required.
 cmd_handlers.9d1fea6: All members of this workspace are meant to be in *{channel}*, so you won’t be able to remove anyone.
-cmd_handlers.86d86f2: All of the users in that user group are already in this channel.
 cmd_handlers.6fb2dc2: Attach a GIF is not enabled.
 cmd_handlers.50902f1: Channel names can’t contain spaces, periods, or most punctuation. Try again?
 cmd_handlers.d45b36b: Direct messages don’t even have a name! Ergo, regrettably, you can’t change it.
@@ -6459,8 +6447,6 @@ cmd_handlers.76673e4: GIFs can’t be shared in this huddle.
 cmd_handlers.10ebbe9: Go to Agents Tab
 cmd_handlers.8374304: Hmm, something went wrong. Try again?
 cmd_handlers.9057f2b: I couldn’t find a channel named “{channel_name}”, sorry!
-cmd_handlers.34c0a87: It looks like *{user}* isn’t in an IDP group connected to {formattedChannelName}, so it’s not possible to add them to this channel.
-cmd_handlers.ae0b4cf: It looks like this user group has some users who aren’t in an IDP group connected to {formattedChannelName}, so it’s not possible to add them to this channel.
 cmd_handlers.d349d66: I’ve collapsed all files in this channel for you.
 cmd_handlers.161691d: I’ve expanded all files in this channel for you.
 cmd_handlers.2990f28: Leave a channel
@@ -6483,7 +6469,6 @@ cmd_handlers.eb3dc7d: This channel can’t be renamed.
 cmd_handlers.c874049: This channel doesn’t allow guests
 cmd_handlers.d0facb9: This command is not available in this channel
 cmd_handlers.a9adb27: To add people to a private channel, invite them separately from apps and user groups.
-cmd_handlers.7b6476c: We can’t add anyone from *{userGroupName}* right now. They’ll need to join an associated workspace before they can access this channel.
 cmd_handlers.046d784: We only added some members of *{userGroupName}* to this channel. Unfortunately, we couldn’t add everyone because they need to be a member of an associated workspace.
 cmd_handlers.1d71027: You can’t remove anyone from *{channel}* while it is archived.
 cmd_handlers.9842b65: You can’t remove someone from a direct message.
@@ -6527,7 +6512,6 @@ cmd_handlers.784d745: shortcuts
 cmd_handlers.58f9e3c: this agent
 cmd_handlers.b415e16: topic
 cmd_handlers.f2a8775: your message
-cmd_handlers.8f8cc8c: {user} is already in this channel.
 coachmarks.45d891b: Just type and press Enter
 coachmarks.326fe72: Your coworkers will see your messages when they join. Feel free to use your own words instead!
 code-channel-pr-comments.63bd63f: PR feedback
@@ -13787,7 +13771,6 @@ meeting-assistant.2f84eea: Copy link
 meeting-assistant.6545f81: Couldn’t send your message.
 meeting-assistant.0be1839: Failed to create the meeting notes canvas. Please try again.
 meeting-assistant.c875bc8: Failed to create the meeting notes canvas. The recording could not be processed.
-meeting-assistant.cba9cda: Hide Slackbot
 meeting-assistant.fcbba3a: Keep Recording
 meeting-assistant.4574ce5: Looks like the meeting ended
 meeting-assistant.a1e34f9: More actions
@@ -18145,6 +18128,7 @@ quip-floating-formatting-toolbar.db52872: Comment toolbar visible
 quip-floating-formatting-toolbar.841f832: Formatting
 quip-floating-formatting-toolbar.d14345c: Formatting toolbar hidden
 quip-floating-formatting-toolbar.455f710: Formatting toolbar visible
+quip_autocomplete.0035403: No results.
 quip_autocomplete.47e994d: Press Enter to activate top result.
 quip_autocomplete.d0b4a14: Top result: {resultName}. Press Enter to activate.
 quip_autocomplete.75ac922: {count, plural, =1 {# search result} other {# search results}}
@@ -20411,6 +20395,7 @@ setup_page.d56f703: Creating your workspace…
 setup_page.b7403ed: Data storage region
 setup_page.a986560: Default region
 setup_page.e7596a0: Direct messages
+setup_page.c8190ed: Direct messages section
 setup_page.91ea4d3: Dismiss message suggestions
 setup_page.3456bcb: Do later
 setup_page.e9b450d: Done
@@ -20475,6 +20460,7 @@ setup_page.bc98198: Next
 setup_page.2b4fe9e: Next ({count, plural, one {# invite} other {# invites}})
 setup_page.2746cc2: No matches found - Try searching for a different teammate
 setup_page.10edcb1: No matches found - Try using their email instead
+setup_page.615f87d: No one’s been added yet. <br></br>You can add up to 15 people.
 setup_page.5f5c438: No, thanks
 setup_page.67c4d05: Not applicable
 setup_page.9ce3bd4: OK
@@ -20488,6 +20474,7 @@ setup_page.6e6a6f2: Other
 setup_page.8607943: Other coworkers who received this invite from {invitingMemberName} at {invitingTeamName} may have a harder time finding and joining this workspace.
 setup_page.b37554f: People
 setup_page.c445e21: People added here will have access to your Slack workspace, where they can collaborate with you and each other.
+setup_page.a70b5d2: People section
 setup_page.f97147f: Please search by name instead
 setup_page.e82cd59: Project brief
 setup_page.4d89a20: Project tracker
@@ -20499,7 +20486,9 @@ setup_page.9762a89: Sales Tracker
 setup_page.28abc03: Search by name
 setup_page.db074aa: Search by name or email
 setup_page.2990072: Search for a teammate or enter an email.
+setup_page.83cb601: See {extraItemsCount} more
 setup_page.81a5f00: Selected channels
+setup_page.3005f8b: Selected channels section
 setup_page.6dcd151: Send Message
 setup_page.a0630b0: Share invite link
 setup_page.53498db: Share link with email template

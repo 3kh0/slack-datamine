@@ -819,7 +819,6 @@ Additional options
 Additions to your channel
 Adds a custom skill category, or renames it if already present
 Adds a step to a workflow
-Adds app to channel
 Adds item to folder and shows success toast
 Adds membership values to updated flannel channels
 Adds or updates a widget into the store
@@ -3859,7 +3858,6 @@ Delivered with love
 Democratic Republic of the Congo
 DengXian Bold
 Denied in 
-Denies adding app to a channel
 Density simplification
 Deny Request
 Deny a pending channel join request
@@ -5092,6 +5090,7 @@ Failed to launch Meeting Assistant
 Failed to launch meeting controls
 Failed to leave some user channels
 Failed to list external huddle invitees
+Failed to load app home
 Failed to load clog enum tables for debugging
 Failed to load custom skill categories
 Failed to load domains
@@ -5396,7 +5395,6 @@ Fetches and upserts missing channels from the API
 Fetches and upserts missing teams from the API
 Fetches and upserts mpims by query
 Fetches and upserts team channels from conversations.list
-Fetches app permission related data and adds it to store
 Fetches chunks of channel history for the add to mpdm history preview
 Fetches chunks of channel history for the given message IDs
 Fetches data for existing workflow, hydrates form data and opens notification builder
@@ -6044,7 +6042,6 @@ Give your team a place to chat
 Give your team access
 Give your team secure, easy access to Slack
 Given a failure message for user group invite, normalizes it to one of our known errors (if applicable)
-Given a failure message, normalizes it to one of our known errors (if applicable)
 Given a search suggestion, opens Slackbot and starts a thread
 Given a summary topic, get the oldest citation link from it
 Given a thread key, start timer to clear assistant thread status
@@ -8435,7 +8432,6 @@ Message unavailable
 Message updated
 Message with external people
 MessageFormat.prototype.formatToParts called on value that
-MessageList needs a ref to List
 MessagePane unable to log message impressions
 Messages & media
 Messages and channels
@@ -9897,6 +9893,7 @@ Opening Slackbot in a Simplified-layout child window failed
 Opening a sandbox signs you in with your confirmed email.
 Opening permalink in new tab
 Opening skills library
+Opens a DM tab, or the agent DM details pane for a 3P agent DM About or Home tab
 Opens a feedback dialog
 Opens a given channel tab in a new window
 Opens a permalink in the client or the browser
@@ -9914,6 +9911,7 @@ Opens the Share External Record Modal
 Opens the Slackbot DM without navigating to it
 Opens the Texty create link or edit link dialogs based on the current selection
 Opens the Work Object Full Size Preview Modal
+Opens the agent DM details pane for a link to a 3P agent DM About or Home tab
 Opens the appropriate XWS permalink dialog for a team
 Opens the delete file dialog
 Opens the file details flexpane
@@ -11381,6 +11379,7 @@ Research leads, accounts and more
 Reselecting same VideoTransformDevice
 Resend Code
 Resend Code to Backup Phone
+Resend the messages that are holding back later messages
 Reset Filters
 Reset Onboarding Creator Flow
 Reset admin selected salesforce org
@@ -11481,6 +11480,7 @@ Retry Approval
 Retry Deny
 Retry Singer
 Retry a code channel AI summary request that failed
+Retry a held message after a backoff
 Retry calendar events window fetch
 Retry recording
 Retry send
@@ -11550,7 +11550,6 @@ Revoke external links
 Revoke invitation
 Revoke public file link
 Revoke this invitation?
-Revokes an app
 Rich Text
 Rich previews when you share a file link
 Rich text
@@ -14911,6 +14910,7 @@ Triggering video preference update for screenshare
 Triggers a side-effect that adds the message to a list
 Triggers a side-effect that fetches and opens a channel section link (noop)
 Triggers a side-effect that fetches and upserts list records
+Triggers a side-effect that forwards to scheduleHeldMessageRetry
 Triggers a side-effect that forwards to sendActions in block-kit-api
 Triggers a side-effect that maybe redirects a user off of the paid benefits page if they should not be there
 Triggers a side-effect that opens a checklist block in a modal
@@ -15548,8 +15548,6 @@ Updates MCP server connection status for one or more servers
 Updates a draft locally and via API
 Updates a member
 Updates a user
-Updates channel related permission data after an app user is added to a channel
-Updates channel related permission data after an app user is removed from a channel
 Updates the UI state for the refine edit view menu component
 Updates the channel permissions
 Updates the last_read for a thread
