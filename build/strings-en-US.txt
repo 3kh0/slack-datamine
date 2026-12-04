@@ -1892,6 +1892,7 @@ app_action_picker.67786fd: Opening {connector_name} settings
 app_action_picker.ffd32b1: Rename this channel
 app_action_picker.bbe877a: Request an MCP server
 app_action_picker.430b38b: Slack
+app_action_picker.a1801c8: Start a call with {appName}
 app_action_picker.d9a37db: Start huddle
 app_action_picker.ef98f1f: Start or join huddle
 app_action_picker.c90c34e: Tip: double click to upload
@@ -2089,9 +2090,6 @@ app_details.96cb78d: ‘{appName}’ will be able to view
 app_dialog.b16c7ac: (optional)
 app_dialog.2dacf65: Submit
 app_dialog.ab90d9d: This field is required.
-app_dialog.26dc55d: We had some trouble connecting. <a>Try again?</a>
-app_dialog.38ffdb9: You can't enter more than {maxLength, plural, =1 {# character} other {# characters}}.
-app_dialog.d800655: You must enter at least {minLength, plural, =1 {# character} other {# characters}}.
 app_home.f0ee13e: Access restricted
 app_home.378cbbf: Learn More
 app_home.cce7155: Reload
@@ -2233,7 +2231,6 @@ app_view.77dfd21: Cancel
 app_view.bbfa773: Close
 app_view.2e02623: Continue
 app_view.9ce3bd4: OK
-app_views.26dc55d: We had some trouble connecting. <a>Try again?</a>
 app_views.e5b8f14: We had some trouble connecting. Please try again.
 apps.3ad0e36: Allow
 apps.bbfa773: Close
@@ -12100,6 +12097,7 @@ invite-errors.3b87f63: Sending your verification code
 invite-errors.c90687d: This user can’t be added.
 invite-errors.b065a2f: Verification code sent
 invite-errors.30292d4: You don’t have permission to invite people to this channel.
+invite-errors.a9a82e6: Your workspace has reached its limit of pending Slack Connect invitations. Revoke some or wait for them to be accepted, then try again.
 invite-to-workspace.e19d97a:  — expires in over 30 days
 invite-to-workspace.888792b:  — expires in {daysRemaining, plural, =1 {# day} other {# days}}
 invite-to-workspace.9151e9e:  — expires today
@@ -20173,6 +20171,7 @@ setup_page.693db9e: Accepting Slack Connect invitation
 setup_page.068fa2d: Accepting invitation to <strong>{channel}</strong>
 setup_page.d3c7a81: Accepting invitation to {channelName}
 setup_page.b8c4689: Accepting invitation…
+setup_page.61cc55a: Add
 setup_page.67b2f98: Add a photo
 setup_page.e9e7205: Add another
 setup_page.0dbec83: Add another email
@@ -20181,6 +20180,7 @@ setup_page.ebe5599: Add coworker by email
 setup_page.d919c44: Add team logo
 setup_page.4ef5cec: Add teammate by email
 setup_page.e23fd7d: Add teammates
+setup_page.c1f689c: Add {email}
 setup_page.ae9a92b: Adding your name and profile photo can encourage your teammates to join in the conversation.
 setup_page.1f82b15: Adding your name and profile photo helps recognize and connect with you more easily.
 setup_page.f2a85ad: Adding your name and profile photo helps your teammates recognize and connect with you more easily.
@@ -20192,8 +20192,6 @@ setup_page.2f4782c: Are you sure you want to skip this step without inviting <st
 setup_page.b8ae4d6: Are you sure you want to skip this step without inviting <strong>{email}</strong>?
 setup_page.875f30e: Are you sure? Without someone else here, you’ll be missing out on what makes Slack great, including:
 setup_page.b52b36b: Back
-setup_page.824ce01: Back to region selection
-setup_page.9240e6a: By selecting “My region,” you agree to these <a>data residency terms</a>.
 setup_page.77dfd21: Cancel
 setup_page.18e03e2: Channels
 setup_page.4238dc4: Choose one
@@ -20213,6 +20211,8 @@ setup_page.d42293f: Couldn’t send an invitation to {email}.
 setup_page.61eafdf: Couldn’t send invitations to {emailOne} and {emailTwo}.
 setup_page.6f3c48d: Couldn’t send invitations to {emails}, and {remainingEmailsNum, plural, =1{# other} other{# others}}.
 setup_page.d56f703: Creating your workspace…
+setup_page.b7403ed: Data storage region
+setup_page.a986560: Default region
 setup_page.e7596a0: Direct messages
 setup_page.c8190ed: Direct messages section
 setup_page.91ea4d3: Dismiss message suggestions
@@ -20255,6 +20255,7 @@ setup_page.6aaaca8: Install {name}
 setup_page.9e4ee6d: Invalid email address
 setup_page.b136609: Invite
 setup_page.94484e3: Invite your teammates
+setup_page.1e07611: Invite {email}
 setup_page.97eb147: Just one more step to <strong>redeem your promotion</strong> and access premium features — complete checkout to start solving problems aloud in real time using huddles, bringing your work to life with audio and video clips, and securely working with external people through Slack Connect.
 setup_page.735d92d: Just one more step to start on <strong>the Business+ plan</strong> — complete checkout to get premium features.
 setup_page.a86519a: Just one more step to start on <strong>the Pro plan</strong> — complete checkout to get premium features such as an unlimited message archive, group video calls, Slack Connect to work with other organizations, guest accounts and more.
@@ -20275,12 +20276,14 @@ setup_page.405ec7a: Name your Slack workspace
 setup_page.6fa4f19: New Workspace
 setup_page.23972c6: New channel
 setup_page.bc98198: Next
+setup_page.2b4fe9e: Next ({count, plural, one {# invite} other {# invites}})
 setup_page.2746cc2: No matches found - Try searching for a different teammate
 setup_page.10edcb1: No matches found - Try using their email instead
 setup_page.615f87d: No one’s been added yet. <br></br>You can add up to 15 people.
 setup_page.5f5c438: No, thanks
 setup_page.67c4d05: Not applicable
 setup_page.9ce3bd4: OK
+setup_page.a094a45: On Free Slack plans, Customer Data older than one year may be deleted on a rolling basis. Should a Free team with Customer Data stored in the selected region be inactive for more than a year, the entire workspace may be deleted and/or new activity be ineligible for storage in the selected Data Residency Region.
 setup_page.fbaebd9: Onboarding welcome illustration
 setup_page.5aa6f9c: Once admins from your organization and {invitingTeam} review this invitation, you’ll be added to <strong>{channelName}</strong>.
 setup_page.7631b14: Only me
@@ -20301,6 +20304,7 @@ setup_page.d0edfb6: Sales
 setup_page.9762a89: Sales Tracker
 setup_page.28abc03: Search by name
 setup_page.db074aa: Search by name or email
+setup_page.2990072: Search for a teammate or enter an email.
 setup_page.83cb601: See {extraItemsCount} more
 setup_page.81a5f00: Selected channels
 setup_page.3005f8b: Selected channels section
@@ -20321,7 +20325,9 @@ setup_page.897d4ea: Start Using Slack
 setup_page.71d5024: Start a DM conversation while you wait to join the channel.
 setup_page.daa9a9f: Start taking advantage of free access to your team’s full archive, unlimited huddles and Slack Connect channels.
 setup_page.5874903: Step {stepNumber} of {totalStepsCount}
+setup_page.30aa71c: Suggested from Google Contacts:
 setup_page.f275147: Ta-da! Your team’s on a free trial of Slack
+setup_page.87867fe: Teammates to invite
 setup_page.d018b08: Technology
 setup_page.b21c97f: This channel will be added to your {otherWorkspaceName} workspace.
 setup_page.ab90d9d: This field is required.
@@ -20333,6 +20339,7 @@ setup_page.bb12e8a: Threads
 setup_page.47f64cb: To get started you can only select 10 external people. Don’t worry, you can always start conversations with more people later on!
 setup_page.ec8a40b: To get started you can only select 15 people. Don’t worry, you can always start conversations with more people later on!
 setup_page.e2a9858: To really get a feel for Slack — and to see all the ways it can simplify your team’s work — you’ll need a few coworkers here.
+setup_page.6dbfde6: To the extent Customer enables external shared channels (including Slack Connect), certain Customer Data submitted to an external channel may be stored and processed outside of the Data Residency Region, as more fully described in the Help Center. Customer further acknowledges and agrees that once Customer submits Customer Data for storage in the Data Residency Region, such Customer Data will remain in the Data Residency Region during the subscription term and the term of any replacement or renewal of the Services, and that Slack does not currently offer services or support to migrate Customer Data from the Data Residency Region to another geographic location.
 setup_page.4fa8cc8: Tools
 setup_page.624fb21: Try again.
 setup_page.6150d37: Typically this takes around <strong>10 to 15 minutes</strong> — or about how long you need to make a decent sandwich.
@@ -20348,16 +20355,14 @@ setup_page.1f52262: Welcome! Let’s use this list to manage our tasks:
 setup_page.de5d60a: Welcome! Let’s use this list to…
 setup_page.6aa2ae7: We’ll put their names in your sidebar, so you can easily start a conversation. (This won’t message or notify them, though.)
 setup_page.7bcb831: What do you want to call your Slack workspace?
-setup_page.391732c: What does this mean
 setup_page.041e6ec: What’s your name?
-setup_page.acf1543: Where should we store your workspace data?
 setup_page.667fe3c: While you wait for approval, <a>send {member} a message</a> to let them know you accepted the invite.
 setup_page.f9094d6: Who else is on the <t1>{teamName}</t1> team?
 setup_page.96d67ce: Workspace created :tada:
 setup_page.46bfc6e: Write a message
 setup_page.0ff7c5a: You can’t invite yourself
 setup_page.6c9ebb6: Your Slack workspace is ready to go {sparklesEmoji}
-setup_page.23caa8f: Your data is protected in every region. Choose where you want messages, files, searches, and certain other types of data to be stored at rest.
+setup_page.e4da3d8: Your data will be stored in: <flag>US</flag>
 setup_page.1449bff: Your file doesn’t seem to be an image. Try again?
 setup_page.ab42293: Your name
 setup_page.cf29b4a: Your profile photo
@@ -20994,17 +20999,11 @@ shared_channels.690a451: <strong>{numExternalMembers} external {totalExtMembers,
 shared_channels.86ed774: <strong>{numExternalMembers} external {totalExtMembers, plural, =1 {person} other {people}}</strong> {totalExtMembers, plural, =1 {is} other {are}} from {teamName}{showTrailingPeriod}
 shared_channels.239e887: <strong>{teamName}</strong> can view this channel, connected through your free trial through <strong>{trialEndDate}</strong>{showTrailingPeriod}
 shared_channels.5751171: <strong>{teamName}</strong> can view this channel{showTrailingPeriod}
-shared_channels.b783be0: Ask in DM
-shared_channels.45d82c9: Ask your workspace owner to enable AI search
 shared_channels.77dfd21: Cancel
-shared_channels.4058649: Change Settings
 shared_channels.672d82d: Copy Link
 shared_channels.2ee30cf: Edit Message
-shared_channels.45d2649: Enable AI search for your workspace <link>Manage access</link>
-shared_channels.17b5a7b: Got it. We won’t ask again.
 shared_channels.60809f9: Is it OK to send this?
 shared_channels.c2e9847: Link copied
-shared_channels.7c36f14: Manage Shared Channels
 shared_channels.72bb708: Manage Slack Connect Invitations
 shared_channels.50160ef: Remove Organization
 shared_channels.9c20c86: Remove your organization
@@ -21015,7 +21014,6 @@ shared_channels.2d19925: Send a Message
 shared_channels.2f05bc5: Send later
 shared_channels.dae3301: Send now
 shared_channels.e2d6f6d: Send this now?
-shared_channels.f14ec8f: Share a File
 shared_channels.56c43f3: To rejoin this channel in the future, you’ll need to be added by {ownerTeam} again
 shared_channels.29536b1: Upgrade before your trial ends on {formattedTrialEndDate} to stay connected
 shared_channels.907b3be: View Details
@@ -21056,8 +21054,10 @@ shared_channels_invite.9bc2575: Send
 shared_channels_invite.952704f: Since this channel was previously shared with {previouslyConnectedOrgs}, you’ll need to add them back to this channel before inviting additional organizations. {seeHowLink}
 shared_channels_invite.bee54c9: Something went wrong.
 shared_channels_invite.7782344: Sorry, but URLs are not allowed in the custom message. Please remove it and try again.
+shared_channels_invite.172bbc2: This invitation can’t be sent. If you think this is a mistake, contact Slack.
 shared_channels_invite.44979bb: You can only invite people from approved external organizations. Please try again.
 shared_channels_invite.b3a1c39: You can’t enter more than {maxMessageLength} characters.
+shared_channels_invite.a9a82e6: Your workspace has reached its limit of pending Slack Connect invitations. Revoke some or wait for them to be accepted, then try again.
 shortcut-unfurl.899531e: workflow
 shortcuts_flexpane.378a0ad:   and 1-9
 shortcuts_flexpane.89fd759:   and click
@@ -26952,6 +26952,7 @@ team_creation.7ce01f6: Success!
 team_creation.07c7e76: That code’s no longer valid. <a>Request a new code</a> and try again.
 team_creation.a20f57d: There were too many attempts to submit an email address. Try again in a few minutes.
 team_creation.8a6783f: digit {inputIndex} of {numberOfInputs}
+team_creation_setup.78c44c5: Hi everyone. Here’s a space for our {channelName} conversations!
 team_picker.e27938a: &Finish signing in
 team_picker.b332843: &Leave
 team_picker.763c2eb: &Remove
@@ -27410,7 +27411,6 @@ today.39de297: less than 2 min ago
 today.db3d405: on
 today.371dd62: {accepted} Yes, {declined} No, {maybe} Maybe
 today.e553892: {count, plural, =1 {# other} other {# others}}
-today.3da6cad: {count} more
 today.bc67a44: {count} selected
 today.7cd0ac6: {emoji} Action items you might have missed
 today.00a8132: {emoji} Agenda
@@ -28303,7 +28303,7 @@ view.adcfed3: Your templates
 view.732f940: Your two organizations are no longer connected.
 view.86a3db1: {app_name} has turned off direct messaging, so you won’t be able to respond to these messages.
 view.45f4a1c: {channel_or_group} was moved to another workspace.
-view.3da6cad: {count} more
+view.58a0977: {done} of {total} steps
 view.02612bf: {listTitle}, List template
 view.9af6499: {teamName} templates
 view.5f6c4fd: {totalUnreadHighlights, plural, =1 {# new item} other {# new items}}
@@ -28311,8 +28311,6 @@ view.7cbc1b0: ⌘ Click
 view.362e018: ⌘ Opt Click
 view-header.cde3c02: About {userGroupName}
 view-header.b9b41b0: Add channels
-view-header.a5b79f5: Artifacts
-view-header.9e1f19f: Artifacts ({count})
 view-header.bbfa773: Close
 view-header.88d86b7: Closed
 view-header.92f5b68: Currently in Starred
@@ -28321,7 +28319,6 @@ view-header.23d33e2: Draft
 view-header.63f8775: Edit user group details
 view-header.8d10c69: External
 view-header.0d9c7da: Go to original message
-view-header.fb023bc: Hide artifacts
 view-header.e3d903c: Leave User Group
 view-header.0c44559: Merged
 view-header.a1e34f9: More actions
@@ -28341,15 +28338,6 @@ view-header.06c923e: Unstar agent
 view-header.9cb6296: Unstar app
 view-header.10dad62: Unstar channel
 view-header.7c11f7e: Unstar conversation
-view-header.94207a4: View files and links
-view-header.2d4a2c7: View files, links, and more
-view-header.fe19a16: View plan documents
-view-header.717bf61: View plan documents and more
-view-header.2055325: View previews
-view-header.a0917e9: View previews and more
-view-header.35f9240: View session details
-view-header.40afbfc: View the code diff
-view-header.595a51a: View the code diff and more
 welcome_place.fb8124c: Can’t share files
 welcome_place.70c9082: File sharing is turned off in external huddles.
 welcome_place.dc114bd: Files will be shared in thread
@@ -31013,6 +31001,7 @@ workspace_apps_manage.ecbeb10: Someone already asked for this agent, and an admi
 workspace_apps_manage.48f88ac: Something else
 workspace_apps_manage.81502b2: Something went wrong and the request wasn’t denied. Try again in a few minutes.
 workspace_apps_manage.143a828: Something went wrong and the request wasn’t denied. Your reason is still here. Try again in a few minutes.
+workspace_apps_manage.0f3e808: Specific channels
 workspace_apps_manage.2d750dd: Specific people
 workspace_apps_manage.b16c9d3: Specific people and workspaces
 workspace_apps_manage.dc3c6d2: Start Over
@@ -31090,6 +31079,7 @@ workspace_apps_manage.30eda82: This agent requires a sign-in or API key to conne
 workspace_apps_manage.15a5204: This agent’s card asks each user to sign in, so the agent may refuse requests made another way.
 workspace_apps_manage.fbc5aa9: This agent’s card asks for an API key, so the agent may refuse requests without one.
 workspace_apps_manage.6f5d90a: This app can’t be approved because it’s restricted for your whole organization. To approve it, remove the restriction from your organization’s settings, or ask an org admin.
+workspace_apps_manage.d2e98ea: This app has MCP servers. To change who can use it, go to the Member Permissions tab on the app’s page.
 workspace_apps_manage.5c3638b: This connector is built by Slack, so it can only be denied for the whole organization. Nothing was denied. Ask an org admin to deny it.
 workspace_apps_manage.9a46607: This is how people see the agent in Slack. You can change it later.
 workspace_apps_manage.d3704a7: This isn’t valid JSON. Check for a missing bracket or quote.
