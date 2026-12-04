@@ -2557,6 +2557,7 @@ assistant.34d8b60: Hide
 assistant.f8c2483: Hide details
 assistant.90ccd64: History
 assistant.11cfd24: Hot off the presses
+assistant.42a45c5: Image of Slackbot
 assistant.d6fbc9d: Import
 assistant.be88b3f: Import Memories
 assistant.6762e51: Import memory from other AI tools
@@ -5599,7 +5600,6 @@ channel_sidebar.7863f75: Thread
 channel_sidebar.269292c: Thread in {channelName}
 channel_sidebar.62198fb: Thread in {channel_name}
 channel_sidebar.ef2bfbe: Thread in {channel_name}: {thread_title}
-channel_sidebar.a4328b4: Thread in {name}
 channel_sidebar.773cc72: Thread options
 channel_sidebar.47f32c3: Thread:
 channel_sidebar.bb12e8a: Threads
@@ -9514,7 +9514,6 @@ file-upload.5b8027f: Got it
 file-upload.8374304: Hmm, something went wrong. Try again?
 file-upload.824d76b: Learn more
 file-upload.d374fe9: One or more of your Box files is missing a shared link, which we’ll need to add it to Slack.
-file-upload.807e444: Review this message before sending
 file-upload.6dcd151: Send Message
 file-upload.dda522c: Sharing file in a thread
 file-upload.8d886c0: Something went wrong
@@ -9522,8 +9521,6 @@ file-upload.d0b9b7a: Team not able to upload files
 file-upload.6d99e1f: That file is too large and cannot be uploaded. Please contact your Box admin for file size limit.
 file-upload.5366065: That file is too large and cannot be uploaded. Please contact your Box admin.
 file-upload.5aaa16a: That file is too large and cannot be uploaded. The limit is {limit}.
-file-upload.1424ac1: This canvas contains at least one file. Your message couldn’t be sent. File sharing has been disabled in conversations using Slack Connect.
-file-upload.e147fab: This list contains at least one file. Your message couldn’t be sent. File sharing has been disabled in conversations using Slack Connect.
 file-upload.cef2fe0: Try Again
 file-upload.c11fb4a: We’ll upload what we can, but one or more of those files is too large and cannot be uploaded. Please contact your Box admin for file size limit.
 file-upload.92fccb2: We’ll upload what we can, but one or more of those files is too large and cannot be uploaded. The limit is {limit}.
@@ -10834,6 +10831,7 @@ huddles.4f5fdc6: Art by Hudson Christie
 huddles.4c1b393: Art by Luis Mendo
 huddles.9ca5ce5: As system notifications
 huddles.310efbc: Ask Slackbot
+huddles.05665c9: Ask a question…
 huddles.894fce4: Ask whoever shared this huddle with you for a new link.
 huddles.6cb933f: Ask whoever shared this huddle with you for another way to join.
 huddles.87270e0: At time of event
@@ -10868,6 +10866,16 @@ huddles.62240de: Can’t be invited to channel
 huddles.e2b9fe7: Can’t join the huddle
 huddles.1201f5b: Captions
 huddles.aeea6ef: Captions have been turned on.
+huddles.131cf57: Catch me up
+huddles.b16554d: Catch me up (last {hours, plural, =1 {# hour} other {# hours}} {minutes, plural, =1 {# minute} other {# minutes}})
+huddles.4556adc: Catch me up (last {hours, plural, =1 {hour} other {# hours}})
+huddles.622801b: Catch me up (last {minutes, plural, =1 {minute} other {# minutes}})
+huddles.f4efb6e: Catch me up for the last {hours, plural, =1 {# hour} other {# hours}} {minutes, plural, =1 {# minute} other {# minutes}}
+huddles.4a5523e: Catch me up for the last {hours, plural, =1 {hour} other {# hours}}
+huddles.0dcec08: Catch me up for the last {minutes, plural, =1 {minute} other {# minutes}}
+huddles.f5fa192: Catch me up on the last {hours, plural, =1 {# hour} other {# hours}} {minutes, plural, =1 {# minute} other {# minutes}}
+huddles.aed824e: Catch me up on the last {hours, plural, =1 {hour} other {# hours}}
+huddles.9cc0f13: Catch me up on the last {minutes, plural, =1 {minute} other {# minutes}}
 huddles.879f0b1: Channel
 huddles.466a509: Channel suggestions
 huddles.18e03e2: Channels
@@ -11332,6 +11340,7 @@ huddles.ecb165c: Stop music
 huddles.c746693: Stop sharing your screen
 huddles.be45ba6: Subway Music
 huddles.7fcd8d4: Suggested
+huddles.2ddb027: Summarize the conversation so far
 huddles.8b6d400: Summarize the huddle discussion so far\n
 huddles.f76c3e4: Switch to This Tab
 huddles.2849f68: Switch to this device
@@ -11472,6 +11481,7 @@ huddles.0f56a71: We’re not sure what went wrong, but please give it another go
 huddles.6be9dfc: We’re not sure what went wrong, but please give it another go. If this continues to be an issue, you can try ending the huddle and deleting the canvas once it’s ready, or <a>contact us</a> for support.
 huddles.6dd6c0a: We’re not sure what went wrong, but try giving it another go in a few minutes.
 huddles.57c73fa: We’re sorry your experience wasn’t the best — your feedback helps us improve Slack AI for everyone.
+huddles.598f7de: What did I miss?
 huddles.f971a06: What did Slack AI do well? Select all that apply.
 huddles.71c8a4a: What went wrong?
 huddles.769bb19: When
@@ -13552,10 +13562,14 @@ matching_domain_workspaces.8cf79b8: You’re joining {activeUserCount} of your t
 mcp_app_block.33ce417: Loading…
 mcp_app_block.b193627: Something went wrong loading content from this app.
 media_viewer.ddd93b2: View file summary
+meeting-assistant.3265282: <strong>I’m your meeting assistant.</strong> Everything here is just for you.
 meeting-assistant.8804ce6: AI-generated answers may be inaccurate.
+meeting-assistant.58578c3: Ask Slackbot (Only you)
 meeting-assistant.54e3cdd: Ask Slackbot anything…
 meeting-assistant.bdaf2af: Asked Slackbot to catch you up on the conversation
 meeting-assistant.131cf57: Catch me up
+meeting-assistant.2f84eea: Copy link
+meeting-assistant.6545f81: Couldn’t send your message.
 meeting-assistant.70afe9e: Dismiss
 meeting-assistant.0be1839: Failed to create the meeting notes canvas. Please try again.
 meeting-assistant.c875bc8: Failed to create the meeting notes canvas. The recording could not be processed.
@@ -13568,14 +13582,18 @@ meeting-assistant.54fab47: List the action items from this meeting
 meeting-assistant.4574ce5: Looks like the meeting ended
 meeting-assistant.aa3fd02: Meeting Assistant works best with AI Notes.
 meeting-assistant.ce4a880: Meeting assistant suggestions
+meeting-assistant.a1e34f9: More actions
+meeting-assistant.a75732d: Open in new window
 meeting-assistant.ec642da: Recording in progress
 meeting-assistant.9fbb94b: Slackbot
 meeting-assistant.30360ba: Something went wrong catching you up on the conversation.
 meeting-assistant.892d10a: Still recording
 meeting-assistant.77327e6: Stop Recording
+meeting-assistant.505be18: Suggested prompts
 meeting-assistant.921e07b: Summarize discussion
 meeting-assistant.ef1b5a1: Summarize the discussion so far
 meeting-assistant.6dc760e: The meeting’s scheduled end has passed and we haven’t detected audio for {count} minutes. Stop recording and generate notes?
+meeting-assistant.042c862: Try again
 meeting-assistant.7b7d938: Turn on AI Notes
 meeting-assistant.1da09c4: We haven’t detected any audio for {count} minutes. Stop recording and generate notes?
 meeting-assistant.a12ec90: What decisions have been made?
@@ -13969,9 +13987,6 @@ menu_file.d7a4841: Workflow
 message.cf48a98: (To adjust the message editing window, visit <a>Workspace Settings</a>)
 message.2e5d1e3: (you have <b>{seconds, number}</b> {seconds, plural, =1{second}other{seconds}})
 message.4a549b0: (your time to edit ran out)
-message.53fd84f: <a>Also sent as direct message</a>
-message.d688704: <a>Also sent to the channel</a>
-message.5018bbf: <a>Also sent to the group</a>
 message.f963e8a: <a>{user}</a> joined {channel}. They’re also new to {team}.
 message.7f85459: <actor>{actorName}</actor> archived {channelName}. The contents will still be browsable and available in search.
 message.d64b804: <actor>{actorName}</actor> archived {channelName}. The messages and files in this channel are still browsable and available in search. You can unarchive this channel anytime from Channel Details.
@@ -14175,7 +14190,6 @@ message.4e3de93: Response actions
 message.ae256b1: Resume this workflow
 message.86a9586: Review requested
 message.0744203: Review these edits before sending
-message.807e444: Review this message before sending
 message.069427d: Review this message before sharing
 message.02aa629: S
 message.0cd9450: Saved for later
@@ -14209,7 +14223,6 @@ message.2d22fde: Shout out to {ownerName} for closing the deal! :tada:
 message.0d20f19: Show anyway
 message.548442d: Show instructions
 message.3b57fa7: Slack AI Summary
-message.ee416c8: Slack couldn’t send this message
 message.33c9c0a: Some older messages are unavailable
 message.01dc42b: Someone you hid <b>mentioned you</b> in this message.
 message.fea404a: Something went wrong with editing your message. Try again in a moment.
@@ -14236,30 +14249,20 @@ message.c43dbc0: The link <label></label> is taking you to another site: <url></
 message.0fc1f79: This automated message was set up by a workspace admin.
 message.4e76e01: This automated message was set up by someone in your workspace.
 message.b6acef7: This canvas contains at least one file, and file sharing with external people has been disabled by your admin.
-message.1424ac1: This canvas contains at least one file. Your message couldn’t be sent. File sharing has been disabled in conversations using Slack Connect.
 message.b5b72b1: This file can’t be shown
 message.79dff1e: This list contains at least one file, and file sharing with external people has been disabled by your admin.
-message.e147fab: This list contains at least one file. Your message couldn’t be sent. File sharing has been disabled in conversations using Slack Connect.
 message.703e2c9: This message can’t be shown
 message.2e93bf2: This message is hidden
 message.4b79c57: This message may include info that your admins don’t want shared. This can include social security numbers, credit card info, or other info they choose to restrict. Make sure everything looks okay before saving these changes.
 message.8e2f6b1: This message may include info that your admins don’t want shared. This can include social security numbers, credit card info, or other info they choose to restrict. Make sure everything looks okay before sharing.
 message.4d12635: This message may include sensitive info that your admins don’t want shared. Make sure everything looks okay before sending.
 message.ce3ffd5: This message was deleted.
-message.c0b3624: This message was removed.
-message.8c23107: This thread has been removed by an admin.
 message.269292c: Thread in {channelName}
 message.3bbd925: Thread response: {broadcastText}
 message.768e0c1: Title
 message.d05ace6: To-do added
 message.221deca: To-do added, 
 message.4cbc48e: To-do added.
-message.6cd05c2: To-do due {dateString}
-message.6f9bd9b: To-do due {dateString}, 
-message.3b55d29: To-do due {dateString}.
-message.296dc95: To-do overdue by {dateString}
-message.e4eb646: To-do was due {dateString}, 
-message.f4281c5: To-do was due {dateString}.
 message.1592c7a: Today at {time}
 message.7e13bd1: Topic
 message.ec7e232: Translate message
@@ -14287,12 +14290,6 @@ message.ab6e11e: Why are you flagging this?
 message.107ebe1: Write your own prompt
 message.b1ac9d3: Yesterday at {time}
 message.b639cf6: Your edit was saved in the thread, but it couldn’t be sent to the conversation.
-message.72c8c9e: Your message couldn’t be sent because your admins have disabled sending messages to this channel.
-message.2f702dd: Your message couldn’t be sent. A canvas or list in it can’t be shared in Slack Connect because of its sensitivity label.
-message.2d1a458: Your message couldn’t be sent. Canvas sharing has been disabled in conversations using Slack Connect.
-message.5c22f9d: Your message couldn’t be sent. File sharing has been disabled in conversations using Slack Connect.
-message.8c179da: Your message couldn’t be sent. The organizations in this conversation do not have Slack Connect canvas sharing enabled.
-message.5fec6cf: Your message couldn’t be sent. The organizations in this conversation do not have canvases enabled.
 message.7ef291e: Your organization’s Content Admins will review your report and have the option to hide or update the content based on your organization’s policies.
 message.2c4317e: Your organization’s Content Admins will review your report and have the option to hide this message based on your organization’s policies. 
 message.37f7798: Your organization’s Content Admins will review your report and have the option to take action based on your organization’s policies.
@@ -14377,10 +14374,6 @@ message.4e5db09: the conversation
 message.440cf25: this thread
 message.9e791a1: to-do added, 
 message.a5cfd0a: to-do added.
-message.ffa29d9: to-do due {dateString}, 
-message.36d0c14: to-do due {dateString}.
-message.72bfbb6: to-do was due {dateString}, 
-message.392b17b: to-do was due {dateString}.
 message.ff03f70: unknown-channel
 message.b6b70e1: uploaded and commented on this email
 message.c0e3cc4: uploaded and commented on this file
@@ -18488,6 +18481,7 @@ quip_shortcut_handlers.05535ec: summary
 quip_shortcut_handlers.12dea96: user
 quip_view.b5bb2f9: Canvas Actions
 quip_view.bbfa773: Close
+quote_reply.7dd81d5: Quote reply
 r2p_upvote.7ba5b73: I Want More
 r2p_upvote.f64cb9f: I Want This
 r2p_upvote.c26bf60: Requested
@@ -18906,7 +18900,6 @@ salesforce_connections.275a700: record
 salesforce_connections.3fe49be: ✅ You’re all set
 salesforce_record.114ef02: Open record
 saved.1d9c1a0: Saved items
-saved_for_later.05f2dc1:  (you)
 saved_for_later.a3e0872: +{count}
 saved_for_later.f030c3d: 1 hour
 saved_for_later.6dcd4ce: A
@@ -19092,7 +19085,6 @@ saved_for_later.64c151c: This list item was deleted
 saved_for_later.6701d77: This list item was not found
 saved_for_later.e579a05: This message was deleted
 saved_for_later.36588fc: This message was not found
-saved_for_later.a4328b4: Thread in {name}
 saved_for_later.6c82e6d: Time
 saved_for_later.7939660: To-do
 saved_for_later.1ca90f1: To-do actions
@@ -19126,7 +19118,6 @@ saved_for_later.364ec17: You’re all caught up :tada:
 saved_for_later.08ede1d: sent a video clip
 saved_for_later.d298a2b: sent an audio clip
 saved_for_later.d123b11: shared a GIF
-saved_for_later.f5dccdf: {author} in {channel}
 saved_for_later.cfec020: {count, plural, =1 {# overdue} other {# overdue}}
 saved_for_later.6c40863: {count} to-dos deleted
 saved_for_later.870984d: {date} at {time}
@@ -22599,7 +22590,6 @@ singer.143e70c: This view’s empty. In the best way.
 singer.7b72883: This week
 singer.7863f75: Thread
 singer.9723544: Thread actions
-singer.a4328b4: Thread in {name}
 singer.d56662b: Thread replies
 singer.bb12e8a: Threads
 singer.b56479d: Time stopped out here.
@@ -24622,16 +24612,9 @@ slackbot-coming-soon.c5d1ecd: You’ll have access to Slackbot soon
 slackbot-home.bf49bb2: + {count} More
 slackbot-home.de79a9e: A popular skill — used {count} times
 slackbot-home.69ddd34: A skill built by your team
-slackbot-home.46632bc: After hours, {firstName}? I’m here for it
-slackbot-home.a5eb922: Afternoon, {firstName}. Let’s keep it moving.
-slackbot-home.d1451e5: Afternoon, {firstName}. Let’s knock something out.
-slackbot-home.6ef3443: Afternoon, {firstName}. Still in the flow?
-slackbot-home.bfc5c96: Afternoon, {firstName}. Where were we?
 slackbot-home.0004651: Any decisions?
-slackbot-home.a6029ef: Anything I can take off your plate?
 slackbot-home.bf8499e: Anything for me?
 slackbot-home.e98c9ff: Anything important?
-slackbot-home.8d4df12: Anything to handle before you log off, {firstName}?
 slackbot-home.0bf888d: Anything unanswered?
 slackbot-home.62f798a: Ask about this group conversation — or anything
 slackbot-home.e7c7ca1: Ask about this thread in {label} — or anything
@@ -24639,12 +24622,9 @@ slackbot-home.e244a82: Ask about your conversation with {label} — or anything
 slackbot-home.72af420: Ask about your {label} messages — or anything
 slackbot-home.f80ab76: Ask about {label} — or anything
 slackbot-home.fffbce7: Ask anything
-slackbot-home.c3ef45f: Ask away, {firstName}
 slackbot-home.668c106: Automate recurring tasks
 slackbot-home.e441ce3: Automate something
-slackbot-home.b5f3bd4: Back at it, {firstName}!
 slackbot-home.fdd4175: Based on what I’m looking at, what should I do next?
-slackbot-home.630966d: Big question or quick check in, {firstName}?
 slackbot-home.43e1fa5: Briefly list the sections in my sidebar and what each one shows
 slackbot-home.311f0a5: Build a dashboard in minutes
 slackbot-home.adab509: Calendar
@@ -24670,33 +24650,25 @@ slackbot-home.62cc68d: Draft a reply to this conversation for me
 slackbot-home.19979c0: Draft a reply to this thread for me
 slackbot-home.03bedbf: Draft emails in your own voice
 slackbot-home.c622ca7: Early start, {firstName}. Let’s get things going.
-slackbot-home.477dcc4: Evening, {firstName}. What can I help with?
 slackbot-home.c250d77: Event Details
 slackbot-home.aab139f: Features and shortcuts worth knowing
 slackbot-home.769b45c: Follow up on a meeting
 slackbot-home.3d19433: Following the thread in {label}
 slackbot-home.a4e013e: Following your conversation with {label}
 slackbot-home.d42da2e: Following your group conversation
-slackbot-home.871c91e: Fresh day, {firstName}. What are we tackling?
-slackbot-home.69e3c7c: Get a head start on tomorrow, {firstName}?
 slackbot-home.90e40d5: Get started
 slackbot-home.043d199: Get the most out of Slack
-slackbot-home.bc1fdeb: Getting a head start on Monday?
 slackbot-home.195fa87: Give me my daily briefing
 slackbot-home.0997b9a: Give me the vibe of this channel: key topics, tone, and anything unresolved
 slackbot-home.f1ef7c1: Good afternoon, {firstName}!
 slackbot-home.43e305a: Good evening, {firstName}!
 slackbot-home.804eb5a: Good morning, {firstName}!
-slackbot-home.d21856c: Good morning, {firstName}. What’s on deck?
 slackbot-home.5b8027f: Got it
-slackbot-home.1e5c0c4: Happy Friday, {firstName}. Finish line’s in sight!
 slackbot-home.90a7c45: Help me draft a meeting invite
 slackbot-home.4cf1aa1: Help me organize my sidebar
 slackbot-home.80b8025: Help me prep for my meetings tomorrow
 slackbot-home.31c822e: Help me set up an automation
 slackbot-home.b90b3ae: Help me write a follow-up for my last meeting
-slackbot-home.063133e: Hey {firstName}, what’s next on the list?
-slackbot-home.ba5b467: Hey, {firstName} — Slackbot skills are here.
 slackbot-home.a3889b9: Hi, I’m Slackbot!
 slackbot-home.c190c72: How can I use Slackbot to work faster with Salesforce?
 slackbot-home.34acade: How do I use Slack?
@@ -24707,42 +24679,20 @@ slackbot-home.722fe78: Invite your team
 slackbot-home.6149aad: Is there anything in these app messages that needs my attention?
 slackbot-home.30f7a1e: Is there anything in this channel that needs my attention or reply?
 slackbot-home.f162dd2: Is there anything in this conversation I still need to respond to or follow up on?
-slackbot-home.864fbee: It’s Friday, {firstName}. Let’s wrap up the week.
 slackbot-home.3cd17dc: I’m all set up with context from your team, so I can be your trusty guide for just about anything.
-slackbot-home.33ca42d: I’ve got the skills. Let’s put them to work.
 slackbot-home.e0d7314: Join
-slackbot-home.d424cff: Late night session. How can I help?
-slackbot-home.01d8a9c: Late night session. No judgment
-slackbot-home.547e072: Late-night idea, {firstName}? Let’s get it down.
 slackbot-home.1c254a4: Learn how you can use Slackbot to work faster with Salesforce
 slackbot-home.5222cc7: Learn how your team uses Slack
 slackbot-home.8544be2: Learn how {teamName} uses Slack
-slackbot-home.78b7886: Let’s figure it out, {firstName}
 slackbot-home.b68899f: Loading calendar
 slackbot-home.6792019: Looking at {label}
-slackbot-home.b7df95c: Lost a message, {firstName}? I’ll find it.
 slackbot-home.15ed0bb: Meeting prep
-slackbot-home.80c8bb2: Midweek. What’s blocking you?
-slackbot-home.631008d: Monday energy, {firstName}. Let’s go!
-slackbot-home.fc1b2b5: Monday, {firstName}. Want a catch-up?
 slackbot-home.3c48649: More room to work
-slackbot-home.0e26d7b: Morning! No standup required, just ask
-slackbot-home.5f80dcc: Morning, {firstName}. Let’s get ahead of the unreads.
-slackbot-home.62690a3: Morning, {firstName}. Let’s line up the day.
-slackbot-home.9d6519c: Morning, {firstName}. Want to catch up?
-slackbot-home.f12d87b: Morning, {firstName}. What can I take off your plate?
-slackbot-home.ad80311: Morning, {firstName}. What’s first?
-slackbot-home.8c06667: Need a first draft, {firstName}? Start here.
-slackbot-home.e34d6a0: New day, clean slate, {firstName}!
-slackbot-home.4c7912e: New week, {firstName}. Where do we start?
-slackbot-home.14d732e: Night owl mode, {firstName}?
 slackbot-home.0217856: No meetings
 slackbot-home.396cc16: No meetings today
-slackbot-home.b63f02b: No question too small, {firstName}
 slackbot-home.877e551: Not using your view as context. Turn back on anytime.
 slackbot-home.6316546: Open a channel, thread, or canvas and I’ll follow along. Or just ask me anything!
 slackbot-home.e65ed66: Past conversations, tasks, and skills. Open the sidebar anytime.
-slackbot-home.99fdfb3: Plenty of day left, {firstName}. What’s next?
 slackbot-home.20984a5: Popular first moves for teams like mine
 slackbot-home.5ecde2f: Prep for tomorrow
 slackbot-home.6be9515: Prompts, skills and integrations to help you get your work done
@@ -24751,11 +24701,9 @@ slackbot-home.c1d1a56: Pull the action items out of this canvas
 slackbot-home.8f973c7: Put DMs first
 slackbot-home.f691b5c: Put my unread DMs at the top of my sidebar
 slackbot-home.e47e804: Quick actions
-slackbot-home.9468e94: Quick weekend check-in, {firstName}?
 slackbot-home.a47df33: Reading along in {label}
 slackbot-home.957fe4e: Reading your {label} messages
 slackbot-home.6807422: Ready to customize your sidebar
-slackbot-home.b75410c: Ready when you are!
 slackbot-home.b0bf6d1: Recommended for you
 slackbot-home.2310131: Retrying…
 slackbot-home.ce0a0a4: See all apps
@@ -24772,10 +24720,8 @@ slackbot-home.c233357: Slackbot is in your navigation bar
 slackbot-home.8c54963: Slackbot moved inside the More tab
 slackbot-home.f421414: Slackbot will no longer use your view as context
 slackbot-home.8d712d0: Slackbot will use your view as context again
-slackbot-home.ef49c7a: So {firstName}, what’s next on the list?
 slackbot-home.8d886c0: Something went wrong
 slackbot-home.78b93c5: Starting conversation with Slackbot
-slackbot-home.63f1fea: Status: ready when you are!
 slackbot-home.a7137fd: Stop focusing on your sidebar
 slackbot-home.84bcfb3: Stop using this as context
 slackbot-home.1004020: Stop using this canvas as context
@@ -24797,22 +24743,12 @@ slackbot-home.9af8429: Summarize this list
 slackbot-home.9b050ef: Summarize this record
 slackbot-home.857d718: Summarize this thread
 slackbot-home.13772d3: Summarize what I’m looking at
-slackbot-home.010800a: The async life, {firstName}. What do you need?
-slackbot-home.d78de09: The floor is yours, {firstName}.
 slackbot-home.a0495bd: Tidy up your sidebar
-slackbot-home.759a675: To-dos are no match for us, {firstName}.
-slackbot-home.af3a8bc: Too many unreads, {firstName}? I can sum them up.
 slackbot-home.cef2fe0: Try Again
-slackbot-home.7e975d0: Tuesday, {firstName}. Let’s keep it rolling.
 slackbot-home.59c0ae0: Turn visual context back on
 slackbot-home.ef8d264: Untitled event
 slackbot-home.1174433: Untitled meeting
-slackbot-home.5001306: Up before the notifications, {firstName}?
-slackbot-home.0915b8e: Weekend mode? I’m still here
-slackbot-home.10563e8: Weekend mode? Let’s dig in.
-slackbot-home.287b405: Welcome back, {firstName}. Let’s get to work.
 slackbot-home.388047b: Welcome, {firstName}! I’m Slackbot.
-slackbot-home.a148652: What are we working on, {firstName}?
 slackbot-home.f419aa0: What can you help me with?
 slackbot-home.a28be9d: What do people in this thread need from me?
 slackbot-home.7ec4c12: What do teams like mine do first?
@@ -24821,10 +24757,8 @@ slackbot-home.f597145: What does anyone in this group conversation need from me?
 slackbot-home.8faa347: What items in this list are urgent or overdue?
 slackbot-home.babd626: What should I do next?
 slackbot-home.10a24ce: What’s in my sidebar?
-slackbot-home.7ab5310: What’s on your mind, {firstName}?
 slackbot-home.ae00f15: What’s the vibe?
 slackbot-home.861a92e: What’s urgent?
-slackbot-home.c8323fb: Where should we start, {firstName}?
 slackbot-home.305c538: With a fresh set of tools, Slackbot now has a dedicated page where you can dig into more complex work.
 slackbot-home.c49696a: You can control what appears here in your <link>workspace preferences</link>.
 slackbot-home.dce6cd8: You can view your chat history with Slackbot anytime.
@@ -24832,15 +24766,11 @@ slackbot-home.ad4e269: You have {unreadCount, plural, =1 {# unread} other {# unr
 slackbot-home.ad043f3: Your AI teammate has a new home
 slackbot-home.ec5a54d: Your Slackbot history lives here
 slackbot-home.2ea4229: Your day, summarized in seconds
-slackbot-home.246ea29: Your favorite coworker is ready!
-slackbot-home.0ed25c7: Your move, {firstName}
 slackbot-home.8b4ca3d: Your sidebar is tucked away while you work side by side. Bring it back anytime with this button.
-slackbot-home.b8ec6bf: You’ve got prompts, I’ve got responses!
 slackbot-home.27e90df: at
 slackbot-home.495d18e: listItemAvatar__umF2Q
 slackbot-home.db3d405: on
 slackbot-home.490528f: there
-slackbot-home.1ee5732: {firstName} is online. Let’s make things happen!
 slackbot-mini.f248e60: <strong>Allow microphone access in <a>system preferences</a>.</strong> If you’ve already granted permissions, quit and reopen Slack.
 slackbot-mini.f00da89: <strong>Allow microphone access in <a>windows settings</a>.</strong> If you’ve already granted permissions, quit and reopen Slack.
 slackbot-mini.3613a12: Add file from Slack
@@ -24986,6 +24916,8 @@ slackbot_nux_carousel.2fd0950: Anything else I should know? Share more about you
 slackbot_nux_carousel.eb758b2: Couldn’t load this right now.
 slackbot_nux_carousel.e9b450d: Done
 slackbot_nux_carousel.6b51c3f: From Slackbot onboarding
+slackbot_nux_carousel.84b4eb6: Hey {firstName}, I’m Slackbot!
+slackbot_nux_carousel.25800a2: I can help you stay on top of messages, prep for meetings, and get answers fast. I’ve been learning how you work — here’s what stands out.
 slackbot_nux_carousel.bc98198: Next
 slackbot_nux_carousel.a4cf971: Next slide
 slackbot_nux_carousel.6d745b3: No thanks
@@ -25000,6 +24932,7 @@ slackbot_nux_carousel.e15779c: Slackbot onboarding
 slackbot_nux_carousel.b0d2ef9: Step {step} of {total}
 slackbot_nux_carousel.042c862: Try again
 slackbot_nux_carousel.7b0d81e: Yep
+slackbot_nux_carousel.268a7b0: Your Slack personality
 slackbot_nux_carousel.490528f: there
 slackbotpagesidebarlink.2b166e1: Meet Slackbot
 slackforce.d35fd9d: (no content)
@@ -27041,6 +26974,7 @@ teams.67300d0: Clear search
 tenured_team_solutions.0dd1584: A bit of both
 tenured_team_solutions.d9a3685: Apps
 tenured_team_solutions.a3f80b8: Canvas
+tenured_team_solutions.275d2cf: Connect 1:1 with customers via DM
 tenured_team_solutions.3ac4864: Create a channel
 tenured_team_solutions.d3082cf: Customized tips for you
 tenured_team_solutions.ae758eb: Do you work with people at other companies?
@@ -27048,6 +26982,7 @@ tenured_team_solutions.9da8dac: Get customized tips based on your working style.
 tenured_team_solutions.8059cdc: Get customized tips for working with people in Slack. 
 tenured_team_solutions.a0767c2: Huddle
 tenured_team_solutions.fb95e85: In person
+tenured_team_solutions.1f32abd: Instantly connect over audio or video from any channel or DM
 tenured_team_solutions.4506a3b: Leave email behind, improve relationships and resolve issues faster when you work with external people in Slack.
 tenured_team_solutions.ef40af9: No, I don’t
 tenured_team_solutions.7631b14: Only me
@@ -27064,8 +26999,10 @@ tenured_team_solutions.a1558f6: Slack tools for collaboration
 tenured_team_solutions.59e8431: Slack tools for hybrid work
 tenured_team_solutions.2a95637: Slack tools for working in person
 tenured_team_solutions.853d628: Slack tools for working remotely
+tenured_team_solutions.5bb7122: Sometimes you need to connect directly with a customer before assembling a team to help. Fortunately, you can DM anyone on Slack, even people outside your company. <a>Learn more</a>
 tenured_team_solutions.f5cc173: Start an External DM
 tenured_team_solutions.cf64634: View other tips
+tenured_team_solutions.b88a4f1: When it’s time for meeting, or just an impromptu chat, you can keep the conversation in Slack instead of switching apps. <a>Learn more</a>
 tenured_team_solutions.c61d236: Where do you usually work with your team?
 tenured_team_solutions.35fcc26: With everything you need together in one spot, you can make the most out of in-office collaboration.
 tenured_team_solutions.b4c37c5: With everything you need together in one spot, you can stay connected and keep work moving forward.
@@ -27144,6 +27081,7 @@ threads.2028d6b: Choose this if you’d like your reply to post in the main conv
 threads.0906f92: Close search
 threads.cbbebee: Continue workflow
 threads.7e9d089: Couldn’t load thread
+threads.94cd9dc: Couldn’t save the thread name. Try again.
 threads.f79e1b5: Direct message with {count} others
 threads.281f84a: Edit thread name
 threads.70c9082: File sharing is turned off in external huddles.
@@ -27174,6 +27112,7 @@ threads.0a3ee60: Make threads easier to find. This will be visible to all partic
 threads.5339af6: Members will be able to reply and react
 threads.ebdc3ae: Message Slackbot
 threads.8d53e1f: Messages, replies, and reactions will be removed
+threads.9ef61f6: Name thread
 threads.6403f2b: New
 threads.79e5467: Newer result
 threads.b993b0c: No results
@@ -27259,7 +27198,6 @@ threads.8af56de: you
 threads.f2ef5af: {count, plural, =1 {# comment} other {# comments}}
 threads.45d5eeb: {count, plural, =1 {# reply} other {# replies}}
 threads.7e20641: {current} of {total}
-threads.e5ab72f: {draftScheduledDate} at {draftScheduledTime}
 threads.a7ea830: {hours}h {minutes}m
 threads.3aa01e2: {numberOfScheduledDraftsInDestination} scheduled
 threads.112c552: {numberOfScheduledDraftsInDestination} scheduled & 1 draft
@@ -27625,6 +27563,7 @@ trial_expiration_banners.08192ea: <strong>{numDaysLeft, plural, =1 {# day} other
 trial_expiration_modals.0bb5441: <monthlyStdCostPerMonth></monthlyStdCostPerMonth><discountedMonthlyCostPerMonth></discountedMonthlyCostPerMonth><span>per person/month</span>
 trial_expiration_modals.0b3017a: After {daysRemaining, plural, =1 {# day} other {# days}}, your external channels won’t reconnect automatically
 trial_expiration_modals.3791f27: Audio video huddles
+trial_expiration_modals.83524b7: Automate with AI apps and workflows
 trial_expiration_modals.908411b: Avoid asking to be re-invited
 trial_expiration_modals.9384db3: Canvases and lists
 trial_expiration_modals.ea96354: Compare Plans
@@ -27638,6 +27577,7 @@ trial_expiration_modals.891d445: Get unlimited apps so your team never misses a 
 trial_expiration_modals.581dfd5: Get up to speed at lightning speed
 trial_expiration_modals.a9b11b5: Get {discountPercent}% off Pro
 trial_expiration_modals.7201be8: Group huddles
+trial_expiration_modals.34cd4a5: Group huddles with AI notes
 trial_expiration_modals.230b85f: Group meetings with instant notes
 trial_expiration_modals.cc01d87: Heads up: today is the last day to get {discountOfferPercent}% off your first {discountOfferDuration, plural, =1 {month} other {# months}} of Slack Pro. Upgrade now to get all the goodness of Slack Pro for less.
 trial_expiration_modals.5e71a27: Hop on group calls in channel and leave the note-taking to AI.
@@ -27645,6 +27585,7 @@ trial_expiration_modals.7163bff: Instantly restore message history
 trial_expiration_modals.6b06612: Keep and find answers in your team’s archive
 trial_expiration_modals.0f1b674: Last chance to save {discountOfferPercent}%
 trial_expiration_modals.36ef7d2: Limited offer
+trial_expiration_modals.2ff93c6: Limited time offer: Get {discountOfferPercent}% off
 trial_expiration_modals.1235836: Limited time offer: Get {discountOfferPercent}% off Slack Business+
 trial_expiration_modals.9ed5229: Limited time offer: Get {discountOfferPercent}% off Slack Pro
 trial_expiration_modals.2877ba0: Make collaborating with outside partners and clients as fast and simple as working with in-house teams.
@@ -27683,6 +27624,7 @@ trial_expiration_modals.dcd3320: Your trial has ended
 trial_expiration_modals.0becc84: Your trial has ended, but you can get back all the premium features of Business+ for {discountPercent}% off the first {discountDuration, plural, =1 {month} other {# months}}. Offer ends {expirationDate}.
 trial_expiration_modals.f0e2bdb: Your trial has ended, but you can get back all the premium features of Slack Pro for {discountPercent}% off the first {discountDuration, plural, =1 {month} other {# months}}. Offer ends {expirationDate}.
 trial_expiration_modals.6013e65: {formattedDiscountUnitCost} per person for the first {discountDuration, plural, =1 {month} other {# months}}
+trial_expiration_modals.77724c6: … and more!
 trial_plan_choice.3ea91ad: canvas templates
 trial_plan_choice.4e19817: external group channels
 trial_plan_choice.578c762: group huddles
