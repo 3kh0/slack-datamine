@@ -4242,6 +4242,7 @@ channel_details.cfa4879: Edit Settings for Slackbot
 channel_details.d0cf3ff: Edit Sidekick
 channel_details.ec9bdcf: Edit access to workspace
 channel_details.28fa8ec: Edit agent settings
+channel_details.e95e7b8: Edit automated messages setting. You don’t have permission to change this setting.
 channel_details.9f4fad1: Edit channel managers
 channel_details.3127004: Edit channel name: {name}
 channel_details.7ff7536: Edit channel purpose
@@ -5318,6 +5319,7 @@ channel_sidebar.610e4cf: Channel invitations
 channel_sidebar.da5d596: Channel or user name
 channel_sidebar.8f4f417: Channel sections keep related conversations close together.
 channel_sidebar.18e03e2: Channels
+channel_sidebar.0688ebf: Channels and direct messages
 channel_sidebar.876d683: Choose what to pin…
 channel_sidebar.130cd7f: Classic
 channel_sidebar.fb99bef: Clear out the clutter and hide {numMutedChannels} {numMutedChannels, plural, =1 {muted channel} other {muted channels}} from view. They’ll only pop up again if someone mentions you.
@@ -10699,6 +10701,8 @@ hide-user.e5e3715: Their messages in channels will be hidden from you, and you w
 hide-user.7a9ef3d: They won’t be notified that you’ve hidden them.
 hide-user.84136b7: You can always unhide them later in <Link>preferences</Link>.
 hide-user.4ae736b: You’re opening a link you received in an email. Make sure the following URL is where you want to go.
+html-surface-iframe.140b367: Add to-do
+html-surface-iframe.6a3c2f0: Ask Slackbot: {prompt}
 html-surface-iframe.d87f47b: Dashboard
 html-surface-iframe.e214b8a: Document
 html-surface-iframe.cda05ca: Surface
@@ -19160,6 +19164,7 @@ sc_trial_onboarding.fa1f17c: You’ve been added to <strong>#{channelName}</stro
 search.87b7455:  (formerly {icon}{name})
 search.fa92957:  — Ask
 search.f2b18ba:  — Open
+search.8c47c42:  — Search
 search.c53994e: (Optional)
 search.c8ed86b: (Required)
 search.128aefc: (archived)
@@ -19172,11 +19177,9 @@ search.a7d298f: , opens in a new tab
 search.4ff0b15: ,[E,M]=(0,i.useState)(!0);(0,i.useEffect)(()=>{E&&l((0,C.b)({interactions:[{component:S,type:v.X8.Impression},{component:v.G7.LaterClearAllButton,type:v.X8.Click}],useCache:!0,cacheFilter:A.kI,reason:
 search.6218311: 3 characters required
 search.7ff2a8e: <b>Connected!</b> Results from connected apps will now start appearing in search. Manage or connect more apps here, anytime.
+search.136972b: <b>Now searching with Slackbot</b> — ask a full question in your own words
+search.25279b7: <b>Now searching with Slackbot</b> — great for natural language searches like this one
 search.96c5217: <slackbotLabel>Ask Slackbot</slackbotLabel> <description>in your own words to search differently across more sources.</description>
-search.b49ef4c: <strong>{count, plural, =1 {# match} other {# matches}}</strong> found. <link>View full search results</link>
-search.b670cd6: <strong>{count, plural, =1 {# result} other {# results}}</strong> found. Hit enter to expand search.
-search.ae7c0a7: <strong>{count}+ matches</strong> found. <link>View full search results</link>
-search.feb5f55: <strong>{count}+ results</strong> found. Hit enter to expand search.
 search.2a9c572: <strong>{count}</strong> results found
 search.dff3386: A DM with someone
 search.ae40845: A channel
@@ -19568,8 +19571,6 @@ search.fab5cd5: Manage connected accounts
 search.9fddcff: Manage your team’s workspace
 search.6311650: Managed by you
 search.433632e: March
-search.9457229: Match in a link: {link}
-search.94d67db: Match in an attachment
 search.f5412fa: Matching messages
 search.c94f479: May
 search.0c77aee: Media
@@ -19604,18 +19605,14 @@ search.79e5467: Newer result
 search.d044282: Newest
 search.96836a4: Newest channel
 search.bc98198: Next
-search.d2f0cc5: Next result
 search.a6fd981: No agents or apps are available in this workspace.
 search.d25407f: No agents or apps found for “{query}”
 search.77bb94a: No channels found for “{query}”
-search.11afd03: No matches in this channel. <link>Search everywhere</link>
-search.df0c52e: No matches in this conversation. <link>Search everywhere</link>
 search.c8ece08: No matches in your suggested records
 search.0f112c9: No matching sessions or workflows
 search.30b0af7: No matching workflows
 search.88a26f3: No people found for “{query}”
 search.bb60f28: No recent agents
-search.c7aefbd: No recent matches. Hit enter to search all messages.
 search.b993b0c: No results
 search.658e79f: No results found
 search.015cf31: No tasks assigned to you
@@ -19692,7 +19689,6 @@ search.25c4116: Presentations
 search.a678bed: Press enter to search
 search.c735517: Press enter to search. Use delete to remove keywords or Esc to exit search
 search.f1fbb2b: Preview
-search.1e1f77c: Previous result
 search.9db108b: Privacy Policy
 search.237dfa0: Private
 search.1747dcb: Problem getting records from Salesforce
@@ -19768,6 +19764,7 @@ search.9c7483f: Search channels
 search.fa3f2bf: Search channels at {teamName}
 search.9ffb52f: Search connectors
 search.7087888: Search conversations
+search.4a63147: Search external connections
 search.ee29173: Search far and wide
 search.ec88257: Search files
 search.5e49181: Search files at {teamName}
@@ -19783,6 +19780,7 @@ search.5355946: Search in channel ({shortcut})
 search.d8f281a: Search in conversation
 search.721b52d: Search invitations
 search.373f96c: Search isn’t available in this view. Use Filters to browse templates.
+search.abea65a: Search messages
 search.ea066e4: Search messages at {teamName}
 search.a5ab82b: Search messages in this channel ({shortcut})
 search.3b06bee: Search messages in this channel {shortcut}
@@ -19803,7 +19801,6 @@ search.6e913a6: Search workspaces
 search.1b4a285: Search {channelName}
 search.775f7ad: Search {keywords} {channelName}
 search.787447b: Search: {query}
-search.6920b90: Searching for more results…
 search.1a6a5ba: Searching…
 search.7ff5a6d: Sections
 search.2941c5c: See all
@@ -19951,7 +19948,6 @@ search.23adca2: Try disconnecting, then reconnecting the app to try again.
 search.ec6afba: Try using different keywords, check for typos, or <link>expand your search</link> to adjust filters.
 search.42e43b6: Tuesday
 search.3deb745: Type
-search.52eac3f: Type a keyword
 search.0708f95: Type a keyword or <strong>from: @name</strong> to find that message you’re looking for.
 search.5b40f0c: Type at least three characters to search for a Salesforce record. Asterisk (*) and quote (") are ignored.
 search.78b4e85: Type of feedback
@@ -20104,7 +20100,6 @@ search.ae02600: {name} (Deactivated)
 search.d8dd14f: {name}: {value}
 search.9300987: {numRemaining} remaining
 search.b80ac7a: {replies} · last reply {ago}
-search.b099fb4: {sender} replied in a thread
 search.1db5227: {sender}:
 search.adc9d5d: {startDate} - {endDate}
 search.bbee91a: {step} of {total}
