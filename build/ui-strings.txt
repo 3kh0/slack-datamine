@@ -5347,6 +5347,7 @@ Fetch the canonical visits.list page into the shared visits store
 Fetch the channels that are shared across the entire org
 Fetch the default channels for an org
 Fetch the first page of the code channels sessions list
+Fetch the first page of the code channels sessions list unless it is fresh
 Fetch the general channel
 Fetch the history tail for a code channel preview
 Fetch the sunroof API for the darklaunch comparison
@@ -10588,7 +10589,10 @@ Put agents to work in Slack
 Put away
 Put away all
 Put back deferred clears cancelled by a re-add whose save failed
+Put code channels whose latest changed at the top of the sessions list
+Put code channels with new messages at the top of the sessions list
 Put my unread DMs at the top of my sidebar
+Put newly active code channels at the top of the sessions list
 Put this prompt in the message box to edit and send.
 Put words here, or get a little help:
 Put your pen to paper, or get a fast first draft:
@@ -10911,6 +10915,7 @@ Redundant input, expecting EOF but found:
 Redux total store size:
 References external instructions
 Refetch enabled skills
+Refetch the first page of the code channels sessions list after a full reconnect
 Refetch visits.list after a reconnect
 Refetch visits.list when the main window regains focus, at most once per interval
 Refetching credentials due to invalid_auth error, stay tuned...
