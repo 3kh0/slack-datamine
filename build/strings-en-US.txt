@@ -2089,6 +2089,9 @@ app_details.96cb78d: ‘{appName}’ will be able to view
 app_dialog.b16c7ac: (optional)
 app_dialog.2dacf65: Submit
 app_dialog.ab90d9d: This field is required.
+app_dialog.26dc55d: We had some trouble connecting. <a>Try again?</a>
+app_dialog.38ffdb9: You can't enter more than {maxLength, plural, =1 {# character} other {# characters}}.
+app_dialog.d800655: You must enter at least {minLength, plural, =1 {# character} other {# characters}}.
 app_home.f0ee13e: Access restricted
 app_home.378cbbf: Learn More
 app_home.cce7155: Reload
@@ -2230,6 +2233,7 @@ app_view.77dfd21: Cancel
 app_view.bbfa773: Close
 app_view.2e02623: Continue
 app_view.9ce3bd4: OK
+app_views.26dc55d: We had some trouble connecting. <a>Try again?</a>
 app_views.e5b8f14: We had some trouble connecting. Please try again.
 apps.3ad0e36: Allow
 apps.bbfa773: Close
@@ -2970,6 +2974,7 @@ assistant.e9a6d93: You’re human! AI can keep you informed with daily channel r
 assistant.f3a32c5: You’ve made some excellent points here, or are about to.
 assistant.1a1d81d: You’ve reached the limit for saved preferences. Remove one to add another.
 assistant.72fef14: You’ve reached the limit for saved topics. Remove one to add another.
+assistant.3fee3b9: You’ve used all your Slackbot messages for now. Try a call again when your limit resets.
 assistant.8cf5e84: bottom left
 assistant.6dd426e: bottom right
 assistant.6406510: case
@@ -3984,6 +3989,7 @@ channel_browser_coachmark.5b3a684: Delete this section?
 channel_browser_coachmark.e7596a0: Direct messages
 channel_browser_coachmark.3a261fe: List views you added to <strong>{inlineChannelSection}</strong> will move back to the Salesforce section.
 channel_browser_coachmark.5f4b3e9: Salesforce
+channel_browser_coachmark.f474e7a: Section options
 channel_details.f030c3d: 1 hour
 channel_details.878b234: <b>Something went wrong.</b> Sorry about that — please try again later, and contact Slack if this problem persists.
 channel_details.ab78f16: <link>Learn more</link>
@@ -6937,7 +6943,6 @@ connected-accounts.824d76b: Learn more
 connected-accounts.17a3484: Turn Off
 connected-accounts.931e1a4: View all
 connected-workflow-account.9a7d4e0: Disable
-connected-workflow-account.df174a3: Enabled
 connected-workflow-account.bf58d17: Manage
 connected-workflow-account-app-row.c2f9b7b: Connected
 connected-workflow-account-confirmation-modal.77dfd21: Cancel
@@ -10930,7 +10935,6 @@ huddles.8f25a85: Effects
 huddles.f059377: Email unavailable. Enter their email to invite them.
 huddles.d9b6d60: Enable mic in browser address bar
 huddles.8e03c97: Enable noise suppression
-huddles.df174a3: Enabled
 huddles.cd7800d: End time
 huddles.91856dc: Ends
 huddles.9a405df: Enjoy the tranquility, or <a>invite someone</a>.
@@ -11104,7 +11108,7 @@ huddles.c1e4de3: Loading thread for Huddle…
 huddles.d219c68: Location
 huddles.d46f0e6: MISSED
 huddles.e568d68: Meet with a whole team, or just let people drop in and out
-huddles.1f8a3fc: Meet with anyone, no Slack account needed
+huddles.dc5e7b0: Meet with anyone, even if they aren’t on Slack yet
 huddles.eddbe88: Meet with your team
 huddles.6f1133f: Meeting Assistant
 huddles.ae3cd65: Meeting notes
@@ -18444,6 +18448,7 @@ quip_collab.01ba688: {value} selected ({index} of {total})
 quip_embedded_ui.3fae218: Based on this content
 quip_embedded_ui.776db20: Edit with AI
 quip_embedded_ui.82ba629: Quick edits
+quip_embedded_ui.f474e7a: Section options
 quip_embedded_ui.206911c: Write with AI
 quip_shortcut_handlers.560040c: AI
 quip_shortcut_handlers.e11174a: Add a summary
@@ -19044,7 +19049,6 @@ saved_for_later.8d9c672: Remove from Later
 saved_for_later.3503818: Remove from Saved
 saved_for_later.6f33bf5: Remove list item
 saved_for_later.576c97b: Remove message
-saved_for_later.06aaa6c: Remove saved item
 saved_for_later.3be626d: Remove to-do
 saved_for_later.fcac47f: Remove to-dos for deleted messages?
 saved_for_later.13c4759: Salesforce task
@@ -22896,7 +22900,6 @@ slack-docs.6d9e4bc: Browse templates
 slack-docs.1d960ec: By Slack
 slack-docs.77dfd21: Cancel
 slack-docs.a3f80b8: Canvas
-slack-docs.d602266: Canvas restored to the version by {author}, {date} at {time}
 slack-docs.09563a4: Canvas variables
 slack-docs.6102e88: Change Field
 slack-docs.3b81e60: Changes here will apply to all new {templateTypePlural} created from this template.
@@ -22944,6 +22947,7 @@ slack-docs.cfed893: Huddles
 slack-docs.3a55dfc: If the problem persists, please <a>drop us a line.</a>
 slack-docs.95802da: Insert
 slack-docs.f8611e0: Insert a variable
+slack-docs.56d3696: Insertion options
 slack-docs.b1e4afe: Insufficient permissions
 slack-docs.9192923: Insufficient record access
 slack-docs.1ebf32a: Invalid session
@@ -23053,7 +23057,6 @@ slack-docs.170eede: Show {replyCount, plural, =1 {# more reply} other {# more re
 slack-docs.09ff5ee: Skills from other organizations can’t be added to Slackbot
 slack-docs.e65df58: Something went wrong. If the problem persists, please <a>drop us a line</a>.
 slack-docs.768cbcb: Summarization is currently not supported in shared channels.
-slack-docs.ecf8cb5: Template restored to the version by {author}, {date} at {time}
 slack-docs.f25b700: Templates
 slack-docs.c3328c3: Text
 slack-docs.f32ffca: Then, create a workflow
@@ -23635,15 +23638,12 @@ slack_docs.7f45722: Summarize this canvas
 slack_docs.77c3393: Summarize {channelName} 
 slack_docs.0424f6e: Table
 slack_docs.cbc3b79: This canvas changed, so Slackbot’s suggestions are out of date.
-slack_docs.f7a9e03: This canvas will be updated to match the version last edited by {author} {date} at {time}
-slack_docs.a5a6a73: This template will be updated to match the version last edited by {author} {date} at {time}
 slack_docs.1be58c0: This tool uses AI to generate responses, so some information may be inaccurate.
 slack_docs.8f4977b: To make changes, ask the owner for edit access.
 slack_docs.1e7571c: Transcribing…
 slack_docs.0284d71: Translate the content to the following language: {language}.
 slack_docs.cef2fe0: Try Again
 slack_docs.62873ed: Typing…
-slack_docs.b2e284e: Unable to restore version.
 slack_docs.621521f: Untitled
 slack_docs.fdc7eae: Update suggestions
 slack_docs.8bdf057: Upload
@@ -28462,6 +28462,7 @@ work-objects.7ec3c95: First meeting moved to {start} through {end}, {timeZone}.
 work-objects.30baa24: Folder
 work-objects.3f66052: From
 work-objects.bb08d10: Fullscreen
+work-objects.758f6c9: GIF
 work-objects.f03e2d0: Go Back
 work-objects.a70ef65: Has multifactor authentication (MFA) been set up?
 work-objects.1e65c64: Has your Tableau Next password been updated?
@@ -28786,7 +28787,6 @@ workflow_builder.b9e7be6: Add branches for each button
 workflow_builder.c3b1579: Add branches for each emoji reaction
 workflow_builder.3d7db43: Add button
 workflow_builder.901e486: Add channel
-workflow_builder.4e73652: Add channels and files you’d like AI to reference.
 workflow_builder.f474ead: Add channels and files you’d like AI to reference. Source content may be used in the AI response and shared with people using the workflow.
 workflow_builder.9e8653d: Add child objects to access people fields (optional)
 workflow_builder.5601f33: Add excluded keywords
@@ -28931,7 +28931,6 @@ workflow_builder.1d24422: Change It
 workflow_builder.dda50a9: Change Trigger
 workflow_builder.25a3d34: Change how this workflow starts
 workflow_builder.158fc4e: Change list
-workflow_builder.ced9534: Change spreadsheet
 workflow_builder.62a326d: Changes you’ve made to this step will be lost, and other steps might stop working if they’re using information from the step you delete.
 workflow_builder.fb2c832: Changing status
 workflow_builder.879f0b1: Channel
@@ -28980,7 +28979,6 @@ workflow_builder.bbfa773: Close
 workflow_builder.54c7462: Close AI workflows banner
 workflow_builder.91fd90e: Close activity side panel
 workflow_builder.4dd1f29: Close and Discard
-workflow_builder.baa5503: Close preview
 workflow_builder.f435c85: Code & symbol
 workflow_builder.1cdca63: Code channels created by workflows are always public.
 workflow_builder.0f3b3a1: Collapse branch {branchIndex}
@@ -29113,6 +29111,7 @@ workflow_builder.07f977e: Delete filter
 workflow_builder.673b9ff: Delete from
 workflow_builder.b6f15b2: Delete group
 workflow_builder.3281908: Delete it
+workflow_builder.41636a6: Delete output: {name}
 workflow_builder.73d8824: Delete this step?
 workflow_builder.f544858: Delete workflow
 workflow_builder.fa7cc3c: Delete {emojiName} emoji
@@ -29285,7 +29284,6 @@ workflow_builder.06aac45: Get rows from a Google Sheet to iterate over
 workflow_builder.7ec9ad8: Give Slackbot context to shape its answer — hidden from the conversation
 workflow_builder.61dedcf: Good
 workflow_builder.e5ec4cf: Google Sheet
-workflow_builder.c16b81a: Google Sheet · {sheetName}
 workflow_builder.729b913: Google Sheets
 workflow_builder.c8a4874: Got It
 workflow_builder.933bf21: Green
@@ -29834,7 +29832,6 @@ workflow_builder.2410f7a: Sharing a list with people
 workflow_builder.609f717: Short answer
 workflow_builder.7c8297f: Show Advanced Filters
 workflow_builder.bc7b61d: Show Advanced Settings
-workflow_builder.937be38: Show Preview Panel
 workflow_builder.0f01446: Show all input names
 workflow_builder.a0ad118: Show field
 workflow_builder.4c852b2: Show less
@@ -29875,7 +29872,6 @@ workflow_builder.e30eefa: Sort column
 workflow_builder.6ee0ca0: Sort direction
 workflow_builder.2b348a8: Sortable date
 workflow_builder.6da13ad: Source
-workflow_builder.e62b3b7: Source content may be used in the AI response and shared with people using the workflow.
 workflow_builder.2eb56be: Sources
 workflow_builder.cc6fdf1: Spreadsheet
 workflow_builder.c4e60a8: Standalone canvas
