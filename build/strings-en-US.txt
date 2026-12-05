@@ -2260,10 +2260,11 @@ app_details.1d06648: {appName} is installed on {teamName}
 app_details.2a4c7f0: ‘{appName}’ will be able to do
 app_details.96cb78d: ‘{appName}’ will be able to view
 app_dialog.b16c7ac: (optional)
-app_dialog.0997bad: Header Icon
-app_dialog.3a4245a: Learn more about {appName}
 app_dialog.2dacf65: Submit
 app_dialog.ab90d9d: This field is required.
+app_dialog.26dc55d: We had some trouble connecting. <a>Try again?</a>
+app_dialog.38ffdb9: You can't enter more than {maxLength, plural, =1 {# character} other {# characters}}.
+app_dialog.d800655: You must enter at least {minLength, plural, =1 {# character} other {# characters}}.
 app_home.f0ee13e: Access restricted
 app_home.378cbbf: Learn More
 app_home.cce7155: Reload
@@ -2405,6 +2406,7 @@ app_view.77dfd21: Cancel
 app_view.bbfa773: Close
 app_view.2e02623: Continue
 app_view.9ce3bd4: OK
+app_views.26dc55d: We had some trouble connecting. <a>Try again?</a>
 app_views.e5b8f14: We had some trouble connecting. Please try again.
 apps_browser.61cc55a: Add
 apps_browser.3ce6301: Add agents and apps to {channelName}
@@ -6429,12 +6431,17 @@ client.ae7732e: {workspaceName}, tab panel.
 client_error_screens.c828370: <a>Check the Slack service</a> to make sure it’s not a Slack issue.
 client_error_screens.1cfdfef: <a>Restart Slack</a>. Sometimes that’s all it takes.
 client_error_screens.bcb2fef: <a>Try our suggestions for troubleshooting</a> connection issues.
+client_error_screens.a02101f: Browse Workspaces
+client_error_screens.e6de983: Continue to Your Workspace
 client_error_screens.dee8e91: From your organization:
 client_error_screens.cce7155: Reload
 client_error_screens.34b1507: Reload Slack
 client_error_screens.db89a00: Review Terms of Service
 client_error_screens.7e08abd: This is one of those times when we’re not sure what went wrong, but we do have some suggestions that might help.
+client_error_screens.ac37626: Time to join a workspace
 client_error_screens.16f9d38: To continue using Slack, please review and agree to your organization’s terms of service. Once accepted, please reload Slack.
+client_error_screens.06b4e2e: To work with {orgName}, join a workspace and you’ll be on your way.
+client_error_screens.d6180bf: Welcome to {enterprisePlanName}!
 client_error_screens.5c545dd: We’re having trouble loading your workspace
 client_error_screens.9ef3c0e: You can only access Slack during your shift
 client_error_screens.d66b5c6: You need to agree to your organization’s terms of service.
@@ -14007,12 +14014,14 @@ menu.c0774ce: Browse apps
 menu.2190a3b: Browse channels
 menu.124c499: Browse external connections
 menu.524932e: Browse files
+menu.7bd6043: Canvas details
 menu.c1ecc60: Change to a private channel
 menu.c24b99e: Channel details
 menu.164ed0a: Channel options
 menu.bbfa773: Close
 menu.8962525: Close conversation
 menu.2dad455: Close conversation: {title}
+menu.78b2866: Conversation details
 menu.db62f1e: Conversation options
 menu.af74f7c: Copy
 menu.dc6bf85: Copy channel email address
@@ -14099,6 +14108,10 @@ menu.09c8ea4: New activity within the last 30 days
 menu.a388818: New window
 menu.522fe5b: No messages in at least 30 days
 menu.753a22b: Notifications
+menu.2b2df31: Open app details
+menu.fc8e543: Open canvas details
+menu.489fd24: Open channel details
+menu.61ec70d: Open conversation details
 menu.5a99577: Open in Slackbot
 menu.e23fa2c: Open in floating window
 menu.c103886: Open in home
@@ -14159,6 +14172,7 @@ menu.59cdce6: Unreads only
 menu.10dad62: Unstar channel
 menu.7c11f7e: Unstar conversation
 menu.02fc0cf: View agents & apps
+menu.acdf387: View app details
 menu.fa4fe5f: View channel details
 menu.da9ea9a: View channel insights
 menu.2c07fc7: View conversation details
@@ -14167,6 +14181,7 @@ menu.80b8479: View in Slack Marketplace
 menu.4d66568: View members
 menu.225220d: View paused workflows
 menu.b98795a: View profile
+menu.7f25898: View {quipLabel} details
 menu.d7a4841: Workflow
 menu.9dda926: Workflow options ready
 menu.37acf9d: You do not have permissions. Please contact your admin.
@@ -14921,6 +14936,7 @@ messages_action_items.c551b66: Report to Slack
 messages_action_items.ec85297: Restore response
 messages_action_items.00e8abf: Summarize message
 messages_action_items.bfa17ca: Summarize thread
+migration_blocker_page.e6de983: Continue to Your Workspace
 migration_blocker_page.a0a573b: Your workspace is joining an organization!
 mobile_app_promos.70afe9e: Dismiss
 mobile_app_promos.e6974d4: Download the Slack mobile app
@@ -20227,6 +20243,7 @@ search.56b71e8: Videos
 search.69bd4ef: View
 search.a52fc2a: View all results
 search.36d9162: View all {totalCountStr} results
+search.acdf387: View app details
 search.21cffcf: View as dense
 search.12e66ad: View as detailed
 search.22829a6: View full search
@@ -21782,6 +21799,7 @@ singer.c777f20: 5 minutes before
 singer.9db046b: A draft for {name}
 singer.085724b: A duck
 singer.fda423c: A failed check
+singer.c50a20e: A little room to breathe.
 singer.3b65e3e: A new look and voice, same answers. Tap a voice to hear it.
 singer.2828959: A private code channel, just you and Speck
 singer.cb510b5: A public code channel, like the message’s channel
@@ -21835,6 +21853,7 @@ singer.9c52795: Allow Slack in System Settings › Privacy & Security › Microp
 singer.c9a6d3f: Allow Slack in System Settings › Privacy & Security › Screen & System Audio Recording.
 singer.3b4556f: Allow Slack in System Settings, then try again.
 singer.df7a666: Allow Slack to use the microphone in System Settings, then try again.
+singer.09e8d85: Allow Window Access
 singer.bf8f964: Allow microphone
 singer.77c7b49: Allowed
 singer.6eea457: An action may or may not have finished. Check the website before continuing. Slackbot won’t try again on its own.
@@ -21843,6 +21862,7 @@ singer.666ebb3: Answer style
 singer.ac09f16: Answered by {name}
 singer.d785411: Any time
 singer.9b5641a: Anyone
+singer.4cda7d3: Anything Slackbot already changed stays changed. An action in progress may still finish.
 singer.fc4a695: App
 singer.127f2e2: Approval needed
 singer.7b2c7f1: Approve
@@ -21869,16 +21889,18 @@ singer.b1001b0: Ask before actions
 singer.24ebad7: Ask for any view. Singer builds it.
 singer.696c021: Ask for review
 singer.89559e0: Ask for review…
+singer.f4f02e2: Ask {agent}
 singer.1bb7985: Asked
 singer.29f9bf5: Asking
 singer.b9692bb: Asleep
 singer.f980fb0: Astro
 singer.19ba82e: Astro Singer
 singer.1afff01: Attach
-singer.bbbfbe6: Attach, current step
-singer.2f70892: Attach, done
-singer.5e1e06d: Attach, needs attention
+singer.dab072b: Attach Meeting Window
+singer.05016fb: Attach Singer to the window where your meeting chat is open.
 singer.8e2ea37: Attached to the meeting window.
+singer.8890017: Attached to {app}.
+singer.2570d97: Attached to {app}. Copy the note, then paste and send it in the meeting chat.
 singer.acdac20: Audio
 singer.1765276: Audio clip
 singer.8aa95f1: Audio unavailable
@@ -21886,6 +21908,7 @@ singer.ac9041e: Automatic
 singer.4fae892: Away
 singer.35f483e: Away, notifications snoozed
 singer.b52b36b: Back
+singer.3860116: Back to Input
 singer.4855132: Back to Messages
 singer.3630488: Back to Slackbot
 singer.00e2696: Back to card
@@ -21894,6 +21917,7 @@ singer.03342db: Balanced
 singer.7b05bab: Beta freeze moved to next Thursday.
 singer.3466a48: Blast
 singer.54e403a: Bright and friendly.
+singer.0e59e33: Bring Singer home
 singer.3bc880e: Bring Slackbot to your meetings
 singer.0ed5751: Bring Slackbot to {title}?
 singer.2f3b5c5: Browse
@@ -21927,7 +21951,6 @@ singer.5625817: Can’t turn that recording into text. Try speaking again or typ
 singer.2a7e4be: Card stack
 singer.885b7b6: Cards from Singer
 singer.131cf57: Catch me up
-singer.fad94e1: Catch me up on these unread updates. Highlight what needs my attention and link to the messages. Keep it brief.
 singer.8703a74: Catch up
 singer.7534779: Catching up
 singer.d907d11: Change it…
@@ -21943,11 +21966,13 @@ singer.2ced57f: Chat
 singer.9c44221: Chat with Slackbot
 singer.d756620: Chat with Slackbot about the meeting while it happens. You’ll share a note so everyone knows.
 singer.3d6910b: Chatty
+singer.fa370e2: Check Audio
 singer.4f936b7: Check Tasks
 singer.e185048: Check again
 singer.cc58f4d: Check draft request
 singer.81a3e8b: Check in
 singer.dcb413e: Check needed
+singer.6fe44a0: Check skipped. Share this note in the meeting chat yourself.
 singer.dac507a: Check your Slackbot conversation. If your question isn’t there, try again.
 singer.1bafc07: Check your earlier messages in Slack before sending more. Your draft is saved here.
 singer.eb9f4e4: Check your mic, or stop and try again.
@@ -21956,8 +21981,11 @@ singer.802cc3c: Checking for your note.
 singer.098eddc: Checking for your note…
 singer.1fe81d2: Checking if browsing is available for you…
 singer.c519b5f: Checking whether it started…
+singer.88753f9: Choose Another Window
 singer.72cad85: Choose Attach to use this window.
+singer.90d6e3c: Choose a meeting or attach its window before you confirm.
 singer.d2d135c: Choose a skill, then add your context.
+singer.d3da8bd: Choose another window
 singer.130cd7f: Classic
 singer.0f82e1f: Clean sweep.
 singer.895ce74: Clear Status
@@ -21988,6 +22016,7 @@ singer.61abb0c: Computer audio is unavailable. Recording your mic only.
 singer.66b2c0b: Computer audio is working.
 singer.87c3324: Concise
 singer.04a2122: Confirm
+singer.841c156: Confirm and Start Listening
 singer.25aca65: Confirm merge
 singer.834b2bb: Confirm stop
 singer.b65463c: Connect
@@ -22001,6 +22030,7 @@ singer.858c9f7: Continue in Slack
 singer.07c59b4: Conversations
 singer.8e3df45: Copied
 singer.af74f7c: Copy
+singer.a1d6252: Copy Note
 singer.b9fc893: Copy a note for the meeting chat
 singer.f1a237b: Copy display name
 singer.2f84eea: Copy link
@@ -22008,6 +22038,7 @@ singer.0203cb9: Copy link for {title}
 singer.9975d23: Copy link to profile
 singer.78aaebc: Copy member ID
 singer.138ab00: Copy name
+singer.3a92bd1: Copy this note, then paste and send it in the meeting chat so everyone knows.
 singer.bf7dc87: Couldn’t ask Slackbot. Your message is still here.
 singer.e40343e: Couldn’t ask for the review. Try it in Slack.
 singer.e0d4218: Couldn’t attach that meeting. Try again.
@@ -22026,9 +22057,11 @@ singer.c63907a: Couldn’t hide Singer. Try again.
 singer.88395f5: Couldn’t join this channel. Try again.
 singer.7d9d4ab: Couldn’t load
 singer.7379d87: Couldn’t load activity.
+singer.36de8e2: Couldn’t load coding agents. Your task is saved in the input.
 singer.72b805a: Couldn’t load older conversations.
 singer.e3080a7: Couldn’t load recent threads.
 singer.ad5a095: Couldn’t load your conversations. Try again.
+singer.7f7de99: Couldn’t mark as read.
 singer.57c9dc8: Couldn’t mark as read. Try again.
 singer.d4df57f: Couldn’t open that conversation. Try again.
 singer.517b3bf: Couldn’t open that item. Try again.
@@ -22094,9 +22127,11 @@ singer.95caac6: Draft PR
 singer.d7d6d9c: Draft a reply
 singer.77522ab: Draft a reply to {name}
 singer.32c30b7: Draft added. Review it before sending.
+singer.2e86e91: Draft needs attention
 singer.a706abd: Draft saved
 singer.84e7338: Draft with Slackbot
 singer.a635d1c: Drag Singer anywhere. Bring it near the top and it snaps back home.
+singer.2ffeefd: Drag Singer onto the meeting window if this isn’t correct
 singer.25885ed: Drag Singer onto the window.
 singer.f105e74: Drink some water
 singer.0f732f6: Drink some water:potable_water:
@@ -22104,6 +22139,7 @@ singer.dada5c7: Drop Singer right on the window.
 singer.9ecc5ed: Drop, paste or choose a screenshot
 singer.02c0ce3: Dropping Singer on a window isn’t available here yet. This is a sample.
 singer.13cb39a: Due {date}
+singer.c8e8e21: Each task gets a private code channel. Write your task in the input; the agent will ask if it needs you.
 singer.13f7aee: Earlier
 singer.5301648: Edit
 singer.97ac1ab: Edit your reply
@@ -22154,6 +22190,8 @@ singer.9239ee2: General
 singer.bd2cb05: Get Started
 singer.9e21872: Getting your mic and computer audio ready. If macOS asks, allow Slack.
 singer.7a9b9cd: GitHub didn’t merge it. Open it in Slack to see why.
+singer.2c2fa82: Give Slack Accessibility access so it can confirm your note was sent. Nothing from the window is saved or sent.
+singer.f992300: Give Slack Device Control and Data Access so it can confirm your note was sent. Nothing from the window is saved or sent.
 singer.f03e2d0: Go Back
 singer.6151056: Go ahead with this plan.
 singer.b2feb2b: Good response
@@ -22168,7 +22206,6 @@ singer.f61b384: Hearing your mic only
 singer.f7ff9e8: Hello
 singer.5d1932a: Help me draft a reply.
 singer.8688e1d: Help me find the right person for a question.
-singer.e0e188c: Help with
 singer.1e522e5: Here, take this apple
 singer.b104384: Here, take this: :apple:
 singer.2a70e2a: Here’s a pony.
@@ -22178,13 +22215,11 @@ singer.5b0f71c: Hidden while you’re in control
 singer.faf501e: Hide Singer and stop recording?
 singer.0bfb089: Hide Singer when Slack is visible
 singer.98598b6: Hide from companion
-singer.7ac0677: Hide voice call controls
+singer.ad21ff4: Hide suggestions
 singer.a896653: Hide {title} from companion
 singer.20d27f8: Hold for a pick-me-up, or press Shift+Enter.
 singer.ae44077: Hold to talk
 singer.9994b42: Hold to try a hello. Just a preview—your mic stays off.
-singer.5eb7787: Hold {fn} + left {command} to talk
-singer.0d4bcfd: Hold {fn} + right {command} to talk
 singer.e1e1614: Holding position.
 singer.70f8bb9: Home
 singer.3e9875c: Hoot hoot
@@ -22198,6 +22233,7 @@ singer.ddb36ec: Huddle invites
 singer.b27e958: Huddle notes
 singer.9ee66f5: Huddle notes on
 singer.7e966cf: Huddle transcript
+singer.9fa0541: I checked the website
 singer.cc1ebdd: Idle
 singer.e9a5edc: If anyone can, it’s you
 singer.50e19fd: Image
@@ -22207,8 +22243,9 @@ singer.5fadac7: In 20 minutes
 singer.d773ae9: In 3 hours
 singer.b6bd42e: In progress
 singer.f7a0f9a: In the merge queue
+singer.d3097c2: In the summary.
+singer.e3b55e3: In the summary. Older unread messages aren’t included.
 singer.9359a2b: In this channel
-singer.b4e6a31: Intro
 singer.b136609: Invite
 singer.d98add1: Invite people to your huddle
 singer.3326258: Invited guest
@@ -22222,6 +22259,7 @@ singer.c2473cf: It’s all in your card stack
 singer.da4257c: It’s been quiet for 5 minutes. Still in the meeting?
 singer.33b2fab: It’s been quiet for a while. Still in the meeting?
 singer.8dc7564: I’m using Slackbot to record and transcribe this meeting with AI and make notes. Please let me know if you’d prefer I stop.
+singer.d371239: I’ve told everyone that Slackbot will record and transcribe this meeting.
 singer.e0d7314: Join
 singer.18f46b2: Join Channel
 singer.ecb6b1b: Join Huddle
@@ -22236,6 +22274,7 @@ singer.fcbba3a: Keep Recording
 singer.12a4498: Keep Slackbot or Speck selected after you send.
 singer.7d740fb: Keep holding to play Astro Singer, or press Shift+Space.
 singer.5d9c3c7: Keep in island
+singer.44eeee6: Keys go to the website · Shift+Esc returns to Singer
 singer.16761fc: Kindness always comes around
 singer.738fd1d: Large
 singer.2e16e7c: Large card
@@ -22247,7 +22286,9 @@ singer.054ef1f: Leave Channel
 singer.02a2fe5: Left ⌘
 singer.45d649e: Leo shared the final pricing doc.
 singer.526cb74: Less
+singer.d4c473f: Let Slack check the meeting chat
 singer.49419b4: Let VIPs speak up in Quiet
+singer.7549459: Let everyone know Slackbot will record and transcribe this meeting. You can share this note in the meeting chat.
 singer.db96103: Let everyone know by sending this note to the huddle thread.
 singer.8a182eb: Let go, then choose Attach.
 singer.09b2882: Let’s Go
@@ -22278,13 +22319,14 @@ singer.c566964: Loading thread…
 singer.0d9b55d: Loading your day…
 singer.33ce417: Loading…
 singer.8bf95ea: Log
-singer.b8db515: Look
 singer.868881e: Look Further Back
 singer.01d1180: Look at you go.
 singer.633201e: Look into this.
+singer.0312266: Looking for your note in the chat…
 singer.f71edd8: Lovely!
 singer.8b8ec14: Make me a kanban board of my open asks in Slack
 singer.f03a88b: Manage in huddle
+singer.e5f6134: Mark All Read
 singer.4b38b55: Mark Unread
 singer.1b83163: Mark all as read
 singer.1d6d517: Mark all seen
@@ -22292,7 +22334,9 @@ singer.ccf3a5a: Mark as Read
 singer.c1ee860: Mark as read
 singer.623bab0: Mark unread
 singer.d78217d: Marked as read
+singer.ce771bb: Marked as read.
 singer.4321629: Marked done
+singer.001c341: Marking as read…
 singer.f8c3ebf: Maya needs your sign-off on designs.
 singer.d404968: Medium
 singer.17dc9a8: Meeting
@@ -22380,6 +22424,7 @@ singer.2be64d9: No audio is being recorded.
 singer.6fe9f48: No audio is being recorded. Stop recording, then try again.
 singer.af99741: No audio is coming through
 singer.41f901c: No code tasks yet
+singer.fcddb96: No coding agent is available in this workspace. Your task is saved in the input.
 singer.896f7cf: No conversations or files found.
 singer.58018b6: No matching activity in the items loaded so far.
 singer.ae86d86: No matching tasks.
@@ -22394,12 +22439,16 @@ singer.9f4192f: No speech detected. Try speaking again.
 singer.7913327: No unread activity in the items loaded so far.
 singer.b1e5359: Not Now
 singer.bf3df7b: Not allowed yet
+singer.9d4d510: Not confirmed in the summary.
 singer.8b02f3d: Not connected
 singer.d6e07cb: Not looking
 singer.e457149: Not now
 singer.43ff311: Not on Slack
 singer.587c501: Not sent
+singer.525b648: Not sent yet. These stay unread.
 singer.2c924e3: Note
+singer.ae01f69: Note Sent
+singer.34dbefa: Note copied. Now paste it in the meeting chat and press Send.
 singer.288e5bd: Notes are ready.
 singer.d87874b: Notes aren’t ready
 singer.2f6df5f: Notes go to a new Slack canvas.
@@ -22419,6 +22468,7 @@ singer.cb02233: Nothing to see here
 singer.6146165: Nothing to see. Yet.
 singer.c67a89d: Nothing turned up
 singer.e3b8204: Now
+singer.2d1a58d: Now paste it in the meeting chat and press Send.
 singer.a48ad17: Now that’s a run.
 singer.9ce3bd4: OK
 singer.e3de5ab: Off
@@ -22426,6 +22476,7 @@ singer.e01fa71: Offline
 singer.3996ed6: Offsite plan
 singer.e0049a6: On
 singer.6268b28: On it. Your card is on its way.
+singer.aa1cc5a: Only these captured updates will be marked read. Newer messages stay unread.
 singer.c8e633f: Oops
 singer.cf9b770: Open
 singer.e505acd: Open Browser
@@ -22439,6 +22490,8 @@ singer.5e59500: Open canvas
 singer.ed441ab: Open channel
 singer.a70ff38: Open in Salesforce
 singer.6fa88ea: Open in Singer
+singer.92df56b: Open in Singer.
+singer.da26732: Open in Singer. Command-click to open in the main Slack window.
 singer.3386d02: Open in Slack
 singer.50fc304: Open in Slack to send commands or private agent requests. Your draft is saved here.
 singer.5a99577: Open in Slackbot
@@ -22458,7 +22511,6 @@ singer.30d006c: Or tell Speck what to change…
 singer.6e6a6f2: Other
 singer.17987a6: Other answer…
 singer.e7ca373: Out of this world.
-singer.708374d: Outfit
 singer.c5b96cc: Over $60
 singer.07217c7: Overdue
 singer.d613d88: PDF
@@ -22478,6 +22530,7 @@ singer.b03d2ec: Pause Notifications
 singer.2e9dcf1: Pause Singer notices. Slack still delivers everything.
 singer.c96ee61: Pause animation
 singer.c7dfb6f: Paused
+singer.cf11bb4: Paused · {time}
 singer.6915f76: Pausing…
 singer.e46248a: Peaceful in here.
 singer.96f608c: Pending
@@ -22547,6 +22600,7 @@ singer.6bf0a5e: Recording paused. Meeting controls
 singer.3f94bd0: Recording resumed.
 singer.7d87346: Recording your mic and computer audio.
 singer.edee82b: Recording your microphone. Computer audio is unavailable.
+singer.e2affb3: Recording · {time}
 singer.6025e93: Reduce Motion is on in macOS.
 singer.4a7e2a2: Reduced
 singer.56e3bad: Refresh
@@ -22572,6 +22626,7 @@ singer.c0f85d6: Replay
 singer.7d688ab: Replied
 singer.c8a103c: Replies
 singer.6c2bb73: Reply
+singer.edde538: Reply in chat to continue.
 singer.7f16c8d: Reply in thread
 singer.75fe0ad: Reply ready
 singer.18c121c: Reply to Speck…
@@ -22617,9 +22672,6 @@ singer.5b96dbc: Say “start the task” to go ahead
 singer.76d65b1: Screen & System Audio Recording
 singer.d47a5c8: Screen & System Audio Recording: so Slackbot can hear the call.
 singer.60c152d: Screenshot
-singer.39c166f: Screenshot, current step
-singer.f6c6c4c: Screenshot, done
-singer.5c4f644: Screenshot, needs attention
 singer.99b812b: Search More Widely
 singer.2e1878c: Search Slackbot conversations
 singer.4fb3393: Search activity
@@ -22636,15 +22688,11 @@ singer.ac78691: See in Slackbot
 singer.39ba42f: See the answer
 singer.9bc2575: Send
 singer.48702ba: Send Note to Huddle
-singer.0bab5df: Send note
-singer.cf09552: Send note, current step
-singer.1dc0143: Send note, done
-singer.717009c: Send note, needs attention
-singer.043d0bf: Send note, not started
 singer.c631089: Send this note in the meeting chat, then add a screenshot of the chat.
 singer.a883d8f: Send this private request from Slack. Your draft is saved here.
 singer.e63fde4: Send to Speck
 singer.daa2870: Sending in 3 seconds. Undo.
+singer.8a69751: Sending to Slackbot…
 singer.f4335d8: Sending your question…
 singer.cf76551: Sending…
 singer.35f49dc: Sent
@@ -22667,7 +22715,6 @@ singer.25911d4: Show more
 singer.6cf7dfc: Show my pipeline by stage
 singer.d34ed15: Show question
 singer.58986af: Show suggestions
-singer.712bd34: Show voice call controls
 singer.852ffae: Show {count, plural, =1 {# more} other {# more}}
 singer.586b43d: Showing {scope}
 singer.348b2d3: Showtime
@@ -22675,8 +22722,10 @@ singer.f8492cc: Sign In
 singer.fc5040b: Sign in, then choose Continue. Slackbot can’t see this page.
 singer.4c45add: Sign-in needed
 singer.29a0039: Sign-in page hidden
+singer.8e0966c: Since you last looked
 singer.99c9c6d: Singer
 singer.63e219d: Singer can’t confirm the recording
+singer.47c1162: Singer can’t reach a full-screen window. Exit full screen in your meeting app first.
 singer.d1971dd: Singer chose Offsite plan. Sample answer: Just the venue.
 singer.b8550d2: Singer intro
 singer.8cc6463: Singer is typing…
@@ -22694,14 +22743,24 @@ singer.5a000ad: Skipped
 singer.430b38b: Slack
 singer.f80eb4e: Slack can’t use your mic
 singer.618bdc3: Slack can’t use your mic.
+singer.4f28623: Slack checks the chat on this Mac. Nothing from the meeting window is saved or sent.
+singer.bc8818f: Slack checks the screenshot on this Mac and doesn’t save or send it.
 singer.6d0e603: Slack needs permissions
 singer.9fbb94b: Slackbot
 singer.0850196: Slackbot Mini is recording this meeting
+singer.ebd0ef0: Slackbot can’t check the meeting chat
+singer.d180251: Slackbot can’t find your note. Make sure it’s sent and the chat is open.
 singer.3f1bc01: Slackbot can’t hear the call yet
+singer.f807aaf: Slackbot can’t read this window right now.
+singer.679bba2: Slackbot can’t see a meeting chat here
+singer.e1949a5: Slackbot can’t tell when your note was sent, so confirm everyone knows before you start.
 singer.23a3804: Slackbot couldn’t write a draft. Your message is still here.
+singer.fe4d27b: Slackbot didn’t start listening.
 singer.be52fba: Slackbot is finishing your answer…
 singer.ffc8d58: Slackbot is paused and can’t see the browser.
+singer.66519d5: Slackbot records you from your mic and everyone else from your computer audio until you press Stop — no extra hardware needed.
 singer.675ac95: Slackbot records you from your mic and everyone else from your computer audio — no extra hardware needed. It transcribes the meeting with AI until you press Stop, even when folded or hidden. Let everyone in the meeting know before you start.
+singer.e64ed52: Slackbot records your mic and computer audio until you press Stop, even when Singer is folded or hidden.
 singer.8acd171: Slackbot’s draft is ready to review.
 singer.c74fd97: Small
 singer.657d1e1: Snippet
@@ -22714,6 +22773,10 @@ singer.0488529: Some audio didn’t transcribe. Live answers may have gaps.
 singer.ec41d26: Some cards update on their own. The island shows what Singer is working on, so you can keep going.
 singer.f56c292: Some files couldn’t be attached.
 singer.d591a93: Some files couldn’t be attached. Check the message and try again.
+singer.6c9ce6b: Some invitees aren’t listed. They may be outside your company. Make sure everyone is OK with being recorded.
+singer.892b990: Some people here are outside your company. Make sure they’re OK with being recorded.
+singer.416cfcc: Some people here may be outside your company. Make sure everyone is OK with being recorded.
+singer.fc30e76: Some updates couldn’t be marked read. Try again.
 singer.35bb097: Someone
 singer.48f88ac: Something else
 singer.8d886c0: Something went wrong
@@ -22737,7 +22800,9 @@ singer.cc6fdf1: Spreadsheet
 singer.e61561a: Starred
 singer.952f375: Start
 singer.87588fb: Start Huddle
+singer.3abdf2f: Start Listening
 singer.a63e551: Start Meeting Assistant
+singer.741f2c3: Start a Different Task
 singer.d71010d: Start a code task
 singer.244c20e: Start a conversation
 singer.f7b6ca5: Start a huddle
@@ -22747,8 +22812,6 @@ singer.6d38cec: Start huddle in thread
 singer.e92d02d: Start recording
 singer.7f36d18: Start recording to turn this meeting into notes.
 singer.a1dfca0: Start voice ask
-singer.8a84900: Start, current step
-singer.dda6cce: Start, locked until your note is verified
 singer.7725e05: Starting
 singer.81efe7d: Starting recording. Meeting controls
 singer.4ad461a: Starting. Meeting thread opened.
@@ -22759,7 +22822,6 @@ singer.4792db3: Stellar flying.
 singer.7a01937: Step {step, number} of {total, number}
 singer.b0d2ef9: Step {step} of {total}
 singer.cdde4f2: Steps
-singer.4d1f144: Steps to start listening
 singer.46511a4: Still listening.
 singer.e2b6f61: Still respects Slack’s Do Not Disturb and VIP settings.
 singer.fc3bb0e: Still waiting for Slackbot. Your message is saved here.
@@ -22769,6 +22831,7 @@ singer.962101f: Stop and hide
 singer.ee0d9dc: Stop recording
 singer.68a76b5: Stop response
 singer.8eb277d: Stop talking
+singer.01ca109: Stop this task?
 singer.51e9111: Stopped
 singer.2c856a9: Stopped at the 2-hour limit. Creating notes.
 singer.72f0f48: Stopped listening. Creating notes
@@ -22778,6 +22841,7 @@ singer.a22a235: Stopping the recording…
 singer.827c972: Stopping…
 singer.ae8bb93: Suggest asks about
 singer.02a5629: Suggest asks from what you’re working on in Slack.
+singer.67922b7: Suggested asks
 singer.dcd1737: Summarize my Jira issues by status
 singer.08625d5: Summarize my pipeline by stage
 singer.76e2986: Summarize with Slackbot
@@ -22796,7 +22860,6 @@ singer.4e6a710: Talk
 singer.849d26b: Talk isn’t available in this workspace yet. You can still type a question.
 singer.7c798d5: Talk to Singer
 singer.8b41273: Talk to Slackbot is using your mic.
-singer.1a6ba58: Talk with Slackbot
 singer.2151950: Tap and say it
 singer.ed50270: Task filters
 singer.1cc0805: Task output
@@ -22818,6 +22881,7 @@ singer.d79682e: The sky fought back.
 singer.74864ca: The sky’s all yours.
 singer.b95d9ca: There was a problem opening Singer. Give it another try.
 singer.1061786: There wasn’t enough speech to summarize. Your captured transcript is saved in a Slack canvas.
+singer.d3e91ff: These updates are marked read.
 singer.d08d8da: Thinking
 singer.a60d9c9: Thinking…
 singer.b35e277: This browser session has closed.
@@ -22828,6 +22892,8 @@ singer.ce3ffd5: This message was deleted.
 singer.afeaf6f: This preview isn’t available in this workspace.
 singer.ee53df5: This saved reply has attachments and can’t be sent from the preview.
 singer.40ec111: This site needs you to sign in. Ask Singer directly to finish this, and sign in when it asks.
+singer.1e0411d: This version of Slack can’t attach to your meeting window, so Slackbot can’t confirm your note was sent. Update Slack, then try again.
+singer.001094f: This version of Slack can’t attach to your meeting window.
 singer.143e70c: This view’s empty. In the best way.
 singer.7b72883: This week
 singer.7863f75: Thread
@@ -22838,6 +22904,7 @@ singer.b56479d: Time stopped out here.
 singer.018514a: Timeline
 singer.768e0c1: Title
 singer.ae79ea1: To
+singer.547d686: To attach the window in front without dragging, press A.
 singer.7bf27f8: To take meeting notes and read a window you drop Singer on, Slack needs the macOS {permission} permission. Singer works without it.
 singer.6ce08d6: To-dos
 singer.24345a1: Today
@@ -22855,13 +22922,11 @@ singer.96f5a7c: Try Stopping Again
 singer.ca62995: Try a reaction.
 singer.042c862: Try again
 singer.f49de84: Try attaching a window
-singer.7ddd66b: Try it
 singer.84d41ec: Try it with your voice
 singer.a5aa418: Turn On
 singer.52188b5: Turn off to keep Singer where you put it. You can still drag it to the notch.
 singer.fb53790: Turned off in System Settings
 singer.3deb745: Type
-singer.78a8fc4: Type instead
 singer.62e8cdf: Type it instead
 singer.2c9c1f7: Unavailable
 singer.39fc721: Undo
@@ -22894,6 +22959,7 @@ singer.fb81ecc: View Answer
 singer.251d073: View Browser
 singer.4494fa7: View PR
 singer.685ed0a: View Profile
+singer.d86289d: View Tasks
 singer.1e03442: View Work
 singer.a172d36: View conversation
 singer.044a38a: View files
@@ -22902,8 +22968,6 @@ singer.0c77991: View on GitHub
 singer.5559dd0: View only
 singer.39eb5cd: View thread
 singer.3091c84: Voice
-singer.f95f919: Voice calls are unavailable for this workspace
-singer.538f3e5: Voice connected
 singer.cda41b4: Voice input isn’t available. Try again.
 singer.a86dd4a: Voice with Slackbot
 singer.0ab6291: Wait until the message editor is ready to quote a message.
@@ -22958,7 +23022,7 @@ singer.280a2f5: Your activity will appear here.
 singer.55f53c6: Your answer is ready in chat.
 singer.650f11d: Your ask
 singer.c7a8ead: Your calendar couldn’t load.
-singer.06a663e: Your conversation will appear here.
+singer.7ada587: Your chat, recap and notes go to a thread in your DM with Slackbot. Only you can see it until you share.
 singer.b464b0c: Your draft in Slack has formatting, so it stays there.
 singer.82a2f1c: Your earlier task may have started, so this one wasn’t sent. Check your Speck tasks.
 singer.0652de1: Your earlier task started, so this one wasn’t sent.
@@ -22970,8 +23034,11 @@ singer.794d8bc: Your mic is in use
 singer.36c57e9: Your mic is working.
 singer.538d223: Your mic · {device}
 singer.8aa431a: Your microphone is muted in system settings. Open voice details to unmute it.
+singer.2795bc9: Your note is in the meeting chat
+singer.27aab1c: Your note is in the meeting chat. Start Listening is ready.
 singer.d41b90c: Your note is in this screenshot
 singer.6a94b2a: Your note is in this screenshot. Confirm and Start Listening is ready.
+singer.63a677e: Your note isn’t sent yet. Press Send in the meeting chat.
 singer.c147c29: Your notes are ready
 singer.b0194a7: Your notes are saved in a Slack canvas.
 singer.c400a94: Your notes will be ready in a few minutes.
@@ -22980,7 +23047,9 @@ singer.85da834: Your recording has stopped. Slack is transcribing the audio and 
 singer.60b3ab6: Your sign-in was saved for future tasks.
 singer.541f836: Your skills
 singer.e239c82: Your tasks
+singer.0d8c0b8: Your tasks will appear here.
 singer.181b32c: Your transcript is saved
+singer.cb00c9e: You’ll see a capsule whenever Slackbot is listening, even when Singer is folded.
 singer.2266fe4: You’re all caught up
 singer.e3a65d7: You’re all done here.
 singer.c014031: You’re all done in Activity.
@@ -23028,6 +23097,7 @@ singer.808dc33: {count, plural, one {# new activity item} other {# new activity 
 singer.da61d4b: {count, plural, one {# other} other {# others}}
 singer.4492438: {count, plural, one {# task update} other {# task updates}}
 singer.162ce25: {count, plural, one {# update in Activity} other {# updates in Activity}}
+singer.771699f: {count, plural, one {Catching you up on # update…} other {Catching you up on # updates…}}
 singer.f1388c2: {count} min ago
 singer.fdc6966: {count} new
 singer.98a8d2b: {head} → {base}
@@ -25016,6 +25086,7 @@ slackbot-mini.7457bd1: Allow microphone access in system preferences.
 slackbot-mini.bc2a632: Allow screen recording access in system preferences.
 slackbot-mini.3562777: Ask
 slackbot-mini.310efbc: Ask Slackbot
+slackbot-mini.a3f0c44: Attach {windowName}
 slackbot-mini.77dfd21: Cancel
 slackbot-mini.a87dd8c: Capturing your huddle
 slackbot-mini.bbfa773: Close
@@ -27635,6 +27706,7 @@ today.39de297: less than 2 min ago
 today.db3d405: on
 today.371dd62: {accepted} Yes, {declined} No, {maybe} Maybe
 today.e553892: {count, plural, =1 {# other} other {# others}}
+today.3da6cad: {count} more
 today.bc67a44: {count} selected
 today.7cd0ac6: {emoji} Action items you might have missed
 today.00a8132: {emoji} Agenda
@@ -28531,7 +28603,7 @@ view.adcfed3: Your templates
 view.732f940: Your two organizations are no longer connected.
 view.86a3db1: {app_name} has turned off direct messaging, so you won’t be able to respond to these messages.
 view.45f4a1c: {channel_or_group} was moved to another workspace.
-view.58a0977: {done} of {total} steps
+view.3da6cad: {count} more
 view.02612bf: {listTitle}, List template
 view.9af6499: {teamName} templates
 view.5f6c4fd: {totalUnreadHighlights, plural, =1 {# new item} other {# new items}}
