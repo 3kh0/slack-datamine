@@ -1301,6 +1301,7 @@ agents.a896165: Copy of {skillSetName}
 agents.2ce3176: Copy this link to share the skill
 agents.d946478: Couldn’t create a share link. Please try again.
 agents.1715565: Couldn’t deactivate the skill. Please try again.
+agents.0d9ea1c: Couldn’t load agent sessions.
 agents.5100cca: Couldn’t load this skill. The link may have expired.
 agents.e4be515: Couldn’t load this skill. Try again later.
 agents.f269841: Couldn’t load your skills.
@@ -1357,9 +1358,11 @@ agents.e625520: Edit sidekick
 agents.5a08d3c: Edit skill
 agents.593257e: Edit skill set
 agents.6d9f89a: Edited {timeStr}
+agents.90303d8: Ended
 agents.98ababc: Evaluating…
 agents.2971751: Example prompt
 agents.b718f8c: Experimental
+agents.5c6dd9b: Explore how others use {agent}
 agents.8d10c69: External
 agents.722130b: External Skill
 agents.2856a4c: External links revoked
@@ -1427,12 +1430,14 @@ agents.5422db6: New skill created
 agents.472d469: No available apps
 agents.1756acc: No one at your organization will be able to use this skill unless you reactivate it.
 agents.c2e3ac1: No results for "{query}"
+agents.9d7789c: No sessions yet
 agents.926a64f: No skills added yet
 agents.f01097f: No skills found
 agents.fbae275: No skills match
 agents.6eef664: None
 agents.8b02f3d: Not connected
 agents.e457149: Not now
+agents.8f6bd06: Nothing to show here yet.
 agents.c67a89d: Nothing turned up
 agents.e0049a6: On
 agents.b1182e9: On for {agentIcon}{agentNames}
@@ -1488,11 +1493,13 @@ agents.c0ae8f6: Saved
 agents.502b0d6: Search skills
 agents.dbcf499: Search your skills
 agents.1a6a5ba: Searching…
+agents.2941c5c: See all
 agents.72b68db: See {agentName}’s info, sessions, and settings
 agents.2311486: Send prompt
 agents.4b5e201: Send to {agentName}
 agents.b13d58b: Sending request
 agents.e11e37a: Sessions
+agents.fa6e32f: Sessions you start with this agent show up here.
 agents.c7f73bb: Settings
 agents.09ca55c: Share
 agents.dc96bbc: Share skill
@@ -1572,6 +1579,7 @@ agents.07b032b: Unread
 agents.b711fce: Untitled Agent
 agents.c1a01a8: Untitled Sidekick
 agents.2dd7710: Untitled Skill
+agents.55c4f84: Untitled session
 agents.764f0aa: Untitled skill set
 agents.cde237c: Up to {maxCount} files at a time
 agents.c3599bf: Updated {timeStr}
@@ -2003,10 +2011,12 @@ answer_comparison.307b27d: Writing two answers. You can choose once both are don
 answer_comparison.3aac9d6: {answer} is still being written
 app-config.bb54db5: Accept
 app-config.a3abad3: Activity Log
+app-config.77fccce: Admin setting
 app-config.b52b36b: Back
 app-config.77dfd21: Cancel
 app-config.2d3a460: Heads up, this workflow has {remaining_step_count, plural, one {# step} other {# steps}} remaining before reaching the {max_number_of_steps}-step limit
 app-config.3da4745: Skip
+app-config.a693bf2: This was locked by a system administrator
 app-config.2fab0fb: This workflow has reached the {max_number_of_steps}-step limit. To add more steps, you need to remove some first.
 app-config.dda6ac2: Verify
 app_action_picker.bd64cfe: <b>Your writing space got a refresh.</b> Can’t find something? <link>Review what’s changed.</link>
@@ -2049,7 +2059,6 @@ app_action_picker.67786fd: Opening {connector_name} settings
 app_action_picker.ffd32b1: Rename this channel
 app_action_picker.bbe877a: Request an MCP server
 app_action_picker.430b38b: Slack
-app_action_picker.a1801c8: Start a call with {appName}
 app_action_picker.d9a37db: Start huddle
 app_action_picker.ef98f1f: Start or join huddle
 app_action_picker.c90c34e: Tip: double click to upload
@@ -3277,8 +3286,11 @@ banner_download_native_app.513e5f2: Sign In to the Mobile App
 banner_download_native_app.eb60263: Stay connected to {currentTeamName}, even when you’re on the go
 banner_download_native_app.acf820a: Stay up to date from anywhere with the Slack mobile app
 bbm.a603825: Add Workspace
+bbm.6f22e7e: Always show collapsed menu
 bbm.b52b36b: Back
 bbm.0ecef6f: Breadcrumbs
+bbm.c0b4af2: Choose how to display message actions
+bbm.93a5a0c: Doesn’t support one click reactions
 bbm.e9b450d: Done
 bbm.f83b6fe: Exit
 bbm.b77f462: Exit Simplified layout mode
@@ -3287,6 +3299,7 @@ bbm.de33883: Has new messages
 bbm.4bab2d8: More
 bbm.bc98198: Next
 bbm.9dfd349: Preferences
+bbm.8900ce1: Show full action menu on hover only
 bbm.205b456: Workspaces
 bbm.7a10659: {currentTeamName}
 bbm.63ddc4e: {currentTeamName} navigation
@@ -4040,14 +4053,12 @@ champion_welcome_dm.72c5853: {linkText} to stay connected
 channel-agent-sessions.a733b80: Active
 channel-agent-sessions.5ce2e6f: Agent
 channel-agent-sessions.05989d8: Agent sessions
-channel-agent-sessions.8d3d657: Agent: {agent}
 channel-agent-sessions.6a5f390: All sessions
 channel-agent-sessions.eddc813: Archived
 channel-agent-sessions.c043160: Clear all
 channel-agent-sessions.dd6947b: Code channels
+channel-agent-sessions.0d9ea1c: Couldn’t load agent sessions.
 channel-agent-sessions.817b79b: Creator
-channel-agent-sessions.9b6f8fb: Creator: You
-channel-agent-sessions.61e19c3: Creator: {name}
 channel-agent-sessions.e9b450d: Done
 channel-agent-sessions.bf5a147: Filter agent sessions
 channel-agent-sessions.35202c4: Filter by agent
@@ -4358,10 +4369,12 @@ channel_details.802e667: Copy member names
 channel_details.b229a04: Copy workflow link
 channel_details.377fc99: Copying member names and email addresses isn’t possible for channels with more than {max, number} members.
 channel_details.b07518c: Could not update settings
+channel_details.ddcbc6f: Couldn’t approve. Try again.
 channel_details.87783bb: Couldn’t connect to {name}. The server may be unavailable.
 channel_details.244e85c: Couldn’t connect to {name}. Try disconnecting and reconnecting.
 channel_details.6c3bef3: Couldn’t disable {name}. Try again.
 channel_details.bbd5d41: Couldn’t disconnect {name}. Try again.
+channel_details.2970307: Couldn’t ignore. Try again.
 channel_details.b6c3959: Couldn’t load agents.
 channel_details.ccf4872: Couldn’t reload tools. Try again.
 channel_details.ba4f541: Couldn’t remove {agentName} from this conversation.
@@ -4620,6 +4633,7 @@ channel_details.13c3a7a: No changes to save
 channel_details.948cef1: No changes will be made to the channel’s history or members.
 channel_details.b7953dc: No custom instructions yet.
 channel_details.2848488: No instructions have been set here yet.
+channel_details.726d6bf: No longer pending
 channel_details.cd0af6c: No matches
 channel_details.436c8f8: No matches found for <strong>{searchTerm}</strong>
 channel_details.fa3e557: No matches found for {searchString}
@@ -4708,6 +4722,7 @@ channel_details.a94e2c7: Remove {skillName}
 channel_details.ffd32b1: Rename this channel
 channel_details.f3f78a1: Rename this code channel
 channel_details.6797a1a: Rename {title}
+channel_details.53e1fd1: Request no longer available
 channel_details.5a71680: Request to Add
 channel_details.87df60d: Resources
 channel_details.a66b508: Restrict
@@ -5312,7 +5327,6 @@ channel_links.d051707: Link
 channel_links.4bd3e28: No conversations found
 channel_links.2ac28d2: Shared on {date}
 channel_links.2cd1730: Shared {date}
-channel_member_limit.d1fa7b2: You can’t join this channel. Channel membership limit reached.
 channel_modal.d5eb68f: Channel Name
 channel_modal.a2e2a64: For some weird reason, that didn’t work. Please try again to continue.
 channel_modal.709a232: Name
@@ -5398,9 +5412,12 @@ channel_preview.84d8abf: Cancel Request
 channel_preview.b195516: Channel information
 channel_preview.e6092fe: Channel managers
 channel_preview.3be87bd: Channel name
+channel_preview.1e38158: Channel preview
 channel_preview.00708e2: Couldn’t load channel preview
 channel_preview.55f8ebc: Description
 channel_preview.baed548: Give it another try later.
+channel_preview.e9aebc1: Loading channel preview…
+channel_preview.b0006ff: Preview of #{channelName}
 channel_preview.b762a7c: Request to Join
 channel_preview.80dc639: This channel can’t be previewed.
 channel_preview.792c4d6: This channel is invite-only, but you can still ask the channel manager for access. You’ll be notified once they review your request.
@@ -6326,6 +6343,7 @@ client.cfed893: Huddles
 client.56e2f5d: Later
 client.57c9502: Lists
 client.0c77aee: Media
+client.4ac8baf: More…
 client.8b4785f: New Team Launchpad
 client.ddee1be: New User Launchpad
 client.1ed2e7b: New message
@@ -6389,6 +6407,11 @@ client.eff15f6: Workflows managed by you
 client.326802d: Yes, Clear All!
 client.47b649e: You don’t have permission to start a huddle. You can use /huddle to join an active huddle.
 client.289f364: Your workflow templates
+client.b2ed39b: with unread starred files
+client.08f53bb: with unreads
+client.b6ea7ac: {badgeCounts, plural, =1 {# notification} other {# notifications}}
+client.1c5689b: {badgeCounts, plural, =1 {# task waiting on you} other {# tasks waiting on you}}
+client.76fcbfb: {badgeCounts, plural, =1 {# unread} other {# unreads}}
 client.4d72d0e: {tabLabel}, tab panel.
 client.27129a2: {viewName} collapsed
 client.ae7732e: {workspaceName}, tab panel.
@@ -6543,7 +6566,6 @@ code-channels-browser.5ce2e6f: Agent
 code-channels-browser.05989d8: Agent sessions
 code-channels-browser.b2fc5bc: Agent thread · {ago}
 code-channels-browser.ad2571a: Agent threads
-code-channels-browser.8d3d657: Agent: {agent}
 code-channels-browser.6a72085: All
 code-channels-browser.6a5f390: All sessions
 code-channels-browser.6405179: All statuses
@@ -6568,8 +6590,6 @@ code-channels-browser.e89b20b: Couldn’t load more code channels.
 code-channels-browser.6e157c5: Create
 code-channels-browser.8c29271: Created by you
 code-channels-browser.817b79b: Creator
-code-channels-browser.9b6f8fb: Creator: You
-code-channels-browser.61e19c3: Creator: {name}
 code-channels-browser.56db6a4: Describe the task you’d like the agent to help with.
 code-channels-browser.dc3decb: Details
 code-channels-browser.e9b450d: Done
@@ -6661,6 +6681,7 @@ code-channels-browser.cef2fe0: Try Again
 code-channels-browser.3deb745: Type
 code-channels-browser.44fe220: Type: {sessionType}
 code-channels-browser.07b032b: Unread
+code-channels-browser.55c4f84: Untitled session
 code-channels-browser.0c77991: View on GitHub
 code-channels-browser.3b4dfc9: Working
 code-channels-browser.a4a5f91: You can’t start a code channel from a message in this conversation.
@@ -8372,7 +8393,6 @@ drafts.0295f0b: You’re about to share {comboLabelsList}. Anyone at {remainingT
 drafts.23617c0: You’re about to share {filesCount, plural, =1 {a canvas} other {canvases}} with external people from {remainingTeamsCount, plural, =0 {<b>{connectedTeam1}</b>} =1 {<b>{connectedTeam1}</b> and <b>{connectedTeam2}</b>} other {<b>{connectedTeam1}</b> and # other organizations}}.
 drafts.9baaff8: You’re about to share {filesCount, plural, =1 {a file} other {{filesCount} files}}. When you share {filesCount, plural, =1 {this file} other {these files}}, anyone at {remainingTeamsCount, plural, =0 {<b>{connectedTeam1}</b>} =1 {<b>{connectedTeam1}</b> and <b>{connectedTeam2}</b>} other {<b>{connectedTeam1}</b> and # other organizations}} can share {filesCount, plural, =1 {the file} other {these files}} with other members of their organization.
 drafts.ce5aa66: You’re about to share {filesCount, plural, =1 {a list} other {lists}} with external people from {remainingTeamsCount, plural, =0 {<b>{connectedTeam1}</b>} =1 {<b>{connectedTeam1}</b> and <b>{connectedTeam2}</b>} other {<b>{connectedTeam1}</b> and # other organizations}}.
-drafts.ee16e93: You’ve reached the maximum number of drafts allowed
 drafts.95f5541: You’ve scheduled this for later. Note: the channel you’re sending {comboLabelsList} to ({channelName}) includes external people from {remainingTeamsCount, plural, =0 {<b>{connectedTeam1}</b>} =1 {<b>{connectedTeam1}</b> and <b>{connectedTeam2}</b>} other {<b>{connectedTeam1}</b> and # other organizations}}.
 drafts.ba9e87a: You’ve scheduled this for later. Note: the channel you’re sending {comboLabelsList} to ({channelName}). Anyone at {remainingTeamsCount, plural, =0 {<b>{connectedTeam1}</b>} =1 {<b>{connectedTeam1}</b> and <b>{connectedTeam2}</b>} other {<b>{connectedTeam1}</b> and # other organizations}} can share {otherFileCount, plural, =1 {this file} other {these {otherFileCount} files}} with other members of their organization.
 drafts.d5f955e: You’ve scheduled this for later. Note: the channel you’re sending {filesCount, plural, =1 {a canvas} other {canvases}} to ({channelName}) includes external people from {remainingTeamsCount, plural, =0 {<b>{connectedTeam1}</b>} =1 {<b>{connectedTeam1}</b> and <b>{connectedTeam2}</b>} other {<b>{connectedTeam1}</b> and # other organizations}}.
@@ -12729,8 +12749,10 @@ lists.01d6c69: .00000
 lists.a4d5114: 0 items
 lists.40089b4: <b>Lists are a paid feature.</b> To use this template, upgrade to a paid plan.
 lists.7d633df: <strong><r1>Go back to the list</r1></strong>
+lists.e0761ff: <strong>Data entry mode</strong> (default)
 lists.233bfba: <strong>Field to use for Assignee</strong>
 lists.4f24d9b: <strong>Field to use for Due Date</strong>
+lists.d4ac40c: <strong>Full keyboard mode</strong> (best for assistive technology)
 lists.2033f0c: <strong>Maximum number of items reached.</strong> <br></br>If you add new items, older items will be automatically archived. <r1>Learn how to manually archive items</r1>
 lists.7b17d16: <strong>Maximum number of items reached.</strong> <br></br>If you add new items, older items will be automatically archived. To add new items, <r1>archive your completed items</r1>
 lists.8f8dfba: <strong>Permissions for assignees who don’t already have access</strong>
@@ -12773,7 +12795,6 @@ lists.730c3b9: Add sort
 lists.e0db299: Add tag
 lists.a1abea9: Add to Template
 lists.bfad960: Add to folder
-lists.5618a88: Add to list
 lists.d1c40f9: Add to list…
 lists.03c8413: Add to saved
 lists.140b367: Add to-do
@@ -14126,6 +14147,7 @@ menu.10dad62: Unstar channel
 menu.7c11f7e: Unstar conversation
 menu.419b007: View agent profile
 menu.02fc0cf: View agents & apps
+menu.acdf387: View app details
 menu.fa4fe5f: View channel details
 menu.da9ea9a: View channel insights
 menu.2c07fc7: View conversation details
@@ -14134,6 +14156,7 @@ menu.80b8479: View in Slack Marketplace
 menu.4d66568: View members
 menu.225220d: View paused workflows
 menu.b98795a: View profile
+menu.7f25898: View {quipLabel} details
 menu.d7a4841: Workflow
 menu.9dda926: Workflow options ready
 menu.ee43020: Workflows with Salesforce data
@@ -17130,8 +17153,11 @@ pnp_salesforce_embed_growth.985b967: Unlock AI and more with Business+
 pnp_salesforce_embed_growth.e3330f1: Upgrade Requested
 pnp_salesforce_embed_growth.4d665fe: Work securely with external organizations
 pnp_salesforce_embed_growth.9875907: {totalCount, plural, =1 {{totalCount} teammate has requested Business+} other {{totalCount} teammates have requested Business+}}
+prefs.e0761ff: <strong>Data entry mode</strong> (default)
+prefs.d4ac40c: <strong>Full keyboard mode</strong> (best for assistive technology)
 prefs.a488d0b: <strong>Note:</strong> You can set notification keywords and change your workspace-wide settings in your <a>Preferences</a>.
 prefs.dbadfe6: A Workspace Owner has restricted who can post to {channelName} to admins and/or owners. These notifications can not be ignored.
+prefs.b8c96ee: ARIA Application Role Usage
 prefs.d660049: Accessibility
 prefs.e5a176a: Active only
 prefs.61cc55a: Add
@@ -17153,12 +17179,17 @@ prefs.246c6d4: Also include {atChannel} and {atHere}
 prefs.55a21e7: Also sent to conversation
 prefs.f65b78c: Alt text reminders
 prefs.a91bcce: Always
+prefs.6f22e7e: Always show collapsed menu
 prefs.89e2391: Applies to emoji animation, GIFs, and reactions & effects in huddles and across Slack
 prefs.cfea419: Apply
+prefs.4fa742a: Apply to list views
 prefs.87b56ec: Are you sure you want to set your verbosity settings to default?
 prefs.410bf23: Are you sure?
+prefs.c8e8b26: Ask before turning on caret browsing with F7
+prefs.6d920a5: Ask if I want to toggle my away status when I log in after having set myself away
 prefs.c09e9de: Attachment count
 prefs.5fda23d: Author
+prefs.bcdf308: Automatically read new messages in the current conversation
 prefs.20ec7e3: A–Z
 prefs.f03b60f: Beta
 prefs.3284641: Can be reordered, but not turned off.
@@ -17166,13 +17197,19 @@ prefs.77dfd21: Cancel
 prefs.4a5c25d: Capture is turned off by admin
 prefs.9622983: Caret browsing
 prefs.6ccb600: Categories
+prefs.d63cb50: Change download location
 prefs.e3dcfd8: Change your notification default: 
+prefs.49b1cd8: Change…
 prefs.9b3ce53: Channel member suggestions
 prefs.18e03e2: Channels
 prefs.643678e: Channels set to “All new posts”
+prefs.c0b4af2: Choose how to display message actions
+prefs.4ed71c5: Choose how you want to use your keyboard with lists.
+prefs.b27e05e: Choose location for each download
 prefs.98f022e: Choose which parts of a message to include and the order in which they are announced.
 prefs.36a5cc4: Cmd
 prefs.1df39aa: Compact
+prefs.2c4b31d: Confirmations and warnings
 prefs.b65463c: Connect
 prefs.c9f72c9: Connect Gmail to log your emails with contacts and leads.
 prefs.de984c4: Connected to {eacConnectedEmail}
@@ -17192,8 +17229,11 @@ prefs.9747db9: Disconnect Einstein Activity Capture?
 prefs.574ff9b: Display
 prefs.c4fe8f7: Does Slack feel noisy to you?
 prefs.7b0aa6d: Does Slack feel noisy?
+prefs.93a5a0c: Doesn’t support one click reactions
 prefs.08482ad: Dogfood
 prefs.e9b450d: Done
+prefs.b82af0c: Download Location
+prefs.de3f125: Download location
 prefs.5301648: Edit
 prefs.7c516a7: Edit your last message
 prefs.978e8c3: Edited
@@ -17232,6 +17272,7 @@ prefs.88a7229: If you disconnect {eacConnectedEmail}, future emails and events f
 prefs.f034e50: If you want desktop or mobile notifications for thread replies, update your settings in <a>Preferences</a>.
 prefs.dff1854: Image alt text
 prefs.d6fbc9d: Import
+prefs.65ea12e: Improve your message reading experience by reducing the length of each line in a message. This could help reduce eye strain and make for a more pleasant Slack experience.
 prefs.3098fd1: In reply to: Anyone available for a review?
 prefs.4c84fa6: Include the root message of a thread before the reply sent to the conversation.
 prefs.83edd91: Indicates a reply in a thread has also been sent to the conversation.
@@ -17241,7 +17282,9 @@ prefs.6662c40: Keyboard
 prefs.2666954: Keyboard shortcuts
 prefs.824d76b: Learn more
 prefs.767d650: Learn more about Slack Connect
+prefs.93cf400: Limit message line length
 prefs.8709fdd: Link count
+prefs.7661585: Lists keyboard interactions
 prefs.33ce417: Loading…
 prefs.b36ca24: Locked by an Admin
 prefs.58160e0: Looking to change the font of Slack? Check out {fontSelectionLink} under Appearance preferences. 
@@ -17276,15 +17319,17 @@ prefs.b1e5359: Not Now
 prefs.5cb5187: Not available for this organization.
 prefs.8b02f3d: Not connected
 prefs.aaeb3b6: Note: You can always press {modifier_key} + {up_arrow_key} to edit your last message.
+prefs.5b5e2a6: Note: this setting is for this computer only and affects all workspaces you are signed in to.
 prefs.4481948: Nothing
 prefs.753a22b: Notifications
 prefs.1c726d6: Number of attachments including (but not limited to) images, videos, files, canvases and message unfurls.
 prefs.50af1d3: Number of replies and scheduled replies.
 prefs.9ce3bd4: OK
 prefs.4e13562: Open System Settings
+prefs.1a69c1f: Optimize readability
 prefs.0c6e3f4: Other display options
 prefs.f931216: Pinned
-prefs.c8253e9: Play Preview
+prefs.d5e96a9: Play a sound when an emoji is sent or received in a huddle
 prefs.16a4155: Please select an option
 prefs.9dfd349: Preferences
 prefs.1024b98: Press {up_arrow_key} in the empty message field to:
@@ -17294,10 +17339,12 @@ prefs.df70fc7: Production
 prefs.4d1f996: React
 prefs.0c8fb2d: React with emoji
 prefs.809aced: Reaction count
+prefs.5dd3e11: Read emoji reactions received in a huddle
 prefs.a49698c: Recap
 prefs.fd316b7: Recently viewed
 prefs.9ef9375: Recommended
 prefs.a2a8a8e: Remind Me Later
+prefs.f211652: Remind me to add an image description on image uploads
 prefs.ae8c393: Reminders
 prefs.b899848: Reminders from Later
 prefs.ba486a5: Reminders from to-dos
@@ -17318,6 +17365,7 @@ prefs.0cd9450: Saved for later
 prefs.aad317c: Screen reader
 prefs.1ef4d3f: Screen reader announcements
 prefs.5616c87: Search options
+prefs.0144dae: Search results
 prefs.9b2261a: Search to add people, apps and workflows
 prefs.c884b97: See more emoji
 prefs.7213cc9: Send a notification for
@@ -17326,6 +17374,9 @@ prefs.09ca55c: Share
 prefs.cfc0f27: Share file…
 prefs.469d5b1: Shift
 prefs.114b300: Show a badge in your channel list ({mentionBadge}) for every message sent
+prefs.8900ce1: Show full action menu on hover only
+prefs.894e1d8: Show me a confirmation when I use {modifierKey}{zKey} to unsend a message I just sent
+prefs.3248f2a: Show previews when hovering over tabs
 prefs.6e780f3: Show workspaces in {currentTeamName}
 prefs.9acc058: Simplified layout mode
 prefs.51b35f6: Single color
@@ -17335,6 +17386,7 @@ prefs.9a3ea05: Something went wrong. Please try again.
 prefs.108b931: Sort conversations by:
 prefs.88d8206: Start time
 prefs.bc5dd04: Sunday
+prefs.720984f: Supports one click reactions
 prefs.24fae0b: Sync across workspaces
 prefs.7bb0ddf: Task
 prefs.fa7af7d: Team photo
@@ -17357,16 +17409,22 @@ prefs.8807c2b: Turn off
 prefs.26563ef: Turn on
 prefs.af5d1c8: Unable to load Einstein Activity Capture status.
 prefs.bd24550: Unable to load email activity capture status.
+prefs.45d3c1b: Underline links to websites
 prefs.b912626: Undo Change
 prefs.bc7819b: Unknown
 prefs.25ff9ec: Unmute Channel
 prefs.e6ba0dd: Unreads
 prefs.59cdce6: Unreads only
 prefs.cdb115e: Updated classics
+prefs.eec71d6: Use Tab to move between interactive elements, Enter to edit
+prefs.9f708f9: Use Tab to move horizontally, Enter to move vertically between cells
 prefs.cee4949: Use different settings for mobile devices
 prefs.944b88d: VIP
 prefs.6491e3d: View your organization’s policies.
 prefs.bc8d25e: Vision assistive
+prefs.e17618b: Warn me about potentially malicious links
+prefs.fb6fc48: Warn me when sharing canvases with external organizations
+prefs.aa7dd10: Warn me when sharing files with external organizations
 prefs.89efa12: We can automatically prompt you to add alt text to your images before sending messages. You can always turn these reminders on or off in the Accessibility section of Preferences.
 prefs.ee4ff35: We noticed you’re in a lot channels. You’re also getting notified about every message in every channel. Want to change that?
 prefs.4c33f40: We turned down the noise
@@ -17379,6 +17437,7 @@ prefs.aa0aa33: Would you like reminders to add alt text?
 prefs.5397e05: Yes
 prefs.552b22b: You can also press F7 to turn this on or off
 prefs.caa8542: You can improve the way you use Slack by learning our {keyboardShortcutsLink}.
+prefs.3ff59a1: Your admin has alt text reminders turned on for this workspace
 prefs.dcf07a3: Your browser does not support desktop notifications. <a>Try using our app instead.</a>
 prefs.de598e8: Your emails with contacts and leads are saved to the matching records.
 prefs.7597767: Your emails with contacts and leads aren’t logged.
@@ -20156,6 +20215,7 @@ search.56b71e8: Videos
 search.69bd4ef: View
 search.a52fc2a: View all results
 search.36d9162: View all {totalCountStr} results
+search.acdf387: View app details
 search.21cffcf: View as dense
 search.12e66ad: View as detailed
 search.22829a6: View full search
@@ -23305,6 +23365,7 @@ slack-docs.798385f: {message}, selected.
 slack-docs.27dd423: {placeholderTypeName} placeholder
 slack-docs.1c5cfa0: 🎉 Workflow published!
 slack-kit.6936bb1: End date (ex. {dateExample})
+slack-kit.4ac8baf: More…
 slack-kit.ccdaf21: Start date (ex. {dateExample})
 slack_connect.494e134:  Awaiting admin approval from {homeTeam} and {awayTeam}.
 slack_connect.1ab1f19:  Awaiting admin approval from {team}.
@@ -23606,8 +23667,6 @@ slack_connect_hub.001983e: You’ll see the status of invitations you’ve sent 
 slack_connect_hub.e4e4bbc: You’ll see the status of invitations you’ve sent here.
 slack_connect_hub.da38860: close
 slack_connect_hub_next.892dd5b: (direct message)
-slack_connect_hub_next.897585b: <b>What’s next:</b> Once they accept, you can send each other messages. They’ll only have access to this specific conversation.
-slack_connect_hub_next.1a154fc: <b>{profileDisplay}</b> uses Slack, but they’re from an external organization. Invite them to message using Slack Connect. 
 slack_connect_hub_next.95b0e1d: <strong>{formattedMemberCountForDisplay} {count, plural, =1 {member</strong> is from} other {members</strong> are from}}
 slack_connect_hub_next.8374304: Hmm, something went wrong. Try again?
 slack_connect_hub_next.ea878a9: Invitation Sent
@@ -23622,10 +23681,8 @@ slack_connect_hub_next.157c7d9: Other channels
 slack_connect_hub_next.b0c48e6: People you might know at {teamName}
 slack_connect_hub_next.5766f1f: Search for a channel or person
 slack_connect_hub_next.a7191c3: Send Invitation
-slack_connect_hub_next.a39ee72: Send an invitation to connect
 slack_connect_hub_next.9e8825f: Start a conversation by inviting them to join this workspace. If they’re from an external organization, use <link>Slack Connect instead</link>. 
 slack_connect_hub_next.3bff4f9: This organization’s identity has been verified by Slack.
-slack_connect_hub_next.2949c9e: We couldn’t find an account for <b>{profileDisplay}</b>. But you can still invite them to start a conversation.
 slack_connect_hub_next.2f287be: You don’t have permission to start a DM with people outside your company.
 slack_connect_hub_next.d05a303: Your channels
 slack_connect_hub_next.0bc7882: Your conversations
@@ -26861,12 +26918,8 @@ tasks_v2.d22c75f: <b>{actor}</b> unassigned <b>{names}</b>
 tasks_v2.2ada425: A message from a conversation you’re not in
 tasks_v2.ed2100e: A task list is a list in Slack. Only you can see it until you share it.
 tasks_v2.81c0d91: Activity
-tasks_v2.61cc55a: Add
-tasks_v2.3666d06: Add and Share
-tasks_v2.509d23b: Add to List
 tasks_v2.f05c281: Add to a list
-tasks_v2.5618a88: Add to list
-tasks_v2.42c693f: Added to {list}
+tasks_v2.58f8357: Added to {lists}.
 tasks_v2.9b5641a: Anyone
 tasks_v2.3562777: Ask
 tasks_v2.bb2279f: Assigned to
@@ -26879,6 +26932,7 @@ tasks_v2.e879b0b: Board
 tasks_v2.77dfd21: Cancel
 tasks_v2.f840ac6: Canceled
 tasks_v2.c5bf8fd: Change assignees
+tasks_v2.8f7b061: Change lists
 tasks_v2.d37851c: Change who it’s waiting on
 tasks_v2.fce06e2: Comments
 tasks_v2.742a634: Comments in
@@ -26892,7 +26946,6 @@ tasks_v2.729ef7a: Couldn’t load your tasks.
 tasks_v2.a3a22e3: Couldn’t mark it handled. Try again.
 tasks_v2.20d0239: Couldn’t move “{title}”. Try again.
 tasks_v2.9badd02: Couldn’t remove the task from the list. Try again.
-tasks_v2.41dc1a3: Couldn’t remove the task. Try again.
 tasks_v2.29f4403: Couldn’t rename the task. Try again.
 tasks_v2.ff9e7dd: Couldn’t send them the task in a DM, so it’s still in {list}. You can remove it without keeping them.
 tasks_v2.527a57d: Couldn’t share the message with {name}. Try again.
@@ -26912,9 +26965,7 @@ tasks_v2.7fed9f6: Filter by label
 tasks_v2.00d3c93: Filter with {label}, {assignee}, {author} and any words in a title.
 tasks_v2.46c78ec: Filter with {open}, {closed}, {label}, {assignee}, {author} and any words in a title.
 tasks_v2.96e5782: Filters
-tasks_v2.0f216fa: In no lists
 tasks_v2.b6bd42e: In progress
-tasks_v2.a2f85db: In {count, plural, one {# list} other {# lists}}
 tasks_v2.59b51a8: It’s your message, so it goes straight in.
 tasks_v2.2228985: Labels
 tasks_v2.9f1ae7f: Labels: {count}
@@ -26959,14 +27010,14 @@ tasks_v2.5f0500c: Recently updated
 tasks_v2.e963907: Remove
 tasks_v2.a5164d6: Remove Due Date
 tasks_v2.538d7af: Remove Without Keeping Them
-tasks_v2.f7658d8: Remove from {list}
 tasks_v2.cb00159: Remove from {list}?
-tasks_v2.12698d9: Removed from {list}
+tasks_v2.cbfcf8e: Removed from {lists}.
 tasks_v2.e827be1: Rename task
 tasks_v2.db0025d: Reply in Thread
 tasks_v2.bc3129e: Reply to {name}
 tasks_v2.8ba910d: Request marked handled
 tasks_v2.efc007a: Save
+tasks_v2.0c37333: Save and Share
 tasks_v2.0cd9450: Saved for later
 tasks_v2.73ffe89: Search tasks
 tasks_v2.6f8185d: Share and Ask
@@ -27128,6 +27179,7 @@ team_picker.763c2eb: &Remove
 team_picker.33e461b: &Sign out of
 team_picker.2a5ee7b: Add a workspace
 team_picker.c9f0b65: Add another workspace
+team_picker.7ea2f3c: Add workspace
 team_picker.fdfef25: Add workspaces
 team_picker.9d08bb0: Additional authentication required
 team_picker.7bad091: Finish logging in
@@ -28282,6 +28334,7 @@ view.a3f80b8: Canvas
 view.e2d397a: Canvases
 view.8703a74: Catch up
 view.879f0b1: Channel
+view.1e38158: Channel preview
 view.66c7734: Chart
 view.8610e3e: Charts
 view.2ced57f: Chat
@@ -29146,7 +29199,6 @@ workflow_builder.719ea39: Clear
 workflow_builder.f641dcd: Clear Filter
 workflow_builder.87e328d: Clear Search
 workflow_builder.8b97ba4: Clicks
-workflow_builder.68a82e0: ClientSettings
 workflow_builder.bbfa773: Close
 workflow_builder.54c7462: Close AI workflows banner
 workflow_builder.91fd90e: Close activity side panel
