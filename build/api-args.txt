@@ -285,23 +285,23 @@ client.codeChannels.browse: agent_user_id, archive_state, cursor, initiator_user
 client.codeChannels.convertThread: channel_id, invitees, name, thread_ts
 client.codeChannels.create: app_id, blocks, entrypoint, is_private, name, origin_channel_id, origin_message_ts, team_id
 client.codeChannels.createAndStart: app_id, blocks, entrypoint, is_private, team_id
-client.codeChannels.deleteComment: channel_id, comment_node_id, pr_url
-client.codeChannels.editComment: channel_id, comment_node_id, pr_url, text
-client.codeChannels.editPullRequestDescription: channel_id, expected_body_source, pr_url, text
+client.codeChannels.deleteComment: comment_node_id, pr_url
+client.codeChannels.editComment: comment_node_id, pr_url, text
+client.codeChannels.editPullRequestDescription: expected_body_source, pr_url, text
 client.codeChannels.getDiff: channel_id
 client.codeChannels.getFileLines: path, pr_url, ranges, revision
 client.codeChannels.getMergeStatus: channel_id, head_sha, pr_url
 client.codeChannels.getPullRequest: channel_id, pr_url
 client.codeChannels.getPullRequestCommits: base_sha, head_sha, pr_url
 client.codeChannels.getSummary: channel_id
-client.codeChannels.getViewedFiles: channel_id, cursor, pr_url
+client.codeChannels.getViewedFiles: cursor, pr_url
 client.codeChannels.join: channel_id, origin_channel_id
 client.codeChannels.listPullRequestComments: comment_kinds, cursor, pr_url
 client.codeChannels.mergePullRequest: base_branch, channel_id, head_sha, pr_url
 client.codeChannels.requestReviewers: channel_id, invite_to_channel, note_blocks, notify_unlinked, post_mention, pr_url, user_ids
-client.codeChannels.setFileViewed: channel_id, is_viewed, path, pr_url
+client.codeChannels.setFileViewed: is_viewed, path, pr_url
 client.codeChannels.setPullRequestState: channel_id, comment, pr_url, state
-client.codeChannels.setReviewThreadResolved: channel_id, is_resolved, pr_url, thread_node_id
+client.codeChannels.setReviewThreadResolved: is_resolved, pr_url, thread_node_id
 client.codeChannels.submitReview: channel_id, event, pr_url, revision, text
 client.counts: _x_reason, channel_ids, include_all_unreads, include_file_channels, org_wide_aware, thread_counts_by_channel
 client.tbd.codeChannels.open: purpose

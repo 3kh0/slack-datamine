@@ -4101,6 +4101,7 @@ channel-email-addresses.48faa2a: Sorry! Something went wrong. Please try again.
 channel-resources.c0ae8f6: Saved
 channel-retention.902773b: Messages in this channel are deleted after {numDays, plural, =1 {# day} other {# days}}
 channel-sidebar-unread-threads.140b367: Add to-do
+channel-sidebar-unread-threads.75a07b1: Comment from {name}
 channel-sidebar-unread-threads.087aeb2: Complete to-do
 channel-sidebar-unread-threads.2f84eea: Copy link
 channel-sidebar-unread-threads.a1a762f: Follow thread
@@ -4124,8 +4125,11 @@ channel-sidebar-unread-threads.3b9c3d6: Unread thread
 channel-sidebar-unread-threads.a3f32e0: Unreads for you
 channel-sidebar-unread-threads.374ffdd: Unsubscribe from thread
 channel-sidebar-unread-threads.7a3e66c: View all threads
+channel-sidebar-unread-threads.8df5c75: replied to: 
+channel-sidebar-unread-threads.eb19cc4: {count, plural, =1 {# mention in this canvas} other {# mentions in this canvas}}
 channel-sidebar-unread-threads.12f139d: {count, plural, =1 {# mention} other {# mentions}}
 channel-sidebar-unread-threads.009e1a4: {count, plural, =1 {# mention} other {# mentions}} in this section
+channel-sidebar-unread-threads.e9acfc4: {count, plural, =1 {# thread} other {# threads}}
 channel-sidebar-unread-threads.0473ea8: {count, plural, =1 {# unread thread} other {# unread threads}}
 channel-sidebar-unread-threads.da1ced3: {mentionCount, plural, =1 {# mention} other {# mentions}} and {threadCount, plural, =1 {# unread thread} other {# unread threads}}
 channel-threads-prototype.bbfa773: Close
@@ -5442,6 +5446,7 @@ channel_share.cabf640: If the problem persists, please <a>drop us a line</a>
 channel_share.824d76b: Learn more
 channel_share.bee54c9: Something went wrong.
 channel_share.13ae7c8: You don’t have permission to add external people to this channel.
+channel_sidebar.c1bb574:  Reloading Slack might clear things up. If it doesn’t, <a>drop us a line</a>.
 channel_sidebar.f030c3d: 1 hour
 channel_sidebar.7bd227f: <strong>{channelEntity} muted for 1 hour.</strong>
 channel_sidebar.94bc95f: <strong>{channelEntity} muted until tomorrow.</strong>
@@ -5507,7 +5512,6 @@ channel_sidebar.130cd7f: Classic
 channel_sidebar.fb99bef: Clear out the clutter and hide {numMutedChannels} {numMutedChannels, plural, =1 {muted channel} other {muted channels}} from view. They’ll only pop up again if someone mentions you.
 channel_sidebar.247fd63: Clear selection
 channel_sidebar.a46f533: Close split view
-channel_sidebar.af6f23d: Close workflow
 channel_sidebar.adac693: Code
 channel_sidebar.49bcd35: Code channel
 channel_sidebar.dd6947b: Code channels
@@ -5532,9 +5536,11 @@ channel_sidebar.b93c63f: Currently in <span>Starred</span>
 channel_sidebar.c2269f2: Currently in <span>{sectionName}</span>
 channel_sidebar.92f5b68: Currently in Starred
 channel_sidebar.e0bc011: Currently in {sectionName}
+channel_sidebar.1e6a83f: Currently viewing
 channel_sidebar.2e3bede: Custom model
 channel_sidebar.dda3472: Custom sections are no longer available
 channel_sidebar.0e8e35d: DMs
+channel_sidebar.53ff6d0: Daily tools
 channel_sidebar.d536cfe: Delete message?
 channel_sidebar.216d02b: Deleted {channelSection}.
 channel_sidebar.fc7f864: Direct message
@@ -5573,6 +5579,7 @@ channel_sidebar.3d110c1: Focused sidebar options
 channel_sidebar.4517ede: Free Trial Badge
 channel_sidebar.758f6c9: GIF
 channel_sidebar.bd2cb05: Get Started
+channel_sidebar.7f34e0b: Go to floating window
 channel_sidebar.f87b0e1: Google Docs
 channel_sidebar.07c2964: Google Drive
 channel_sidebar.729b913: Google Sheets
@@ -5657,6 +5664,7 @@ channel_sidebar.10afcb9: New message…
 channel_sidebar.f93dcf1: New! Share your sections with a colleague.
 channel_sidebar.127582c: Nice! Organize your channel list anytime.
 channel_sidebar.6f3e6eb: No Thanks
+channel_sidebar.73142e7: No agent sessions yet
 channel_sidebar.4bd3e28: No conversations found
 channel_sidebar.586ab8d: No conversations match your search.
 channel_sidebar.9fd8085: No conversations to show…
@@ -5722,6 +5730,7 @@ channel_sidebar.7654001: Removed {entityLabel} {entityType} from {channelSection
 channel_sidebar.d0c625b: Removed {item} from {section}.
 channel_sidebar.71c287d: Removed {numChannels, plural, =1{conversation} other {# conversations}} from {channelSection}.
 channel_sidebar.a0a74e2: Removed {numEntities, plural, =1{entity} other {# entities}} from {channelSection}.
+channel_sidebar.b9b51f6: Renamed to {channelSection}.
 channel_sidebar.c1ad1c4: Reset section
 channel_sidebar.4a197b0: Reset section changes
 channel_sidebar.299ef4a: Reset to Defaults
@@ -5826,6 +5835,7 @@ channel_sidebar.badd385: View details
 channel_sidebar.41034b4: View drafts
 channel_sidebar.647d0ad: View list details
 channel_sidebar.71a810f: Waiting for you to accept
+channel_sidebar.edab5b7: Waiting on you
 channel_sidebar.2be8005: Want to hide muted channels?
 channel_sidebar.ab0e643: What you pinned, always first
 channel_sidebar.3deea5b: When on, each conversation’s base is its rank among your conversations, so the top one scores 1. When off, the recommendation score is used as-is.
@@ -7285,6 +7295,7 @@ creator_guided_setup.5c974bd: Your organization is on the <b>Business+ plan</b>,
 creator_guided_setup.a4cccf6: Your organization is on the <b>Pro plan</b>, which includes some Slack AI features.
 creator_guided_setup.50ccf98: You’re on a free trial of the Business+ plan, our treat. Enjoy access to these features for the next 30 days.
 creator_guided_setup.3c17664: You’re on a free trial of the Pro plan, our treat. Enjoy access to these features for the next 30 days.
+current_status.c1bb574:  Reloading Slack might clear things up. If it doesn’t, <a>drop us a line</a>.
 current_status.f030c3d: 1 hour
 current_status.3e77473: 1:1
 current_status.31bbe88: 30 minutes
@@ -7386,12 +7397,15 @@ current_status.24345a1: Today
 current_status.1948bf2: Tomorrow
 current_status.17a3484: Turn Off
 current_status.a5aa418: Turn On
+current_status.4d79ffe: Unfortunately, that emoji’s been removed from your workspace.
+current_status.4447331: Unfortunately, that name isn’t valid. Try another?
 current_status.fb91e24: Update
 current_status.57c7cfa: View coverage plan
 current_status.801cd11: Visit the calendar app settings to turn off status sync any time.
 current_status.cadd73e: What do you think {user}?
 current_status.5d8e9ad: What’s your status?
 current_status.9710e1b: When this status starts, it will clear {statusLabel}.
+current_status.3a5cd96: You already have a section with this name.
 current_status.79ec10f: You already have a status scheduled at this time
 current_status.42b4638: You already have a status scheduled to start at {time}, which will clear this status.
 current_status.e6c8525: You can only have 5 scheduled statuses at a time.
@@ -12139,7 +12153,9 @@ ia4.6725c9d: Send messages, start huddles, create canvases — if you can do it 
 ia4.8fec252: Send to Slackbot
 ia4.c7f73bb: Settings
 ia4.c721767: Settings & permissions
+ia4.3c71d07: Show DMs in sidebar
 ia4.b6e1776: Show Me Around
+ia4.f5eb2d7: Show Threads in sidebar
 ia4.5982a29: Show sidebar
 ia4.b318b8b: Show workspace switcher
 ia4.7ca4f21: Showing only conversations <strong>without external people</strong>
@@ -12211,6 +12227,7 @@ ia4.fd18d0a: has unreads
 ia4.9a3919b: {count, plural, =1 {# meeting left} other {# meetings left}} · {duration} booked
 ia4.7335ba7: {count, plural, =1 {# meeting} other {# meetings}} · {duration} booked
 ia4.12f139d: {count, plural, =1 {# mention} other {# mentions}}
+ia4.eb80469: {count, plural, =1 {# unread conversation} other {# unread conversations}}
 ia4.6afb44b: {count, plural, =1 {# unread item, new since your last visit} other {# unread items, with new ones since your last visit}}
 ia4.21aada4: {count, plural, =1 {# unread item} other {# unread items}}
 ia4.30eade9: {currentStep} of {totalSteps}
@@ -17109,6 +17126,8 @@ plug_and_play_sections.913afff: Select all
 plug_and_play_sections.3da4745: Skip
 plug_and_play_sections.41a5750: Social
 plug_and_play_sections.2510514: Step 2 of 2
+plug_and_play_sections.4d79ffe: Unfortunately, that emoji’s been removed from your workspace.
+plug_and_play_sections.4447331: Unfortunately, that name isn’t valid. Try another?
 plug_and_play_sections.e32fc01: Update Section
 plug_and_play_sections.37a79dd: channels and direct messages
 plug_and_play_sections.8507097: channels or people you check in on every day
@@ -19371,7 +19390,6 @@ saved_for_later.28dedd7: Your filters are hiding all your to-dos.
 saved_for_later.c1c9cbe: Your profile
 saved_for_later.2266fe4: You’re all caught up
 saved_for_later.364ec17: You’re all caught up :tada:
-saved_for_later.16d8523: You’re all caught up on to-dos.
 saved_for_later.08ede1d: sent a video clip
 saved_for_later.d298a2b: sent an audio clip
 saved_for_later.d123b11: shared a GIF
@@ -25012,6 +25030,7 @@ slackbot-home.27e90df: at
 slackbot-home.495d18e: listItemAvatar__umF2Q
 slackbot-home.db3d405: on
 slackbot-home.490528f: there
+slackbot-home.eb80469: {count, plural, =1 {# unread conversation} other {# unread conversations}}
 slackbot-mini.f248e60: <strong>Allow microphone access in <a>system preferences</a>.</strong> If you’ve already granted permissions, quit and reopen Slack.
 slackbot-mini.f00da89: <strong>Allow microphone access in <a>windows settings</a>.</strong> If you’ve already granted permissions, quit and reopen Slack.
 slackbot-mini.3613a12: Add file from Slack
@@ -28111,26 +28130,15 @@ unfurl_skeletons.8ee3790: {title}, {url}, loading link preview for {domain}
 unfurled_joiners.b98795a: View profile
 unified-file-picker.4d04eec: Account connected
 unified-file-picker.a603825: Add Workspace
-unified-file-picker.5be237f: Add Workspace (opens in new window)
-unified-file-picker.f47db3a: Add {provider_name} to this workspace
 unified-file-picker.578e4b2: Additional access needed
-unified-file-picker.9add0d0: Ask an admin to install {provider_name} in <strong>{workspace_name}</strong> before you add this file as a tab.
-unified-file-picker.3ac49e2: Ask an admin to install {provider_name} in this workspace before you add this file as a tab.
 unified-file-picker.77dfd21: Cancel
-unified-file-picker.e6a1ed9: Check Again
-unified-file-picker.c1b05ec: Check {provider_name}
 unified-file-picker.b65463c: Connect
 unified-file-picker.73197b9: Connect (opens in new window)
-unified-file-picker.5e9523b: Install {provider_name}
-unified-file-picker.a4fca0f: Install {provider_name} in <strong>{workspace_name}</strong> before you add this file as a tab.
-unified-file-picker.e48c661: Install {provider_name} in this workspace before you add this file as a tab.
 unified-file-picker.9ce3bd4: OK
 unified-file-picker.19a5b7f: To add this file as a tab, you’ll need to connect to {provider_name} again to enable file previews.
 unified-file-picker.a09a600: To add this file to a folder, you’ll need to connect to {provider_name} again.
 unified-file-picker.38d0e27: To add this file, you’ll need to connect to {provider_name} again.
-unified-file-picker.ba447fe: We couldn’t check whether this workspace is ready. Try again.
 unified-file-picker.d141e78: {provider_name} has been successfully connected.
-unified-file-picker.b56e78c: {provider_name} needs to be installed
 unified_directory_view.18e03e2: Channels
 unified_directory_view.1029544: Directories
 unified_directory_view.8d10c69: External
@@ -28516,6 +28524,7 @@ view.f19a683: Upgrade to reconnect this shared channel for your organization.
 view.1f0c0fc: Use the arrow keys to move the panel
 view.9f8a238: User
 view.4add952: User groups
+view.edab5b7: Waiting on you
 view.10a47da: What’s New
 view.00040ba: Work
 view.b3e3b7a: Workflow Builder
