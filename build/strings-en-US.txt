@@ -882,7 +882,6 @@ activity.ae7b3fb: Scheduled to reply in {location}
 activity.d17da5e: Scrolling for something you might have missed?
 activity.bce0641: Search
 activity.7087888: Search conversations
-activity.992188e: Search debug
 activity.d64ed64: Search pull requests
 activity.787447b: Search: {query}
 activity.aa9f072: See all your unreads in one place
@@ -945,6 +944,7 @@ activity.6ce08d6: To-dos
 activity.ecbef92: To: Thread in {recipient}
 activity.823919e: To: {recipient}
 activity.20550df: Toggle between dense and detailed layouts to review in bulk or dive into the specifics.
+activity.9d2d85e: Toggle between dense and detailed layouts to scan unread messages en masse or dive into the specifics.
 activity.3dc28d3: Toggle mention sub-filters
 activity.1948bf2: Tomorrow
 activity.d11556e: Turn off notifications for replies
@@ -2237,9 +2237,6 @@ app_details.96cb78d: ‘{appName}’ will be able to view
 app_dialog.b16c7ac: (optional)
 app_dialog.2dacf65: Submit
 app_dialog.ab90d9d: This field is required.
-app_dialog.26dc55d: We had some trouble connecting. <a>Try again?</a>
-app_dialog.38ffdb9: You can't enter more than {maxLength, plural, =1 {# character} other {# characters}}.
-app_dialog.d800655: You must enter at least {minLength, plural, =1 {# character} other {# characters}}.
 app_home.f0ee13e: Access restricted
 app_home.378cbbf: Learn More
 app_home.cce7155: Reload
@@ -2381,7 +2378,6 @@ app_view.77dfd21: Cancel
 app_view.bbfa773: Close
 app_view.2e02623: Continue
 app_view.9ce3bd4: OK
-app_views.26dc55d: We had some trouble connecting. <a>Try again?</a>
 app_views.e5b8f14: We had some trouble connecting. Please try again.
 apps_browser.61cc55a: Add
 apps_browser.3ce6301: Add agents and apps to {channelName}
@@ -5739,7 +5735,6 @@ channel_sidebar.cc2be5a: Sections reset.
 channel_sidebar.3f2535a: See new messages from this conversation in Important unreads.
 channel_sidebar.3ab61e3: Select an agent, conversation, or file most relevant to your current work. Recommendations are based on your activity.
 channel_sidebar.1cfb4ed: Send DM as email
-channel_sidebar.e11e37a: Sessions
 channel_sidebar.1410691: Set up your channel and bring the right collaborators together
 channel_sidebar.09ca55c: Share
 channel_sidebar.a9d3b7b: Share {userGroupName}
@@ -14312,6 +14307,7 @@ menu.854da44: Custom by section
 menu.27d0323: Delete section
 menu.dc3decb: Details
 menu.e1d7e00: Don’t want to see this anymore?
+menu.f771385: Edit Salesforce Notifications
 menu.81759a7: Edit notifications
 menu.aea819e: Edit settings
 menu.4f13998: Files & links
@@ -14338,6 +14334,7 @@ menu.74a796c: Leave channel
 menu.48ce9cd: Leave huddle
 menu.33ce417: Loading…
 menu.f12eac1: Main view
+menu.5495ac3: Manage Salesforce orgs
 menu.6504edd: Manage VIPs
 menu.5b7111c: Manage apps
 menu.bd145d0: Manage conversations
@@ -14439,6 +14436,7 @@ menu.e6ba0dd: Unreads
 menu.59cdce6: Unreads only
 menu.10dad62: Unstar channel
 menu.7c11f7e: Unstar conversation
+menu.419b007: View agent profile
 menu.02fc0cf: View agents & apps
 menu.acdf387: View app details
 menu.fa4fe5f: View channel details
@@ -14452,6 +14450,7 @@ menu.b98795a: View profile
 menu.7f25898: View {quipLabel} details
 menu.d7a4841: Workflow
 menu.9dda926: Workflow options ready
+menu.ee43020: Workflows with Salesforce data
 menu.37acf9d: You do not have permissions. Please contact your admin.
 menu.7cbc1b0: ⌘ Click
 menu.362e018: ⌘ Opt Click
@@ -16551,8 +16550,10 @@ msg_input.9ded355: Drag and drop into the composer
 msg_input.4c9a7a5: Drag to share
 msg_input.ae7b279: Edit link
 msg_input.a9203bb: Hide attachment
+msg_input.3467921: Jot something down
 msg_input.0019cdf: Message not scheduled
 msg_input.625c269: Message not sent
+msg_input.e457061: Message {msg}{govSlackSuffix}
 msg_input.39a4360: Now you can easily share charts and graphs, tables, and more in your messages.
 msg_input.9ce3bd4: OK
 msg_input.1f9fa96: Only certain people can post in this channel. <a>Learn more</a>
@@ -23936,7 +23937,6 @@ slack_connect.1055dea: Invitation no longer active
 slack_connect.9e0807e: Invitation not sent to
 slack_connect.614e86b: Invitation not yet sent to
 slack_connect.988ba74: Invitation sent
-slack_connect.edea330: Invitations to review
 slack_connect.2821ed1: Invite to DM
 slack_connect.8e710dc: Invited to
 slack_connect.65670d8: Invited to direct message:
@@ -24007,7 +24007,6 @@ slack_connect.69bd4ef: View
 slack_connect.efd8355: View All
 slack_connect.6a77416: View All Invitations
 slack_connect.23a6732: View message
-slack_connect.1345c48: View {count} more {count, plural, =1 {invitation} other {invitations}}
 slack_connect.dd90008: We noticed there are more Slack Connect channels in <strong>{remainingSuggestedWorkspacesCount, plural, =1 {# other workspace} other {# other workspaces}}</strong> than there are in this one. Do you want to add this channel to another workspace?
 slack_connect.6e288e7: We noticed there are more Slack Connect channels in your <strong>{suggestedWorkspaceName}</strong> workspace than there are in this one. Do you want to add this channel there instead?
 slack_connect.03b6629: Which workspace should this channel live in?
@@ -26204,6 +26203,7 @@ slackforce.7bb0ddf: Task
 slackforce.82d8143: Task actions
 slackforce.1999ee3: Task marked complete.
 slackforce.090ec5f: Tasks
+slackforce.f487e38: Thanks for being part of this pilot! Share your feedback with us in <link>#proj-slackforce-crm-pulse</link>.
 slackforce.1b8b2f5: The <b>#{recordName}</b> channel will not be impacted. The channel can be archived or renamed by one of its channel managers.
 slackforce.b0a8b77: The entry you are trying to update has changed.
 slackforce.59b3224: The record was updated successfully, but the updated record data could not be retrieved
@@ -26368,7 +26368,6 @@ slide_template_picker.b65c748: Choose a template
 slides.9482d8f: + Add bullet
 slides.1d082c3: + Add link
 slides.70891d2: Add a caption
-slides.9695c76: Animation effect
 slides.589a1de: Applying recorded pace…
 slides.67fbdff: Aubergine
 slides.b52b36b: Back
@@ -27351,10 +27350,10 @@ tabbed-channel.12706a4: Your admins turned off external sharing so only people f
 tabbed-channel.f73a684: {actionLabel} (opens in new window)
 tabbed-channel.75e6a6b: {count, plural, =1 {# item} other {# items}}
 tabbed-channel.b8baf35: {count, plural, =1 {#+ item} other {#+ items}}
+tabbed-channel.860187e: {recordLabel} details
 tabcomplete.37a0949: <strong>esc</strong> to dismiss
 tabcomplete.54ca21b: AI use is restricted in this channel
 tabcomplete.64acf7e: Agents
-tabcomplete.36c804e: Available skills
 tabcomplete.14649e4: Browse Skills
 tabcomplete.e2d397a: Canvases
 tabcomplete.18e03e2: Channels
@@ -27370,7 +27369,6 @@ tabcomplete.c1c0e4b: Not in list
 tabcomplete.43ff311: Not on Slack
 tabcomplete.b37554f: People
 tabcomplete.faf6a32: Posting is restricted in this channel
-tabcomplete.0363909: Search suggestions
 tabcomplete.90c9352: Shortcuts
 tabcomplete.e09212c: Skills
 tabcomplete.861edba: Suggestions
