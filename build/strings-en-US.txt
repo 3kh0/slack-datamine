@@ -21137,6 +21137,7 @@ shared_channel_invites.cb92d4e: <p>Someone tried to share this channel with you 
 shared_channel_invites.980dc1c: <strong>{invitingTeamName}</strong> set this channel to private on your end — but your workspace settings don’t let you create a private channel.  <learn-more-link>One of your admins</learn-more-link> can help sort this out.
 shared_channel_invites.2f948f1: <strong>{invitingUserName}</strong> from {invitingTeamName}.
 shared_channel_invites.ab1a644: <strong>{name}</strong> has already accepted this invitation. Reach out to them to add you to the channel. <learn-more-link>Learn more</learn-more-link>
+shared_channel_invites.4e25fc0: Accepting shares your email address with the organization that invited you, so we need to confirm it’s yours first.
 shared_channel_invites.24e820a: Accepting shares your email address, so you’ll need to <verify-link>verify your email</verify-link> first.
 shared_channel_invites.826e68f: Already accepted
 shared_channel_invites.e8b1ace: An admin disconnected {acceptingTeamName} and {invitingTeamName} so this invitation can’t be accepted anymore.
@@ -21180,7 +21181,6 @@ shared_channel_invites.d7e053a: This invitation is no longer available. You may 
 shared_channel_invites.8b476a7: This invitation was sent to <strong>{emailAddress}</strong> so you need to sign in to {orgName} to accept it.
 shared_channel_invites.9ff4303: This invite can’t be accepted
 shared_channel_invites.84071c5: This link doesn’t look quite right. Please try again or reach out the person who sent it to you and request a new one.
-shared_channel_invites.3de0e03: This organization has used Slack since {teamDuration}
 shared_channel_invites.a7a2914: To accept invitations from external organizations, your workspace needs Slack Connect enabled. Contact an admin to get access.
 shared_channel_invites.1b7d24c: To join this channel, you need permission to create channels in {workspaceName}. <learn-more-link>Ask an admin for help</learn-more-link>.
 shared_channel_invites.85377f2: Unable to accept Slack Connect invitations
@@ -21188,6 +21188,7 @@ shared_channel_invites.a60d0bb: Unable to accept this Slack Connect invitation
 shared_channel_invites.9d04d37: Unable to accept this invitation
 shared_channel_invites.2c36b1d: Unauthorized to accept
 shared_channel_invites.b065a2f: Verification code sent
+shared_channel_invites.20623a4: Verify your email to accept
 shared_channel_invites.5d5a73a: Waiting for an admin’s approval
 shared_channel_invites.8faaff0: We’re sorry, but this invitation is no longer valid. 
 shared_channel_invites.c3c0c6a: We’re sorry, but you do not have permission to use Slack Connect Direct Message in your organization.
@@ -21848,7 +21849,6 @@ singer.1ede08d: Ask Singer a follow-up about {title}
 singer.476e0b4: Ask Singer instead
 singer.ae9ecc1: Ask Singer to fix or change some code, and its progress shows up here.
 singer.310efbc: Ask Slackbot
-singer.eda5d05: Ask Slackbot…
 singer.205451c: Ask Speck for a follow-up…
 singer.5c943d7: Ask a follow-up
 singer.e8b1394: Ask a question about your work in Slack.
@@ -22541,7 +22541,6 @@ singer.30d006c: Or tell Speck what to change…
 singer.6e6a6f2: Other
 singer.17987a6: Other answer…
 singer.e7ca373: Out of this world.
-singer.708374d: Outfit
 singer.07217c7: Overdue
 singer.d613d88: PDF
 singer.fdea8ac: PR #{number}
@@ -23632,9 +23631,12 @@ slack_connect.cc8074c: Oops! Something went wrong. Please try again in a moment.
 slack_connect.0760524: Organizations
 slack_connect.b37554f: People
 slack_connect.b726104: People from different workspace collaborating
+slack_connect.577596b: Private - Only specific people can join
+slack_connect.a00dbab: Public - Anyone in {selectedWorkspace} can join
 slack_connect.9ef9375: Recommended
 slack_connect.80ad279: Remove Connection
 slack_connect.21e7c57: Remove this connection?
+slack_connect.34d3a23: Requires an invitation
 slack_connect.0be7207: Revoke
 slack_connect.aa0129e: Revoke invitation
 slack_connect.7d35441: Revoke this invitation?
@@ -23644,6 +23646,7 @@ slack_connect.e15cc88: Select an existing channel
 slack_connect.a7191c3: Send Invitation
 slack_connect.f52b5c7: Sent through your personalized DM link
 slack_connect.6958e99: Set permissions and view options for added security
+slack_connect.f1ba0b2: Should this channel be public or private?
 slack_connect.d44ff7c: Slack Connect Invitation
 slack_connect.ed9a4c9: Slack Connect lets you securely send direct messages to external people from other organizations. Send an invitation via email, and we’ll notify you as soon as they accept.
 slack_connect.8d886c0: Something went wrong
@@ -23703,6 +23706,7 @@ slack_connect.4f84d63: {email} is already a member of {workspaceName}.
 slack_connect.d1f6966: {expiryText}
 slack_connect.166f164: {headerChannelCopy} {channel}:
 slack_connect.f4c2b63: {invitingTeamName} and {otherTeamsCount, plural, =1 {# other organization} other {# other organizations}}
+slack_connect.b39d1a9: {invitingTeamName} may have different privacy settings for their team.
 slack_connect.cc6067b: {user} ({email}) from {team}
 slack_connect.d555327: {user} ({email}) from {team} invited you to join:
 slack_connect.0872de2: {user} from {team}
