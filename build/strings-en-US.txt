@@ -31091,6 +31091,7 @@ workspace_apps_manage.0e9111a: Check URL
 workspace_apps_manage.90f52b8: Check how Slack talks to the agent
 workspace_apps_manage.cc42103: Check the OAuth client ID and secret.
 workspace_apps_manage.83d6233: Check the credential. The header name can’t contain spaces or be a standard header like Host, and the secret must be on one line.
+workspace_apps_manage.5b40d58: Check the details and save
 workspace_apps_manage.cea631d: Check the key and header name. The header name can’t contain spaces or be a standard header like Host, and the key must be on one line.
 workspace_apps_manage.1f8d345: Checking that the agent’s server answers
 workspace_apps_manage.59885fb: Checking the URL…
@@ -31099,6 +31100,7 @@ workspace_apps_manage.1ec5eb5: Choose another way to sign in, or ask an admin to
 workspace_apps_manage.719ea39: Clear
 workspace_apps_manage.a766cd7: Client ID
 workspace_apps_manage.4b468ec: Client secret
+workspace_apps_manage.bdeef2c: Client secret saved
 workspace_apps_manage.04a2122: Confirm
 workspace_apps_manage.b65463c: Connect
 workspace_apps_manage.c9f71da: Connect an A2A agent
@@ -31157,6 +31159,7 @@ workspace_apps_manage.3cedb68: Draft the Setup
 workspace_apps_manage.b351514: Each person signs in the first time they use the agent. To test it now, paste an access token for testing.
 workspace_apps_manage.5d3026e: Each person signs in the first time they use the agent. To try it now, paste an access token. It isn’t saved.
 workspace_apps_manage.aa82268: Edit as JSON
+workspace_apps_manage.3dfae1c: Edit {name}
 workspace_apps_manage.bdb3385: Enable PKCE for enhanced security during the authorization code flow.
 workspace_apps_manage.4f39a56: Endpoint to fetch user identity after authentication.
 workspace_apps_manage.7fd8a6c: Enter a public https link to the docs.
@@ -31191,6 +31194,8 @@ workspace_apps_manage.9356f00: Ex. https://provider.com/userinfo
 workspace_apps_manage.4294832: Example prompts
 workspace_apps_manage.5a21d11: Fill in how Slack sends a message and reads the reply under Advanced, then try the agent.
 workspace_apps_manage.df251b0: Find
+workspace_apps_manage.25e9a2c: Find it under Apps to message it. It signs in as you, so only you can message or mention it.
+workspace_apps_manage.865b1f4: Find it under Apps to message it. It signs in with your client ID and secret, so only you can message or mention it.
 workspace_apps_manage.e428d5f: Find the agent
 workspace_apps_manage.b74bdee: Finish
 workspace_apps_manage.7d38bd8: Fix It with Slack AI
@@ -31209,10 +31214,14 @@ workspace_apps_manage.088450b: Groups to exclude
 workspace_apps_manage.9884cf5: Guests can’t add agents to this workspace.
 workspace_apps_manage.b46f85a: Header name
 workspace_apps_manage.f7ff9e8: Hello
+workspace_apps_manage.ba0ef4c: Hide client secret
+workspace_apps_manage.772f80a: Hide key
+workspace_apps_manage.e40123b: Hide password
 workspace_apps_manage.59c6a64: Hide token
 workspace_apps_manage.667c4ba: High risk
 workspace_apps_manage.d809f2e: How Slack connects to the sign-in server
 workspace_apps_manage.7a4bfb6: How Slack reaches the agent. Changes here update the summary above.
+workspace_apps_manage.6acda71: How Slack signs in
 workspace_apps_manage.f7cbbce: Identity URL
 workspace_apps_manage.8587435: In {requestBody}, Slack replaces {message} with the person’s message, {history} with the earlier turns of the conversation, {sessionId} with the session the agent returned last time, and {threadId} with an ID Slack gives the thread.
 workspace_apps_manage.0346f18: In {response}, set {format} to {json}, {sse} or {ndjson}, and {text} to where the reply is, like {textExample}.
@@ -31221,8 +31230,12 @@ workspace_apps_manage.483961f: It signs in as you, so only you can message or me
 workspace_apps_manage.67e593b: It signs in with your client ID and secret, so only you can message or mention it.
 workspace_apps_manage.031a4e7: JSON
 workspace_apps_manage.38d5d11: JSONPath to the user identifier in the response (ex. $.id, $.email, $.user.id).
+workspace_apps_manage.b3ac794: Keep Saved Client Secret
+workspace_apps_manage.ef39749: Keep Saved Key
+workspace_apps_manage.49258b1: Keep Saved Password
 workspace_apps_manage.bd30115: Kept the session
 workspace_apps_manage.c67dd20: Key
+workspace_apps_manage.1631340: Key saved
 workspace_apps_manage.dc3d879: Link to the API’s docs
 workspace_apps_manage.7c63bb6: Loading agent card…
 workspace_apps_manage.12d6b14: Looking for a setup the agent publishes for Slack
@@ -31240,6 +31253,9 @@ workspace_apps_manage.709a232: Name
 workspace_apps_manage.6eae048: Name the agent and add it
 workspace_apps_manage.2a1bea9: Name the agent and request it
 workspace_apps_manage.6403f2b: New
+workspace_apps_manage.1b75c17: New client secret
+workspace_apps_manage.16830b7: New key or token
+workspace_apps_manage.d850ee1: New password
 workspace_apps_manage.bc98198: Next
 workspace_apps_manage.081b3b5: Next, choose how Slack signs in, and Slack checks again.
 workspace_apps_manage.efcc1a8: Next, choose how Slack signs in, then describe how the API works.
@@ -31266,11 +31282,13 @@ workspace_apps_manage.a7d83b8: Only specific channels
 workspace_apps_manage.0c6c410: Optional
 workspace_apps_manage.c20e08c: Other permissions
 workspace_apps_manage.0830f6b: Outbound domains
+workspace_apps_manage.f6fab23: Password saved
 workspace_apps_manage.fca3101: Paste a curl command, an example request and reply, or a link to the API’s docs or OpenAPI document. Slack removes keys and tokens before Slack AI reads anything.
 workspace_apps_manage.d88671f: Paste a link to the API’s docs first.
 workspace_apps_manage.0bd5781: Paste a link to the API’s docs, a curl command or an example first.
 workspace_apps_manage.c9143de: Paste the agent’s URL. Slack checks what’s there and works out how to talk to it.
 workspace_apps_manage.b37554f: People
+workspace_apps_manage.97c1fc6: People can find it under Apps and message it there, or mention it in a channel it’s been added to. Each conversation is a thread, and the agent answers in it.
 workspace_apps_manage.c2ae6eb: People can’t use {appName} in DMs when only specific channels are allowed.
 workspace_apps_manage.4e1ba7e: People may get errors when they message it. Try it first to check that Slack can read its replies.
 workspace_apps_manage.55a6ec2: People to exclude
@@ -31288,6 +31306,9 @@ workspace_apps_manage.1007c4f: Redirect URL
 workspace_apps_manage.fdcc910: Redirect URL copied
 workspace_apps_manage.4b0b86f: Remembers
 workspace_apps_manage.b7913d1: Remove prompt {number}
+workspace_apps_manage.1bc3656: Replace Client Secret
+workspace_apps_manage.8713850: Replace Key
+workspace_apps_manage.6d7f186: Replace Password
 workspace_apps_manage.966eaca: Request Anyway
 workspace_apps_manage.55ad5df: Request for {appName} approved.
 workspace_apps_manage.f9c9d8c: Request for {appName} cancelled.
@@ -31303,6 +31324,9 @@ workspace_apps_manage.525f174: Review request
 workspace_apps_manage.175b411: Review your AI agent
 workspace_apps_manage.27f4a61: Salesforce (each user connects their own account)
 workspace_apps_manage.efc007a: Save
+workspace_apps_manage.ff74d68: Save Anyway
+workspace_apps_manage.fa2984b: Save Changes
+workspace_apps_manage.804053a: Saving changes…
 workspace_apps_manage.56a2285: Saving…
 workspace_apps_manage.c23540e: Scopes
 workspace_apps_manage.3c7ef22: Scopes to request during authorization.
@@ -31320,6 +31344,9 @@ workspace_apps_manage.5c27006: Sending your request…
 workspace_apps_manage.270fb97: Sends messages to
 workspace_apps_manage.bb64b90: Set up authentication
 workspace_apps_manage.281a695: Setup steps
+workspace_apps_manage.e8f57e7: Show client secret
+workspace_apps_manage.d0cfe98: Show key
+workspace_apps_manage.044b852: Show password
 workspace_apps_manage.9575876: Show token
 workspace_apps_manage.87a47ee: Shown in the agent’s DM to help people get started. Up to 4.
 workspace_apps_manage.ada2e9e: Sign in
@@ -31364,11 +31391,15 @@ workspace_apps_manage.9ce07d3: Slack drafted this from the API’s description. 
 workspace_apps_manage.7877378: Slack first talks to it when someone messages it and signs in. To check it now, paste an access token under Try the agent.
 workspace_apps_manage.02e9a21: Slack found a description of this API but couldn’t work it out on its own. It’s filled in below for Slack AI to read.
 workspace_apps_manage.7a16f0d: Slack gives each thread an ID the agent uses
+workspace_apps_manage.813b302: Slack has nothing saved to sign in to this agent with. Enter it below.
+workspace_apps_manage.4d613e6: Slack hasn’t had a reply with these changes yet. Save anyway?
 workspace_apps_manage.1645ea9: Slack hasn’t seen this agent reply yet. Add it anyway?
 workspace_apps_manage.736a797: Slack hasn’t seen this agent reply yet. Request it anyway?
 workspace_apps_manage.a96e32e: Slack identifies this agent by these URLs:
 workspace_apps_manage.1a42740: Slack is reading the docs at the link.
 workspace_apps_manage.195e7a1: Slack keeps only the start of a long response, so it can’t list this one’s parts. Set where the reply is under Advanced, in response.text.
+workspace_apps_manage.b51b4de: Slack keeps what it signs in with encrypted and doesn’t show it, but you can replace it. To sign in another way, remove the agent and add it again.
+workspace_apps_manage.cd61231: Slack lets you know when an admin approves or declines it. Once it’s approved, you can find it under Apps.
 workspace_apps_manage.fa09e8a: Slack needs somewhere to send the thread ID. Add {threadId} to the URL, a header or the request under Advanced.
 workspace_apps_manage.e6f82b7: Slack needs to know where the session ID is in the agent’s reply. Set {path} under Advanced.
 workspace_apps_manage.7b55d10: Slack reached the agent
@@ -31377,11 +31408,13 @@ workspace_apps_manage.49adf86: Slack read the docs and put their text in the box
 workspace_apps_manage.b13806a: Slack read {title} and put its text in the box, so you can add detail and try again.
 workspace_apps_manage.17c3430: Slack reads the reply once the agent answers
 workspace_apps_manage.7a94212: Slack registers itself
+workspace_apps_manage.5fb2b89: Slack sends messages to this URL. To connect to the agent at another domain, remove it and add it again.
 workspace_apps_manage.9da4dc4: Slack sends messages to {path}.
 workspace_apps_manage.c8ea25a: Slack sends only the new message
 workspace_apps_manage.510ebda: Slack sends the earlier messages each time
 workspace_apps_manage.05df3c8: Slack sent the earlier messages with a follow-up
 workspace_apps_manage.4c5a9ba: Slack sent the same conversation ID with a follow-up
+workspace_apps_manage.6995157: Slack uses the new one once you save your changes.
 workspace_apps_manage.1932084: Slack worked this out from the agent’s API. Check it, then try the agent.
 workspace_apps_manage.30d4b7c: Some of the channels for this app no longer exist or aren’t in your organization. Deny the request and ask for a new one with different channel limits.
 workspace_apps_manage.ecbeb10: Someone already asked for this agent, and an admin hasn’t decided yet.
@@ -31468,6 +31501,8 @@ workspace_apps_manage.fbc5aa9: This agent’s card asks for an API key, so the a
 workspace_apps_manage.6f5d90a: This app can’t be approved because it’s restricted for your whole organization. To approve it, remove the restriction from your organization’s settings, or ask an org admin.
 workspace_apps_manage.d2e98ea: This app has MCP servers. To change who can use it, go to the Member Permissions tab on the app’s page.
 workspace_apps_manage.5c3638b: This connector is built by Slack, so it can only be denied for the whole organization. Nothing was denied. Ask an org admin to deny it.
+workspace_apps_manage.fdb1712: This is how Slack talks to the agent now. Change what you need, then try it.
+workspace_apps_manage.154c007: This is how people see the agent in Slack. Changes apply as soon as you save.
 workspace_apps_manage.9a46607: This is how people see the agent in Slack. You can change it later.
 workspace_apps_manage.d3704a7: This isn’t valid JSON. Check for a missing bracket or quote.
 workspace_apps_manage.285383e: This isn’t valid JSON. Check for a missing comma, quote or bracket.
@@ -31477,6 +31512,8 @@ workspace_apps_manage.13d9d7e: This request was already handled, so nothing chan
 workspace_apps_manage.020cd98: This setup doesn’t send a key. Go back to Sign in and choose how Slack signs in.
 workspace_apps_manage.d200b07: This setup has problems to fix
 workspace_apps_manage.4e69426: This workspace only allows apps from the Slack Marketplace, so an admin has to add this agent.
+workspace_apps_manage.dcad49c: To change how Slack signs in, remove the agent and add it again.
+workspace_apps_manage.6f02957: To check them now, paste an access token under Try the agent.
 workspace_apps_manage.d1a0ac9: To leave a field out until it has a value, add a question mark, as in {example}.
 workspace_apps_manage.5285ec6: To read a field only from some events, give it as {example}.
 workspace_apps_manage.979bb1a: Token URL
@@ -31498,6 +31535,7 @@ workspace_apps_manage.dc76bb9: Waiting for a reply…
 workspace_apps_manage.a540fe3: What Slack AI drafted
 workspace_apps_manage.b149485: What Slack sent
 workspace_apps_manage.784c835: What did I say first?
+workspace_apps_manage.5004761: Where Slack finds the agent
 workspace_apps_manage.47a5b7a: Where it can be used
 workspace_apps_manage.127d997: Who can use it
 workspace_apps_manage.fd2139b: Why do you need it?
@@ -31521,6 +31559,7 @@ workspace_apps_manage.8173977: You don’t have permission to connect this agent
 workspace_apps_manage.54f4322: You don’t have permission to manage who can use apps. Ask an admin with that permission to approve this request.
 workspace_apps_manage.a2d02ef: Your admins see this with your request.
 workspace_apps_manage.b339014: Your organization can’t limit where apps can be used, so this request can’t be approved. Deny the request and ask for a new one without channel limits.
+workspace_apps_manage.d96d6cd: Your request for {name} is with your admins
 workspace_apps_manage.239d1c1: Your unsaved changes will be lost.
 workspace_apps_manage.3c33735: You’ve already asked for this agent. Slack lets you know when an admin decides.
 workspace_apps_manage.171447c: e.g. X-API-Key
@@ -31528,6 +31567,7 @@ workspace_apps_manage.f06013c: the agent
 workspace_apps_manage.535abd5: {appName} sees what each connected person can see, and acts in their name.
 workspace_apps_manage.f141697: {appName} sees what each connected person can see, not only where it’s added.
 workspace_apps_manage.3e2fe6a: {count, plural, =1 {# workspace} other {# workspaces}}
+workspace_apps_manage.050e014: {name} is in Slack
 workspace_apps_manage.6765d82: {name} replied: {reply}
 workspace_apps_manage.8a94b95: {next, select, conversation {Next, check how Slack talks to it and try it.} other {Next, choose how Slack signs in.}}
 workspace_apps_manage.98acde6: {seconds, plural, =1 {# second} other {# seconds}}

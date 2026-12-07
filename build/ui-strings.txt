@@ -145,7 +145,7 @@ $130K ARR with no owner, and 9 days since anyone touched it.
 :void 0,overlayClassName:e?
 :void 0,skipDoneDialog:!0,buttonClassName:t?
 ?a:void 0)?
-?t.header:void 0)??e?.header??nh,keyPrefix:t?.prefix??e?.prefix??
+?t.header:void 0)??e?.header??ng,keyPrefix:t?.prefix??e?.prefix??
 ?void 0:v.observedStatus)??f??v?.observedStatus??(v?.summaryDone?
 A DM with someone
 A December 2000 announcement, an October 2001 organizational memo, email signatures, and customer and organizational threads.
@@ -2188,6 +2188,7 @@ Change draft pending block unfurls to sending
 Change draft pending gif unfurls to sending
 Change formatting
 Change how Slack signs in
+Change how Slack talks to the agent, and try your changes before you save them.
 Change how often
 Change limited access group
 Change lists
@@ -2336,6 +2337,7 @@ Check out what happened this week
 Check skipped. Share this note in the meeting chat yourself.
 Check that a completed channel action still belongs to the current page
 Check the OAuth client ID and secret.
+Check the details and save
 Check the facts about you
 Check unreads after the user sends a message
 Check upcoming close dates
@@ -2580,6 +2582,7 @@ Client ID
 Client boot completed
 Client cancelled task execution.
 Client secret
+Client secret saved
 Client server capabilities not available
 Clipboard not pasted
 Clipboard pasted as PB
@@ -6405,6 +6408,7 @@ Hovering in place.
 How Singer sounds on your next call. Tap a voice to hear it.
 How Slack connects to the sign-in server
 How Slack reaches the agent. Changes here update the summary above.
+How Slack signs in
 How am I tracking against quota?
 How are people in my workspace getting the most out of Slack? What best practices, norms, and tips and tricks can I adopt?
 How big is your company?
@@ -7080,6 +7084,9 @@ Keep Access
 Keep Editing
 Keep Going
 Keep Recording
+Keep Saved Client Secret
+Keep Saved Key
+Keep Saved Password
 Keep Selections
 Keep Slack safe and secure
 Keep Slackbot or Speck selected after you send.
@@ -7125,6 +7132,7 @@ Key Updates
 Key features
 Key or token
 Key pressed on activity item
+Key saved
 Key updates
 Keyboard Shortcuts
 Keyboard shortcuts
@@ -8844,6 +8852,7 @@ New canvas
 New canvas title
 New category name
 New chat
+New client secret
 New collection item added
 New compound node after recursive render XAX
 New conversation
@@ -8854,6 +8863,7 @@ New folder
 New hire onboarding
 New huddle
 New installations and reinstalls are restricted. Existing installations keep working.
+New key or token
 New lead
 New leads from your connected system are posted in this channel.
 New leads post automatically with Add Lead to Salesforce and Dismiss buttons, so a rep can review each lead before it goes to your CRM.
@@ -8867,6 +8877,7 @@ New messages shown here. You choose what to mark as read.
 New messages with the last 30 days
 New opportunity
 New org available
+New password
 New personal best.
 New requests show up here, grouped by app.
 New row in layout for block
@@ -10061,6 +10072,7 @@ Parser worker is busy
 Part of your organization
 Partial rendering: stale eviction record
 Passed client side effects into a non-client store. This is a programming error and the app will not work properly.
+Password saved
 Past events
 Past month
 Paste Menu Handler
@@ -11257,7 +11269,10 @@ Repeat for each item in
 Repeat for each item in your collection.
 Repeated tapdown cleanup request, ignoring.
 Repeated tapdown longpress request, ignoring.
+Replace Client Secret
 Replace Draft
+Replace Key
+Replace Password
 Replace Stages
 Replace complete
 Replace in document
@@ -13079,6 +13094,7 @@ Slack file suggestions collapsed
 Slack first talks to it when someone messages it and signs in. To check it now, paste an access token under Try the agent.
 Slack gets a token with a client ID and secret, and renews it when it runs out.
 Slack gives each thread an ID the agent uses
+Slack has nothing saved to sign in to this agent with. Enter it below.
 Slack huddles
 Slack identifies this agent by these URLs:
 Slack interface with names of two different companies in one channel
@@ -13099,6 +13115,7 @@ Slack read the docs and put their text in the box, so you can add detail and try
 Slack reads the reply once the agent answers
 Slack registers itself
 Slack request to getSlackObjects timed out
+Slack sends messages to this URL. To connect to the agent at another domain, remove it and add it again.
 Slack sends messages without a key. Choose this only for an agent anyone can use.
 Slack sends only the new message
 Slack sends requests to the agent without a credential.
@@ -13118,6 +13135,7 @@ Slack tools for hybrid work
 Slack tools for working in person
 Slack tools for working remotely
 Slack user
+Slack uses the new one once you save your changes.
 Slack uses your time zone to send summary and notification emails, for times in your activity feeds, and for reminders.
 Slack workspace settings have updated
 SlackCRM build-from-slack scan reached FAILED
@@ -13265,6 +13283,7 @@ Some processed heads are not included in AD changes
 Some pull requests may be out of date
 Some sources are restricted from AI access. Remove them to continue.
 Some sources have restricted sharing. Remove them to continue.
+Someone changed this agent while you were editing. Open it again from Agents to see the latest setup.
 Someone else updated this record after you started editing.
 Something about your file changed before it could be uploaded. This might happen if your file has been moved, edited, or deleted from your device.
 Something else
@@ -14339,6 +14358,7 @@ This agent is already in this workspace. Find it under Apps.
 This agent is not eligible for a direct conversation.
 This agent is temporarily unavailable, but should be back online soon.
 This agent is unavailable
+This agent is waiting for an admin to approve it. Only an admin can change it until then.
 This agent needs a key or a sign-in client set up before Slack can use it, which only an admin can do. Ask an admin to add it.
 This agent needs its key or password. Go back to Sign in to enter it.
 This agent now requires a sign-in or API key to connect. If it uses an API key, choose 
@@ -14468,6 +14488,8 @@ This is a message from a private conversation
 This is a paid feature, available with an upgrade
 This is a paid feature, available with your free trial
 This is an internal app. It has no description.
+This is how Slack talks to the agent now. Change what you need, then try it.
+This is how people see the agent in Slack. Changes apply as soon as you save.
 This is how people see the agent in Slack. You can change it later.
 This is how the workflow will appear in Slack messages and canvases
 This is not a Google Workspace account
@@ -14701,6 +14723,8 @@ Title view
 To add people to a private channel, invite them separately from apps and user groups.
 To add them to more channels, send a request to your admin to upgrade them to a Multi-Channel Guest.
 To attach the window in front without dragging, press A.
+To change how Slack signs in, remove the agent and add it again.
+To check them now, paste an access token under Try the agent.
 To continue using Slack, please set up two-factor authentication.
 To continue using Slack, please set up two-factor authentication. Your organization requires everyone to use 2FA for additional account protection.
 To delete this stage, mark a different stage as Closed
@@ -16267,6 +16291,7 @@ When your agent starts on something from the chat, or someone needs an answer fr
 When your computer locks
 When your screen saver starts or computer locks
 Whenever you visit your Sales Tracker, call on Slackbot to jump into action, or to see what else you can do with Slack CRM.
+Where Slack finds the agent
 Where Slack gets a token to sign in with.
 Where can this app be used?
 Where do you usually work with your team?
@@ -16869,7 +16894,7 @@ Zoom out
 ZoomAudioDevice (Virtual)
 [QUIP] Loading models.
 [React Scan] Failed to load. Must import React Scan before React runs.
-]:void 0)??(t?U[e??
+]:void 0)??(t?F[e??
 ^(?:start|create|open|kick off|spin up|make) (?:a |an |new |a new )?
 addRedundantAudioRecoveryMetricsObserver is deprecated. Access encodedTransformWorkerManager directly via meeting session context.
 also sent to the channel.
