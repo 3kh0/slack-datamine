@@ -668,6 +668,7 @@ activity.4d4ca13: Are you sure you want to delete {viewName}?
 activity.acefb96: Are you sure you want to hide "{viewName}"?
 activity.d2fa3e3: Are you sure you want to hide {viewName}?
 activity.106df22: Ask {agentName}
+activity.978a5ed: Asked {agentName} in {channel}
 activity.b11cb0e: Assigned to you: {listName}
 activity.ff10b51: Automatically added to channel
 activity.c51b7ce: Bulk select
@@ -698,6 +699,7 @@ activity.d4dc4ab: Copy huddle link
 activity.2f84eea: Copy link
 activity.138ab00: Copy name
 activity.67de2cf: Couldn’t load your pull requests
+activity.e1300fe: Couldn’t send that to the agent. Try again.
 activity.0a6ccae: Create Custom View
 activity.c47e98c: Create a new view
 activity.1641c52: Ctrl Alt Click
@@ -833,7 +835,6 @@ activity.bc98198: Next
 activity.5500eef: Next step
 activity.5a20763: Next week
 activity.030700f: No open pull requests of yours
-activity.262f940: No pull requests match your search
 activity.6d745b3: No thanks
 activity.fed1f5c: Nothing found
 activity.83bd4f4: Nothing waiting on your review
@@ -863,6 +864,7 @@ activity.f996ddc: Reaction
 activity.16d1d6a: Reactions
 activity.76eec76: Recent
 activity.5f0500c: Recently updated
+activity.19ec99d: Reconnect your {host} account to see its pull requests
 activity.56e3bad: Refresh
 activity.1ac6b9e: Remind me about this
 activity.b87a192: Reminder
@@ -928,6 +930,7 @@ activity.adc4e96: Sort
 activity.f9f20cf: Sort and layout
 activity.a2a5bde: Sort by
 activity.b912560: Sort by: {option}
+activity.3c9602d: Sort your pull requests
 activity.b69aa85: Sort your pull requests: {sort}
 activity.8f47c1b: Sorted into {section}
 activity.e0a80c8: Start a direct message
@@ -1015,6 +1018,7 @@ activity.c99ebc5: invited you to <#{channelId}|{channelName}>
 activity.2c74491: invited you to direct message
 activity.7350023: invited you to {channelName}
 activity.a30f913: replied to:
+activity.ee5d9d7: {count, plural, =0 {Waiting on {names}} =1 {Waiting on {names}, plus # other} other {Waiting on {names}, plus # others}}
 activity.1b6d8ff: {count, plural, =1 {# draft selected} other {# drafts selected}}
 activity.8cd30c2: {count, plural, =1 {# unread DM} other {# unread DMs}}
 activity.cc9b57f: {count, plural, =1 {# unread app message} other {# unread app messages}}
@@ -1025,6 +1029,7 @@ activity.bdd0424: {count, plural, =1 {# unread post} other {# unread posts}}
 activity.fb5dd97: {count, plural, =1 {# unread reply} other {# unread replies}}
 activity.0473ea8: {count, plural, =1 {# unread thread} other {# unread threads}}
 activity.1a98fc4: {count, plural, =1 {# unread} other {# unreads}}
+activity.f0d92d0: {count, plural, =1 {Waiting on # reviewer} other {Waiting on # reviewers}}
 activity.870984d: {date} at {time}
 activity.f0e2dc9: {filterLabel} filter off
 activity.9ebf85a: {filterLabel} filter on
@@ -1603,7 +1608,6 @@ agents.3c25a75: or click to browse
 agents.0ee1dec: sidekick
 agents.8fc6913: via {skillSet}
 agents.aac8075: {count, plural, =1 {# message} other {# messages}}
-agents.6b6a00c: {count, plural, =1 {# session needs you} other {# sessions need you}}
 agents.7662723: {count, plural, one {# add} other {{formattedCount} adds}}
 agents.45df885: {count, plural, one {# app you can’t access} other {# apps you can’t access}}
 agents.da61d4b: {count, plural, one {# other} other {# others}}
@@ -4115,7 +4119,10 @@ channel-sidebar-unread-threads.4c852b2: Show less
 channel-sidebar-unread-threads.bfa17ca: Summarize thread
 channel-sidebar-unread-threads.7863f75: Thread
 channel-sidebar-unread-threads.d11556e: Turn off notifications for replies
+channel-sidebar-unread-threads.d4d5027: Unread direct messages for you
+channel-sidebar-unread-threads.e354053: Unread mentions for you
 channel-sidebar-unread-threads.3b9c3d6: Unread thread
+channel-sidebar-unread-threads.f3c2740: Unread threads for you
 channel-sidebar-unread-threads.a3f32e0: Unreads for you
 channel-sidebar-unread-threads.374ffdd: Unsubscribe from thread
 channel-sidebar-unread-threads.7a3e66c: View all threads
@@ -6546,8 +6553,11 @@ code-channel-review-request.7407055: {name} tried to request your review on {pro
 code-channel-review-request.1db130a: {provider} connected
 code-channel-review-submitted.9be1668: Changes requested
 code-channel-review-submitted.094e3ef: PR approved
+code-channels-browser.8e389b3: 1. Select an agent
 code-channels-browser.e86f908: 2. Prompt (optional)
+code-channels-browser.f89b1c5: 2. Workspace
 code-channels-browser.656132b: 3. Prompt (optional)
+code-channels-browser.c24a04e: 3. Visibility
 code-channels-browser.588cced: 4. Prompt
 code-channels-browser.d68ad9c: 4. Prompt (optional)
 code-channels-browser.2f641d2: 5. Channel name (optional)
@@ -6581,6 +6591,7 @@ code-channels-browser.430175c: Couldn’t load agents. Close this and try again.
 code-channels-browser.04873b6: Couldn’t load code channels
 code-channels-browser.e89b20b: Couldn’t load more code channels.
 code-channels-browser.6e157c5: Create
+code-channels-browser.4e2f50a: Create a Code Channel
 code-channels-browser.8c29271: Created by you
 code-channels-browser.817b79b: Creator
 code-channels-browser.56db6a4: Describe the task you’d like the agent to help with.
@@ -6639,6 +6650,8 @@ code-channels-browser.2b00f83: PR merged
 code-channels-browser.91ebb55: PR open
 code-channels-browser.6d746d5: PRs: {openCount, plural, other {# open}}, {mergedCount, plural, other {# merged}}
 code-channels-browser.6ca50ee: Private — only specific people
+code-channels-browser.a40b5bb: Public — anyone in <b>{workspace}</b>
+code-channels-browser.f8c80e8: Public — anyone in the workspace
 code-channels-browser.881e743: Pull request
 code-channels-browser.80302e5: Pull requests
 code-channels-browser.8142413: Recent code channels
@@ -6663,6 +6676,7 @@ code-channels-browser.a2affb3: Select an agent before creating this channel.
 code-channels-browser.abeed86: Show More
 code-channels-browser.4c852b2: Show less
 code-channels-browser.0f38ffa: Show {count} more
+code-channels-browser.6ea3436: Something went wrong creating the code channel. Please try again.
 code-channels-browser.bae7d5b: Status
 code-channels-browser.76fb765: Status: {status}
 code-channels-browser.861edba: Suggestions
@@ -7261,6 +7275,7 @@ create_channel_modal.91efb14: Others can see the name and details, and ask to jo
 create_channel_modal.f3b218b: PRO
 create_channel_modal.a16801c: Please select a workspace
 create_channel_modal.6ca50ee: Private — only specific people
+create_channel_modal.a40b5bb: Public — anyone in <b>{workspace}</b>
 create_channel_modal.4508423: Securely work with people outside {workspaceName} in the same channel. Check with your admins to see if they have specific instructions for your organization.
 create_channel_modal.770982e: Securely work with people outside {workspaceName} in the same channel. Take a look at the <link>instructions from your admins</link> for details.
 create_channel_modal.aec8a73: Select a workspace
@@ -11634,6 +11649,7 @@ huddles.e52ecee: Start huddle in {channelName}
 huddles.5aba7b0: Start huddle with {dmPersons}
 huddles.88d8206: Start time
 huddles.f36f789: Start transcription automatically for every huddle in {channelDisplayName}?
+huddles.68c1c5a: Start typing a name…
 huddles.df08177: Starting a huddle?
 huddles.29fddb6: Stop Sharing
 huddles.e5580a1: Stop drawing on your own screen
@@ -24484,7 +24500,7 @@ slackbot-ai.7a7bc9d: Connect calendar
 slackbot-ai.df71603: Connect to try
 slackbot-ai.9f7d0fa: Connect your calendar
 slackbot-ai.324bb7b: Connect your calendar and I’ll help organize your work around meetings.
-slackbot-ai.0fb8301: Connect your calendar and get an action plan for your day
+slackbot-ai.f1f23c0: Connect your calendar and get an action plan
 slackbot-ai.668f53a: Connect {calendar}
 slackbot-ai.f214083: Connect {name}
 slackbot-ai.f8d01ab: Connection interrupted
@@ -24574,7 +24590,6 @@ slackbot-ai.9239ee2: General
 slackbot-ai.bd2cb05: Get Started
 slackbot-ai.fa4f455: Get a briefing on your day, prep for meetings, and more. Click here to say hi.
 slackbot-ai.255ce2a: Get action plan
-slackbot-ai.90e40d5: Get started
 slackbot-ai.38879e9: Get things done automatically
 slackbot-ai.aeb4d6f: Give it another try in a few minutes.
 slackbot-ai.b0d1e1a: Give me a daily sales update from my CRM data every morning.
@@ -24591,6 +24606,7 @@ slackbot-ai.305549b: I found {count, plural, one {# thing} other {# things}} I c
 slackbot-ai.e893b9c: I want to edit my task called {title}
 slackbot-ai.ed58f29: Instructions
 slackbot-ai.b15db7e: I’m getting up to speed so I can tailor my responses to your work.
+slackbot-ai.4a15e2b: I’m putting together your action plan with priorities and action items. It usually takes about a minute.
 slackbot-ai.81283a6: Just tell Slackbot what you need it to do. Then set a schedule and Slackbot takes it from there.
 slackbot-ai.ced7d4a: Keep Editing
 slackbot-ai.df833fe: Last 7 days
@@ -24600,7 +24616,6 @@ slackbot-ai.7dea45e: Last day of the month, every {repeatsEvery} months at {time
 slackbot-ai.19dedee: Last day of the month, every {repeatsEvery} months between {startTime} and {endTime} {timezone}
 slackbot-ai.cf1b916: Last update
 slackbot-ai.56e2f5d: Later
-slackbot-ai.b61a5de: Let Slackbot organize your day
 slackbot-ai.12b9158: Let Slackbot see your schedule and add events
 slackbot-ai.c2e9847: Link copied
 slackbot-ai.a1fffaa: List
@@ -24660,6 +24675,7 @@ slackbot-ai.599bb6a: Once on {date} between {startTime} and {endTime} {timezone}
 slackbot-ai.03a322d: Open in split view
 slackbot-ai.eed7d59: Open in…
 slackbot-ai.540d321: Organize your Slackbot chats with projects
+slackbot-ai.f4c3b95: Organize your day
 slackbot-ai.e9c8373: Other tools
 slackbot-ai.0efc2e6: Overview
 slackbot-ai.cd5d07c: PAUSED
@@ -24827,6 +24843,8 @@ slackbot-ai.45c6f16: Welcome to Slackbot!
 slackbot-ai.5d0431d: What can you do with {name}?
 slackbot-ai.2db3fd5: What happened in Slack recently?
 slackbot-ai.8eccf25: When the task runs
+slackbot-ai.b071221: While that comes together: since you’re new to {workspaceName}, here’s info about your team.
+slackbot-ai.c0e5fd4: While that comes together: the more I know about your work, the more I can take off your plate. Here’s what I’ve got so far from Slack:
 slackbot-ai.82630a4: Whoops! Task names cannot have emojis.
 slackbot-ai.26c6046: Whoops! That name is reserved.
 slackbot-ai.3b4dfc9: Working
