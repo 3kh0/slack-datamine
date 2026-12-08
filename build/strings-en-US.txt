@@ -1220,7 +1220,6 @@ agents.d531d05: Add to Slackbot
 agents.6b2fa0f: Add your first skill
 agents.aa3a255: Added to Slackbot.
 agents.40db3c8: Agent details
-agents.71b61f7: Agent details sections
 agents.8bc3b98: Agentforce Feedback
 agents.4e899ec: Agentforce results
 agents.64acf7e: Agents
@@ -1324,6 +1323,7 @@ agents.e625520: Edit sidekick
 agents.5a08d3c: Edit skill
 agents.593257e: Edit skill set
 agents.6d9f89a: Edited {timeStr}
+agents.90303d8: Ended
 agents.98ababc: Evaluating…
 agents.2971751: Example prompt
 agents.b718f8c: Experimental
@@ -1552,6 +1552,7 @@ agents.07b032b: Unread
 agents.b711fce: Untitled Agent
 agents.c1a01a8: Untitled Sidekick
 agents.2dd7710: Untitled Skill
+agents.55c4f84: Untitled session
 agents.764f0aa: Untitled skill set
 agents.cde237c: Up to {maxCount} files at a time
 agents.c3599bf: Updated {timeStr}
@@ -1736,7 +1737,6 @@ ai_apps.2120b9d: Delete sandbox?
 ai_apps.39038f4: Enter a search query to find an agent.
 ai_apps.979e325: Explore AI agents that can help you get more done in Slack. Go to the AgentExchange to get started.
 ai_apps.3b6063d: Filter by organization
-ai_apps.1e68fee: Generic sample data
 ai_apps.aaef4e2: Give it secure access to your DMs and private channels while you’re using the app in Slack.
 ai_apps.b648590: Go to app
 ai_apps.c69c973: Got it — You can allow access any time in the app’s <about-link>About tab.</about-link>
@@ -1782,8 +1782,8 @@ ai_apps.0578fa6: No sidekicks
 ai_apps.5e8a899: No sidekicks created by you
 ai_apps.b1e5359: Not Now
 ai_apps.384d197: Only visible to you
-ai_apps.cf9b770: Open
-ai_apps.1e57b48: Open as {personaName}
+ai_apps.6cb1b2d: Open as me
+ai_apps.fcb0f48: Open as test user
 ai_apps.8ee6637: Open in Slack Marketplace
 ai_apps.a75732d: Open in new window
 ai_apps.03a322d: Open in split view
@@ -1827,10 +1827,10 @@ ai_apps.ea86ba7: There aren’t any sidekicks matching your search criteria.
 ai_apps.196ce5f: There was a problem loading agents. Please try again.
 ai_apps.06245fe: This app hasn’t shared a privacy policy link. Contact the developer directly for more information.
 ai_apps.2b76d52: This tool uses generative AI, which can produce inaccurate or harmful responses. Review for accuracy and safety before using.
+ai_apps.ad5058d: Too many sandboxes are being set up right now. Try again later.
 ai_apps.2c37bbe: Try these prompts:
 ai_apps.c21b577: Unpin {name}
 ai_apps.621521f: Untitled
-ai_apps.5170c0b: Verdana Freight
 ai_apps.9827032: View <app-pp-link>{appName}'s privacy policy.</app-pp-link>
 ai_apps.bdbf9a1: View <slack-pp-link>Slack’s privacy policy</slack-pp-link> and <tos-link>terms of service.</tos-link>
 ai_apps.4eed615: Waiting for {appName} to start a conversation…
@@ -4126,6 +4126,7 @@ channel-sidebar-unread-threads.374ffdd: Unsubscribe from thread
 channel-sidebar-unread-threads.7a3e66c: View all threads
 channel-sidebar-unread-threads.12f139d: {count, plural, =1 {# mention} other {# mentions}}
 channel-sidebar-unread-threads.009e1a4: {count, plural, =1 {# mention} other {# mentions}} in this section
+channel-sidebar-unread-threads.e9acfc4: {count, plural, =1 {# thread} other {# threads}}
 channel-sidebar-unread-threads.0473ea8: {count, plural, =1 {# unread thread} other {# unread threads}}
 channel-sidebar-unread-threads.da1ced3: {mentionCount, plural, =1 {# mention} other {# mentions}} and {threadCount, plural, =1 {# unread thread} other {# unread threads}}
 channel-threads-prototype.bbfa773: Close
@@ -5504,11 +5505,11 @@ channel_sidebar.610e4cf: Channel invitations
 channel_sidebar.da5d596: Channel or user name
 channel_sidebar.8f4f417: Channel sections keep related conversations close together.
 channel_sidebar.18e03e2: Channels
+channel_sidebar.0688ebf: Channels and direct messages
 channel_sidebar.130cd7f: Classic
 channel_sidebar.fb99bef: Clear out the clutter and hide {numMutedChannels} {numMutedChannels, plural, =1 {muted channel} other {muted channels}} from view. They’ll only pop up again if someone mentions you.
 channel_sidebar.247fd63: Clear selection
 channel_sidebar.a46f533: Close split view
-channel_sidebar.af6f23d: Close workflow
 channel_sidebar.adac693: Code
 channel_sidebar.49bcd35: Code channel
 channel_sidebar.dd6947b: Code channels
@@ -5553,6 +5554,7 @@ channel_sidebar.9f237f0: Each boost adds to a conversation’s score when its si
 channel_sidebar.4a66d14: Everything
 channel_sidebar.b31a999: Everything else
 channel_sidebar.d5c5f1d: Everything else that’s unread
+channel_sidebar.1414032: External Connections
 channel_sidebar.dd85482: Failed to send message
 channel_sidebar.05821d7: Failed to update your pinned conversations.
 channel_sidebar.ae31ad5: Featured
@@ -5637,6 +5639,7 @@ channel_sidebar.9292bb6: Moved {numEntities, plural, =1{entity} other {# entitie
 channel_sidebar.b9e78ce: Muted
 channel_sidebar.deac6e1: Muted {numChannels, plural, =1{channel} other {# channels}}.
 channel_sidebar.eeedbbd: Muted {numChannels, plural, =1{conversation} other {# conversations}}.
+channel_sidebar.48500a0: My agents
 channel_sidebar.24a3adc: Name hidden
 channel_sidebar.a126722: Needs attention
 channel_sidebar.9a9d664: Needs input
@@ -5693,6 +5696,7 @@ channel_sidebar.886cbff: Priority
 channel_sidebar.dcfabac: Private channel
 channel_sidebar.80b1a07: Ready to get organized?
 channel_sidebar.76eec76: Recent
+channel_sidebar.f9957cc: Recent apps
 channel_sidebar.95c6a85: Recent files
 channel_sidebar.4da0da0: Recently visited
 channel_sidebar.8438010: Recents
@@ -5714,6 +5718,7 @@ channel_sidebar.7654001: Removed {entityLabel} {entityType} from {channelSection
 channel_sidebar.d0c625b: Removed {item} from {section}.
 channel_sidebar.71c287d: Removed {numChannels, plural, =1{conversation} other {# conversations}} from {channelSection}.
 channel_sidebar.a0a74e2: Removed {numEntities, plural, =1{entity} other {# entities}} from {channelSection}.
+channel_sidebar.b9b51f6: Renamed to {channelSection}.
 channel_sidebar.c1ad1c4: Reset section
 channel_sidebar.4a197b0: Reset section changes
 channel_sidebar.299ef4a: Reset to Defaults
@@ -5737,6 +5742,7 @@ channel_sidebar.1cfb4ed: Send DM as email
 channel_sidebar.1410691: Set up your channel and bring the right collaborators together
 channel_sidebar.09ca55c: Share
 channel_sidebar.a9d3b7b: Share {userGroupName}
+channel_sidebar.a757aeb: Shared Channels
 channel_sidebar.d97d1ee: Show
 channel_sidebar.4c852b2: Show less
 channel_sidebar.25911d4: Show more
@@ -5853,11 +5859,9 @@ channel_sidebar.6e201aa: {agentName} conversations
 channel_sidebar.879b0c2: {agentName} needs input
 channel_sidebar.f430633: {appName}, opens in app marketplace
 channel_sidebar.c2c005b: {badgeCount} unread {badgeCount, plural, =1 {invite} other {invites}}
-channel_sidebar.3df1ef7: {channelName}, {count, plural, =1 {# mention} other {# mentions}}
 channel_sidebar.2d891d6: {channel}, failed to send message
 channel_sidebar.57c546d: {count, plural, =1 {# file} other {# files}}
 channel_sidebar.12f139d: {count, plural, =1 {# mention} other {# mentions}}
-channel_sidebar.3ac3e22: {count, plural, =1 {# mention} other {# mentions}} in a channel you haven’t joined
 channel_sidebar.accd9c4: {count, plural, =1 {# new message} other {# new messages}}
 channel_sidebar.2743d1b: {count, plural, =1 {# unread message} other {# unread messages}}
 channel_sidebar.c5e835b: {count, plural, one {View # more draft} other {View # more drafts}}
@@ -5869,7 +5873,6 @@ channel_sidebar.82badf9: {maxPicks} of {maxPicks} selected. Uncheck a conversati
 channel_sidebar.d89cba8: {memberCount, plural, =1 {# person is a member.} other {# people are members.}}
 channel_sidebar.09a22c2: {minutes} min
 channel_sidebar.26d4d69: {name} (you)
-channel_sidebar.5934935: {name}, Slack Connect invitation
 channel_sidebar.a9d2f4b: {numFiles, plural, =1 {# file} other {# files}}
 channel_sidebar.3b2e865: {numMutedChannels} channels are now hidden
 channel_sidebar.835c272: {numSelected} of {maxPicks} selected
@@ -6135,9 +6138,11 @@ classic_nav.5ccecb7: Automate everyday tasks
 classic_nav.4fae892: Away
 classic_nav.b52b36b: Back
 classic_nav.35857fb: Back in history
+classic_nav.8af5dea: Build with Slackbot
 classic_nav.77dfd21: Cancel
 classic_nav.a3f80b8: Canvas
 classic_nav.db43b37: Canvas, opens in new window
+classic_nav.78d6972: Canvases, lists, surfaces, skills, and more
 classic_nav.df839bd: Canvases, lists, workflows, and huddles
 classic_nav.879f0b1: Channel
 classic_nav.29c148c: Clear status
@@ -6147,6 +6152,7 @@ classic_nav.6e157c5: Create
 classic_nav.3ac4864: Create a channel
 classic_nav.dc8650f: Create and share content
 classic_nav.7d88cfe: Create new…
+classic_nav.3cde32a: Create with Slackbot
 classic_nav.ec5cfba: Current plan
 classic_nav.74c0075: Describe what you are looking for
 classic_nav.c1e9003: Direct Message
@@ -6220,6 +6226,7 @@ classic_nav.ada2e9e: Sign in
 classic_nav.4212b2a: Sign in on mobile
 classic_nav.dc1649a: Sign out
 classic_nav.e8f5fcd: Sign out of {teamDisplayName}
+classic_nav.ec9f630: Skill
 classic_nav.cec0d76: Slack is a tool built by people. We’re actively listening to all of the feedback you’re sharing. If applicable, a member of our Slack team will reach out to you shortly.
 classic_nav.1ec6280: Slack is a tool built by people. We’re actively listening to the feedback you share to improve Slack for everyone.
 classic_nav.9fbb94b: Slackbot
@@ -6234,6 +6241,7 @@ classic_nav.805eeb5: Start a video or audio chat
 classic_nav.3876de2: Start trial
 classic_nav.86d6db3: Status cleared
 classic_nav.2dacf65: Submit
+classic_nav.cda05ca: Surface
 classic_nav.b3da274: Switch workspaces… ({currentWorkSpace}) {description}
 classic_nav.7e0d778: Tell us details about your feedback
 classic_nav.8e820e7: Thank you! You’re helping us make Slack better.
@@ -6674,6 +6682,7 @@ code-channels-browser.cef2fe0: Try Again
 code-channels-browser.3deb745: Type
 code-channels-browser.44fe220: Type: {sessionType}
 code-channels-browser.07b032b: Unread
+code-channels-browser.55c4f84: Untitled session
 code-channels-browser.0c77991: View on GitHub
 code-channels-browser.3b4dfc9: Working
 code-channels-browser.a4a5f91: You can’t start a code channel from a message in this conversation.
@@ -9148,6 +9157,7 @@ enterprise_dashboard.0940563: Filter by channel name
 enterprise_dashboard.4781eeb: Filter by name…
 enterprise_dashboard.be8b62a: Filter by workspace
 enterprise_dashboard.b28da12: Finalize your setup
+enterprise_dashboard.1e68fee: Generic sample data
 enterprise_dashboard.f45cf16: Get more info
 enterprise_dashboard.32357ac: Give Slack permission to automatically connect people’s accounts to their Google Workspace account for this domain.
 enterprise_dashboard.e3e3a56: Global Administrator access required. Share <a>this link</a> with your Global Administrator to get set up.
@@ -9182,6 +9192,7 @@ enterprise_dashboard.709a232: Name
 enterprise_dashboard.bc98198: Next
 enterprise_dashboard.816c52f: No
 enterprise_dashboard.baefd7e: No channels were found matching <b>{query}</b>
+enterprise_dashboard.d802d23: No data
 enterprise_dashboard.fbbf307: No email verification required. This app is now ready to use.
 enterprise_dashboard.a05b579: No file chosen
 enterprise_dashboard.9ac4d6c: No matches found for <b>{queryString}</b>.
@@ -9216,6 +9227,7 @@ enterprise_dashboard.39f5fca: Presentation automations in Workflow Builder
 enterprise_dashboard.50f9428: Previous
 enterprise_dashboard.c9d0ab3: Provisioning
 enterprise_dashboard.dc5eb70: Public
+enterprise_dashboard.6a59987: Queued
 enterprise_dashboard.c55b54a: RSVP to invitations and get updates on changes
 enterprise_dashboard.2164a9d: Range…
 enterprise_dashboard.20c7c55: Ready
@@ -9285,6 +9297,7 @@ enterprise_dashboard.ca22918: Use a graphical logo or image rather than text.
 enterprise_dashboard.7fb0b8b: Use a solid background color.
 enterprise_dashboard.3056b10: User Groups
 enterprise_dashboard.62d196d: Username and password
+enterprise_dashboard.5170c0b: Verdana Freight
 enterprise_dashboard.dda6ac2: Verify
 enterprise_dashboard.7c9abf7: Verify domain email
 enterprise_dashboard.35b1e0b: Verify with Google
@@ -17506,6 +17519,7 @@ prefs.469d5b1: Shift
 prefs.114b300: Show a badge in your channel list ({mentionBadge}) for every message sent
 prefs.894e1d8: Show me a confirmation when I use {modifierKey}{zKey} to unsend a message I just sent
 prefs.6e780f3: Show workspaces in {currentTeamName}
+prefs.f5171c9: Sidebar
 prefs.9acc058: Simplified layout mode
 prefs.51b35f6: Single color
 prefs.0cb5768: Slack AI
@@ -19521,7 +19535,6 @@ saved_for_later.28dedd7: Your filters are hiding all your to-dos.
 saved_for_later.c1c9cbe: Your profile
 saved_for_later.2266fe4: You’re all caught up
 saved_for_later.364ec17: You’re all caught up :tada:
-saved_for_later.16d8523: You’re all caught up on to-dos.
 saved_for_later.08ede1d: sent a video clip
 saved_for_later.d298a2b: sent an audio clip
 saved_for_later.d123b11: shared a GIF
@@ -20615,7 +20628,6 @@ setup_page.d56f703: Creating your workspace…
 setup_page.b7403ed: Data storage region
 setup_page.a986560: Default region
 setup_page.e7596a0: Direct messages
-setup_page.c8190ed: Direct messages section
 setup_page.91ea4d3: Dismiss message suggestions
 setup_page.3456bcb: Do later
 setup_page.e9b450d: Done
@@ -20680,7 +20692,6 @@ setup_page.bc98198: Next
 setup_page.2b4fe9e: Next ({count, plural, one {# invite} other {# invites}})
 setup_page.2746cc2: No matches found - Try searching for a different teammate
 setup_page.10edcb1: No matches found - Try using their email instead
-setup_page.615f87d: No one’s been added yet. <br></br>You can add up to 15 people.
 setup_page.5f5c438: No, thanks
 setup_page.67c4d05: Not applicable
 setup_page.9ce3bd4: OK
@@ -20694,7 +20705,6 @@ setup_page.6e6a6f2: Other
 setup_page.8607943: Other coworkers who received this invite from {invitingMemberName} at {invitingTeamName} may have a harder time finding and joining this workspace.
 setup_page.b37554f: People
 setup_page.c445e21: People added here will have access to your Slack workspace, where they can collaborate with you and each other.
-setup_page.a70b5d2: People section
 setup_page.f97147f: Please search by name instead
 setup_page.e82cd59: Project brief
 setup_page.4d89a20: Project tracker
@@ -20706,9 +20716,7 @@ setup_page.9762a89: Sales Tracker
 setup_page.28abc03: Search by name
 setup_page.db074aa: Search by name or email
 setup_page.2990072: Search for a teammate or enter an email.
-setup_page.83cb601: See {extraItemsCount} more
 setup_page.81a5f00: Selected channels
-setup_page.3005f8b: Selected channels section
 setup_page.6dcd151: Send Message
 setup_page.a0630b0: Share invite link
 setup_page.53498db: Share link with email template
@@ -31239,6 +31247,8 @@ workspace_apps_manage.3b8ca78: A Salesforce agent’s card can’t be pasted. Sl
 workspace_apps_manage.52aa196: A key or token
 workspace_apps_manage.491574c: A username and password
 workspace_apps_manage.341433f: API style
+workspace_apps_manage.f52d98b: Access information
+workspace_apps_manage.391d642: Access key
 workspace_apps_manage.1311035: Access token for testing
 workspace_apps_manage.6b9778f: Account identifier
 workspace_apps_manage.ac15c99: Acts as users
@@ -31306,8 +31316,10 @@ workspace_apps_manage.cea631d: Check the key and header name. The header name ca
 workspace_apps_manage.1f8d345: Checking that the agent’s server answers
 workspace_apps_manage.59885fb: Checking the URL…
 workspace_apps_manage.e09a906: Checking the sign-in with the agent…
+workspace_apps_manage.4616ce6: Choose a method
 workspace_apps_manage.1ec5eb5: Choose another way to sign in, or ask an admin to add this agent.
 workspace_apps_manage.719ea39: Clear
+workspace_apps_manage.d868721: Clear the agent card JSON
 workspace_apps_manage.a766cd7: Client ID
 workspace_apps_manage.4b468ec: Client secret
 workspace_apps_manage.bdeef2c: Client secret saved
@@ -31446,6 +31458,7 @@ workspace_apps_manage.fc9225a: Internal
 workspace_apps_manage.483961f: It signs in as you, so only you can message or mention it.
 workspace_apps_manage.67e593b: It signs in with your client ID and secret, so only you can message or mention it.
 workspace_apps_manage.031a4e7: JSON
+workspace_apps_manage.99ced43: JSON from your agent platform
 workspace_apps_manage.38d5d11: JSONPath to the user identifier in the response (ex. $.id, $.email, $.user.id).
 workspace_apps_manage.b3ac794: Keep Saved Client Secret
 workspace_apps_manage.ef39749: Keep Saved Key
@@ -31513,6 +31526,7 @@ workspace_apps_manage.fca3101: Paste a curl command, an example request and repl
 workspace_apps_manage.d88671f: Paste a link to the API’s docs first.
 workspace_apps_manage.0bd5781: Paste a link to the API’s docs, a curl command or an example first.
 workspace_apps_manage.c9143de: Paste the agent’s URL. Slack checks what’s there and works out how to talk to it.
+workspace_apps_manage.15bf856: Paste the card
 workspace_apps_manage.b37554f: People
 workspace_apps_manage.c2ae6eb: People can’t use {appName} in DMs when only specific channels are allowed.
 workspace_apps_manage.73848b2: People connect their own account the first time they use the agent, and it acts as them.
@@ -31526,6 +31540,7 @@ workspace_apps_manage.f86dfde: Reached the agent
 workspace_apps_manage.17ec20d: Read Docs
 workspace_apps_manage.fe13d79: Read its reply
 workspace_apps_manage.ad086cf: Read more
+workspace_apps_manage.97946ec: Reads the card and may connect the agent.
 workspace_apps_manage.97b0a0d: Ready to connect. Each person signs in with their own account the first time they use this agent.
 workspace_apps_manage.f219cc0: Reason
 workspace_apps_manage.1007c4f: Redirect URL
