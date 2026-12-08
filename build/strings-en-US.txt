@@ -4095,6 +4095,7 @@ channel-email-addresses.48faa2a: Sorry! Something went wrong. Please try again.
 channel-resources.c0ae8f6: Saved
 channel-retention.902773b: Messages in this channel are deleted after {numDays, plural, =1 {# day} other {# days}}
 channel-sidebar-unread-threads.140b367: Add to-do
+channel-sidebar-unread-threads.75a07b1: Comment from {name}
 channel-sidebar-unread-threads.087aeb2: Complete to-do
 channel-sidebar-unread-threads.2f84eea: Copy link
 channel-sidebar-unread-threads.a1a762f: Follow thread
@@ -4118,8 +4119,11 @@ channel-sidebar-unread-threads.3b9c3d6: Unread thread
 channel-sidebar-unread-threads.a3f32e0: Unreads for you
 channel-sidebar-unread-threads.374ffdd: Unsubscribe from thread
 channel-sidebar-unread-threads.7a3e66c: View all threads
+channel-sidebar-unread-threads.8df5c75: replied to: 
+channel-sidebar-unread-threads.eb19cc4: {count, plural, =1 {# mention in this canvas} other {# mentions in this canvas}}
 channel-sidebar-unread-threads.12f139d: {count, plural, =1 {# mention} other {# mentions}}
 channel-sidebar-unread-threads.009e1a4: {count, plural, =1 {# mention} other {# mentions}} in this section
+channel-sidebar-unread-threads.e9acfc4: {count, plural, =1 {# thread} other {# threads}}
 channel-sidebar-unread-threads.0473ea8: {count, plural, =1 {# unread thread} other {# unread threads}}
 channel-sidebar-unread-threads.da1ced3: {mentionCount, plural, =1 {# mention} other {# mentions}} and {threadCount, plural, =1 {# unread thread} other {# unread threads}}
 channel-threads-prototype.bbfa773: Close
@@ -5437,6 +5441,7 @@ channel_share.cabf640: If the problem persists, please <a>drop us a line</a>
 channel_share.824d76b: Learn more
 channel_share.bee54c9: Something went wrong.
 channel_share.13ae7c8: You don’t have permission to add external people to this channel.
+channel_sidebar.c1bb574:  Reloading Slack might clear things up. If it doesn’t, <a>drop us a line</a>.
 channel_sidebar.f030c3d: 1 hour
 channel_sidebar.7bd227f: <strong>{channelEntity} muted for 1 hour.</strong>
 channel_sidebar.94bc95f: <strong>{channelEntity} muted until tomorrow.</strong>
@@ -5496,13 +5501,13 @@ channel_sidebar.8703a74: Catch up
 channel_sidebar.879f0b1: Channel
 channel_sidebar.610e4cf: Channel invitations
 channel_sidebar.da5d596: Channel or user name
+channel_sidebar.8f4f417: Channel sections keep related conversations close together.
 channel_sidebar.18e03e2: Channels
 channel_sidebar.0688ebf: Channels and direct messages
 channel_sidebar.130cd7f: Classic
 channel_sidebar.fb99bef: Clear out the clutter and hide {numMutedChannels} {numMutedChannels, plural, =1 {muted channel} other {muted channels}} from view. They’ll only pop up again if someone mentions you.
 channel_sidebar.247fd63: Clear selection
 channel_sidebar.a46f533: Close split view
-channel_sidebar.af6f23d: Close workflow
 channel_sidebar.adac693: Code
 channel_sidebar.49bcd35: Code channel
 channel_sidebar.dd6947b: Code channels
@@ -5687,6 +5692,7 @@ channel_sidebar.d2f1882: Press {keys} to find or create a channel
 channel_sidebar.13aedf8: Press {keys} to find or create a direct message. Press delete to remove a direct message from the sidebar
 channel_sidebar.886cbff: Priority
 channel_sidebar.dcfabac: Private channel
+channel_sidebar.80b1a07: Ready to get organized?
 channel_sidebar.76eec76: Recent
 channel_sidebar.f9957cc: Recent apps
 channel_sidebar.95c6a85: Recent files
@@ -5710,6 +5716,7 @@ channel_sidebar.7654001: Removed {entityLabel} {entityType} from {channelSection
 channel_sidebar.d0c625b: Removed {item} from {section}.
 channel_sidebar.71c287d: Removed {numChannels, plural, =1{conversation} other {# conversations}} from {channelSection}.
 channel_sidebar.a0a74e2: Removed {numEntities, plural, =1{entity} other {# entities}} from {channelSection}.
+channel_sidebar.b9b51f6: Renamed to {channelSection}.
 channel_sidebar.c1ad1c4: Reset section
 channel_sidebar.4a197b0: Reset section changes
 channel_sidebar.299ef4a: Reset to Defaults
@@ -5742,7 +5749,11 @@ channel_sidebar.0f38ffa: Show {count} more
 channel_sidebar.fcfc113: Showing agent sessions.
 channel_sidebar.8f30fab: Showing all channels.
 channel_sidebar.64cdad7: Showing all code channels.
+channel_sidebar.29211e0: Showing fewer canvases and lists.
 channel_sidebar.5f4cc99: Showing fewer code channels.
+channel_sidebar.4bfd7d8: Showing fewer conversations in this section.
+channel_sidebar.c868907: Showing more canvases and lists.
+channel_sidebar.11753b8: Showing more conversations in this section.
 channel_sidebar.740ce0a: Sidebar view
 channel_sidebar.87b8077: Slack Connect invitation
 channel_sidebar.9fbb94b: Slackbot
@@ -5759,6 +5770,7 @@ channel_sidebar.7da90c4: Star conversation with {memberName}
 channel_sidebar.e61561a: Starred
 channel_sidebar.e0a80c8: Start a direct message
 channel_sidebar.ef85b25: Start a new message
+channel_sidebar.40d40e0: Suggested: pin {agentName}
 channel_sidebar.03f749c: Teammates who aren’t on Slack yet will get your messages by email
 channel_sidebar.68f335e: Temporary channels get their own section
 channel_sidebar.77dce0c: The Moonlet model’s name. Scores load when you press Enter or leave the field.
@@ -5844,6 +5856,7 @@ channel_sidebar.6db181e: vPRjs4
 channel_sidebar.8af56de: you
 channel_sidebar.6e201aa: {agentName} conversations
 channel_sidebar.879b0c2: {agentName} needs input
+channel_sidebar.f430633: {appName}, opens in app marketplace
 channel_sidebar.c2c005b: {badgeCount} unread {badgeCount, plural, =1 {invite} other {invites}}
 channel_sidebar.2d891d6: {channel}, failed to send message
 channel_sidebar.57c546d: {count, plural, =1 {# file} other {# files}}
@@ -7319,6 +7332,7 @@ creator_guided_setup.5c974bd: Your organization is on the <b>Business+ plan</b>,
 creator_guided_setup.a4cccf6: Your organization is on the <b>Pro plan</b>, which includes some Slack AI features.
 creator_guided_setup.50ccf98: You’re on a free trial of the Business+ plan, our treat. Enjoy access to these features for the next 30 days.
 creator_guided_setup.3c17664: You’re on a free trial of the Pro plan, our treat. Enjoy access to these features for the next 30 days.
+current_status.c1bb574:  Reloading Slack might clear things up. If it doesn’t, <a>drop us a line</a>.
 current_status.f030c3d: 1 hour
 current_status.3e77473: 1:1
 current_status.31bbe88: 30 minutes
@@ -7420,12 +7434,15 @@ current_status.24345a1: Today
 current_status.1948bf2: Tomorrow
 current_status.17a3484: Turn Off
 current_status.a5aa418: Turn On
+current_status.4d79ffe: Unfortunately, that emoji’s been removed from your workspace.
+current_status.4447331: Unfortunately, that name isn’t valid. Try another?
 current_status.fb91e24: Update
 current_status.57c7cfa: View coverage plan
 current_status.801cd11: Visit the calendar app settings to turn off status sync any time.
 current_status.cadd73e: What do you think {user}?
 current_status.5d8e9ad: What’s your status?
 current_status.9710e1b: When this status starts, it will clear {statusLabel}.
+current_status.3a5cd96: You already have a section with this name.
 current_status.79ec10f: You already have a status scheduled at this time
 current_status.42b4638: You already have a status scheduled to start at {time}, which will clear this status.
 current_status.e6c8525: You can only have 5 scheduled statuses at a time.
@@ -14093,8 +14110,6 @@ menu.c0774ce: Browse apps
 menu.2190a3b: Browse channels
 menu.124c499: Browse external connections
 menu.524932e: Browse files
-menu.057d9b3: By most recent
-menu.d3a672b: By most recent (Default)
 menu.7bd6043: Canvas details
 menu.c1ecc60: Change to a private channel
 menu.c24b99e: Channel details
@@ -14187,7 +14202,6 @@ menu.c1bfe35: Mute all conversations
 menu.3a4727a: Mute channel
 menu.d261547: Mute conversation
 menu.ec5a2c9: Muted conversations
-menu.a22cfe2: New activity within the last 3 days
 menu.09c8ea4: New activity within the last 30 days
 menu.a388818: New window
 menu.522fe5b: No messages in at least 30 days
@@ -17249,6 +17263,8 @@ plug_and_play_sections.913afff: Select all
 plug_and_play_sections.3da4745: Skip
 plug_and_play_sections.41a5750: Social
 plug_and_play_sections.2510514: Step 2 of 2
+plug_and_play_sections.4d79ffe: Unfortunately, that emoji’s been removed from your workspace.
+plug_and_play_sections.4447331: Unfortunately, that name isn’t valid. Try another?
 plug_and_play_sections.e32fc01: Update Section
 plug_and_play_sections.37a79dd: channels and direct messages
 plug_and_play_sections.8507097: channels or people you check in on every day
@@ -17328,7 +17344,6 @@ prefs.c09e9de: Attachment count
 prefs.5fda23d: Author
 prefs.20ec7e3: A–Z
 prefs.f03b60f: Beta
-prefs.057d9b3: By most recent
 prefs.3284641: Can be reordered, but not turned off.
 prefs.77dfd21: Cancel
 prefs.4a5c25d: Capture is turned off by admin
@@ -28849,6 +28864,7 @@ view.45f4a1c: {channel_or_group} was moved to another workspace.
 view.6353616: {count} waiting on you
 view.02612bf: {listTitle}, List template
 view.43e3fba: {name} app details
+view.1a2e75c: {name} details
 view.c575b37: {name}, External User
 view.9af6499: {teamName} templates
 view.0387b61: {title} List
