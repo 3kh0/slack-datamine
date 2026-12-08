@@ -5401,7 +5401,6 @@ channel_options.0aac133: Set retention duration unit
 channel_options.0003624: Slack can only keep messages for up to 99 years, but thanks for your vote of confidence.
 channel_options.a05cc57: These mentions notify everyone in the channel. Learn more about <Link>how mentions work</Link>.
 channel_options.ce3c12f: Use the default period for {teamName}
-channel_options.30b4a5f: Who can post in this channel?
 channel_options.96f997b: Years
 channel_options.57b60e8: You can choose to delete messages in this channel after a set amount of time or use the default time period for the workspace
 channel_options.f7a6b18: You, and specific people
@@ -7260,6 +7259,7 @@ create_channel_modal.3deb745: Type
 create_channel_modal.7d9ff4f: Visibility
 create_channel_modal.4ca0a75: Workspace
 create_channel_modal.13c091b: You don’t have access to this
+create_channel_modal.b4e612e: Your channel was created, but its emoji couldn’t be saved. You can add it in channel settings.
 create_channel_modal.bb7fd71: Your organization’s settings only allow Admins to create channels. Contact your <a>Admin</a> to create a channel.
 create_channel_modal.509e995: You’re on the most popular premium plan, Slack Pro — with features designed to help teams work better, together — through { freeTrialExpirationDate }, absolutely free.
 create_channel_modal.c1ce3b2: {icon}{channel}
@@ -21926,7 +21926,6 @@ silent_sidebar.179578f: Time:
 silent_sidebar.aa84504: Turn on focus mode
 silent_sidebar.e92c063: You are one with the focus
 silent_sidebar.242b7ac: You’re in focus mode
-singer.6171298: #{pr} is ready to merge.
 singer.b6da09e: (edited)
 singer.8ffff94: (ɔ◔‿◔)ɔ ♥
 singer.a3e0872: +{count}
@@ -21937,9 +21936,6 @@ singer.4bba5a7: 15 minutes before
 singer.2046e49: 2 hours
 singer.31bbe88: 30 minutes
 singer.c777f20: 5 minutes before
-singer.48616e1: <b>{name}</b> approved
-singer.9ed5316: <hl>Speck asks:</hl> {question}
-singer.97ecbe8: <hl>{check} failed</hl> on #{pr}.
 singer.9db046b: A draft for {name}
 singer.085724b: A duck
 singer.fda423c: A failed check
@@ -21954,7 +21950,6 @@ singer.d660049: Accessibility
 singer.a733b80: Active
 singer.95bf7a4: Active, notifications snoozed
 singer.81c0d91: Activity
-singer.5b1c8a4: Activity dismissed. Messages stay unread.
 singer.2a7a995: Activity has nothing for you right now.
 singer.788afb5: Activity has nothing left for you.
 singer.732a2d8: Activity will fill in as things arrive.
@@ -22001,9 +21996,7 @@ singer.6eea457: An action may or may not have finished. Check the website before
 singer.c36b29c: An admin turned off transcription for this workspace, so Slackbot can’t take meeting notes.
 singer.f11e5dc: An admin turned off transcription for {workspace}, so Slackbot can’t take meeting notes.
 singer.666ebb3: Answer style
-singer.bb10da8: Answers as you in #{channel}
 singer.4510493: Answers still on their way will appear here.
-singer.1942d89: Answers wait until you reconnect.
 singer.c80fdcc: Answers you pin will appear here.
 singer.d785411: Any time
 singer.9b5641a: Anyone
@@ -22036,15 +22029,12 @@ singer.b700dc9: Ask before editing
 singer.0829f4d: Ask for a chart
 singer.696c021: Ask for review
 singer.89559e0: Ask for review…
-singer.23b48be: Ask {name}
 singer.a839253: Ask, search, or code
 singer.1bb7985: Asked
 singer.29f9bf5: Asking
-singer.c638bc3: Asks {name} to review #{pr} on GitHub, as you.
 singer.b9692bb: Asleep
 singer.f980fb0: Astro
 singer.19ba82e: Astro Singer
-singer.48664bc: At {sha}, with your GitHub account. Branch protection still applies.
 singer.1afff01: Attach
 singer.05016fb: Attach Singer to the window where your meeting chat is open.
 singer.bbbfbe6: Attach, current step
@@ -22137,10 +22127,8 @@ singer.802cc3c: Checking for your note.
 singer.098eddc: Checking for your note…
 singer.c519b5f: Checking whether it started…
 singer.0b92124: Checks failing
-singer.a7db825: Checks passed and {approver} approved it.
 singer.5cf20eb: Checks passing
 singer.1d2b5b2: Checks running
-singer.0007299: Checks running · {passed} of {total} passed
 singer.72cad85: Choose Attach to use this window.
 singer.d2d135c: Choose a skill, then add your context.
 singer.d3da8bd: Choose another window
@@ -22203,7 +22191,6 @@ singer.9975d23: Copy link to profile
 singer.78aaebc: Copy member ID
 singer.138ab00: Copy name
 singer.3a92bd1: Copy this note, then paste and send it in the meeting chat so everyone knows.
-singer.4317ce6: Couldn’t archive #{channel}. Try again.
 singer.bf7dc87: Couldn’t ask Slackbot. Your message is still here.
 singer.e40343e: Couldn’t ask for the review. Try it in Slack.
 singer.e0d4218: Couldn’t attach that meeting. Try again.
@@ -22235,11 +22222,14 @@ singer.16e5c12: Couldn’t reach Speck. Nothing was sent again.
 singer.fae2b75: Couldn’t reach the agent. Your draft is saved here.
 singer.8939e39: Couldn’t reach {agent}. Your draft is saved here.
 singer.24d6da6: Couldn’t request a retry.
+singer.c5ae6ab: Couldn’t run that command. Your draft is saved here.
 singer.de5a163: Couldn’t run {command}. Your draft is saved here.
 singer.d92b74e: Couldn’t save · open the canvas to edit
 singer.55275fb: Couldn’t send your question. Try again.
 singer.052b8ee: Couldn’t send. Try again.
 singer.39e0c56: Couldn’t send. Your draft is saved here.
+singer.4d3df55: Couldn’t send. Your message is still here. Try again when you’re connected.
+singer.f88e4a9: Couldn’t start a task with Speck. Your request is still here.
 singer.ee009b5: Couldn’t start the task. Check the agent, then try again.
 singer.f7f3bca: Couldn’t start the task. Try again.
 singer.ffbd41d: Couldn’t update this task. Try again.
@@ -22274,7 +22264,6 @@ singer.e9e9c62: Device Control and Data Access
 singer.47f0c5a: Dictate a message
 singer.fcd31ff: Did the meeting end?
 singer.5d3bb50: Did {title} end? Stopping in {countdown}.
-singer.739fce1: Didn’t finish
 singer.fc7f864: Direct message
 singer.e7596a0: Direct messages
 singer.70afe9e: Dismiss
@@ -22432,7 +22421,6 @@ singer.b136609: Invite
 singer.d98add1: Invite people to your huddle
 singer.3326258: Invited guest
 singer.7573b84: Invited member
-singer.1a3056e: It also adds {name} to #{channel}, where they can read all of it.
 singer.fc20456: It didn’t start. Your words are still here.
 singer.eb4cd82: It keeps the branch and its commits. Anyone in the channel sees who stopped it.
 singer.5c04227: It leaves everyone’s sidebar. You can unarchive it in Slack.
@@ -22441,7 +22429,6 @@ singer.e727da6: It may still be on.
 singer.ecdda59: Item
 singer.da4257c: It’s been quiet for 5 minutes. Still in the meeting?
 singer.33b2fab: It’s been quiet for a while. Still in the meeting?
-singer.d63130d: It’s past its working deadline.
 singer.8dc7564: I’m using Slackbot to record and transcribe this meeting with AI and make notes. Please let me know if you’d prefer I stop.
 singer.d371239: I’ve told everyone that Slackbot will record and transcribe this meeting.
 singer.23d3c1a: Jira
@@ -22524,7 +22511,6 @@ singer.d78217d: Marked as read
 singer.ce771bb: Marked as read.
 singer.4321629: Marked done
 singer.001c341: Marking as read…
-singer.ed61432: Marks #{pr} ready for review and asks {name} on GitHub, as you.
 singer.ccd2d4f: Marks these conversations and threads through the updates in this catch-up, including older unread messages. Newer messages stay unread.
 singer.d404968: Medium
 singer.17dc9a8: Meeting
@@ -22538,7 +22524,6 @@ singer.ae3cd65: Meeting notes
 singer.58b0531: Meeting notes are off
 singer.fb8d903: Meeting notes are ready
 singer.3e63bfe: Meeting recording
-singer.32d7428: Meeting reminder dismissed. You can still find it in Today.
 singer.cf829f1: Meeting reminders
 singer.0d71702: Meeting selection changed. Confirm again before starting.
 singer.1a04629: Meeting thread
@@ -22548,13 +22533,9 @@ singer.46efbb1: Meeting window
 singer.b23a193: Meetings
 singer.85e12bc: Mentions
 singer.ea8f0d0: Merge
-singer.1b1d125: Merge #{pr} into {base}?
 singer.6a3b6a2: Merge conflicts
 singer.813e993: Mergeable
 singer.0c44559: Merged
-singer.d09646d: Merged into {base} · {time}
-singer.78cc443: Merged into {base} · {time} · by you
-singer.2d7e1d7: Merged into {base} · {time} · by {name}
 singer.f655932: Merge…
 singer.d80c1e4: Merging…
 singer.68f4145: Message
@@ -22640,7 +22621,6 @@ singer.95a6e5b: No reviewer yet
 singer.11df05a: No skills ready to use here
 singer.9f4192f: No speech detected. Try speaking again.
 singer.eb6771e: No unread conversations in this view.
-singer.05778fe: No update since {time}
 singer.b1e5359: Not Now
 singer.bf3df7b: Not allowed yet
 singer.9d4d510: Not confirmed in the summary.
@@ -22746,7 +22726,6 @@ singer.9c91841: Pin
 singer.9caf7c4: Pin answers to your desktop
 singer.e92d569: Pin to desktop
 singer.f931216: Pinned
-singer.497965d: Plan · {time}
 singer.65a6933: Play Again
 singer.1d44b58: Play animation
 singer.77e8c71: Pop up new activity
@@ -22761,7 +22740,6 @@ singer.f72baf4: Press Shift+F10 to view your calendar.
 singer.c3b74cf: Press Space or click to launch.
 singer.5384cba: Press Space or click to play again.
 singer.17f2210: Press Space or click to resume.
-singer.dcdbc90: Press “{label}” in #{channel}, as you?
 singer.2a25cfb: Press ⌘⇧O to reopen Singer
 singer.aa12329: Preview Singer’s reactions
 singer.eba4326: Preview · {size}, {pixels}px actual size
@@ -22770,7 +22748,6 @@ singer.237dfa0: Private
 singer.dcfabac: Private channel
 singer.dc5eb70: Public
 singer.afe14d1: Pull request merged
-singer.03b5717: Pull request {pr}
 singer.4f3e620: Put away
 singer.de4446d: Put away all
 singer.6a59987: Queued
@@ -22841,7 +22818,6 @@ singer.18c121c: Reply to Speck…
 singer.defdba4: Reply…
 singer.beba3cd: Request Changes
 singer.1ff89af: Request stopped
-singer.d86b493: Required checks failing · {failed} of {total}
 singer.44c57ab: Reset
 singer.d999aeb: Resolved
 singer.612e12d: Results
@@ -22906,9 +22882,7 @@ singer.309d88e: Send to {recipient}
 singer.daa2870: Sending in 3 seconds. Undo.
 singer.8a69751: Sending to Slackbot…
 singer.f4335d8: Sending your question…
-singer.7cadb87: Sending “{option}” as you
 singer.cf76551: Sending…
-singer.e6aeb06: Sends as you in #{channel}
 singer.35f49dc: Sent
 singer.594d80b: Sent as you
 singer.559c29d: Sent privately to {agent}
@@ -23008,15 +22982,12 @@ singer.9661e5e: Space got busy.
 singer.df978d0: Space was a little rude.
 singer.2badbde: Space won this one.
 singer.607c05f: Speck
-singer.dffd698: Speck is working again.
 singer.ae6ed2e: Speck isn’t installed in this workspace. Your words stay here.
 singer.6288c3f: Speck needs a connection
-singer.fd05506: Speck wants your OK on its plan.
 singer.07bc36f: Speck’s answers
 singer.50bfe6f: Speck’s own button
 singer.dc424dd: Speck’s plan
 singer.5dca88b: Speck’s question
-singer.7333c59: Speck’s question changed before it went.
 singer.ffe7bbf: Spotless here.
 singer.cc6fdf1: Spreadsheet
 singer.e61561a: Starred
@@ -23113,8 +23084,6 @@ singer.bfbe63d: That’s everything in Activity.
 singer.cd0311c: That’s that.
 singer.0bc07cf: The PR changed while you looked, so nothing merged.
 singer.412de57: The draft in Slack changed, so these words aren’t saved there.
-singer.47a234c: The key change, in {file}
-singer.cd4667f: The other checks passed.
 singer.d79682e: The sky fought back.
 singer.74864ca: The sky’s all yours.
 singer.b95d9ca: There was a problem opening Singer. Give it another try.
@@ -23223,7 +23192,6 @@ singer.0ab6291: Wait until the message editor is ready to quote a message.
 singer.33d3063: Waiting
 singer.9afc81c: Waiting for an update
 singer.069b0a3: Waiting for confirmation
-singer.2855bc7: Waiting on {name}’s review
 singer.02c7b60: Want help in meetings and other apps?
 singer.d2bdcf6: Want help in meetings?
 singer.6c49f07: Want help in other apps?
@@ -23253,20 +23221,14 @@ singer.920453c: Working on your request
 singer.74da170: Workspace Admin
 singer.345f223: Workspace Owner
 singer.fe0710a: Wrap-ups
-singer.2dabb83: Writing
 singer.5397e05: Yes
 singer.da24830: Yesterday
 singer.905cb32: You
-singer.2009385: You added the {server} MCP server.
-singer.abcb26b: You answered “{option}”.
 singer.cc39c6a: You can read the reply in your conversation after the intro.
 singer.8e7d0d0: You can’t send messages here. Open in Slack to check access.
 singer.3d1eb4c: You can’t view this file here.
 singer.384d50c: You don’t have access
 singer.cb8caea: You look nice today
-singer.b217612: You merged #{pr} into {base}.
-singer.770ae31: You shipped #{pr}.
-singer.0a0bf86: You stopped Speck at {time}.
 singer.21a293b: Your Slack assistant, right on your desktop. Let’s take it for a spin.
 singer.35a1c83: Your VIPs in Slack will appear here.
 singer.55f53c6: Your answer is ready in chat.
@@ -23282,6 +23244,7 @@ singer.82a2f1c: Your earlier task may have started, so this one wasn’t sent. C
 singer.0652de1: Your earlier task started, so this one wasn’t sent.
 singer.0bf29fe: Your huddle is taking notes
 singer.f30447a: Your huddle is taking notes from its captions. Stop them from the huddle.
+singer.5a35be6: Your message is still sending. Check the conversation before trying again.
 singer.8836647: Your mic
 singer.794d8bc: Your mic is in use
 singer.36c57e9: Your mic is working.
@@ -23301,6 +23264,7 @@ singer.85da834: Your recording has stopped. Slack is transcribing the audio and 
 singer.60b3ab6: Your sign-in was saved for future tasks.
 singer.541f836: Your skills
 singer.e239c82: Your tasks
+singer.0d8c0b8: Your tasks will appear here.
 singer.181b32c: Your transcript is saved
 singer.cb00c9e: You’ll see a capsule whenever Slackbot is listening, even when Singer is folded.
 singer.2266fe4: You’re all caught up
@@ -23311,7 +23275,6 @@ singer.7421d98: You’re doing great work
 singer.b0e652c: You’re in control
 singer.76c0f92: You’re in the huddle
 singer.0d5b01c: You’re offline
-singer.2f0d5ac: You’re offline, so this is the task as of {time}.
 singer.7b90c3f: You’re offline. Slackbot is still recording. Live answers pause until you’re back.
 singer.7cee71f: You’ve earned a snack.
 singer.28bb3d0: You’ve got this
@@ -23331,8 +23294,6 @@ singer.2dac81d: tomorrow
 singer.8af56de: you
 singer.f3cbd42: {agent} needs you on {task}.
 singer.d61cb30: {check} failed
-singer.86a9120: {check} failed on #{pr} at {at}: {message}. Please fix it.
-singer.30c00a1: {check} failed on #{pr}. Please fix it.
 singer.c9deb2b: {check} failed on {task}.
 singer.b34f96d: {count, number} more in Activity
 singer.1f8d362: {count, plural, =0 {No matching activity loaded.} one {# matching activity item loaded.} other {# matching activity items loaded.}}
@@ -23346,13 +23307,7 @@ singer.e553892: {count, plural, =1 {# other} other {# others}}
 singer.2f9a86c: {count, plural, =1 {# person} other {# people}}
 singer.45d5eeb: {count, plural, =1 {# reply} other {# replies}}
 singer.10e31fa: {count, plural, =1 {# result} other {# results}}
-singer.2fd5b61: {count, plural, =1 {Private · # person} other {Private · # people}}
-singer.51bd948: {count, plural, =1 {Speck has been quiet for # minute.} other {Speck has been quiet for # minutes.}}
-singer.be2b11b: {count, plural, =1 {The step is done} other {All # steps done}}
-singer.0ad5ed8: {count, plural, =1 {in # file so far} other {in # files so far}}
-singer.9421ba7: {count, plural, =1 {in # file} other {in # files}}
 singer.a2c41f9: {count, plural, one {# change since {time}} other {# changes since {time}}}
-singer.8a65704: {count, plural, one {# file} other {# files}}
 singer.0549682: {count, plural, one {# more} other {# more}}
 singer.da61d4b: {count, plural, one {# other} other {# others}}
 singer.07c9e92: {count, plural, one {# skill found} other {# skills found}}
@@ -23361,30 +23316,22 @@ singer.162ce25: {count, plural, one {# update in Activity} other {# updates in A
 singer.771699f: {count, plural, one {Catching you up on # update…} other {Catching you up on # updates…}}
 singer.a57495f: {count, plural, one {Couldn’t mark # update as read. Open the conversation or try again.} other {Couldn’t mark # updates as read. Open those conversations or try again.}}
 singer.fdc6966: {count} new
-singer.b342edd: {failed, plural, =1 {<b># check failed</b>, {passed} passed} other {<b># checks failed</b>, {passed} passed}}
 singer.98a8d2b: {head} → {base}
 singer.a7ea830: {hours}h {minutes}m
 singer.fd043a3: {marked, plural, one {Marked # update as read.} other {Marked # updates as read.}} {unread, plural, one {# stays unread.} other {# stay unread.}}
 singer.09a22c2: {minutes} min
 singer.b1603e9: {minutes}m
-singer.5d66712: {name} added you to this task.
 singer.f776ba3: {name}, {when}: {text}
-singer.18be32b: {n} of {m}
 singer.340a84f: {pixels}px
 singer.bd51187: {score, plural, one {# point} other {# points}}
-singer.acf825b: {step}…
 singer.08e906b: {task} shipped.
-singer.9261057: {task}, Speck’s task
 singer.8a6ac33: {task}, {state}.
 singer.8d3026c: {timeRange} · {provider}
 singer.797dfd0: {time} local time
-singer.e5300c8: {time} · in #{channel}
 singer.751feec: {title} {author}. {status}. Open conversation
 singer.a054d47: {title}, {date}
-singer.8c6cb28: {total, plural, =1 {Checks passing} other {Checks passing · all #}}
 singer.3bab488: {total, plural, one {Done and done. This update is read.} =2 {Done and done. Both updates are read.} other {Done and done. All # updates are read.}}
 singer.ce07618: {total} passed
-singer.e87f150: · step {n} of {m}
 singer.e62299e: “{words}”
 singer-file-drop-feedback.5ff5dd8: Adding to your message…
 singer-file-drop-feedback.38abf08: Drop to attach
@@ -27207,6 +27154,8 @@ tabcomplete.14649e4: Browse Skills
 tabcomplete.e2d397a: Canvases
 tabcomplete.18e03e2: Channels
 tabcomplete.4e651d0: Date picker
+tabcomplete.383e7d4: Disabled in this channel
+tabcomplete.35062fb: Disabled in threads
 tabcomplete.5090a9e: Emoji
 tabcomplete.6ce6c51: Files
 tabcomplete.7568ed8: Manage skills
@@ -27222,7 +27171,9 @@ tabcomplete.90c9352: Shortcuts
 tabcomplete.e09212c: Skills
 tabcomplete.861edba: Suggestions
 tabcomplete.0531edf: Turned off in this channel
+tabcomplete.b5db0ff: Unavailable for question options
 tabcomplete.57f2b18: Users
+tabcomplete.51faa29: Users and files
 tabcomplete.cb074f5: {arrowUp} {arrowDown} to navigate
 tabcomplete.a68eae6: {iconOffline} <strong>No connection.</strong> Some results may not be available.
 tabcomplete.4d30cbd: {label}, AI use is restricted in this channel
