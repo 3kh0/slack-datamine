@@ -2056,7 +2056,6 @@ app_card.f7cc1d2: {appName} is installed on {appHomeTeamDisplayName}.
 app_card.d8c05ca: {installer} added this custom integration to this workspace.
 app_card.715da18: {installer} added {appName} to this workspace.
 app_card.cc74b71: {installer} configured {appName} to post in this channel.
-app_connections.d42d5b7: Awaiting admin approval to add this app to {workspaceName}.
 app_connections.c1f3b71: Connecting
 app_connections.3ca4794: Manage connection
 app_connections.2f2bbaa: {isConnecting, select, true {Connecting…} other {Connect}}
@@ -2077,8 +2076,9 @@ app_details.5ce2e6f: Agent
 app_details.9ca0c1a: Agent home
 app_details.21b485d: Agent not found
 app_details.41325da: Always allow
-app_details.676acef: An admin has restricted this app. Ask your admin if you need it.
-app_details.e051300: An admin has restricted this app. It’s still installed and keeps working for now. Ask your admin if you have questions.
+app_details.ba9ae05: An admin has restricted this app. It’s still available for those who have installed it.
+app_details.4ab9539: An admin needs to approve this app again.
+app_details.bcd6f2f: An update is pending approval from an admin for new permissions.
 app_details.fc4a695: App
 app_details.b8e4dd2: App details
 app_details.3711f05: App home
@@ -2093,14 +2093,7 @@ app_details.0283adf: Approved in {approvedWorkspaceName}, but denied in {deniedW
 app_details.d5d49cc: Approved in {approvedWorkspaceName}, but restricted in {restrictedWorkspaceName}.
 app_details.1b2cb65: Approved in {approvedWorkspaceName}, but still awaiting admin approval in {pendingWorkspaceName}.
 app_details.1f5ec25: Approved in {workspaceName}.
-app_details.2737f9b: Approved in {workspaceName}. Now you can install it.
 app_details.f3ef89c: Ask each time
-app_details.725e0c5: Ask your admin to approve an update to this app in {workspaceName}. Until then, the app keeps its current permissions.
-app_details.5e2820f: Ask your admin to approve an update to this app. Until then, the app keeps its current permissions.
-app_details.ef567ba: Awaiting admin approval for this app to act on your behalf in {workspaceName}.
-app_details.679e040: Awaiting admin approval for this app’s new permissions in {workspaceName}. Until then, the app keeps its current permissions.
-app_details.aca410b: Awaiting admin approval for this app’s new permissions. Until then, the app keeps its current permissions.
-app_details.d42d5b7: Awaiting admin approval to add this app to {workspaceName}.
 app_details.77dfd21: Cancel
 app_details.82c8b7b: Can’t add {name} to {channels}. A Slack admin hasn’t added {name} to the workspace for {count, plural, one {that channel} other {those channels}} yet.
 app_details.b3d4f81: Can’t add {name} to {channels}. Channel settings don’t allow adding members.
@@ -2112,7 +2105,6 @@ app_details.423844d: Can’t send your prompt. Please try again.
 app_details.18e03e2: Channels
 app_details.7541648: Configuration
 app_details.711a59f: DM access
-app_details.c4c88bb: Denied in {workspaceName}. You can request it again.
 app_details.55f8ebc: Description
 app_details.b6dc9f9: Go online to load details.
 app_details.9469de1: Install Agent
@@ -2136,9 +2128,8 @@ app_details.95a2ea6: No approval needed in {approvedWorkspaceName}, but denied i
 app_details.1e93650: No approval needed in {approvedWorkspaceName}, but restricted in {restrictedWorkspaceName}.
 app_details.9d2ce19: No approval needed in {approvedWorkspaceName}, but still awaiting admin approval in {pendingWorkspaceName}.
 app_details.38ac859: No approval needed in {workspaceName}.
-app_details.b9fcc52: No approval needed in {workspaceName}. Now you can install it.
 app_details.de6bad1: No approval needed.
-app_details.250dde0: No approval needed. Now you can install it.
+app_details.1d542ff: Only certain people can access this app.
 app_details.265a9a7: Open App
 app_details.2479782: Optional permissions
 app_details.742a428: Owners of {appName}
@@ -2160,12 +2151,14 @@ app_details.efce77d: Slash commands
 app_details.505be18: Suggested prompts
 app_details.e072d98: The agent may have been uninstalled or you do not have permission to view it.
 app_details.db939cc: The app is approved.
-app_details.f6ff659: The app is approved. Now you can install it.
 app_details.e75323c: The app may have been uninstalled or you do not have permission to view it.
-app_details.1853fa5: This app has access restrictions. If you need it, ask your admin.
+app_details.c251659: This app is available to install in {workspaceName}.
+app_details.2c24db5: This app is available to install.
 app_details.e2011d9: This app is installed, but it has access restrictions. If you need it, ask your admin.
-app_details.23225c0: This app is restricted. If you need it, ask your admin.
+app_details.b190b66: This app is pending approval from an admin because it can act on your behalf.
+app_details.124d774: This app is pending approval from an admin.
 app_details.e9ef590: This app uses Sign in with Slack, which isn’t turned on. If you need it, ask your admin.
+app_details.992adc7: This app was denied by an admin.
 app_details.fb91e24: Update
 app_details.73f5c54: Update {appName} (opens in a new window)
 app_details.944b88d: VIP
@@ -2176,10 +2169,8 @@ app_details.58b9dcc: You are connected, manage connection
 app_details.a8cf967: You can add {name} to up to {max} channels at a time.
 app_details.a08e58b: You canceled this request in {workspaceName}.
 app_details.8446548: You canceled this request.
-app_details.f1e64d4: Your approval in {workspaceName} no longer covers this app. Request it again.
-app_details.bca116e: Your approval no longer covers this app. Request it again.
+app_details.d297ce3: Your admins have restricted use of this app.
 app_details.cebe9a4: Your request was denied in {workspaceName}.
-app_details.463cbb9: Your request was denied. You can request it again.
 app_details.f7d19e6: Your requests were denied in {firstWorkspaceName} and {secondWorkspaceName}.
 app_details.001167b: Your requests were denied in {workspaceName} and {otherCount, plural, =1 {# other workspace} other {# other workspaces}}.
 app_details.b0fa28a: by {developerName}
@@ -2206,21 +2197,20 @@ app_launcher.3fa88a1: <p>On Slack, apps belong to you and your team. They can he
 app_launcher.89e6de0: <p>On Slack, apps belong to you and your team. Your team’s already using the max you can use with the free version of Slack. <Link>Manage apps</Link></p>
 app_launcher.ab53f92: <p>Your team’s already using the max you can use with the free version of Slack. Upgrade to a paid plan to add as many apps as you’d like. <Link>Manage apps</Link></p>
 app_launcher.89bfeb0: A new app messaging experience makes having conversations with AI-powered agents and assistants a snap. Install apps with an assistant or agent, and put them to work today.
-app_launcher.cc63a23: Access is limited
 app_launcher.4f8f23d: Add a reason.
-app_launcher.88a91a2: Admin has restricted the app
+app_launcher.5d60dcd: Admins restricted use
 app_launcher.c77828d: All app types
 app_launcher.22e3fb7: All workspaces
 app_launcher.b123684: Also, your team admin must approve an app before it can be installed. <Link>Learn more</Link>
 app_launcher.8d5e38d: An admin already approved or denied this app
+app_launcher.c87372e: Approval pending
+app_launcher.f78201b: Approval pending for {teamName}
 app_launcher.7b2c7f1: Approve
 app_launcher.6218162: Approve request for {appName}
 app_launcher.41b81eb: Approved
 app_launcher.0f6d796: Approved for {teamName}
 app_launcher.d9a3685: Apps
 app_launcher.4d39f3c: Ask your admin
-app_launcher.d0a0d80: Awaiting approval
-app_launcher.eda0dad: Awaiting approval for {teamName}
 app_launcher.1c441a5: Bring all your tools into Slack
 app_launcher.68f7373: Browse Slack Marketplace
 app_launcher.98e11fe: Browse agents
@@ -2248,13 +2238,14 @@ app_launcher.7bb4405: Installed
 app_launcher.8c61394: Installed for {teamName}
 app_launcher.56e2f5d: Later
 app_launcher.c81e172: Loading more requests…
-app_launcher.b16dd2f: Needs approval again
-app_launcher.a4b7b83: Needs approval again for {teamName}
+app_launcher.a3b4254: Needs approval
+app_launcher.5b18cf6: Needs approval for {teamName}
 app_launcher.74bbe59: Never Mind
 app_launcher.5e81276: No approval needed
 app_launcher.7286656: No approval needed for {teamName}
 app_launcher.b993b0c: No results
 app_launcher.8411324: One-click access to AI tools in Slack
+app_launcher.168a960: Only available to certain people
 app_launcher.8ee6637: Open in Slack Marketplace
 app_launcher.03a322d: Open in split view
 app_launcher.f219cc0: Reason
@@ -2277,14 +2268,12 @@ app_launcher.4174387: Send a request to use <b>{appName}</b> in <b>{teamName}</b
 app_launcher.05e13da: Send a request to use <b>{appName}</b>.
 app_launcher.25911d4: Show more
 app_launcher.efed085: Showing the first {count, plural, one {# request} other {# requests}}
-app_launcher.7fac2f8: Sign in with Slack is off
+app_launcher.a0ac89c: Sign in with Slack is turned off
 app_launcher.9c5462b: Slack makes the tools you already use even better by adding apps from Atlassian like Jira, Trello, and more.
 app_launcher.73ecfe1: That didn’t work. Try again in a moment.
 app_launcher.621521f: Untitled
-app_launcher.4b7f445: Update awaiting approval
-app_launcher.52cdbc5: Update awaiting approval for {teamName}
-app_launcher.f8aec85: Update needs approval
-app_launcher.b4a5d92: Update needs approval for {teamName}
+app_launcher.9726a88: Update pending
+app_launcher.2e083bf: Update pending for {teamName}
 app_launcher.a9e7f8d: Upgrade for unlimited apps
 app_launcher.86f6306: Upgrade for unlimited apps. <Link>Learn more</Link>
 app_launcher.205b456: Workspaces
@@ -3553,6 +3542,7 @@ bookmarks-bar.831d942: Heads up — Channel Agent can’t access Google Docs add
 bookmarks-bar.a1d0a08: Last edited by 
 bookmarks-bar.d051707: Link
 bookmarks-bar.4da8e1d: Link name can’t be longer than 257 characters.
+bookmarks-bar.df680dd: Message from {authorName}
 bookmarks-bar.709a232: Name
 bookmarks-bar.a711999: New folder
 bookmarks-bar.e963907: Remove
@@ -3936,7 +3926,6 @@ calendar.72af9c9: {title}, opens event details
 calendar.1e44bbd: {title}, opens in new window
 calendar.5b218e2: {weekday}, {month} {day}
 calendar.38b2a8e: {yes} yes, {maybe} maybe, {awaiting} awaiting
-calls.941865e: (Optional) To give camera access to Slack please check your system preferences, <a>click here</a>
 calls.cf06818: Call {name}
 calls.a49dacc: Calling {dmCallName}
 calls.77dfd21: Cancel
@@ -3949,9 +3938,6 @@ calls.9bd0313: Please check your system preferences to give screen share access 
 calls.73989d9: Running
 calls.4bea04a: Show me how
 calls.ccb10e6: This call has ended
-calls.6cad65a: To give camera access to Slack please check your system preferences, <a>click here</a>
-calls.a2e7377: To give microphone access to Slack please check your system preferences, <a>click here</a>.
-calls.70f3634: To give screen share access to Slack please check your system preferences, <a>click here</a>
 calls.a6f47e0: Upgrade
 calls.905cb32: You
 calls.f5cc90d: You are on this call
@@ -4133,7 +4119,6 @@ channel_browser_coachmark.e7596a0: Direct messages
 channel_browser_coachmark.3a261fe: List views you added to <strong>{inlineChannelSection}</strong> will move back to the Salesforce section.
 channel_browser_coachmark.5f4b3e9: Salesforce
 channel_browser_coachmark.f474e7a: Section options
-channel_details.aadcf52: ,cancelButtonLabel:u5.t(
 channel_details.f030c3d: 1 hour
 channel_details.878b234: <b>Something went wrong.</b> Sorry about that — please try again later, and contact Slack if this problem persists.
 channel_details.ab78f16: <link>Learn more</link>
@@ -8020,12 +8005,6 @@ deeplink_creator_onboarding.518858f: This channel is for everything {channelName
 deeplink_creator_onboarding.c48a1ab: Track and triage bugs
 deeplink_creator_onboarding.9a94131: Track sales deals
 deeplink_creator_onboarding.0db9d80: 👋 Welcome to the {channelName}
-depreactions_banners.fe40da6: This version of the app won’t be supported starting {date}. Ask your admins for help getting up to date. <HelpLink>Learn more</HelpLink>
-depreactions_banners.d4cfda8: This version of the app won’t be supported starting {date}. To continue using Slack, update to the latest version. <HelpLink>Update now</HelpLink>
-depreactions_banners.1c129e0: To keep your data safe and secure, we recommend updating your OS to meet <HelpLink>Slack’s system requirements</HelpLink> by {date}.
-depreactions_banners.d08fb57: To keep your data safe and secure, we recommend updating your OS to meet <HelpLink>Slack’s system requirements</HelpLink> by {date}. Contact your admins for more details.
-depreactions_banners.f70ec00: Your app and operating system versions won’t be supported starting {date}. Ask your admins for help getting up to date. <HelpLink>Learn more</HelpLink>
-depreactions_banners.1413d89: Your app and operating system versions won’t be supported starting {date}. Update them to continue using Slack without interruption. <HelpLink>Learn more</HelpLink>
 depreactions_modals.1e27c65: Get the Slack App
 depreactions_modals.378cbbf: Learn More
 depreactions_modals.490df2e: Skip for Now
@@ -9061,7 +9040,6 @@ enterprise_dashboard.df3d114: Automatically checks and updates permissions
 enterprise_dashboard.f3341f8: Automatically sync your calendar to your Slack status
 enterprise_dashboard.b52b36b: Back
 enterprise_dashboard.ffa64bc: Bearer token
-enterprise_dashboard.6d9e4bc: Browse templates
 enterprise_dashboard.7bc2d21: Build from scratch
 enterprise_dashboard.e0c2148: Calendar events in Slack
 enterprise_dashboard.77dfd21: Cancel
@@ -9104,12 +9082,10 @@ enterprise_dashboard.0940563: Filter by channel name
 enterprise_dashboard.4781eeb: Filter by name…
 enterprise_dashboard.be8b62a: Filter by workspace
 enterprise_dashboard.b28da12: Finalize your setup
-enterprise_dashboard.f45cf16: Get more info
 enterprise_dashboard.32357ac: Give Slack permission to automatically connect people’s accounts to their Google Workspace account for this domain.
 enterprise_dashboard.e3e3a56: Global Administrator access required. Share <a>this link</a> with your Global Administrator to get set up.
 enterprise_dashboard.53af77c: Global Administrator access required. Share this link with your Global Administrator to get set up.
 enterprise_dashboard.4e27cf4: Go back to step 2 and reinstall Slack, or wait a few minutes and try verifying again.
-enterprise_dashboard.6a63d5a: Got repetitive tasks? Try workflows.
 enterprise_dashboard.b2acc20: Grant Slack access to Google
 enterprise_dashboard.6b45d93: Grant Slack access to Office 365
 enterprise_dashboard.2a17b82: IDP
@@ -17482,8 +17458,6 @@ prefs.a20bf93: mobile device notifications
 prefs.eefa363: {font} (Default)
 prefs.063ebf7: {font} (System)
 prefs.18f628e: {name}
-prefs.af5d649: {query}, no results found
-prefs.458aba6: {query}, {count, plural, =1 {# result} other {# results}} found
 presence.a733b80: Active
 presence.95bf7a4: Active, notifications snoozed
 presence.4fae892: Away
@@ -18364,7 +18338,6 @@ quip_collab.b5922cb: Embed view
 quip_collab.1e95187: Empty quote
 quip_collab.a2bb9d3: End
 quip_collab.2b9eceb: Enter
-quip_collab.64e6dd6: Entering blockquote
 quip_collab.65e80dd: Entering {background_color_name} color callout
 quip_collab.b4cfe1f: Escape
 quip_collab.28140a8: Excel file icon
@@ -18519,7 +18492,6 @@ quip_collab.955ea76: Orange5
 quip_collab.c20f058: Orange50
 quip_collab.62e6723: Orange60
 quip_collab.d41f5cb: Orange70
-quip_collab.0e73e58: Out of blockquote
 quip_collab.d3ff682: Out of callout
 quip_collab.4798207: PDF file icon
 quip_collab.c862c67: Page Break
@@ -21934,7 +21906,6 @@ singer.00544f7: Bad response
 singer.03342db: Balanced
 singer.3466a48: Blast
 singer.54e403a: Bright and friendly.
-singer.0e59e33: Bring Singer home
 singer.3bc880e: Bring Slackbot to your meetings
 singer.0ed5751: Bring Slackbot to {title}?
 singer.2f3b5c5: Browse
@@ -23076,7 +23047,6 @@ singer.85da834: Your recording has stopped. Slack is transcribing the audio and 
 singer.60b3ab6: Your sign-in was saved for future tasks.
 singer.541f836: Your skills
 singer.e239c82: Your tasks
-singer.0d8c0b8: Your tasks will appear here.
 singer.181b32c: Your transcript is saved
 singer.cb00c9e: You’ll see a capsule whenever Slackbot is listening, even when Singer is folded.
 singer.2266fe4: You’re all caught up
@@ -23240,7 +23210,6 @@ slack-docs.193abce: At the request of your administrator, only images can be upl
 slack-docs.ff34d15: Automate processes like creating briefs, assembling reports and more
 slack-docs.a15fde5: Automation
 slack-docs.b52b36b: Back
-slack-docs.6d9e4bc: Browse templates
 slack-docs.1d960ec: By Slack
 slack-docs.77dfd21: Cancel
 slack-docs.a3f80b8: Canvas
@@ -24245,6 +24214,7 @@ slack_first_crm.8bca76a: You’re almost done…
 slack_first_crm.5b1b568: You’re currently connected to <b>{emailAddress}</b>, which forwards to <b>{forwardingAddress}</b>. New emails sent to this address create cases in Slack, and your team can send emails from this address.
 slack_first_crm.db3c648: { memberName } is now a Salesforce user and can manage records and lists. You can limit management to just records, or expand permissions to configure all of Salesforce, including adding new users.
 slack_first_crm.48284ee: {fieldName}:
+slack_first_crm.3a67976: });let H=(0,nW.useMemo)(()=>({tableContainerDom:T,tableDom:D,scrollableDom:L,allowToggleFitToPage:R,firstRowHeight:x,positionedMeasure:U,previewForDraggingTablePart:N}),[T,D,L,R,x,U,N]);(0,nW.useImperativeHandle)(e,()=>H,[H]);let G=(0,nW.useCallback)((e,t)=>({rowIndex:n.getIndexForRowId(e),columnIndex:n.getIndexForColumnId(t)}),[n]),B=(0,nW.useCallback)((e,t,i)=>{let o=n.getCellForRowAndColumn(e,t);return o?i?n.getDescendantSectionsForCell(o):n.getChildSectionsForCell(o):[]},[n]),j=(0,nW.useCallback)(e=>{b().documentDelegate().a11yAnnounce(e)},[b]),W=(0,nW.useCallback)(e=>n.getRowAtIndex(e)?.getRowIdOrDefault()??null,[n]),V=(0,nW.useCallback)(e=>n.getColumnAtIndex(e)?.getColumnIdOrDefault()??null,[n]),Y=(0,nW.useCallback)(e=>{let t=(0,nY.$)(b().documentDelegate().containerScrollNode());if(t.empty())return;let n=(0,nY.$)(O([e]),c.current);if(n.empty())return;let{top:i,height:o}=n.boundsInViewport(),{top:r,bottom:s,height:l}=t.boundsInViewport(),a=r+10,d=s-20,u=i+o>d;(i<a||u)&&t.setScrollTop(t.scrollTop()+(u&&o<l?i+o-d:i-a))},[b,O]),z=(0,nW.useCallback)(e=>{let t=L();if(!t||t.empty())return;let n=(0,nY.$)(F([e]),c.current);if(n.empty())return;let{left:i,width:o}=n.boundsInViewport(),{left:r,right:s,width:l}=t.boundsInViewport(),a=r+20,d=s-20,u=i+o>d;(i<a||u)&&t.setScrollLeft(t.scrollLeft()+(u&&o<l?i+o-d:i-a))},[L,F]),q=(0,nW.useCallback)(e=>{let{focusedCellId:t}=S.current,i=n.focusedCell(),o=i?.getCellId()??null;E({focusedCellId:o},()=>{if(!o)return;nV.vA(i);let r=u.current.getInstance(o),s=n.tableSection();if(
 slack_functions.8762b61: <strong>Workflow currently unavailable.</strong> <br></br>Contact a workspace owner for help.
 slack_functions.ee9e5d7: Frontline members can’t use workflows with AI steps.
 slack_functions.54e4be9: Oops, there was an error running that workflow
@@ -25275,6 +25245,7 @@ slackforce.e8cac14: A Slack admin setting doesn’t allow Slackbot to read Sales
 slackforce.46c0d09: A matching contact or account already exists. Please select an existing record.
 slackforce.417a1a5: A matching contact was found and pre-selected.
 slackforce.65c4d2d: A peek at your recent sales activity
+slackforce.8fff918: A simple set that works for most teams. Change any of them.
 slackforce.d6adaaf: AI is used to generate responses, so some information may be inaccurate.
 slackforce.4db01a6: AI is writing your email draft…
 slackforce.6370c27: Above
@@ -25290,7 +25261,6 @@ slackforce.434e33e: Add An Opportunity Manually
 slackforce.6b186b3: Add Salesforce lists
 slackforce.d3ccb61: Add a Salesforce list
 slackforce.c950623: Add a stage
-slackforce.51bb9e5: Add a stage before {stage} to continue.
 slackforce.abb3b86: Add from CSV
 slackforce.b07a2d1: Add from Google
 slackforce.304446a: Add info from outside of Slack
@@ -25436,7 +25406,7 @@ slackforce.774025d: Download file
 slackforce.2d1ad2d: Download the mobile app
 slackforce.2018a59: Drafting email…
 slackforce.6af4994: Drag stage {position} to reorder
-slackforce.2510f68: Each stage needs its own name. Rename the highlighted stages to continue.
+slackforce.53551d0: Each object needs its own names. Change the matching names to save.
 slackforce.a51bf58: Easily keep records up to date
 slackforce.3496db1: Easily update records
 slackforce.a9892e7: Ecommerce / DTC
@@ -25486,6 +25456,7 @@ slackforce.909e0ec: Focus on taking action on opportunity
 slackforce.6f6d204: For help, contact your Salesforce admin.
 slackforce.7e13d94: For you
 slackforce.7f0ffe9: For your team
+slackforce.6c3b384: For {businessType}. Change any of them.
 slackforce.c4d63e4: From:
 slackforce.fc45f9b: Generate
 slackforce.7d3a714: Generate actionable insights about a record.
@@ -25498,7 +25469,7 @@ slackforce.72be152: Get an overview of how to manage sales and more in Slack CRM
 slackforce.dddc8be: Get prepped for a customer meeting, with a detailed agenda, talking points and more.
 slackforce.90e40d5: Get started
 slackforce.493e1f5: Get started with contacts
-slackforce.968de32: Give every stage a name to save.
+slackforce.eabe0b4: Give every object a singular and plural name to save.
 slackforce.8d31273: Give it another try
 slackforce.f89510a: Give me a preview of Slackbot’s sales capabilities using the {skillName} skill
 slackforce.7666588: Give teammates access to Slack CRM
@@ -25532,7 +25503,7 @@ slackforce.32f64fb: I’ll look through your recent conversations again for sale
 slackforce.0849ac0: Join the conversation
 slackforce.466fc49: Keep
 slackforce.ced7d4a: Keep Editing
-slackforce.c877f4b: Keep stage names to {max} characters or fewer.
+slackforce.5aeecea: Keep object names to {max} characters or fewer.
 slackforce.6b32985: Last 30 days
 slackforce.14d5436: Last 6 months
 slackforce.df833fe: Last 7 days
@@ -25590,6 +25561,7 @@ slackforce.b1e5359: Not Now
 slackforce.98aa8fe: Nothing to show for these filters.
 slackforce.f0217a3: Notify the new owner
 slackforce.9ce3bd4: OK
+slackforce.c704878: Object names updated
 slackforce.72a83ad: Objects
 slackforce.8ffd960: Older than {count} days
 slackforce.3f3c7e0: Onboarding options
@@ -25674,8 +25646,7 @@ slackforce.e548910: Reload files
 slackforce.1ee9319: Reloading activity
 slackforce.020ef6a: Reloading files
 slackforce.3168529: Rename how CRM objects appear across Slack. Applies to your default language only.
-slackforce.13d3be4: Replace Stages
-slackforce.b8a75d0: Replace your edited stages?
+slackforce.6157f89: Renaming objects isn’t turned on for your Salesforce org.
 slackforce.d630b87: Replace your opportunity stages?
 slackforce.51a1ecd: Reply to Email
 slackforce.59d488d: Research a customer
@@ -25701,6 +25672,7 @@ slackforce.efc007a: Save
 slackforce.fa2984b: Save Changes
 slackforce.1a26afd: Save changes before changing record owner
 slackforce.735ceb6: Saving to Salesforce
+slackforce.5fc1b0e: Saving your stages
 slackforce.cbc6364: Scoping
 slackforce.bce0641: Search
 slackforce.0a6a01b: Search accounts
@@ -25800,7 +25772,6 @@ slackforce.2586f85: Switched to choosing an existing account
 slackforce.fc04116: Switched to choosing an existing contact
 slackforce.f5ce7b9: Switched to creating a new account
 slackforce.3f16850: Switched to creating a new contact
-slackforce.511ca48: Switching templates will replace the changes you made to your stages.
 slackforce.60e7e80: Sync list
 slackforce.221ca63: Syncing…
 slackforce.81131f4: Taking you there in {countdown}…
@@ -25894,6 +25865,8 @@ slackforce.3091c84: Voice
 slackforce.ac0584a: Voice calls
 slackforce.6bc905b: Watch Slack CRM in action
 slackforce.5c0b18b: Watch a video of Slack CRM in action
+slackforce.94f43b0: We couldn’t load your current stages. Close this and try again.
+slackforce.69c0dbc: We couldn’t load your object names. Close this and try again.
 slackforce.ac44d10: We found an existing account that could match this lead. Make sure it’s correct before proceeding.
 slackforce.63e218d: We found an existing contact and account that could match this lead. Make sure they’re correct before proceeding.
 slackforce.5d7525d: We found an existing contact that could match this lead. Make sure it’s correct before proceeding.
@@ -25910,6 +25883,7 @@ slackforce.ffc8d10: Working on it…
 slackforce.107ebe1: Write your own prompt
 slackforce.905cb32: You
 slackforce.96f560d: You have unsaved changes. Close without saving?
+slackforce.e014703: You need the Customize Application permission in Salesforce to rename objects.
 slackforce.df6a78e: Your AI sales agent
 slackforce.d2fecb4: Your CSV file is ready for import
 slackforce.c0e01b1: Your Sales Hub is ready to go.
@@ -25922,8 +25896,10 @@ slackforce.167b85d: Your attempt to delete this record could not be completed.
 slackforce.7150d22: Your connected Gmail account changed. Close this email and open it again to send.
 slackforce.27b445f: Your contacts list is ready to go.
 slackforce.aaccb72: Your current stages
+slackforce.4f00632: Your current stages are still loading.
 slackforce.1dd9776: Your email may have been sent. Check your Gmail Sent folder before trying again.
 slackforce.f1e299c: Your emails are being logged.
+slackforce.ef96871: Your lead statuses need updating before you can save. Fix them in Edit Sales Tracker.
 slackforce.223336f: Your opportunity stages
 slackforce.f5709b3: Your tasks will show up here as soon as setup finishes. It usually takes a few moments.
 slackforce.267dc60: Your team has a Salesforce integration to make viewing data and updating info easier without leaving Slack.
@@ -25951,6 +25927,7 @@ slackforce.784c365: {label}, read only
 slackforce.6e0a2c6: {numEmails, plural, =1 {# email} other {# emails}} • Last reply sent {date}
 slackforce.ce9711e: {ownerName} is already the owner
 slackforce.f0986ff: {sortCount} applied
+slackforce.94f48fa: {standard} ({current})
 slackforce.4635854: {toolCount, plural, =1 {Used # tool} other {Used # tools}}
 slackforce.0cbd0b4: {toolCount, plural, =1 {Using # tool} other {Using # tools}}
 slackforce.4fea32c: ☝️ Add a Salesforce list so you can quickly find and update Salesforce info right from Slack.
@@ -26614,6 +26591,7 @@ surface-draft-pane.e8dca10: Slackbot is painting a surface for you…
 surface-tab.859005b: Add To-do
 surface-tab.93cccf5: Add a person or channel
 surface-tab.79b2d52: Add a to-do
+surface-tab.6972aea: Automate this
 surface-tab.92d41f5: Back to Current
 surface-tab.77dfd21: Cancel
 surface-tab.fce06e2: Comments
@@ -26640,7 +26618,6 @@ surface-tab.a706abd: Draft saved
 surface-tab.9996af5: Enter a title.
 surface-tab.09fef5d: Failed
 surface-tab.02e3c3e: Generated {dateTime}
-surface-tab.f870973: Last refreshed {ago}
 surface-tab.b8043fa: Loading versions…
 surface-tab.16fd2e0: Make Current
 surface-tab.68f4145: Message
@@ -26655,6 +26632,7 @@ surface-tab.03a322d: Open in split view
 surface-tab.c0a8060: Original
 surface-tab.a618b4b: Query
 surface-tab.56e3bad: Refresh
+surface-tab.1c56849: Refresh {report} with the latest data and insights.
 surface-tab.d3f4cb8: Rename
 surface-tab.ceb1d6d: Rename dashboard
 surface-tab.fee5595: Rename report
@@ -26690,6 +26668,7 @@ surface-tab.7939660: To-do
 surface-tab.2e71505: To-dos aren’t available for you yet.
 surface-tab.e5fd9aa: Unknown error
 surface-tab.07b032b: Unread
+surface-tab.9b229e0: Update this report on a schedule
 surface-tab.6135054: Version deleted.
 surface-tab.a239107: Versions
 surface-tab.41034b4: View drafts
