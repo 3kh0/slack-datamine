@@ -20,6 +20,7 @@ ai.alpha.slackbot.channelSkills.addSkill: channel_not_enabled, channel_not_found
 ai.alpha.slackbot.channelSkills.getConfiguration: channel_not_enabled, channel_not_found, restricted_action
 ai.alpha.slackbot.channelSkills.removeSkill: channel_not_enabled, channel_not_found, failed_to_remove_skill, restricted_action
 ai.alpha.slackbot.channelSkills.setCustomInstructions: channel_not_enabled, channel_not_found, failed_to_set_custom_instructions, restricted_action
+ai.alpha.slackbot.createSlackbotInitiatedThread: analytics_context_expired, analytics_context_not_allowed, analytics_context_not_found, channel_not_found, message_initialization_failed, not_in_experiment, not_slackbot_task, onboarding_in_progress, slackbot_ai_disabled, slackbot_ai_emergency_stop_enabled, slackbot_dm_not_found, task_fetch_failed, trigger_not_found
 ai.alpha.slackbot.googleDocEditPreview: document_too_large, document_unavailable, edit_expired, edit_stale, edit_unavailable, google_auth_failed, unknown_method
 ai.alpha.slackbot.skills.requestReactivation: access_denied, admin_unavailable, feature_disabled, file_not_found, message_too_long, not_a_skill, request_failed
 ai.alpha.slackbot.skills.updateMetadata: category_inactive, custom_category_not_found, file_not_found, not_a_skill, skill_support_disabled, too_many_mcp_servers, update_failed
@@ -159,6 +160,7 @@ users.priority.add: no_bot_vip, no_self_vip, too_many_vips, user_not_found
 users.profile.get: ratelimited, token_revoked, user_not_found
 users.stateMachine: db_error, internal_error, metadata_invalid, metadata_parse_failed, state_machine_name_invalid
 visits.record: internal_error, restricted_action
+workObjects.performDraftAction: action_failed, already_published, calendar_not_connected, channel_not_found, invalid_action_id, invalid_entity_id, invalid_event_times, invalid_recurrence, missing_event_title, not_authorized_reviewer, not_draft_owner, recurring_meetings_disabled, unsupported_entity_type, unsupported_source, validation_failed
 workObjects.publishEntity: already_published, calendar_not_connected, channel_not_found, invalid_entity_id, invalid_event_times, invalid_recurrence, invalid_state, missing_event_title, not_authorized_reviewer, not_draft_owner, publish_failed, recurring_meetings_disabled, restricted_action, unsupported_entity_type, unsupported_source, validation_failed
 workflows.ai.create: internal_error, restricted_action, unknown_method
 workflows.ai.generate: channel_not_found, internal_error, team_not_found, unknown_method
