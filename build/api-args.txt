@@ -308,13 +308,7 @@ client.counts: _x_reason, channel_ids, include_all_unreads, include_file_channel
 client.dms: count, cursor, include_channel, include_closed, priority_mode
 client.tbd.codeChannels.open: purpose
 client.tbd.facts.flag: action, fact_id, note
-client.tbd.facts.forMarking: cursor, limit
 client.tbd.facts.list: channel_id, message_ts, with_links
-client.tbd.facts.mark: fact_id, mark, note, source_id
-client.tbd.wiki.find: limit, name
-client.tbd.wiki.list: cursor, kind, limit, per_kind
-client.tbd.wiki.read: page_id
-client.tbd.wiki.unjoin: other_id, page_id
 connectInvites.list: channel, direction, include_invite_requests, invite_ids, invite_types, limit, only_pending_invites
 contacts.add: contact_card_id
 conversations.acceptSharedInvite: channel_name, free_trial_accepted, invite_id, is_private, sig
@@ -591,7 +585,7 @@ lists.records.delete: id, list_id
 lists.records.deleteMultiple: ids, list_id
 lists.records.info: exclude_deprecated_values, id, include_is_subscribed, list_id
 lists.records.infoBatch: exclude_deprecated_values, ids, include_is_subscribed, list_id
-lists.records.list: archived, exclude_deprecated_values, include_subtasks, include_suggested, list_id
+lists.records.list: archived, exclude_deprecated_values, include_is_subscribed, include_subtasks, include_suggested, list_id
 lists.records.open: id, list_id
 lists.records.subscriptions.add: id, list_id
 lists.records.subscriptions.get: id, list_id
