@@ -465,6 +465,7 @@ files.external.checkPermission: app_id, channel_id, file_id, trigger_id
 files.external.getOrCreate: app_id, external_url, target_team_id
 files.external.getProviders: query_source
 files.external.getReadiness: needs_file_create, provider_key, query_source, target_team_id
+files.external.getViewerPreview: channel, ts, url
 files.external.preview: app_id, file_id
 files.external.searchConnector: app_id, query, search_app_args
 files.favorites.add: collection_id, file_id
@@ -910,6 +911,7 @@ users.customStatus.schedule: custom_status_id, date_expire, date_scheduled, dura
 users.delegates.list: role
 users.info: custom_fields_mode, self, team, user, users
 users.inviteRequests.create: channels, requests, restricted, source, team_id, ultra_restricted
+users.invites.lookup: invites
 users.list: limit
 users.listOutgoingInvites: limit
 users.markAllRead: undo_ts
