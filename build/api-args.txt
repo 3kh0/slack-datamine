@@ -474,6 +474,7 @@ files.generateThumbnails: id, offset_ms
 files.getContentHtml: file_id
 files.getMetadata: file_id, limit, offset, type
 files.getProviderPreviewUrlForFileStore: file_url, provider_token
+files.getShareCounts: file_id
 files.getShares: file_id, limit, share_type
 files.getUploadURL: alt_txt, client_context_team_id, filename, length, snippet_type, subtype
 files.getUploadURLForFileStore: files, filestore
@@ -694,7 +695,6 @@ saved.markCompleted: filter
 saved.update: date_due, description, item_detail, item_id, item_type, mark, todo_state, ts
 schemaless.getClientLock: unique_id, unique_id_type
 screenhero.rooms.info: room
-screenhero.rooms.join: regions, room, use_room_scoped_token
 screenhero.rooms.rename: room, room_name
 search.autocomplete.files: include_shares, query
 search.autocomplete.tags: element_id, query
