@@ -17409,14 +17409,8 @@ platform-admin.205b456: Workspaces
 platform-admin.cec647d: You don’t have access to this page.
 platform-admin.2266fe4: You’re all caught up
 platform-admin.ba76df8: You’ve reached your limit of 10 installed apps. With Slack Pro, you can install unlimited apps including AI assistants. {bannerCta}
-platform-admin.b20d2b1: an admin
-platform-admin.ab87f36: an automation rule
-platform-admin.8af56de: you
 platform-admin.bc63cf7: {appName} update
 platform-admin.aa075f0: {channelCount, plural, =1 {# channel} other {# channels}} selected
-platform-admin.3678aab: {count, plural, =0 {New} one {# day} other {# days}}
-platform-admin.60a6dc7: {count, plural, =0 {{name} for {teamName}} one {{name} and # other for {teamName}} other {{name} and # others for {teamName}}}
-platform-admin.79e8bef: {count, plural, =0 {{name}} one {{name} and # other} other {{name} and # others}}
 platform-admin.cd65fda: {count, plural, =1 {# channel} other {# channels}}
 platform-admin.5a1463d: {count, plural, =1 {# excluded group} other {# excluded groups}} couldn’t be loaded and will no longer be blocked if you save.
 platform-admin.e9099aa: {count, plural, =1 {# group} other {# groups}}
@@ -17429,9 +17423,8 @@ platform-admin.1b95d2b: {name} (group)
 platform-admin.fc7f746: {personCount, plural, =0 {} =1 {# excluded person} other {# excluded people}}{both, select, true { and } other {}}{groupCount, plural, =0 {} =1 {# excluded group} other {# excluded groups}} couldn’t be loaded and will no longer be blocked if you save.
 platform-admin.b20728a: {personCount, plural, =0 {} =1 {# previously-permitted person} other {# previously-permitted people}}{both, select, true { and } other {}}{groupCount, plural, =0 {} =1 {# previously-permitted group} other {# previously-permitted groups}} couldn’t be loaded and will lose access if you save.
 platform-admin.5129522: {shownText} and {remaining, plural, =1 {# other} other {# others}}
-platform-admin.2ca9a62: {status, select, approved {Approved by {who}} other {Restricted by {who}}}, {ago}
+platform-admin.dc48661: {status, select, approved {{decider, select, you {Approved by you, {ago}} rule {Approved by an automation rule, {ago}} admin {Approved by an admin, {ago}} other {Approved by {name}, {ago}}}} other {{decider, select, you {Restricted by you, {ago}} rule {Restricted by an automation rule, {ago}} admin {Restricted by an admin, {ago}} other {Restricted by {name}, {ago}}}}}
 platform-admin.58f233d: {text}, opens in new window
-platform-admin.0411e20: {title}, {count, plural, one {# request} other {# requests}}, {requesters}, {waited}
 platform-admin.0edc8b1: {unresolvedCount, plural, =1 {# previously-configured channel couldn’t be loaded and will be removed if you save.} other {# previously-configured channels couldn’t be loaded and will be removed if you save.}}
 platform-admin.4b9addc: {usergroupCount, plural, =1 {# group} other {# groups}} and {userCount, plural, =1 {# person} other {# people}}
 platform-admin.2864df0: {workflow} has been removed from bookmarks
@@ -22217,6 +22210,7 @@ singer.d660049: Accessibility
 singer.a733b80: Active
 singer.95bf7a4: Active, notifications snoozed
 singer.81c0d91: Activity
+singer.5b1c8a4: Activity dismissed. Messages stay unread.
 singer.2a7a995: Activity has nothing for you right now.
 singer.788afb5: Activity has nothing left for you.
 singer.732a2d8: Activity will fill in as things arrive.
@@ -22264,6 +22258,8 @@ singer.6eea457: An action may or may not have finished. Check the website before
 singer.c36b29c: An admin turned off transcription for this workspace, so Slackbot can’t take meeting notes.
 singer.f11e5dc: An admin turned off transcription for {workspace}, so Slackbot can’t take meeting notes.
 singer.666ebb3: Answer style
+singer.4510493: Answers still on their way will appear here.
+singer.c80fdcc: Answers you pin will appear here.
 singer.d785411: Any time
 singer.9b5641a: Anyone
 singer.4cda7d3: Anything Slackbot already changed stays changed. An action in progress may still finish.
@@ -22356,7 +22352,6 @@ singer.5625817: Can’t turn that recording into text. Try speaking again or typ
 singer.3a27596: Can’t use this screenshot. Remove it to send a task without an image.
 singer.885b7b6: Cards from Singer
 singer.131cf57: Catch me up
-singer.fad94e1: Catch me up on these unread updates. Highlight what needs my attention and link to the messages. Keep it brief.
 singer.8703a74: Catch up
 singer.0459705: Catch-up offers
 singer.7534779: Catching up
@@ -22365,6 +22360,7 @@ singer.c659bae: Change shortcut
 singer.9be1668: Changes requested
 singer.879f0b1: Channel
 singer.18e03e2: Channels
+singer.e122b79: Channels, DMs and threads you visit in Slack will appear here.
 singer.ee9946c: Character
 singer.749d704: Character, outfit, and size changes save to your Slack account.
 singer.841dc4e: Chart my Jira issues by status
@@ -22380,6 +22376,7 @@ singer.cc58f4d: Check draft request
 singer.dcb413e: Check needed
 singer.b2d0bac: Check skipped. Share this note in the meeting yourself.
 singer.dac507a: Check your Slackbot conversation. If your question isn’t there, try again.
+singer.1bafc07: Check your earlier messages in Slack before sending more. Your draft is saved here.
 singer.eb9f4e4: Check your mic, or stop and try again.
 singer.ccdc6ae: Check your microphone
 singer.802cc3c: Checking for your note.
@@ -22435,6 +22432,7 @@ singer.2e02623: Continue
 singer.9bc71e3: Conversational
 singer.07c59b4: Conversations
 singer.8e1d874: Conversations in this catch-up
+singer.cbbeb47: Conversations you star in Slack will appear here.
 singer.8e3df45: Copied
 singer.af74f7c: Copy
 singer.a1d6252: Copy Note
@@ -22475,10 +22473,14 @@ singer.d4df57f: Couldn’t open that conversation. Try again.
 singer.517b3bf: Couldn’t open that item. Try again.
 singer.e1f58c2: Couldn’t open this activity. Try again.
 singer.a3b9990: Couldn’t open this conversation
+singer.9e20b19: Couldn’t open this reply. Dismiss the update to get back to Slackbot.
 singer.24d6da6: Couldn’t request a retry.
+singer.c5ae6ab: Couldn’t run that command. Your draft is saved here.
 singer.d92b74e: Couldn’t save · open the canvas to edit
 singer.55275fb: Couldn’t send your question. Try again.
 singer.052b8ee: Couldn’t send. Try again.
+singer.4d3df55: Couldn’t send. Your message is still here. Try again when you’re connected.
+singer.f88e4a9: Couldn’t start a task with Speck. Your request is still here.
 singer.ee009b5: Couldn’t start the task. Check the agent, then try again.
 singer.ac8f6a8: Countdown’s up to you.
 singer.d3f8c92: Cozy Knit
@@ -22718,6 +22720,7 @@ singer.64a9fa4: Live meeting
 singer.9ecde87: Load More
 singer.4c959ab: Loading activity…
 singer.c9d1bde: Loading browser settings…
+singer.8f66c88: Loading conversations…
 singer.a863c67: Loading messages…
 singer.2678479: Loading message…
 singer.1b6d8c9: Loading preview…
@@ -22763,6 +22766,7 @@ singer.ae3cd65: Meeting notes
 singer.58b0531: Meeting notes are off
 singer.fb8d903: Meeting notes are ready
 singer.3e63bfe: Meeting recording
+singer.32d7428: Meeting reminder dismissed. You can still find it in Today.
 singer.cf829f1: Meeting reminders
 singer.0d71702: Meeting selection changed. Confirm again before starting.
 singer.1a04629: Meeting thread
@@ -22842,6 +22846,7 @@ singer.6fe9f48: No audio is being recorded. Stop recording, then try again.
 singer.af99741: No audio is coming through
 singer.41f901c: No code tasks yet
 singer.fcddb96: No coding agent is available in this workspace. Your task is saved in the input.
+singer.bba47e1: No conversations match. Try a different name or phrase.
 singer.896f7cf: No conversations or files found.
 singer.04ab6ee: No matching skills
 singer.0217856: No meetings
@@ -22853,6 +22858,7 @@ singer.f759728: No more meetings today
 singer.3a5aa5b: No preview available
 singer.11df05a: No skills ready to use here
 singer.9f4192f: No speech detected. Try speaking again.
+singer.eb6771e: No unread conversations in this view.
 singer.b1e5359: Not Now
 singer.bf3df7b: Not allowed yet
 singer.9d4d510: Not confirmed in the summary.
@@ -22999,6 +23005,7 @@ singer.20c7c55: Ready
 singer.8c2d9db: Ready for review
 singer.be25a54: Ready when you are.
 singer.76eec76: Recent
+singer.cfb699b: Recent threads aren’t available right now.
 singer.3a47bd4: Reconnect to show the browser.
 singer.9967d32: Reconnecting. Recording may still be on
 singer.8a8b956: Reconnecting…
@@ -23061,6 +23068,7 @@ singer.e29a79f: Review
 singer.d49825d: Review and edit before sending
 singer.d4ee688: Review in Conversation
 singer.86a9586: Review requested
+singer.6481492: Review your message in Slack to finish sending.
 singer.9cb5732: Rocks ahead. Probably.
 singer.73989d9: Running
 singer.5f4b3e9: Salesforce
@@ -23282,6 +23290,7 @@ singer.82d8143: Task actions
 singer.d023720: Task not sent. Your files are saved here.
 singer.1cc0805: Task output
 singer.090ec5f: Tasks
+singer.31f2ce0: Tell me about this window.
 singer.5826e1d: Tentative
 singer.6298140: Thanks for the feedback
 singer.e054b40: That didn’t go through. Try again.
@@ -23439,13 +23448,16 @@ singer.384d50c: You don’t have access
 singer.cb8caea: You look nice today
 singer.21a293b: Your Slack assistant, right on your desktop. Let’s take it for a spin.
 singer.ab7c906: Your Slackbot shortcut opens the message box with the cursor in it. Turn off to bring Singer up without taking focus.
+singer.35a1c83: Your VIPs in Slack will appear here.
 singer.d538fdd: Your answer is ready.
 singer.f9bc20f: Your answer wasn’t sent.
 singer.650f11d: Your ask
 singer.c7a8ead: Your calendar couldn’t load.
+singer.b03a54d: Your conversations with Slackbot will appear here.
 singer.590994b: Your draft is safe. Give it another try.
 singer.0bf29fe: Your huddle is taking notes
 singer.f30447a: Your huddle is taking notes from its captions. Stop them from the huddle.
+singer.5a35be6: Your message is still sending. Check the conversation before trying again.
 singer.8836647: Your mic
 singer.794d8bc: Your mic is in use
 singer.36c57e9: Your mic is working.
@@ -23463,6 +23475,7 @@ singer.85da834: Your recording has stopped. Slack is transcribing the audio and 
 singer.60b3ab6: Your sign-in was saved for future tasks.
 singer.541f836: Your skills
 singer.e239c82: Your tasks
+singer.0d8c0b8: Your tasks will appear here.
 singer.181b32c: Your transcript is saved
 singer.cb00c9e: You’ll see a capsule whenever Slackbot is listening, even when Singer is folded.
 singer.2266fe4: You’re all caught up
@@ -23488,6 +23501,7 @@ singer.b6a61f6: replied to a thread
 singer.f06013c: the agent
 singer.2dac81d: tomorrow
 singer.8af56de: you
+singer.fa6600e: {agent} isn’t installed in this workspace. Your words stay here.
 singer.f3cbd42: {agent} needs you on {task}.
 singer.d61cb30: {check} failed
 singer.c9deb2b: {check} failed on {task}.
