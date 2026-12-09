@@ -1987,10 +1987,12 @@ answer_comparison.307b27d: Writing two answers. You can choose once both are don
 answer_comparison.3aac9d6: {answer} is still being written
 app-config.bb54db5: Accept
 app-config.a3abad3: Activity Log
+app-config.77fccce: Admin setting
 app-config.b52b36b: Back
 app-config.77dfd21: Cancel
 app-config.2d3a460: Heads up, this workflow has {remaining_step_count, plural, one {# step} other {# steps}} remaining before reaching the {max_number_of_steps}-step limit
 app-config.3da4745: Skip
+app-config.a693bf2: This was locked by a system administrator
 app-config.2fab0fb: This workflow has reached the {max_number_of_steps}-step limit. To add more steps, you need to remove some first.
 app-config.dda6ac2: Verify
 app-home-html.3711f05: App home
@@ -3290,8 +3292,11 @@ banner_download_native_app.513e5f2: Sign In to the Mobile App
 banner_download_native_app.eb60263: Stay connected to {currentTeamName}, even when you’re on the go
 banner_download_native_app.acf820a: Stay up to date from anywhere with the Slack mobile app
 bbm.a603825: Add Workspace
+bbm.6f22e7e: Always show collapsed menu
 bbm.b52b36b: Back
 bbm.0ecef6f: Breadcrumbs
+bbm.c0b4af2: Choose how to display message actions
+bbm.93a5a0c: Doesn’t support one click reactions
 bbm.e9b450d: Done
 bbm.f83b6fe: Exit
 bbm.b77f462: Exit Simplified layout mode
@@ -3300,6 +3305,7 @@ bbm.de33883: Has new messages
 bbm.4bab2d8: More
 bbm.bc98198: Next
 bbm.9dfd349: Preferences
+bbm.8900ce1: Show full action menu on hover only
 bbm.07413c2: Simplified layout mode enabled
 bbm.205b456: Workspaces
 bbm.7a10659: {currentTeamName}
@@ -3383,6 +3389,7 @@ block_kit.a11b1f2: Copy as image
 block_kit.bb34739: Copy chart
 block_kit.a0a77bd: Copy table
 block_kit.eb9a4bc: Date
+block_kit.07c9c3a: Date and time
 block_kit.2d65e63: Date and time picker
 block_kit.4e651d0: Date picker
 block_kit.36377ad: Descending
@@ -11202,7 +11209,6 @@ huddles.300c242: <b>{memberName}</b> is in Lite mode. They may not be able to se
 huddles.b7d22e8: <span1>Thread </span1><span2>in {channelName}</span2>
 huddles.f3c51d5: <span1>Thread </span1><span2>with {channelName}</span2>
 huddles.a2fdbda: <span>View all {numParticipants} participants</span> including {memberNamesListed}
-huddles.f248e60: <strong>Allow microphone access in <a>system preferences</a>.</strong> If you’ve already granted permissions, quit and reopen Slack.
 huddles.15bc7b6: <strong>Huddle language changed to {language}.</strong>
 huddles.6c8b537: <strong>Less than 1m left</strong> until your huddle will end automatically. {cta}
 huddles.0e2c5ac: <strong>No connection.</strong> You’ll be able to share the event as soon as you’re back online.
@@ -13053,8 +13059,10 @@ lists.01d6c69: .00000
 lists.a4d5114: 0 items
 lists.40089b4: <b>Lists are a paid feature.</b> To use this template, upgrade to a paid plan.
 lists.7d633df: <strong><r1>Go back to the list</r1></strong>
+lists.e0761ff: <strong>Data entry mode</strong> (default)
 lists.233bfba: <strong>Field to use for Assignee</strong>
 lists.4f24d9b: <strong>Field to use for Due Date</strong>
+lists.d4ac40c: <strong>Full keyboard mode</strong> (best for assistive technology)
 lists.2033f0c: <strong>Maximum number of items reached.</strong> <br></br>If you add new items, older items will be automatically archived. <r1>Learn how to manually archive items</r1>
 lists.7b17d16: <strong>Maximum number of items reached.</strong> <br></br>If you add new items, older items will be automatically archived. To add new items, <r1>archive your completed items</r1>
 lists.8f8dfba: <strong>Permissions for assignees who don’t already have access</strong>
@@ -16617,7 +16625,6 @@ msg_input.8d48d1f: Remove link
 msg_input.2d20629: Remove link preview
 msg_input.591e0e8: Send comment
 msg_input.9e98160: Show attachment
-msg_input.7016176: Suggested reply inserted: {suggestion}
 msg_input.0424f6e: Table
 msg_input.5065dad: That’s a bit too long to paste
 msg_input.2b78fac: This conversation shows automated updates from Slackbot. <link>Start a new conversation.</link>
@@ -17520,9 +17527,12 @@ pnp_salesforce_embed_growth.985b967: Unlock AI and more with Business+
 pnp_salesforce_embed_growth.e3330f1: Upgrade Requested
 pnp_salesforce_embed_growth.4d665fe: Work securely with external organizations
 pnp_salesforce_embed_growth.9875907: {totalCount, plural, =1 {{totalCount} teammate has requested Business+} other {{totalCount} teammates have requested Business+}}
+prefs.e0761ff: <strong>Data entry mode</strong> (default)
+prefs.d4ac40c: <strong>Full keyboard mode</strong> (best for assistive technology)
 prefs.a488d0b: <strong>Note:</strong> You can set notification keywords and change your workspace-wide settings in your <a>Preferences</a>.
 prefs.c11adfd: @you, @channel, @here
 prefs.dbadfe6: A Workspace Owner has restricted who can post to {channelName} to admins and/or owners. These notifications can not be ignored.
+prefs.b8c96ee: ARIA Application Role Usage
 prefs.d660049: Accessibility
 prefs.e5a176a: Active only
 prefs.61cc55a: Add
@@ -17538,27 +17548,44 @@ prefs.6a72085: All
 prefs.9b6c1f2: All new messages
 prefs.b36ed0c: All new posts
 prefs.2442e04: All of Slack’s functionality in a compact, more predictable layout designed to be easier to navigate and promote focus.
+prefs.d56a559: Allow animations
 prefs.0c8123c: Alphabetically
 prefs.d5bf2d0: Already shown
 prefs.246c6d4: Also include {atChannel} and {atHere}
+prefs.55a21e7: Also sent to conversation
 prefs.f65b78c: Alt text reminders
 prefs.a91bcce: Always
+prefs.6f22e7e: Always show collapsed menu
+prefs.89e2391: Applies to emoji animation, GIFs, and reactions & effects in huddles and across Slack
 prefs.cfea419: Apply
+prefs.4fa742a: Apply to list views
 prefs.87b56ec: Are you sure you want to set your verbosity settings to default?
 prefs.410bf23: Are you sure?
+prefs.c8e8b26: Ask before turning on caret browsing with F7
+prefs.6d920a5: Ask if I want to toggle my away status when I log in after having set myself away
+prefs.c09e9de: Attachment count
 prefs.5fda23d: Author
+prefs.bcdf308: Automatically read new messages in the current conversation
 prefs.20ec7e3: A–Z
 prefs.f03b60f: Beta
+prefs.3284641: Can be reordered, but not turned off.
 prefs.77dfd21: Cancel
 prefs.4a5c25d: Capture is turned off by admin
 prefs.9622983: Caret browsing
 prefs.6ccb600: Categories
+prefs.d63cb50: Change download location
 prefs.e3dcfd8: Change your notification default: 
+prefs.49b1cd8: Change…
 prefs.9b3ce53: Channel member suggestions
 prefs.18e03e2: Channels
 prefs.643678e: Channels set to “All new posts”
+prefs.c0b4af2: Choose how to display message actions
+prefs.4ed71c5: Choose how you want to use your keyboard with lists.
+prefs.b27e05e: Choose location for each download
+prefs.98f022e: Choose which parts of a message to include and the order in which they are announced.
 prefs.36a5cc4: Cmd
 prefs.1df39aa: Compact
+prefs.2c4b31d: Confirmations and warnings
 prefs.b65463c: Connect
 prefs.c9f72c9: Connect Gmail to log your emails with contacts and leads.
 prefs.de984c4: Connected to {eacConnectedEmail}
@@ -17570,6 +17597,7 @@ prefs.081ae3f: Custom
 prefs.c38c6a2: Custom Font
 prefs.81b886d: Customize your screen reader experience
 prefs.689626f: DMs and group DMs
+prefs.07c9c3a: Date and time
 prefs.baba478: Desktop notifications are disabled
 prefs.c625821: Desktop push notifications are <strong>off</strong>
 prefs.f1b1f5c: Direct Messages
@@ -17577,11 +17605,15 @@ prefs.d3f0b43: Discard changes?
 prefs.ed28e06: Disconnect
 prefs.9747db9: Disconnect Einstein Activity Capture?
 prefs.574ff9b: Display
-prefs.c4fe8f7: Does Slack feel noisy to you?
 prefs.7b0aa6d: Does Slack feel noisy?
+prefs.93a5a0c: Doesn’t support one click reactions
 prefs.08482ad: Dogfood
 prefs.e9b450d: Done
+prefs.b82af0c: Download Location
+prefs.de3f125: Download location
 prefs.5301648: Edit
+prefs.7c516a7: Edit your last message
+prefs.978e8c3: Edited
 prefs.b2222e7: Einstein Activity Capture
 prefs.df9983f: Einstein Activity Capture already logs your email.
 prefs.c63fd55: Email activity capture
@@ -17608,19 +17640,30 @@ prefs.308cfff: Get notified about all thread replies in this channel
 prefs.9c70b6c: Get notified about all thread replies in this conversation
 prefs.c8a4874: Got It
 prefs.d7925e8: Halloween
+prefs.b50460c: Has draft reply
+prefs.b701146: Hello World.
 prefs.70f8bb9: Home
 prefs.7eefba1: Icons only
 prefs.88a7229: If you disconnect {eacConnectedEmail}, future emails and events from this account don’t appear on the activity timeline of related Salesforce records. Past emails and events remain.
 prefs.f034e50: If you want desktop or mobile notifications for thread replies, update your settings in <a>Preferences</a>.
+prefs.dff1854: Image alt text
 prefs.d6fbc9d: Import
+prefs.65ea12e: Improve your message reading experience by reducing the length of each line in a message. This could help reduce eye strain and make for a more pleasant Slack experience.
+prefs.3098fd1: In reply to: Anyone available for a review?
+prefs.4c84fa6: Include the root message of a thread before the reply sent to the conversation.
+prefs.83edd91: Indicates a reply in a thread has also been sent to the conversation.
 prefs.7684c07: Just mentions
 prefs.ced7d4a: Keep Editing
 prefs.6662c40: Keyboard
 prefs.2666954: Keyboard shortcuts
 prefs.824d76b: Learn more
 prefs.767d650: Learn more about Slack Connect
+prefs.93cf400: Limit message line length
+prefs.8709fdd: Link count
+prefs.7661585: Lists keyboard interactions
 prefs.33ce417: Loading…
 prefs.b36ca24: Locked by an Admin
+prefs.58160e0: Looking to change the font of Slack? Check out {fontSelectionLink} under Appearance preferences. 
 prefs.58160e0: M12.25 3.5a1 1 0 0 1 1-1h2.5a1 1 0 0 1 1 1v.75a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-10a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2V3.5a1 1 0 0 1 1-1h2.5a1 1 0 0 1 1 1v.75h1z
 prefs.c1ee860: Mark as read
 prefs.6f1133f: Meeting Assistant
@@ -17628,6 +17671,7 @@ prefs.85e12bc: Mentions
 prefs.1dbdcfe: Mentions only
 prefs.8ae5815: Mentions, direct messages, and keywords
 prefs.68f4145: Message
+prefs.ae79993: Message is saved for later or set as a reminder.
 prefs.3571649: Message verbosity
 prefs.238cf95: Mobile push notifications are <strong>off</strong>
 prefs.68c2cc7: Model
@@ -17635,9 +17679,12 @@ prefs.932eeb1: Monday
 prefs.a1e34f9: More actions
 prefs.88ac2cf: Most recent
 prefs.71b35d4: Most relevant
+prefs.1bdf634: Move focus to the message list
+prefs.ddade2b: Move focus to the message list, only if the message field is empty
 prefs.3a4727a: Mute channel
 prefs.b9e78ce: Muted
 prefs.9764196: Muted channels are greyed out at the bottom of your channel list. You’ll still see a badge in the sidebar if you’ve been mentioned.
+prefs.5db3ab0: Navigate messages with a text cursor
 prefs.80c3052: Never
 prefs.09c8ea4: New activity within the last 30 days
 prefs.816c52f: No
@@ -17648,21 +17695,30 @@ prefs.6eef664: None
 prefs.b1e5359: Not Now
 prefs.5cb5187: Not available for this organization.
 prefs.8b02f3d: Not connected
+prefs.aaeb3b6: Note: You can always press {modifier_key} + {up_arrow_key} to edit your last message.
+prefs.5b5e2a6: Note: this setting is for this computer only and affects all workspaces you are signed in to.
 prefs.4481948: Nothing
 prefs.753a22b: Notifications
+prefs.1c726d6: Number of attachments including (but not limited to) images, videos, files, canvases and message unfurls.
+prefs.50af1d3: Number of replies and scheduled replies.
 prefs.9ce3bd4: OK
 prefs.a9afbb0: Once a day
 prefs.4e13562: Open System Settings
+prefs.1a69c1f: Optimize readability
 prefs.0c6e3f4: Other display options
 prefs.d291165: Other options
 prefs.f931216: Pinned
+prefs.d5e96a9: Play a sound when an emoji is sent or received in a huddle
 prefs.16a4155: Please select an option
 prefs.9dfd349: Preferences
+prefs.1024b98: Press {up_arrow_key} in the empty message field to:
 prefs.886cbff: Priority
 prefs.df70fc7: Production
 prefs.292065a: Push notifications are <strong>off</strong>
 prefs.4d1f996: React
 prefs.0c8fb2d: React with emoji
+prefs.809aced: Reaction count
+prefs.5dd3e11: Read emoji reactions received in a huddle
 prefs.a49698c: Recap
 prefs.fd316b7: Recently viewed
 prefs.9ef9375: Recommended
@@ -17673,9 +17729,11 @@ prefs.b899848: Reminders from Later
 prefs.ba486a5: Reminders from to-dos
 prefs.e963907: Remove
 prefs.6c2bb73: Reply
+prefs.d87b600: Reply count
 prefs.1df2a09: Reply to thread
 prefs.b6d5d0c: Request Customer Management
 prefs.eef3a34: Reset to Default
+prefs.6f20659: Root message of a reply
 prefs.5f4b3e9: Salesforce
 prefs.17063c5: Saturday
 prefs.efc007a: Save
@@ -17688,13 +17746,16 @@ prefs.0144dae: Search results
 prefs.9b2261a: Search to add people, apps and workflows
 prefs.c884b97: See more emoji
 prefs.7213cc9: Send a notification for
+prefs.17b874d: Sender
 prefs.09ca55c: Share
 prefs.cfc0f27: Share file…
 prefs.469d5b1: Shift
 prefs.114b300: Show a badge in your channel list ({mentionBadge}) for every message sent
+prefs.8900ce1: Show full action menu on hover only
+prefs.894e1d8: Show me a confirmation when I use {modifierKey}{zKey} to unsend a message I just sent
+prefs.3248f2a: Show previews when hovering over tabs
 prefs.6e780f3: Show workspaces in {currentTeamName}
 prefs.f5171c9: Sidebar
-prefs.87403e6: Simplified Layout is not yet supported in Slack 6
 prefs.9acc058: Simplified layout mode
 prefs.0cb5768: Slack AI
 prefs.9fbb94b: Slackbot
@@ -17702,14 +17763,20 @@ prefs.9a3ea05: Something went wrong. Please try again.
 prefs.108b931: Sort conversations by:
 prefs.88d8206: Start time
 prefs.bc5dd04: Sunday
+prefs.720984f: Supports one click reactions
 prefs.24fae0b: Sync across workspaces
 prefs.7bb0ddf: Task
+prefs.fa7af7d: Team photo
+prefs.5894841: The last message you sent will be selected and in editing mode
+prefs.16eb2de: The most recent message in the list will be selected
 prefs.a797e30: Theme
 prefs.d56662b: Thread replies
 prefs.76031dd: Thursday
 prefs.eea79af: Time zone
+prefs.fd5a109: To change notification sounds, go to {notificationsLink}
 prefs.35f79a0: To enable notifications for Slack, you’ll need to allow notifications in your web browser’s preferences first.
 prefs.224571f: To set your notifications for this channel, you’ll need to enable desktop notifications first.
+prefs.994c7be: Translation available
 prefs.8ad8302: Translations
 prefs.042c862: Try again
 prefs.42e43b6: Tuesday
@@ -17719,17 +17786,22 @@ prefs.8807c2b: Turn off
 prefs.26563ef: Turn on
 prefs.af5d1c8: Unable to load Einstein Activity Capture status.
 prefs.bd24550: Unable to load email activity capture status.
+prefs.45d3c1b: Underline links to websites
 prefs.b912626: Undo Change
 prefs.bc7819b: Unknown
 prefs.25ff9ec: Unmute Channel
 prefs.e6ba0dd: Unreads
 prefs.59cdce6: Unreads only
+prefs.eec71d6: Use Tab to move between interactive elements, Enter to edit
+prefs.9f708f9: Use Tab to move horizontally, Enter to move vertically between cells
 prefs.cee4949: Use different settings for mobile devices
 prefs.944b88d: VIP
 prefs.6491e3d: View your organization’s policies.
+prefs.e17618b: Warn me about potentially malicious links
+prefs.fb6fc48: Warn me when sharing canvases with external organizations
+prefs.aa7dd10: Warn me when sharing files with external organizations
 prefs.89efa12: We can automatically prompt you to add alt text to your images before sending messages. You can always turn these reminders on or off in the Accessibility section of Preferences.
 prefs.ee4ff35: We noticed you’re in a lot channels. You’re also getting notified about every message in every channel. Want to change that?
-prefs.4c33f40: We turned down the noise
 prefs.381cedd: Web search
 prefs.5656b9b: Wednesday
 prefs.eb07e10: We’ve turned down the noise
@@ -17738,6 +17810,7 @@ prefs.205b456: Workspaces
 prefs.aa0aa33: Would you like reminders to add alt text?
 prefs.5397e05: Yes
 prefs.40ffef2: You can also change the zoom level by pressing {cmdKey} +/-
+prefs.552b22b: You can also press F7 to turn this on or off
 prefs.caa8542: You can improve the way you use Slack by learning our {keyboardShortcutsLink}.
 prefs.3ff59a1: Your admin has alt text reminders turned on for this workspace
 prefs.dcf07a3: Your browser does not support desktop notifications. <a>Try using our app instead.</a>
@@ -17745,13 +17818,12 @@ prefs.de598e8: Your emails with contacts and leads are saved to the matching rec
 prefs.7597767: Your emails with contacts and leads aren’t logged.
 prefs.de25818: Your manager
 prefs.12c0a09: Your manager’s manager
-prefs.c75418d: Your notification default is now set to <strong>just mentions</strong> to help you focus. You can always change it back.
-prefs.44b8e0e: You’re in a lot of channels. Changing your notifications default to <strong>Direct messages, mentions & keywords</strong> would help you focus.
 prefs.7998913: You’re in a lot of channels. So we changed your notification default to help you focus. You’ll only be notified about <strong>mentions, direct messages, and keywords</strong> from here on out.
 prefs.d6c9d9d: You’ve muted this channel
 prefs.0050de5: You’ve reached the maximum number of workspaces that can be shown.
 prefs.9b3cbed: Zoom
 prefs.c7ba743: handy keyboard shortcuts
+prefs.a1e71ee: message components
 prefs.a20bf93: mobile device notifications
 prefs.eefa363: {font} (Default)
 prefs.063ebf7: {font} (System)
@@ -18976,6 +19048,7 @@ quip_collab.7aa1583: canvas
 quip_collab.e6d38f9: canvas citation
 quip_collab.fbe7d7b: channel
 quip_collab.14e1083: citation
+quip_collab.5ff5d33: create a list
 quip_collab.49f033e: date button
 quip_collab.aa1f83f: date button with reminder set
 quip_collab.f1c573b: date button with reminder set for {reminder_text}
@@ -22164,8 +22237,6 @@ singer.6eea457: An action may or may not have finished. Check the website before
 singer.c36b29c: An admin turned off transcription for this workspace, so Slackbot can’t take meeting notes.
 singer.f11e5dc: An admin turned off transcription for {workspace}, so Slackbot can’t take meeting notes.
 singer.666ebb3: Answer style
-singer.2e8597c: Answered in a new card
-singer.b12fced: Answers
 singer.d785411: Any time
 singer.9b5641a: Anyone
 singer.4cda7d3: Anything Slackbot already changed stays changed. An action in progress may still finish.
@@ -22193,7 +22264,6 @@ singer.c42c3b8: Ask about this meeting
 singer.bdd42e5: Ask about this window
 singer.b1001b0: Ask before actions
 singer.b700dc9: Ask before editing
-singer.f79cb58: Ask by voice
 singer.0829f4d: Ask for a chart
 singer.a839253: Ask, search, or code
 singer.29f9bf5: Asking
@@ -22283,7 +22353,6 @@ singer.cc58f4d: Check draft request
 singer.dcb413e: Check needed
 singer.b2d0bac: Check skipped. Share this note in the meeting yourself.
 singer.dac507a: Check your Slackbot conversation. If your question isn’t there, try again.
-singer.1bafc07: Check your earlier messages in Slack before sending more. Your draft is saved here.
 singer.eb9f4e4: Check your mic, or stop and try again.
 singer.ccdc6ae: Check your microphone
 singer.802cc3c: Checking for your note.
@@ -22378,13 +22447,10 @@ singer.c31cb28: Couldn’t move Singer. Check that another display is connected 
 singer.d4df57f: Couldn’t open that conversation. Try again.
 singer.e1f58c2: Couldn’t open this activity. Try again.
 singer.a3b9990: Couldn’t open this conversation
-singer.fae2b75: Couldn’t reach the agent. Your draft is saved here.
 singer.24d6da6: Couldn’t request a retry.
 singer.d92b74e: Couldn’t save · open the canvas to edit
-singer.8a8a538: Couldn’t send
 singer.55275fb: Couldn’t send your question. Try again.
 singer.052b8ee: Couldn’t send. Try again.
-singer.39e0c56: Couldn’t send. Your draft is saved here.
 singer.ee009b5: Couldn’t start the task. Check the agent, then try again.
 singer.ac8f6a8: Countdown’s up to you.
 singer.d3f8c92: Cozy Knit
@@ -22469,7 +22535,6 @@ singer.10ff9f4: Everything’s frozen in place.
 singer.09fef5d: Failed
 singer.2c3cafa: File
 singer.6ce6c51: Files
-singer.f6a0adc: Files are still uploading. Your draft is saved here.
 singer.580b6aa: Files can’t be added to this conversation.
 singer.95b51aa: Filter Slack activity
 singer.96e5782: Filters
@@ -22534,7 +22599,6 @@ singer.faf501e: Hide Singer and stop recording?
 singer.0bfb089: Hide Singer when Slack is visible
 singer.98598b6: Hide from companion
 singer.ad21ff4: Hide suggestions
-singer.d19441a: Hide the input when idle
 singer.a896653: Hide {title} from companion
 singer.20d27f8: Hold for a pick-me-up, or press Shift+Enter.
 singer.ae44077: Hold to talk
@@ -22735,7 +22799,6 @@ singer.6d86712: New messages
 singer.3bbfb55: New personal best.
 singer.17b2b83: New task
 singer.bc98198: Next
-singer.05da6fd: Next answer
 singer.38f859d: Next day
 singer.5500eef: Next step
 singer.11fc142: Next steps
@@ -22852,7 +22915,6 @@ singer.c9f2042: Panel width
 singer.781961b: Pause
 singer.b03d2ec: Pause Notifications
 singer.2e9dcf1: Pause Singer notices. Slack still delivers everything.
-singer.c96ee61: Pause animation
 singer.c7dfb6f: Paused
 singer.6915f76: Pausing…
 singer.e46248a: Peaceful in here.
@@ -22884,7 +22946,6 @@ singer.17f2210: Press Space or click to resume.
 singer.606ae5d: Pressing Ctrl twice opens Singer with the cursor in the message box. Turn off to bring Singer up without taking focus.
 singer.aa12329: Preview Singer’s reactions
 singer.eba4326: Preview · {size}, {pixels}px actual size
-singer.097a41c: Previous answer
 singer.e2b6b0a: Previous day
 singer.237dfa0: Private
 singer.dcfabac: Private channel
@@ -22970,7 +23031,6 @@ singer.e29a79f: Review
 singer.d49825d: Review and edit before sending
 singer.d4ee688: Review in Conversation
 singer.86a9586: Review requested
-singer.6481492: Review your message in Slack to finish sending.
 singer.9cb5732: Rocks ahead. Probably.
 singer.73989d9: Running
 singer.5f4b3e9: Salesforce
@@ -23039,7 +23099,7 @@ singer.040ce1b: Show my meetings today
 singer.6cf7dfc: Show my pipeline by stage
 singer.58986af: Show suggestions
 singer.4c358ea: Show {count, plural, =1 {# more task} other {# more tasks}}
-singer.3c8f470: Show {title}
+singer.852ffae: Show {count, plural, =1 {# more} other {# more}}
 singer.586b43d: Showing {scope}
 singer.348b2d3: Showtime
 singer.f8492cc: Sign In
@@ -23052,13 +23112,11 @@ singer.7306fdc: Singer blinks, looks around, and animates cards.
 singer.63e219d: Singer can’t confirm the recording
 singer.47c1162: Singer can’t reach a full-screen window. Exit full screen in your meeting app first.
 singer.d1971dd: Singer chose Offsite plan. Sample answer: Just the venue.
-singer.7b4b42e: Singer couldn’t answer that
 singer.b8550d2: Singer intro
 singer.7926bb6: Singer is back
 singer.8cc6463: Singer is typing…
 singer.7a19ab3: Singer lives up top
 singer.c8d7e2d: Singer moving onto a sample meeting window
-singer.2cece96: Singer needs you to finish this
 singer.9cd8f6e: Singer offers you a heart
 singer.711064e: Singer options
 singer.c6c7248: Singer sees only the window you choose. macOS may ask for permission first.
@@ -23151,7 +23209,6 @@ singer.cdde4f2: Steps
 singer.4d1f144: Steps to start listening
 singer.46511a4: Still listening.
 singer.e2b6f61: Still respects Slack’s Do Not Disturb and VIP settings.
-singer.673dc5a: Still sending. Your draft is saved here.
 singer.fc3bb0e: Still waiting for Slackbot. Your message is saved here.
 singer.9e25347: Stop
 singer.80c5e79: Stop Task
@@ -23171,7 +23228,6 @@ singer.827c972: Stopping…
 singer.ae8bb93: Suggest asks about
 singer.02a5629: Suggest asks from what you’re working on in Slack.
 singer.67922b7: Suggested asks
-singer.7016176: Suggested reply inserted: {suggestion}
 singer.dcd1737: Summarize my Jira issues by status
 singer.08625d5: Summarize my pipeline by stage
 singer.76e2986: Summarize with Slackbot
@@ -23217,7 +23273,6 @@ singer.a60d9c9: Thinking…
 singer.b35e277: This browser session has closed.
 singer.cc4ede9: This file is hidden by your workspace’s storage limit.
 singer.35f7092: This file was deleted.
-singer.7eee224: This illustration can’t be shown here.
 singer.f2286d9: This item isn’t available in Singer.
 singer.ce3ffd5: This message was deleted.
 singer.afeaf6f: This preview isn’t available in this workspace.
@@ -23316,7 +23371,6 @@ singer.0ab6291: Wait until the message editor is ready to quote a message.
 singer.33d3063: Waiting
 singer.9afc81c: Waiting for an update
 singer.069b0a3: Waiting for confirmation
-singer.5012a04: Waiting for files…
 singer.02c7b60: Want help in meetings and other apps?
 singer.d2bdcf6: Want help in meetings?
 singer.6c49f07: Want help in other apps?
@@ -23348,7 +23402,6 @@ singer.fe0710a: Wrap-ups
 singer.5397e05: Yes
 singer.da24830: Yesterday
 singer.905cb32: You
-singer.064b81f: You asked: {words}
 singer.cc39c6a: You can read the reply in your conversation after the intro.
 singer.8e7d0d0: You can’t send messages here. Open in Slack to check access.
 singer.3d1eb4c: You can’t view this file here.
@@ -23375,13 +23428,11 @@ singer.6a94b2a: Your note is in this screenshot. Confirm and Start Listening is 
 singer.9771a07: Your note isn’t sent yet. Press Send in your meeting app.
 singer.c147c29: Your notes are ready
 singer.b0194a7: Your notes are saved in a Slack canvas.
-singer.36d923a: Your private conversation with {agent} is ready
 singer.dd77c9a: Your questions, recap and notes go to a thread in your DM with Slackbot. Only you can see it until you share.
 singer.85da834: Your recording has stopped. Slack is transcribing the audio and preparing your canvas.
 singer.60b3ab6: Your sign-in was saved for future tasks.
 singer.541f836: Your skills
 singer.e239c82: Your tasks
-singer.0d8c0b8: Your tasks will appear here.
 singer.181b32c: Your transcript is saved
 singer.cb00c9e: You’ll see a capsule whenever Slackbot is listening, even when Singer is folded.
 singer.2266fe4: You’re all caught up
@@ -23435,7 +23486,6 @@ singer.a57495f: {count, plural, one {Couldn’t mark # update as read. Open the 
 singer.fdc6966: {count} new
 singer.98a8d2b: {head} → {base}
 singer.a7ea830: {hours}h {minutes}m
-singer.3baf1a9: {index} of {count}
 singer.ae7ba37: {label}. {prompt}
 singer.fd043a3: {marked, plural, one {Marked # update as read.} other {Marked # updates as read.}} {unread, plural, one {# stays unread.} other {# stay unread.}}
 singer.09a22c2: {minutes} min
@@ -25403,13 +25453,9 @@ slackbot-home.27e90df: at
 slackbot-home.db3d405: on
 slackbot-home.490528f: there
 slackbot-home.eb80469: {count, plural, =1 {# unread conversation} other {# unread conversations}}
-slackbot-mini.f248e60: <strong>Allow microphone access in <a>system preferences</a>.</strong> If you’ve already granted permissions, quit and reopen Slack.
-slackbot-mini.f00da89: <strong>Allow microphone access in <a>windows settings</a>.</strong> If you’ve already granted permissions, quit and reopen Slack.
 slackbot-mini.3613a12: Add file from Slack
 slackbot-mini.5b3ac7f: Add file from computer
 slackbot-mini.e8b8f97: Add files and tools
-slackbot-mini.7457bd1: Allow microphone access in system preferences.
-slackbot-mini.bc2a632: Allow screen recording access in system preferences.
 slackbot-mini.3562777: Ask
 slackbot-mini.310efbc: Ask Slackbot
 slackbot-mini.a3f0c44: Attach {windowName}
@@ -25418,11 +25464,9 @@ slackbot-mini.a87dd8c: Capturing your huddle
 slackbot-mini.bbfa773: Close
 slackbot-mini.8e3df45: Copied
 slackbot-mini.28e74de: Copy disclaimer
-slackbot-mini.0dd3072: Couldn’t capture your computer’s audio. Please try again.
 slackbot-mini.a3a5ad0: Deep research
 slackbot-mini.4f17338: Disclaimer copied to clipboard
 slackbot-mini.f1bbad6: Drag to take a screenshot
-slackbot-mini.a5dbf11: Failed to capture screenshot. Please try again.
 slackbot-mini.3e04874: File results
 slackbot-mini.6a87c0f: Generating notes…
 slackbot-mini.b2d0419: Input cleared
