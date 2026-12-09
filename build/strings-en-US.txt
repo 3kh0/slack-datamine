@@ -2222,7 +2222,7 @@ app_details.1d06648: {appName} is installed on {teamName}
 app_details.2a4c7f0: ‘{appName}’ will be able to do
 app_details.96cb78d: ‘{appName}’ will be able to view
 app_dialog.b16c7ac: (optional)
-app_dialog.0997bad: Header Icon
+app_dialog.3a4245a: Learn more about {appName}
 app_dialog.2dacf65: Submit
 app_dialog.ab90d9d: This field is required.
 app_dialog.26dc55d: We had some trouble connecting. <a>Try again?</a>
@@ -4148,6 +4148,7 @@ channel-sidebar-unread-threads.8df5c75: replied to:
 channel-sidebar-unread-threads.952c323: {count, plural, =1 {# Direct message} other {# Direct messages}}
 channel-sidebar-unread-threads.12f139d: {count, plural, =1 {# mention} other {# mentions}}
 channel-sidebar-unread-threads.009e1a4: {count, plural, =1 {# mention} other {# mentions}} in this section
+channel-sidebar-unread-threads.aac8075: {count, plural, =1 {# message} other {# messages}}
 channel-sidebar-unread-threads.e9acfc4: {count, plural, =1 {# thread} other {# threads}}
 channel-sidebar-unread-threads.0473ea8: {count, plural, =1 {# unread thread} other {# unread threads}}
 channel-sidebar-unread-threads.da1ced3: {mentionCount, plural, =1 {# mention} other {# mentions}} and {threadCount, plural, =1 {# unread thread} other {# unread threads}}
@@ -5156,6 +5157,7 @@ channel_details_custom_mcp.1b298f4: OAuth detected on this server
 channel_details_custom_mcp.4d35a4d: Override identity
 channel_details_custom_mcp.03a9620: Override identity <optional>(Optional)</optional>
 channel_details_custom_mcp.2e41a5c: People will sign in with their own account to use this app
+channel_details_custom_mcp.0a3e0d9: Preferred
 channel_details_custom_mcp.b1fa6f6: Request a custom MCP server
 channel_details_custom_mcp.bbe877a: Request an MCP server
 channel_details_custom_mcp.4b92b71: Required authorization or token information is missing from this server.
@@ -5199,6 +5201,7 @@ channel_details_custom_mcp.67406ab: This server has already been requested
 channel_details_custom_mcp.a59d8d1: This server hasn’t allowlisted Slack’s redirect URL, so registration can’t continue.
 channel_details_custom_mcp.9cb6841: This server is already available as an app
 channel_details_custom_mcp.50801b7: This server isn’t allowed
+channel_details_custom_mcp.8e761d5: This server requested sign-in credentials, so it may not work without them.
 channel_details_custom_mcp.1fbb010: This server’s tools list is too large to save.
 channel_details_custom_mcp.979bb1a: Token URL
 channel_details_custom_mcp.ee683b3: Tools loaded.
@@ -10590,11 +10593,12 @@ form.a4352f4: {queryLength, plural, =0 {Start typing to see results…} other {K
 form_inputs.61cc55a: Add
 form_inputs.77dfd21: Cancel
 form_inputs.381c4bf: Clear Filters
-form_inputs.efcd905: Enter to resolve
 form_inputs.d7decf1: Filter
 form_inputs.9be9f7b: Loading {count, plural, =1 {# more entry} other {# more entries}}
 form_inputs.7c72728: No items selected
+form_inputs.8a84021: Press Enter to resolve
 form_inputs.e963907: Remove
+form_inputs.fb03349: Still loading, {processedCount} of {totalCount, plural, =1 {# entry} other {# entries}} processed
 form_inputs.8281e22: {legendText} <r1>(optional)</r1>
 form_inputs.72ef74c: {tokenLabel} added. All entries resolved
 form_inputs.571a455: {tokenLabel} added. No unknown entries left
@@ -22361,7 +22365,6 @@ singer.0b92124: Checks failing
 singer.5cf20eb: Checks passing
 singer.1d2b5b2: Checks running
 singer.72cad85: Choose Attach to use this window.
-singer.9ab8cd2: Choose Slackbot or Speck as you ask. Tasks keep going in your task stack.
 singer.69dfe44: Choose Slackbot or a coding agent as you ask. Tasks keep going in your task stack.
 singer.d2d135c: Choose a skill, then add your context.
 singer.d3da8bd: Choose another window
@@ -31486,8 +31489,10 @@ workspace_apps_manage.0078c20: <b>{appConfigurations,plural,=1{# existing config
 workspace_apps_manage.3b8ca78: A Salesforce agent’s card can’t be pasted. Slack reads it through your connected Salesforce org.
 workspace_apps_manage.52aa196: A key or token
 workspace_apps_manage.491574c: A username and password
+workspace_apps_manage.6443fcb: A2A agent
 workspace_apps_manage.b918b8f: A2A agent URL
 workspace_apps_manage.e4c109a: API Endpoint
+workspace_apps_manage.98a7151: API description
 workspace_apps_manage.1311035: Access token for testing
 workspace_apps_manage.6b9778f: Account identifier
 workspace_apps_manage.ac15c99: Acts as users
@@ -31517,6 +31522,7 @@ workspace_apps_manage.61cd52f: An OpenAPI document that opens without signing in
 workspace_apps_manage.40e2db2: An admin already approved or declined this agent.
 workspace_apps_manage.60fa22b: An admin already approved or denied this request.
 workspace_apps_manage.b8c4eee: An admin approves agents in this workspace. This is how people see it in Slack once it’s approved.
+workspace_apps_manage.0efd4d4: Any other API, like a custom chat endpoint. You describe it in a later step.
 workspace_apps_manage.2af8096: Anyone here can message or mention it, and it signs in as you for all of them.
 workspace_apps_manage.fa1633f: Anyone here can message or mention it, and it signs in with your client ID and secret for all of them.
 workspace_apps_manage.ca73a25: App collaborators
@@ -31541,6 +31547,7 @@ workspace_apps_manage.256ad78: Can’t cancel this request.
 workspace_apps_manage.580796b: Can’t open this request here.
 workspace_apps_manage.2162fc3: Can’t reach an agent at this URL. Check the URL and try again.
 workspace_apps_manage.ca09c54: Capabilities
+workspace_apps_manage.64fbd99: Change
 workspace_apps_manage.e51b7a9: Change how Slack signs in
 workspace_apps_manage.18e03e2: Channels
 workspace_apps_manage.0427d7c: Channels to exclude
@@ -31550,7 +31557,6 @@ workspace_apps_manage.cc42103: Check the OAuth client ID and secret.
 workspace_apps_manage.83d6233: Check the credential. The header name can’t contain spaces or be a standard header like Host, and the secret must be on one line.
 workspace_apps_manage.5b40d58: Check the details and save
 workspace_apps_manage.cea631d: Check the key and header name. The header name can’t contain spaces or be a standard header like Host, and the key must be on one line.
-workspace_apps_manage.1f8d345: Checking that the agent’s server answers
 workspace_apps_manage.59885fb: Checking the URL…
 workspace_apps_manage.e09a906: Checking the sign-in with the agent…
 workspace_apps_manage.1ec5eb5: Choose another way to sign in, or ask an admin to add this agent.
@@ -31661,11 +31667,6 @@ workspace_apps_manage.159f532: Fix the JSON under Advanced before going on.
 workspace_apps_manage.66d93de: For a client you’ve registered for Slack with the agent’s provider.
 workspace_apps_manage.993442e: For an API that expects a word like Token before the key.
 workspace_apps_manage.7a3eb5a: For an API that reads its key from a header like X-Api-Key.
-workspace_apps_manage.9a91888: Found a setup the agent publishes for Slack
-workspace_apps_manage.6565798: Found a sign-in server
-workspace_apps_manage.3350609: Found an A2A Agent Card
-workspace_apps_manage.19a0803: Found an API description
-workspace_apps_manage.6594cc5: Found an OpenAI-compatible API
 workspace_apps_manage.08848fd: Go back to Find and enter a public https URL for the agent.
 workspace_apps_manage.f6b5a81: Go to Sign In
 workspace_apps_manage.ae9629f: Groups
@@ -31686,6 +31687,10 @@ workspace_apps_manage.e5596a3: In a header
 workspace_apps_manage.3d3386d: In the Authorization header. Most APIs work this way.
 workspace_apps_manage.e6a2d43: In the URL
 workspace_apps_manage.fc9225a: Internal
+workspace_apps_manage.d8fe594: It answers at /chat/completions or /responses, as most model servers and AI gateways do.
+workspace_apps_manage.585e40e: It has an Agent Card, usually at /.well-known/agent-card.json.
+workspace_apps_manage.c6b0430: It has an OpenAPI document, which Slack drafts the setup from.
+workspace_apps_manage.1570f14: It publishes how Slack should talk to it, at /.well-known/slack-agent.json.
 workspace_apps_manage.483961f: It signs in as you, so only you can message or mention it.
 workspace_apps_manage.67e593b: It signs in with your client ID and secret, so only you can message or mention it.
 workspace_apps_manage.031a4e7: JSON
@@ -31702,11 +31707,6 @@ workspace_apps_manage.dc3d879: Link to the API’s docs
 workspace_apps_manage.7c63bb6: Loading agent card…
 workspace_apps_manage.7ba7ed5: Loading permissions
 workspace_apps_manage.339e092: Loading steps
-workspace_apps_manage.12d6b14: Looking for a setup the agent publishes for Slack
-workspace_apps_manage.376abd3: Looking for a sign-in server
-workspace_apps_manage.0922dda: Looking for an A2A Agent Card
-workspace_apps_manage.9d6cc2a: Looking for an API description (OpenAPI)
-workspace_apps_manage.7ca0c9c: Looking for an OpenAI-compatible model list
 workspace_apps_manage.8d9a304: MCP servers
 workspace_apps_manage.a8e3adb: Manage Permissions
 workspace_apps_manage.a643505: Members will no longer be able to add or edit configurations.
@@ -31722,23 +31722,14 @@ workspace_apps_manage.1b75c17: New client secret
 workspace_apps_manage.16830b7: New key or token
 workspace_apps_manage.d850ee1: New password
 workspace_apps_manage.bc98198: Next
-workspace_apps_manage.081b3b5: Next, choose how Slack signs in, and Slack checks again.
-workspace_apps_manage.efcc1a8: Next, choose how Slack signs in, then describe how the API works.
-workspace_apps_manage.42a2a57: Next, choose how Slack signs in. Then Slack AI drafts the setup from the description Slack found.
-workspace_apps_manage.4988060: No A2A Agent Card
-workspace_apps_manage.287559a: No API description
-workspace_apps_manage.816ee07: No OpenAI-compatible model list
 workspace_apps_manage.472aa81: No agent card at this URL.
 workspace_apps_manage.d3ebc15: No auth
 workspace_apps_manage.e3d92ad: No matches found.
 workspace_apps_manage.41c06c1: No one
 workspace_apps_manage.aaa612a: No one has signed in to this agent yet. Add it now?
-workspace_apps_manage.de78c78: No setup published for Slack
 workspace_apps_manage.110c1a2: No sign-in
-workspace_apps_manage.b34f1ac: No sign-in server
 workspace_apps_manage.93039e6: Not set
 workspace_apps_manage.ca6e642: Not the reply? Choose another part of the response
-workspace_apps_manage.f161d05: Nothing answered at this address
 workspace_apps_manage.3f54c59: Nothing asked Slack to sign in, so it sends messages without a key.
 workspace_apps_manage.0b6c2b6: Nothing was found at the address Slack sent the message to. Check the URL.
 workspace_apps_manage.bdb0caf: Nothing. Slack sends each message on its own.
@@ -31748,6 +31739,7 @@ workspace_apps_manage.608770f: Only an admin can add agents to this workspace, a
 workspace_apps_manage.7631b14: Only me
 workspace_apps_manage.4c43dfd: Only owners and admins can add agents.
 workspace_apps_manage.a7d83b8: Only specific channels
+workspace_apps_manage.c41a16e: OpenAI-compatible API
 workspace_apps_manage.0c6c410: Optional
 workspace_apps_manage.c20e08c: Other permissions
 workspace_apps_manage.0830f6b: Outbound domains
@@ -31767,6 +31759,7 @@ workspace_apps_manage.55a6ec2: People to exclude
 workspace_apps_manage.d06d555: Permissions
 workspace_apps_manage.2b92ba0: Please enter a valid URL.
 workspace_apps_manage.ad04fcc: Prompt {number}
+workspace_apps_manage.14c11b5: Published setup
 workspace_apps_manage.136e2fe: Rated High risk in your scope ratings.
 workspace_apps_manage.f86dfde: Reached the agent
 workspace_apps_manage.17ec20d: Read Docs
@@ -31848,7 +31841,6 @@ workspace_apps_manage.7beb712: Slack AI isn’t available here, so paste a link 
 workspace_apps_manage.11909d7: Slack AI isn’t available here. Write the setup yourself under Advanced.
 workspace_apps_manage.620581f: Slack Marketplace
 workspace_apps_manage.f9ce1e7: Slack adds it to the address as a parameter, like ?api_key=.
-workspace_apps_manage.461207c: Slack can check for more once it signs in
 workspace_apps_manage.0cbfe7c: Slack can talk to {name}. Continue to name it and add it.
 workspace_apps_manage.aeede49: Slack can’t access the agent card. Choose how to provide the card or grant access.
 workspace_apps_manage.c82dc89: Slack can’t connect to private or internal addresses.
@@ -31908,6 +31900,7 @@ workspace_apps_manage.cdde4f2: Steps
 workspace_apps_manage.d001574: Submit Request
 workspace_apps_manage.7fcd8d4: Suggested
 workspace_apps_manage.505be18: Suggested prompts
+workspace_apps_manage.c5806c6: Suggested: {kind}.
 workspace_apps_manage.6f666c8: Test conversation
 workspace_apps_manage.cc58fe5: Test failed. {error}
 workspace_apps_manage.8de39b4: Test message
@@ -31930,7 +31923,6 @@ workspace_apps_manage.a22cbc9: The agent kept its session for a follow-up
 workspace_apps_manage.2c9cf48: The agent publishes this for Slack. Check it, then try the agent.
 workspace_apps_manage.928515b: The agent rejected the credential. Check the header name and secret.
 workspace_apps_manage.e7b8014: The agent turned Slack’s sign-in away. Go back to Sign in to check the key and where it goes.
-workspace_apps_manage.0705a70: The agent turned away the sign-in Slack sent
 workspace_apps_manage.de3e842: The agent turned the message away as too large.
 workspace_apps_manage.58d52b7: The agent turned the message away. Check Details to see why.
 workspace_apps_manage.e982bce: The agent turned this key away. Check the key and where it goes, then try again.
@@ -31939,10 +31931,7 @@ workspace_apps_manage.f8a0f87: The agent won’t see earlier messages. Slack sen
 workspace_apps_manage.46e4e49: The agent won’t see earlier messages. Slack sends each one on its own. To change that, edit the setup under Advanced.
 workspace_apps_manage.f2a0aa3: The agent’s address must be a public https URL.
 workspace_apps_manage.84319c4: The agent’s reply was too large for Slack to read.
-workspace_apps_manage.fd59582: The agent’s server answers
-workspace_apps_manage.a878777: The agent’s server answers, and wants Slack to sign in
 workspace_apps_manage.adce96c: The agent’s server had a problem answering. Try again, or check the server.
-workspace_apps_manage.6736300: The agent’s server turned away the sign-in Slack sent
 workspace_apps_manage.72eb783: The authorization URL must be a valid HTTPS URL.
 workspace_apps_manage.6dc1719: The client details aren’t valid. Go back to Sign in to check them.
 workspace_apps_manage.ee39282: The credential header name or secret contains characters that aren’t allowed.
@@ -32006,8 +31995,10 @@ workspace_apps_manage.dc76bb9: Waiting for a reply…
 workspace_apps_manage.cae832e: Waiting for admin approval
 workspace_apps_manage.a540fe3: What Slack AI drafted
 workspace_apps_manage.e6d8a33: What Slack asks to be allowed to do. Separate them with spaces.
+workspace_apps_manage.5072014: What Slack checked
 workspace_apps_manage.b149485: What Slack sent
 workspace_apps_manage.784c835: What did I say first?
+workspace_apps_manage.39d079f: What kind of agent is it?
 workspace_apps_manage.5004761: Where Slack finds the agent
 workspace_apps_manage.dfb416a: Where Slack gets a token to sign in with.
 workspace_apps_manage.e5a7afd: Where do I find my agent card JSON? <a>Learn how to connect an agent</a>
