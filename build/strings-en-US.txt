@@ -4106,6 +4106,7 @@ channel_browser_coachmark.e7596a0: Direct messages
 channel_browser_coachmark.3a261fe: List views you added to <strong>{inlineChannelSection}</strong> will move back to the Salesforce section.
 channel_browser_coachmark.5f4b3e9: Salesforce
 channel_browser_coachmark.f474e7a: Section options
+channel_details.64efeaa: ,x=(0,to.useCallback)(()=>{f(e=>e+1)},[]);return(0,to.useEffect)(function(){let l=!1;if(!s||!r||!o||0===e.length){d([]),u([]),y(null),w(null);return}return p(!0),_(!1),(async()=>{try{let[o,...c]=e,fetchDay=e=>i((0,eg0.bU)({calappUserId:s,calAppType:r.toUpperCase(),attendeeUserIds:[o,...c],day:e,minutes:t,reason:"huddle_schedule_suggested_times"})),[m,p]=await Promise.all([fetchDay(a??(0,tP.Ay)().format("YYYY-MM-DD")),Promise.all(n.map(e=>fetchDay(e).then(e=>e.ok&&!e.failed_attendee_user_ids?.length?e:null,()=>null)))]);if(l)return;if(!m.ok){_(!0),d([]),u([]),w(null);return}let h=(0,tP.Ay)().unix(),toFreeSlots=e=>e.freebusy_slots.filter(e=>e.all_free).filter(e=>e.start>h).map(e=>({start:e.start,end:e.end}));d(toFreeSlots(m)),u(p.map(e=>e?toFreeSlots(e):null)),y(m.failed_attendee_user_ids?.length?null:C),w(null)}catch(e){l||(_(!0),d([]),u([]),w(isAttendeeCalendarMissingError(e)?C:null))}finally{l||p(!1)}})(),()=>{l=!0}},[s,r,o,A,t,a,k,i,g]),{suggestedTimes:l,laterDaysSuggestedTimes:c,isLoading:m,hasError:h,isCalendarConnected:o,hasCheckedCalendars:!m&&!h&&b===C,isAttendeeCalendarMissing:!m&&v===C,fetchSuggestedTimes:x}}var eg2=a("nnQC");let eg3="sA0fJe",eg5=new n_.Ay("huddles"),SuggestedTimeChip=({slot:e,timezone:t,isSelected:a,onSelect:n,checkedCount:i})=>{let s=(0,aY.d4)(p_.Q),r=(0,to.useCallback)(()=>n(e.start),[n,e.start]),o=(0,egX.A)(e.start,"{time}",{timezone:t}),l=i-e.busyDays.length,d=s?eg5.t("{time} · {freeCount} of {checkedCount}",{time:o,freeCount:l,checkedCount:i,__react:!0}):
 channel_details.f030c3d: 1 hour
 channel_details.878b234: <b>Something went wrong.</b> Sorry about that — please try again later, and contact Slack if this problem persists.
 channel_details.ab78f16: <link>Learn more</link>
@@ -9080,7 +9081,6 @@ enterprise_dashboard.e9b450d: Done
 enterprise_dashboard.58a219d: Done configuring settings in the other tab? Refresh to continue.
 enterprise_dashboard.84add5b: Email
 enterprise_dashboard.82eaed3: Email verified. This app is now ready to use.
-enterprise_dashboard.89d10cd: End date
 enterprise_dashboard.d61fd15: Enter the domain you want to connect. Everyone with an email address on this domain will get access.
 enterprise_dashboard.4fd4631: Enterprise Search
 enterprise_dashboard.c756f6a: Everyone
@@ -9346,6 +9346,7 @@ express_templates.18e03e2: Channels
 express_templates.c9e000c: Configuration Requested
 express_templates.e9b450d: Done
 express_templates.f672104: Emoji reactions
+express_templates.f4e73c2: Form Preview
 express_templates.f9a7172: Form Responses
 express_templates.6f091e5: Form questions
 express_templates.f16d095: Give Feedback
@@ -11009,7 +11010,6 @@ huddles.b68734c: Added
 huddles.3aa5426: Added to channel
 huddles.47b4492: After 1 minute
 huddles.f2c786e: After 30 seconds
-huddles.8c96af0: After a number of huddles
 huddles.5ce2e6f: Agent
 huddles.64acf7e: Agents
 huddles.6a72085: All
@@ -11150,7 +11150,6 @@ huddles.f4f4473: Disabled
 huddles.70afe9e: Dismiss
 huddles.dc8f3ed: Display as…
 huddles.8a7e323: Do you want people to see and hear you?
-huddles.69f96c8: Does not repeat
 huddles.b352a36: Dolphin
 huddles.e9b450d: Done
 huddles.c97501d: Don’t ask me again
@@ -11169,13 +11168,10 @@ huddles.8f25a85: Effects
 huddles.f059377: Email unavailable. Enter their email to invite them.
 huddles.d9b6d60: Enable mic in browser address bar
 huddles.8e03c97: Enable noise suppression
-huddles.89d10cd: End date
 huddles.cd7800d: End time
 huddles.91856dc: Ends
 huddles.52599ee: Enter new topic
-huddles.e0fe406: Every 2 weeks on {weekday}
 huddles.3b2eb51: Every day
-huddles.bf58ac4: Every week on {weekday}
 huddles.2232117: Every weekday (Monday to Friday)
 huddles.26918a3: Everyone in this huddle will see the same theme.
 huddles.74eba76: Everyone in {channelDisplayName} will have access to the notes and transcript.
@@ -11418,7 +11414,6 @@ huddles.2b08798: Number of huddles
 huddles.9ce3bd4: OK
 huddles.6c3a72e: Office
 huddles.e0049a6: On
-huddles.62d53b7: On a date
 huddles.acd844a: On mobile
 huddles.b067a90: Once it joins, {agentName} can:
 huddles.fb8f00c: Once your request has been approved, you can join the huddle
@@ -11880,7 +11875,6 @@ huddles.f088f0b: {count, plural, =1 {Someone is already in the huddle.} other {T
 huddles.5815b45: {count, plural, =1 {Starts in {minutes} min} other {Starts in {minutes} mins}}
 huddles.5f3fd97: {count, plural, =1 {This person is not a member} other {These people are not members}} of {channelName}
 huddles.ae6f20f: {countdown}, {action}
-huddles.d380281: {count} huddles
 huddles.a6becaa: {count} {count, plural, =1 {invitee} other {invitees}}
 huddles.0f124ce: {emoji} Bring external meetings into Slack
 huddles.1a92611: {emoji} Meet with anyone, right in Slack
@@ -11898,8 +11892,6 @@ huddles.a7ea830: {hours}h {minutes}m
 huddles.af6fe33: {huddleTopic} happened
 huddles.6dd3e64: {huddleTopic} happened, but no one joined
 huddles.e60ab3f: {huddleTopic} is happening
-huddles.33a4f5a: {interval, plural, =1 {Every day} other {Every # days}}
-huddles.c5de781: {interval, plural, =1 {Every week} other {Every # weeks}}
 huddles.4335f31: {inviteSenderMemberName} and {numRemaining, plural, =1 {{numRemaining} other} other {{numRemaining} others}}
 huddles.e8203c1: {inviteSenderMemberName} and {otherMemberName}
 huddles.e608790: {inviteSenderMemberName} in {channelName}
@@ -13135,6 +13127,7 @@ lists.0ae3704: Has new comment
 lists.67f9949: Has {replyCount, plural, =1 {# comment} other {# comments}}
 lists.2dd297c: Hidden Fields
 lists.5b3268c: Hidden fields
+lists.994b0b1: Hidden fields will not appear in form
 lists.d26e808: Hidden: {count}
 lists.97a6379: Hide archived items
 lists.08c1e02: Hide field
@@ -13690,6 +13683,7 @@ lists.125d4b2: {count, plural, =1 {View {count} comment} other {View {count} com
 lists.53a45e4: {count} {count, plural, =1 {item} other {items}}
 lists.110b060: {count} {count, plural, one {item} other {items}} updated
 lists.870984d: {date} at {time}
+lists.c51d5fc: {disallowedFieldCount, plural, =1 {# field is} other {# fields are}} not supported: {names}. Unsupported fields will not be available in the form.
 lists.424a8a7: {emojiName}, {voteCount} {voteCount, plural, =1 {vote} other {votes}}
 lists.32a4f40: {emojiRating} out of {maxEmoji} {emojiName}
 lists.863ed03: {emoji}
@@ -15090,7 +15084,6 @@ modernselling.2e01970: Add individually
 modernselling.d37992a: Add leads with Slackbot
 modernselling.0a6b5a8: Add metric
 modernselling.c7afdd6: Add missing details
-modernselling.002a248: Add new field?
 modernselling.a201440: Add option
 modernselling.f6b9f96: Add people by CSV file
 modernselling.5525beb: Add people individually
@@ -15127,7 +15120,6 @@ modernselling.2683787: Already added
 modernselling.2b95a16: Already configured object
 modernselling.57ca532: Already has access
 modernselling.43dc853: Amount
-modernselling.8830044: Amount cannot be updated because one or more products is assigned. Edit this opportunity in Salesforce to change products or update quantities.
 modernselling.e0663c2: Amount changed
 modernselling.f5f05be: An error occurred. Please try again in a few minutes, or contact your admin.
 modernselling.926b382: An import is already in progress. Please wait for it to complete before starting another. <a>Upload another file</a>
@@ -15331,7 +15323,6 @@ modernselling.b74bdee: Finish
 modernselling.957b5cb: Follow opportunities through the sales cycle
 modernselling.d78b8dc: Follow up with leads and track deals without leaving Slack
 modernselling.6de58d3: For more fields, you’ll be able to use them in advanced options or in Workflow Builder when configuring notifications.
-modernselling.041a5de: Format
 modernselling.ba4e722: Forward
 modernselling.b28dca9: Forward notification
 modernselling.6fa8226: Forward record update
@@ -15639,6 +15630,7 @@ modernselling.383de66: Reapply
 modernselling.8d357ac: Recipient types
 modernselling.78cbf8e: Recipients
 modernselling.1c54132: Record
+modernselling.e51c552: Records
 modernselling.56e3bad: Refresh
 modernselling.e260210: Refresh connection
 modernselling.4dd6936: Refresh the connection with this Salesforce org by logging in with your account.
@@ -15728,6 +15720,7 @@ modernselling.5d6776c: Search for any type of record
 modernselling.408336c: Search for objects
 modernselling.7371956: Search for stages
 modernselling.6876c5c: Search for users
+modernselling.01e34bd: Search reference values
 modernselling.f2846ee: Search reports
 modernselling.ecc65d1: Search results ({numSearchResultsFormatted})
 modernselling.7502ae4: Search values
@@ -15750,10 +15743,8 @@ modernselling.7ab41f2: Select an integration for {orgName}
 modernselling.205941a: Select an opportunity object first to start mapping opportunity fields.
 modernselling.8aa2111: Select field…
 modernselling.1862e58: Select member
-modernselling.766c0fe: Select number format
 modernselling.1489f2b: Select one or more
 modernselling.c576593: Select operator…
-modernselling.8ea0c22: Select text format
 modernselling.3c8d4c6: Select user profile
 modernselling.349ac8f: Select…
 modernselling.9bc2575: Send
@@ -15852,7 +15843,6 @@ modernselling.9e695ae: Syncing from {orgName}…
 modernselling.621ffb5: Take a Tour
 modernselling.1ad607f: Take a quick survey (4 questions)
 modernselling.b0a8b77: The entry you are trying to update has changed.
-modernselling.f7830c0: The field will be visible to everyone with access to the list.
 modernselling.eff3735: The first row of your file should be column names. Be sure to include "Last Name" and "Company".
 modernselling.710078a: The first row of your file should be column names. Be sure to include "Last Name".
 modernselling.c3ed1e3: The imported file exceeds the maximum allowed size of {maxImportFileSizeInMb}MB. <a>Upload another file</a>
@@ -25381,6 +25371,7 @@ slackforce.7c101fb: Add sales data from outside Slack
 slackforce.70af8a4: Add to Section
 slackforce.30001db: Add to Sidebar
 slackforce.eec8273: Add your own sales data
+slackforce.cfdca78: Add {subject} Manually
 slackforce.9c3c6d3: Agenda menu
 slackforce.d154e4e: All Accounts
 slackforce.1f48daa: All Contacts
@@ -25451,6 +25442,7 @@ slackforce.222e058: Contact an admin to make changes.
 slackforce.e8c84ed: Contact your admin if you continue to see this error.
 slackforce.cceed25: Contact · New
 slackforce.b0dd615: Contacts
+slackforce.3a9c265: Contacts won’t get invited to your Slack workspace or be notified that they’ve been added to your list.
 slackforce.2e02623: Continue
 slackforce.959a0cf: Continue to setup
 slackforce.bc0deaf: Contract review
@@ -25481,12 +25473,15 @@ slackforce.729ef7a: Couldn’t load your tasks.
 slackforce.f5ed2fb: Couldn’t mark task complete. Try again.
 slackforce.8c15a6e: Couldn’t mark {title} as done. Try again.
 slackforce.3f4bfac: Couldn’t reopen task. Try again.
+slackforce.16d4ff2: Create accounts for current and future customers so your team can collaborate on sales, service and more.
 slackforce.21eebd0: Create records based on conversations found in Slack or any connected calendars and inboxes.
 slackforce.ff2eb17: Create records based on messages found in Slack or any connected calendars and inboxes.
 slackforce.9a5823c: Create records for more of your customers so you can manage your whole pipeline.
 slackforce.8387245: Create records from spreadsheets, notes, emails, or anything you want to share.
 slackforce.3cde32a: Create with Slackbot
 slackforce.320201f: Create your own sales report
+slackforce.6e1068a: Create {accounts} for current and future customers so your team can collaborate on sales, service and more.
+slackforce.d8e6819: Create {subject}
 slackforce.9800ee7: Customize CRM
 slackforce.7a15ca5: Customize CRM sections
 slackforce.c884c05: Customize your CRM
@@ -25562,6 +25557,7 @@ slackforce.65808bb: Filters won’t be saved right now
 slackforce.306e04d: Find your Salesforce records
 slackforce.9df7624: Finish setting up Slack CRM
 slackforce.909e0ec: Focus on taking action on opportunity
+slackforce.63b2476: Focus on taking action on {opportunities}
 slackforce.6f6d204: For help, contact your Salesforce admin.
 slackforce.7e13d94: For you
 slackforce.7f0ffe9: For your team
@@ -25578,6 +25574,7 @@ slackforce.72be152: Get an overview of how to manage sales and more in Slack CRM
 slackforce.dddc8be: Get prepped for a customer meeting, with a detailed agenda, talking points and more.
 slackforce.90e40d5: Get started
 slackforce.493e1f5: Get started with contacts
+slackforce.c710d96: Get started with {contacts}
 slackforce.eabe0b4: Give every object a singular and plural name to save.
 slackforce.8d31273: Give it another try
 slackforce.f89510a: Give me a preview of Slackbot’s sales capabilities using the {skillName} skill
@@ -25655,6 +25652,7 @@ slackforce.b4f57cd: Move up
 slackforce.799cfe4: Name this stage
 slackforce.3a7087e: Negotiate
 slackforce.6403f2b: New
+slackforce.1d19564: New Account
 slackforce.bd7dda4: New Business
 slackforce.21e06b2: New Email
 slackforce.cc3dbd4: New Task
@@ -25932,6 +25930,7 @@ slackforce.eb05f65: Toggle {workflowTitle} notifications
 slackforce.f520bc9: Top of mind
 slackforce.ab7d7d7: Track the follow-ups, next steps and tasks that need doing to move your sales cycle forward.
 slackforce.7940363: Track your customer accounts together
+slackforce.9408da9: Track your {accounts} together
 slackforce.cef2fe0: Try Again
 slackforce.d552af5: Try a pipeline update
 slackforce.042c862: Try again
@@ -25972,6 +25971,7 @@ slackforce.6376b00: View all in Salesforce
 slackforce.2973507: View contacts
 slackforce.4669d8b: View in Salesforce
 slackforce.225220d: View paused workflows
+slackforce.83ade30: View {contacts}
 slackforce.fec9183: Viewing this list is limited in Slack
 slackforce.3091c84: Voice
 slackforce.ac0584a: Voice calls
@@ -26012,6 +26012,7 @@ slackforce.4f00632: Your current stages are still loading.
 slackforce.1dd9776: Your email may have been sent. Check your Gmail Sent folder before trying again.
 slackforce.f1e299c: Your emails are being logged.
 slackforce.ef96871: Your lead statuses need updating before you can save. Fix them in Edit Sales Tracker.
+slackforce.5afebe5: Your list of {contacts} is ready to go.
 slackforce.223336f: Your opportunity stages
 slackforce.f5709b3: Your tasks will show up here as soon as setup finishes. It usually takes a few moments.
 slackforce.267dc60: Your team has a Salesforce integration to make viewing data and updating info easier without leaving Slack.
@@ -26030,6 +26031,7 @@ slackforce.c13fe09: to {to}
 slackforce.7e82e52: {accountName} - New Business
 slackforce.50c8361: {attachmentCount, plural, =1 {# file} other {# files}}
 slackforce.324794f: {attachmentCount, plural, =1 {Toggle file} other {Toggle # files}}
+slackforce.be2b7ea: {contacts} won’t get invited to your Slack workspace or be notified that they’ve been added to your list.
 slackforce.6a1e97c: {count, plural, =1 {# suggestion} other {# suggestions}}
 slackforce.30eade9: {currentStep} of {totalSteps}
 slackforce.8e101a3: {filterCount} applied
@@ -26037,6 +26039,7 @@ slackforce.3986905: {from} → {to}
 slackforce.b8c6f91: {label} (opens in new tab)
 slackforce.784c365: {label}, read only
 slackforce.6e0a2c6: {numEmails, plural, =1 {# email} other {# emails}} • Last reply sent {date}
+slackforce.0238bfe: {opportunities} help you prioritize potential sales and move them through your sales process.
 slackforce.ce9711e: {ownerName} is already the owner
 slackforce.f0986ff: {sortCount} applied
 slackforce.94f48fa: {standard} ({current})
@@ -28961,7 +28964,6 @@ work-objects.106821c: Editing {title}
 work-objects.09ba557: Email Address
 work-objects.d6a1465: Email Details
 work-objects.d37cad6: Email {name}
-work-objects.89d10cd: End date
 work-objects.2a275b6: Error saving to fields
 work-objects.8d98467: Exclude apps, bots, and workflows
 work-objects.cbf8fe6: Exclude automations
