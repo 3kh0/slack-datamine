@@ -3578,7 +3578,6 @@ browsers.bd3d2ce: Bring your team members into Slack to start working better tog
 browsers.e2d397a: Canvases
 browsers.6dac438: Canvases and Documents
 browsers.381c4bf: Clear Filters
-browsers.c2db1e0: Close filters
 browsers.e86dc23: Collect and share information with a canvas, or track your next project in a list.
 browsers.2a60704: Collect, share information, and track your next project with a canvas
 browsers.9bbbe36: Collect, share information, and track your next project with a list
@@ -3598,7 +3597,6 @@ browsers.4735583: Emails
 browsers.330047f: Expand Search
 browsers.1bcce3a: Fewest members
 browsers.d7decf1: Filter
-browsers.72fad09: Filter options are open
 browsers.6f13fff: Filter results have been updated
 browsers.2f668da: Filter, {filterCount} {filterCount, plural, =1 {filter} other {filters}} applied
 browsers.96e5782: Filters
@@ -4997,6 +4995,7 @@ channel_details_browse_apps.a76c52a: Search the app directory
 channel_details_browse_apps.a558cc3: Something went wrong loading apps.
 channel_details_browse_apps.042c862: Try again
 channel_details_browse_apps.cca4a0d: {appName} icon
+channel_details_custom_mcp.bcf3ee0: :t.id},messageMentionToText=(e,t,{convertUnknownSlugToUrl:n,slugFormat:a})=>{let r="channelId"in t?t.channelId:t.channel_id,i="messageTs"in t?t.messageTs:t.message_ts,{label:s,isDisabled:o}=(0,h.Q)(e,{channelId:r,messageTs:i,fetchIfMissing:!1});return n&&t.url&&o?t.url:slugToText(a,s,t.url)},workflowMentionToText=(e,t,{slugFormat:n})=>{let a="functionTriggerId"in t?t.functionTriggerId:t.function_trigger_id,{label:r}=(0,f.q)(e,{functionTriggerId:a,text:t.text||""});return slugToText(n,r,t.url)},attachmentMentionToText=(e,t)=>{let{label:n}=(0,d.g)(e,{element:t});return n}}),"x/Lf":(function(e,t,n){"use strict";n.d(t,{ax:()=>convertBlocksToPlainText,nF:()=>convertMessageToPlainText});var a=n("K5IA"),r=n("JR9E"),i=n("dzOz"),s=n("zKmq"),o=n("CX15"),l=n("C91c"),d=n("LX2e");let isConciseOrMessageSummary=e=>"concise"===e||"message_summary"===e;var c=n("hGED"),u=n("lEU6"),m=n("9XUE"),p=n("2LYo"),h=n("TT24"),f=n("6mBs"),g=n("Zsr8"),_=n("lPs2"),y=n("Tnf3"),A=n("T+0a"),b=n("QNM1"),S=n("ismi"),v=n("xQxj"),w=n("PQ9v"),T=n("RLBt"),E=n("x/y0"),I=n("rvR7"),k=n("4c5v"),C=n("87X/"),R=n("n8+Y"),D=n("VCA+"),M=n("YWUj"),O=n("MvZg"),N=n("eOHx"),F=n("vQBd"),L=n("QgsJ"),P=n("A+jj"),x=n("Fwy8"),U=n("112T"),B=n("2x8n"),j=n("ALx3"),H=n("gDvt"),W=n("naFs"),V=n("9Ele");function convertNumberToLetterIncrement(e){if(e<=0)return"";let t="",n=e;for(;n>0;)t=String.fromCharCode(97+(n-=1)%26)+t,n=Math.floor(n/26);return t}let q=["","c","cc","ccc","cd","d","dc","dcc","dccc","cm","","x","xx","xxx","xl","l","lx","lxx","lxxx","xc","","i","ii","iii","iv","v","vi","vii","viii","ix"];function convertNumberToRomanNumeral(e){if(e<=0)return"";let t=e.toString().split(""),n="";for(let e=2;e>=0;e--)n=(q[parseInt(t.pop()||"0",10)+10*e]||"")+n;return Array(parseInt(t.join("")||"0",10)+1).join("m")+n}var G=n("KxmZ");let K=new l.Ay("block_kit");function getUnorderedListCharacter({indent:e}){return(0,c.A)(e)&&e%3!=0?e%3==1?"◦":e%3==2?"■":"•":"•"}function getOrderedListCharacter({indent:e,incr:t}){return(0,c.A)(e)&&e%3!=0?e%3==1?convertNumberToLetterIncrement(t):e%3==2?convertNumberToRomanNumeral(t):t:t}function maybeGroupEmojies(e){return(0,h.h)((0,u.m)(e))}function convertPreformattedToPlainText(e,t,n){return t.includes(
 channel_details_custom_mcp.0e7137d: A JSONPath expression, such as $.id, is required for the account identifier.
 channel_details_custom_mcp.ed5ecc1: A limit has been reached. Waiting a moment before trying again is recommended.
 channel_details_custom_mcp.d26042c: A valid https:// authorization URL is required.
@@ -18750,7 +18749,6 @@ quip_collab.7aa1583: canvas
 quip_collab.e6d38f9: canvas citation
 quip_collab.fbe7d7b: channel
 quip_collab.14e1083: citation
-quip_collab.5ff5d33: create a list
 quip_collab.49f033e: date button
 quip_collab.aa1f83f: date button with reminder set
 quip_collab.f1c573b: date button with reminder set for {reminder_text}
@@ -20515,8 +20513,6 @@ setup_page.d3c7a81: Accepting invitation to {channelName}
 setup_page.b8c4689: Accepting invitation…
 setup_page.61cc55a: Add
 setup_page.67b2f98: Add a photo
-setup_page.e9e7205: Add another
-setup_page.0dbec83: Add another email
 setup_page.b9b41b0: Add channels
 setup_page.ebe5599: Add coworker by email
 setup_page.d919c44: Add team logo
@@ -20555,8 +20551,6 @@ setup_page.d42293f: Couldn’t send an invitation to {email}.
 setup_page.61eafdf: Couldn’t send invitations to {emailOne} and {emailTwo}.
 setup_page.6f3c48d: Couldn’t send invitations to {emails}, and {remainingEmailsNum, plural, =1{# other} other{# others}}.
 setup_page.d56f703: Creating your workspace…
-setup_page.b7403ed: Data storage region
-setup_page.a986560: Default region
 setup_page.e7596a0: Direct messages
 setup_page.91ea4d3: Dismiss message suggestions
 setup_page.3456bcb: Do later
@@ -20566,7 +20560,6 @@ setup_page.8ef203b: Draft a message, without distractions
 setup_page.21e21c6: Duplicate email
 setup_page.c033a1c: Edit Photo
 setup_page.aaf87fe: Education
-setup_page.84add5b: Email
 setup_page.19fce65: Email template
 setup_page.0cf1da7: Enter email addresses, Example: {email1}, {email2}
 setup_page.5c4c2f1: Enter your full name
@@ -20625,7 +20618,6 @@ setup_page.10edcb1: No matches found - Try using their email instead
 setup_page.5f5c438: No, thanks
 setup_page.67c4d05: Not applicable
 setup_page.9ce3bd4: OK
-setup_page.a094a45: On Free Slack plans, Customer Data older than one year may be deleted on a rolling basis. Should a Free team with Customer Data stored in the selected region be inactive for more than a year, the entire workspace may be deleted and/or new activity be ineligible for storage in the selected Data Residency Region.
 setup_page.fbaebd9: Onboarding welcome illustration
 setup_page.5aa6f9c: Once admins from your organization and {invitingTeam} review this invitation, you’ll be added to <strong>{channelName}</strong>.
 setup_page.7631b14: Only me
@@ -20678,7 +20670,6 @@ setup_page.bb12e8a: Threads
 setup_page.47f64cb: To get started you can only select 10 external people. Don’t worry, you can always start conversations with more people later on!
 setup_page.ec8a40b: To get started you can only select 15 people. Don’t worry, you can always start conversations with more people later on!
 setup_page.e2a9858: To really get a feel for Slack — and to see all the ways it can simplify your team’s work — you’ll need a few coworkers here.
-setup_page.6dbfde6: To the extent Customer enables external shared channels (including Slack Connect), certain Customer Data submitted to an external channel may be stored and processed outside of the Data Residency Region, as more fully described in the Help Center. Customer further acknowledges and agrees that once Customer submits Customer Data for storage in the Data Residency Region, such Customer Data will remain in the Data Residency Region during the subscription term and the term of any replacement or renewal of the Services, and that Slack does not currently offer services or support to migrate Customer Data from the Data Residency Region to another geographic location.
 setup_page.4fa8cc8: Tools
 setup_page.624fb21: Try again.
 setup_page.6150d37: Typically this takes around <strong>10 to 15 minutes</strong> — or about how long you need to make a decent sandwich.
@@ -20704,7 +20695,6 @@ setup_page.46bfc6e: Write a message
 setup_page.0ff7c5a: You can’t invite yourself
 setup_page.6c9ebb6: Your Slack workspace is ready to go {sparklesEmoji}
 setup_page.23caa8f: Your data is protected in every region. Choose where you want messages, files, searches, and certain other types of data to be stored at rest.
-setup_page.e4da3d8: Your data will be stored in: <flag>US</flag>
 setup_page.1449bff: Your file doesn’t seem to be an image. Try again?
 setup_page.ab42293: Your name
 setup_page.cf29b4a: Your profile photo
@@ -21940,6 +21930,7 @@ singer.3b4556f: Allow Slack in System Settings, then try again.
 singer.df7a666: Allow Slack to use the microphone in System Settings, then try again.
 singer.bf8f964: Allow microphone
 singer.77c7b49: Allowed
+singer.e2dcd0b: Also reported by {names}
 singer.6eea457: An action may or may not have finished. Check the website before continuing. Slackbot won’t try again on its own.
 singer.c36b29c: An admin turned off transcription for this workspace, so Slackbot can’t take meeting notes.
 singer.f11e5dc: An admin turned off transcription for {workspace}, so Slackbot can’t take meeting notes.
@@ -21952,6 +21943,7 @@ singer.4cda7d3: Anything Slackbot already changed stays changed. An action in pr
 singer.fc4a695: App
 singer.7b2c7f1: Approve
 singer.54a5817: Approve Plan
+singer.105328b: Approve plan
 singer.41b81eb: Approved
 singer.089661a: Approved, go ahead.
 singer.d9a3685: Apps
@@ -22067,9 +22059,12 @@ singer.eb9f4e4: Check your mic, or stop and try again.
 singer.ccdc6ae: Check your microphone
 singer.802cc3c: Checking for your note.
 singer.098eddc: Checking for your note…
+singer.69aba24: Checks failed
 singer.0b92124: Checks failing
+singer.3097054: Checks passed
 singer.5cf20eb: Checks passing
 singer.1d2b5b2: Checks running
+singer.b750554: Checks {done} of {total}
 singer.72cad85: Choose Attach to use this window.
 singer.69dfe44: Choose Slackbot or a coding agent as you ask. Tasks keep going in your task stack.
 singer.d2d135c: Choose a skill, then add your context.
@@ -22160,6 +22155,7 @@ singer.517b3bf: Couldn’t open that item. Try again.
 singer.e1f58c2: Couldn’t open this activity. Try again.
 singer.a3b9990: Couldn’t open this conversation
 singer.9e20b19: Couldn’t open this reply. Dismiss the update to get back to Slackbot.
+singer.1efcfee: Couldn’t reach the agent. Try again.
 singer.24d6da6: Couldn’t request a retry.
 singer.c5ae6ab: Couldn’t run that command. Your draft is saved here.
 singer.d92b74e: Couldn’t save · open the canvas to edit
@@ -22350,6 +22346,7 @@ singer.e3b55e3: In the summary. Older unread messages aren’t included.
 singer.9359a2b: In this channel
 singer.b136609: Invite
 singer.d98add1: Invite people to your huddle
+singer.3326258: Invited guest
 singer.7573b84: Invited member
 singer.e727da6: It may still be on.
 singer.ecdda59: Item
@@ -22513,10 +22510,12 @@ singer.e4cc33d: New Meeting
 singer.e176200: New Slackbot conversation
 singer.10d95f6: New activity lands here when it arrives.
 singer.0eb6323: New activity will show up here.
+singer.3cb7ea0: New file
 singer.1ed2e7b: New message
 singer.6d86712: New messages
 singer.3bbfb55: New personal best.
 singer.17b2b83: New task
+singer.db9365b: News stories
 singer.bc98198: Next
 singer.38f859d: Next day
 singer.5500eef: Next step
@@ -22602,6 +22601,7 @@ singer.0671514: Open Thread
 singer.c7f5871: Open Transcript
 singer.5e59500: Open canvas
 singer.ed441ab: Open channel
+singer.fdee0b0: Open for review
 singer.a70ff38: Open in Salesforce
 singer.6fa88ea: Open in Singer
 singer.92df56b: Open in Singer.
@@ -22939,8 +22939,10 @@ singer.80c5e79: Stop Task
 singer.901fca9: Stop and Make Notes
 singer.962101f: Stop and hide
 singer.ee0d9dc: Stop recording
+singer.1b8a9b0: Stop request expired. Say <b>“{phrase}”</b> to ask again.
 singer.68a76b5: Stop response
 singer.8eb277d: Stop talking
+singer.2a6b619: Stop task?
 singer.01ca109: Stop this task?
 singer.51e9111: Stopped
 singer.2c856a9: Stopped at the 2-hour limit. Creating notes.
@@ -23066,6 +23068,7 @@ singer.eed023d: Use My Mic Only
 singer.b75e1f6: Use This Huddle
 singer.3bb3465: Use a Screenshot Instead
 singer.352af95: Use the arrow keys to move between items, and Enter to ask about one.
+singer.17ecaa3: Use the arrow keys to move through the values.
 singer.1ec22fa: Use this huddle
 singer.9c7b544: User group
 singer.944b88d: VIP
@@ -23093,6 +23096,7 @@ singer.cda41b4: Voice input isn’t available. Try again.
 singer.a86dd4a: Voice with Slackbot
 singer.0ab6291: Wait until the message editor is ready to quote a message.
 singer.33d3063: Waiting
+singer.7f56473: Waiting for <b>“{phrase}”</b>
 singer.9afc81c: Waiting for an update
 singer.069b0a3: Waiting for confirmation
 singer.02c7b60: Want help in meetings and other apps?
@@ -23126,11 +23130,13 @@ singer.fe0710a: Wrap-ups
 singer.5397e05: Yes
 singer.da24830: Yesterday
 singer.905cb32: You
+singer.5434201: You asked
 singer.cc39c6a: You can read the reply in your conversation after the intro.
 singer.8e7d0d0: You can’t send messages here. Open in Slack to check access.
 singer.3d1eb4c: You can’t view this file here.
 singer.384d50c: You don’t have access
 singer.cb8caea: You look nice today
+singer.ac7281a: You said <b>“{words}”</b>
 singer.21a293b: Your Slack assistant, right on your desktop. Let’s take it for a spin.
 singer.ab7c906: Your Slackbot shortcut opens the message box with the cursor in it. Turn off to bring Singer up without taking focus.
 singer.35a1c83: Your VIPs in Slack will appear here.
@@ -23181,12 +23187,15 @@ singer.b82b40b: chart
 singer.9ea336d: ends {time}
 singer.e820952: fn + left ⌘
 singer.4798363: fn + right ⌘
+singer.64292b1: group
 singer.a7f8e7c: just now
 singer.c9bc849: now
 singer.b6a61f6: replied to a thread
+singer.ca29f29: someone
 singer.f06013c: the agent
 singer.2dac81d: tomorrow
 singer.8af56de: you
+singer.c81ffaf: {agent} is working. Singer stays quiet until you ask.
 singer.fa6600e: {agent} isn’t installed in this workspace. Your words stay here.
 singer.f3cbd42: {agent} needs you on {task}.
 singer.d61cb30: {check} failed
@@ -23223,6 +23232,7 @@ singer.b1603e9: {minutes}m
 singer.f776ba3: {name}, {when}: {text}
 singer.340a84f: {pixels}px
 singer.bd51187: {score, plural, one {# point} other {# points}}
+singer.a22da57: {status} until {date}
 singer.08e906b: {task} shipped.
 singer.8a6ac33: {task}, {state}.
 singer.8d3026c: {timeRange} · {provider}
@@ -27326,6 +27336,7 @@ team.5301648: Edit
 team.b3a4c2e: Edit Header Section
 team.a9414b4: Edit Settings
 team.195fa87: Give me my daily briefing
+team.3326258: Invited guest
 team.7573b84: Invited member
 team.18f46b2: Join Channel
 team.33ce417: Loading…
