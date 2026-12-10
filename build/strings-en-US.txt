@@ -1840,6 +1840,9 @@ all_company_name_templates.6d14409: Record a short video clip
 all_company_name_templates.9179f01: Share announcements and updates about company news, upcoming events, or teammates who deserve some kudos. ⭐
 all_company_name_templates.1738800: View company handbook
 all_company_name_templates.076e7df: Woman waving hello
+all_unreads.b12f8fb: <b>Enter</b> <enter-icon></enter-icon> to show
+all_unreads.a1c8f7b: <b>Return</b> <enter-icon></enter-icon> to show
+all_unreads.9cbef42: <span className="p-unreads_view__header__kb_instructions">Press <key>Esc</key> to </span><button>Mark as Read</button>
 all_unreads.e23fa97: All Unreads, sorted alphabetically
 all_unreads.4b6406a: All Unreads, sorted by newest channel
 all_unreads.25d826b: All Unreads, sorted by oldest channel
@@ -1878,6 +1881,7 @@ all_unreads.f71edd8: Lovely!
 all_unreads.65a3041: Mark All Messages Read
 all_unreads.6d86712: New messages
 all_unreads.52786e4: Newest to oldest
+all_unreads.fd57716: No more unread messages. All clear.
 all_unreads.5d3fbc4: No more unreads in {sectionName}.
 all_unreads.99159ae: Nothing left to read in {sectionName}.
 all_unreads.7632e6f: Oldest to newest
@@ -1911,6 +1915,7 @@ all_unreads.e53ff6d: View Activity
 all_unreads.bbec120: View All Direct Messages
 all_unreads.5273312: View All Threads
 all_unreads.bca70bf: What’s next?
+all_unreads.0438a86: You marked all your conversations as read.
 all_unreads.939d59e: You’re all caught up on {sectionName}!
 all_unreads.98ba79a: You’re all done with {sectionName}.
 all_unreads.8542e4b: You’re caught up on what matters
@@ -1930,9 +1935,11 @@ all_unreads.f28b595: {mentionCount, plural, =1 {# unread mention} other {# unrea
 all_unreads.05d24b0: {messageCount, plural, =1 {# message} other {# messages}}
 all_unreads.762eca0: {messageCount, plural, =1 {# message} other {# messages}} marked read
 all_unreads.d6cbd6f: {messageCount, plural, =1 {# message} other {# messages}}, {mentionCount, plural, =1 {# mention} other {# mentions}}
+all_unreads.5479294: {messageCount, plural, =1 {#+ message} other {#+ messages}}
 all_unreads.93b7dab: {messageCount, plural, =1 {#+ message} other {#+ messages}}, {mentionCount, plural, =1 {# mention} other {# mentions}}
 all_unreads.3a29c72: {messageCount} new {messageCount, plural, =1 {message} other {messages}}
 all_unreads.f4fd910: {newUnreadMsgCount, plural, =1 {# new message} other {# new messages}}
+all_unreads.f4ebe85: {totalUnreads, plural, =1 {# New Message} other {# New Messages} }
 answer_comparison.3da4745: Skip
 answer_comparison.9a3ea05: Something went wrong. Please try again.
 answer_comparison.2dacf65: Submit
@@ -5251,6 +5258,7 @@ channel_invite.b4fdc42: No channels found
 channel_invite.10edcb1: No matches found - Try using their email instead
 channel_invite.95debae: No one found matching {query}
 channel_invite.b1e5359: Not Now
+channel_invite.2be1980: Not in any channels yet
 channel_invite.c70ce08: Not in this workspace
 channel_invite.9ce3bd4: OK
 channel_invite.3e8c297: Only a Workspace Admin can add {name} into new channels.
@@ -5413,7 +5421,6 @@ channel_sidebar.94bc95f: <strong>{channelEntity} muted until tomorrow.</strong>
 channel_sidebar.5d2d5e7: <strong>{channelEntity} muted.</strong>
 channel_sidebar.bca9ce0: @you
 channel_sidebar.c11adfd: @you, @channel, @here
-channel_sidebar.677490c: A new section for {channelSectionName}
 channel_sidebar.fd2e1d1: A section made for you
 channel_sidebar.61cc55a: Add
 channel_sidebar.1248403: Add apps
@@ -5518,7 +5525,6 @@ channel_sidebar.d5c5f1d: Everything else that’s unread
 channel_sidebar.dd85482: Failed to send message
 channel_sidebar.05821d7: Failed to update your pinned conversations.
 channel_sidebar.ae31ad5: Featured
-channel_sidebar.215455e: Feel free to move things around to your liking. We love an organized sidebar.
 channel_sidebar.6ce6c51: Files
 channel_sidebar.05b0a6c: Files and canvases you opened lately
 channel_sidebar.4781eeb: Filter by name…
@@ -5537,7 +5543,6 @@ channel_sidebar.07c2964: Google Drive
 channel_sidebar.729b913: Google Sheets
 channel_sidebar.3dc2425: Google Slides
 channel_sidebar.c8a4874: Got It
-channel_sidebar.5b8027f: Got it
 channel_sidebar.d24cd01: Group message
 channel_sidebar.93b497f: Head here if you want to add other sections, leave inactive channels, or otherwise clean things up.
 channel_sidebar.81bbdb0: Head to preferences to edit defaults.
@@ -6065,6 +6070,7 @@ checklist_block.0ae1254: Remove {item}
 checklist_block.56a2285: Saving…
 checklist_block.09ca55c: Share
 checklist_block.a2620ef: Share checklist…
+checklist_block.4c852b2: Show less
 checklist_block.25911d4: Show more
 checklist_block.46e39f6: Something went wrong, try again
 checklist_block.453c1a1: This field cannot be edited
@@ -9122,7 +9128,6 @@ enterprise_dashboard.6b32985: Last 30 days
 enterprise_dashboard.df833fe: Last 7 days
 enterprise_dashboard.0a5c36e: Launch a Teams video call from Slack
 enterprise_dashboard.824d76b: Learn more
-enterprise_dashboard.2a5c6a3: Learn more.
 enterprise_dashboard.875b2da: Leave some space around your icon.
 enterprise_dashboard.ceeaa74: Limited
 enterprise_dashboard.5b4b0b6: Limited - Anyone who can view record
@@ -9483,7 +9488,6 @@ file.140b367: Add to-do
 file.263194b: Added <b>{fileName}</b> as a <link>tab</link>
 file.9e7cd80: Adding <b>{fileName}</b> as a <link>tab</link>…
 file.310efbc: Ask Slackbot
-file.59b5d4d: Ask Slackbot about {fileTitle}
 file.430dc9d: Bookmark to channel
 file.4f32719: Canvas options
 file.dcf0784: Card options
@@ -9648,6 +9652,7 @@ file.f334cf9: View transcript
 file.89a286c: Workflow options
 file.870984d: {date} at {time}
 file.26d4d69: {name} (you)
+file.6c2a2fd: {title} deleted.
 file.7cbc1b0: ⌘ Click
 file.362e018: ⌘ Opt Click
 file-collection.50d6325: A-Z
@@ -16283,6 +16288,14 @@ mrkdwn-channel-tab.264057b: Archived channel
 mrkdwn-channel-tab.49bcd35: Code channel
 mrkdwn-channel-tab.dcfabac: Private channel
 mrkdwn-channel-tab.bf5e905: {tabLabel} in {channelName}
+ms.4a2c5c1: <div>Last updated less than a minute ago…</div><a>Load new messages</a>
+ms.9c9b2e5: <div>Last updated {timeAgo}…</div><a>Load new messages</a>
+ms.8f0c462: Last updated less than a minute ago… Press Cmd + F6 to navigate to the status banner and click load new messages
+ms.0bc3ee8: Last updated less than a minute ago… Press Ctrl + F6 to navigate to the status banner and click load new messages
+ms.e465820: Last updated less than a minute ago… Press F6 to navigate to the status banner and click load new messages
+ms.ba11cb4: Last updated {timeAgo}… Press Cmd + F6 to navigate to the status banner and click load new messages
+ms.012b80a: Last updated {timeAgo}… Press Ctrl + F6 to navigate to the status banner and click load new messages
+ms.686458c: Last updated {timeAgo}… Press F6 to navigate to the status banner and click load new messages
 msg_edit.e823671: After sending a message, you have a few moments to cancel it. This will delete your original message and drop it back in the composer for you. <link>Learn more</link>
 msg_edit.175c51d: Are you sure you want to delete this comment? This cannot be undone.
 msg_edit.1baf624: Are you sure you want to delete this conversation? This cannot be undone.
@@ -21683,7 +21696,6 @@ shortcuts_gallery.fc6556a: Unpublished
 shortcuts_gallery.66e6595: Use template
 shortcuts_gallery.2874ab0: View template
 shortcuts_gallery.3ac2826: Webhook
-shortcuts_gallery.0d832a3: Workflow integrations have moved to Slack administration tools. Manage them there. {learnMoreLink}
 shortcuts_gallery.50bf981: Workflow results
 shortcuts_gallery.4e7ffe4: Workflow templates results
 shortcuts_gallery.825ce9e: Workflows
