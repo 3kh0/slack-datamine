@@ -4070,6 +4070,7 @@ channel-sidebar-unread-threads.eb19cc4: {count, plural, =1 {# mention in this ca
 channel-sidebar-unread-threads.12f139d: {count, plural, =1 {# mention} other {# mentions}}
 channel-sidebar-unread-threads.009e1a4: {count, plural, =1 {# mention} other {# mentions}} in this section
 channel-sidebar-unread-threads.aac8075: {count, plural, =1 {# message} other {# messages}}
+channel-sidebar-unread-threads.e9acfc4: {count, plural, =1 {# thread} other {# threads}}
 channel-sidebar-unread-threads.0473ea8: {count, plural, =1 {# unread thread} other {# unread threads}}
 channel-sidebar-unread-threads.da1ced3: {mentionCount, plural, =1 {# mention} other {# mentions}} and {threadCount, plural, =1 {# unread thread} other {# unread threads}}
 channel-threads-prototype.bbfa773: Close
@@ -4999,7 +5000,6 @@ channel_details_browse_apps.a76c52a: Search the app directory
 channel_details_browse_apps.a558cc3: Something went wrong loading apps.
 channel_details_browse_apps.042c862: Try again
 channel_details_browse_apps.cca4a0d: {appName} icon
-channel_details_custom_mcp.bcf3ee0: :t.id},messageMentionToText=(e,t,{convertUnknownSlugToUrl:n,slugFormat:a})=>{let r="channelId"in t?t.channelId:t.channel_id,i="messageTs"in t?t.messageTs:t.message_ts,{label:s,isDisabled:o}=(0,h.Q)(e,{channelId:r,messageTs:i,fetchIfMissing:!1});return n&&t.url&&o?t.url:slugToText(a,s,t.url)},workflowMentionToText=(e,t,{slugFormat:n})=>{let a="functionTriggerId"in t?t.functionTriggerId:t.function_trigger_id,{label:r}=(0,f.q)(e,{functionTriggerId:a,text:t.text||""});return slugToText(n,r,t.url)},attachmentMentionToText=(e,t)=>{let{label:n}=(0,d.g)(e,{element:t});return n}}),"x/Lf":(function(e,t,n){"use strict";n.d(t,{ax:()=>convertBlocksToPlainText,nF:()=>convertMessageToPlainText});var a=n("K5IA"),r=n("JR9E"),i=n("dzOz"),s=n("zKmq"),o=n("CX15"),l=n("C91c"),d=n("LX2e");let isConciseOrMessageSummary=e=>"concise"===e||"message_summary"===e;var c=n("hGED"),u=n("lEU6"),m=n("9XUE"),p=n("2LYo"),h=n("TT24"),f=n("6mBs"),g=n("Zsr8"),_=n("lPs2"),y=n("Tnf3"),A=n("T+0a"),b=n("QNM1"),S=n("ismi"),v=n("xQxj"),w=n("PQ9v"),T=n("RLBt"),E=n("x/y0"),I=n("rvR7"),k=n("4c5v"),C=n("87X/"),R=n("n8+Y"),D=n("VCA+"),M=n("YWUj"),O=n("MvZg"),N=n("eOHx"),F=n("vQBd"),L=n("QgsJ"),P=n("A+jj"),x=n("Fwy8"),U=n("112T"),B=n("2x8n"),j=n("ALx3"),H=n("gDvt"),W=n("naFs"),V=n("9Ele");function convertNumberToLetterIncrement(e){if(e<=0)return"";let t="",n=e;for(;n>0;)t=String.fromCharCode(97+(n-=1)%26)+t,n=Math.floor(n/26);return t}let q=["","c","cc","ccc","cd","d","dc","dcc","dccc","cm","","x","xx","xxx","xl","l","lx","lxx","lxxx","xc","","i","ii","iii","iv","v","vi","vii","viii","ix"];function convertNumberToRomanNumeral(e){if(e<=0)return"";let t=e.toString().split(""),n="";for(let e=2;e>=0;e--)n=(q[parseInt(t.pop()||"0",10)+10*e]||"")+n;return Array(parseInt(t.join("")||"0",10)+1).join("m")+n}var G=n("KxmZ");let K=new l.Ay("block_kit");function getUnorderedListCharacter({indent:e}){return(0,c.A)(e)&&e%3!=0?e%3==1?"◦":e%3==2?"■":"•":"•"}function getOrderedListCharacter({indent:e,incr:t}){return(0,c.A)(e)&&e%3!=0?e%3==1?convertNumberToLetterIncrement(t):e%3==2?convertNumberToRomanNumeral(t):t:t}function maybeGroupEmojies(e){return(0,h.h)((0,u.m)(e))}function convertPreformattedToPlainText(e,t,n){return t.includes(
 channel_details_custom_mcp.0e7137d: A JSONPath expression, such as $.id, is required for the account identifier.
 channel_details_custom_mcp.0547c4b: A client ID is required.
 channel_details_custom_mcp.59491d6: A client secret is required.
@@ -5681,7 +5681,6 @@ channel_sidebar.7654001: Removed {entityLabel} {entityType} from {channelSection
 channel_sidebar.d0c625b: Removed {item} from {section}.
 channel_sidebar.71c287d: Removed {numChannels, plural, =1{conversation} other {# conversations}} from {channelSection}.
 channel_sidebar.a0a74e2: Removed {numEntities, plural, =1{entity} other {# entities}} from {channelSection}.
-channel_sidebar.b9b51f6: Renamed to {channelSection}.
 channel_sidebar.c1ad1c4: Reset section
 channel_sidebar.4a197b0: Reset section changes
 channel_sidebar.299ef4a: Reset to Defaults
@@ -14042,6 +14041,8 @@ menu.c0774ce: Browse apps
 menu.2190a3b: Browse channels
 menu.124c499: Browse external connections
 menu.524932e: Browse files
+menu.057d9b3: By most recent
+menu.d3a672b: By most recent (Default)
 menu.7bd6043: Canvas details
 menu.c1ecc60: Change to a private channel
 menu.c24b99e: Channel details
@@ -17277,6 +17278,7 @@ prefs.5fda23d: Author
 prefs.bcdf308: Automatically read new messages in the current conversation
 prefs.20ec7e3: A–Z
 prefs.f03b60f: Beta
+prefs.057d9b3: By most recent
 prefs.3284641: Can be reordered, but not turned off.
 prefs.77dfd21: Cancel
 prefs.4a5c25d: Capture is turned off by admin
@@ -22739,7 +22741,6 @@ singer.d4ee688: Review in Conversation
 singer.86a9586: Review requested
 singer.6481492: Review your message in Slack to finish sending.
 singer.9cb5732: Rocks ahead. Probably.
-singer.b1b3926: Run
 singer.73989d9: Running
 singer.5f4b3e9: Salesforce
 singer.083d406: Sample desktop
@@ -26708,6 +26709,12 @@ surface-tab.92d41f5: Back to Current
 surface-tab.77dfd21: Cancel
 surface-tab.f96d6e8: Click to comment
 surface-tab.153d7a5: Comment
+surface-tab.fb2d626: Comment {pinNumber}
+surface-tab.9622baa: Comment {pinNumber} by {authorName}
+surface-tab.7ed7dd7: Comment {pinNumber} by {authorName}, no replies yet
+surface-tab.f8c06c6: Comment {pinNumber} by {authorName}, {replyCount, plural, =1 {# reply} other {# replies}}
+surface-tab.2cd8a19: Comment {pinNumber}, no replies yet
+surface-tab.b4056ba: Comment {pinNumber}, {replyCount, plural, =1 {# reply} other {# replies}}
 surface-tab.fce06e2: Comments
 surface-tab.8e3df45: Copied
 surface-tab.2f84eea: Copy link
@@ -26747,15 +26754,12 @@ surface-tab.8e9a775: Past version saved {dateTime}
 surface-tab.43ad838: Press Enter to comment.
 surface-tab.a618b4b: Query
 surface-tab.56e3bad: Refresh
-surface-tab.1c56849: Refresh {report} with the latest data and insights.
 surface-tab.d3f4cb8: Rename
 surface-tab.ceb1d6d: Rename dashboard
 surface-tab.fee5595: Rename report
 surface-tab.be97bcf: Renamed to {title}
 surface-tab.2db3986: Renamed to “{title}” by {name}
 surface-tab.02f5c8e: Report title
-surface-tab.b1b3926: Run
-surface-tab.26bb502: Run this skill?
 surface-tab.efc007a: Save
 surface-tab.cc1316d: Save Draft
 surface-tab.9bc2575: Send
@@ -26778,13 +26782,11 @@ surface-tab.d86b278: The refresh didn’t finish. The dashboard was last fully r
 surface-tab.cc402dc: This data source isn’t allowed in dashboards.
 surface-tab.84c3359: This data source’s tool isn’t available.
 surface-tab.983db17: This link can’t be opened from a dashboard.
-surface-tab.571bdd7: This will run “{name}” by {owner} in your Slackbot conversation.
 surface-tab.ae79ea1: To
 surface-tab.7939660: To-do
 surface-tab.2e71505: To-dos aren’t available for you yet.
 surface-tab.e5fd9aa: Unknown error
 surface-tab.07b032b: Unread
-surface-tab.9b229e0: Update this report on a schedule
 surface-tab.a239107: Versions
 surface-tab.41034b4: View drafts
 surface-tab.23a6732: View message
@@ -30214,7 +30216,6 @@ workflow_builder.e21466f: Route your workflow based on emoji reactions
 workflow_builder.bf9911c: Row order
 workflow_builder.52d0b35: Rows
 workflow_builder.34a0219: Rows (max {max})
-workflow_builder.b1b3926: Run
 workflow_builder.ee8c401: Run another workflow
 workflow_builder.6883bd0: Run once on first reaction
 workflow_builder.c240c10: Run when the message is about
@@ -31329,7 +31330,6 @@ workspace_apps_manage.7605fa0: Connect to Slack AI features through MCP servers
 workspace_apps_manage.9dfd396: Connect your Salesforce account to add this agent.
 workspace_apps_manage.ba35830: Connector
 workspace_apps_manage.2e02623: Continue
-workspace_apps_manage.fd6df2c: Continue to set it up from its Agent Card.
 workspace_apps_manage.2a20c75: Conversation
 workspace_apps_manage.8e3df45: Copied
 workspace_apps_manage.af74f7c: Copy
@@ -31484,6 +31484,7 @@ workspace_apps_manage.41c06c1: No one
 workspace_apps_manage.aaa612a: No one has signed in to this agent yet. Add it now?
 workspace_apps_manage.110c1a2: No sign-in
 workspace_apps_manage.93039e6: Not set
+workspace_apps_manage.36f4ee5: Not set yet. Say where the reply is under Advanced.
 workspace_apps_manage.ca6e642: Not the reply? Choose another part of the response
 workspace_apps_manage.3f54c59: Nothing asked Slack to sign in, so it sends messages without a key.
 workspace_apps_manage.0b6c2b6: Nothing was found at the address Slack sent the message to. Check the URL.
@@ -31566,6 +31567,8 @@ workspace_apps_manage.d00fb78: Sending the test message…
 workspace_apps_manage.5c27006: Sending your request…
 workspace_apps_manage.270fb97: Sends messages to
 workspace_apps_manage.bb64b90: Set up authentication
+workspace_apps_manage.cdd7bb2: Setup
+workspace_apps_manage.281a695: Setup steps
 workspace_apps_manage.e8f57e7: Show client secret
 workspace_apps_manage.d0cfe98: Show key
 workspace_apps_manage.044b852: Show password
@@ -31583,8 +31586,8 @@ workspace_apps_manage.5fda0fc: Slack AI changed the setup
 workspace_apps_manage.7a43377: Slack AI changed the setup.
 workspace_apps_manage.ca87818: Slack AI couldn’t work out the API this time. Add more detail and try again.
 workspace_apps_manage.8e36d6d: Slack AI drafted how to talk to the agent. Check the summary.
-workspace_apps_manage.363252f: Slack AI drafted this from the API’s description. Check it, then try the agent.
-workspace_apps_manage.82665b0: Slack AI drafted this from what you described. Check it, then try the agent.
+workspace_apps_manage.b6fa060: Slack AI drafted this from the API’s description. Check it and change what isn’t right.
+workspace_apps_manage.9b0e724: Slack AI drafted this from what you described. Check it and change what isn’t right.
 workspace_apps_manage.c6256c5: Slack AI is changing the setup to match it.
 workspace_apps_manage.b829f95: Slack AI is looking for a fix…
 workspace_apps_manage.fefb789: Slack AI is reading the description.
@@ -31606,11 +31609,12 @@ workspace_apps_manage.477abc6: Slack couldn’t reach the agent. Check that the 
 workspace_apps_manage.6150b6c: Slack couldn’t read anything at that link. Check that it opens without signing in.
 workspace_apps_manage.3c290ee: Slack couldn’t read its reply
 workspace_apps_manage.ed0672f: Slack couldn’t read this agent card. Check the JSON and try again.
+workspace_apps_manage.1c08dde: Slack couldn’t read this agent’s saved key. Go back to Sign in to replace it.
 workspace_apps_manage.ab4f105: Slack couldn’t work the API out from these docs on its own, and Slack AI isn’t available. Write the setup yourself.
 workspace_apps_manage.519ee35: Slack couldn’t work this API out on its own. Describe it or paste a link to its docs below, or write the setup yourself.
 workspace_apps_manage.9d8ffd0: Slack couldn’t work this API out on its own. Paste a link to its OpenAPI document below, or write the setup yourself.
 workspace_apps_manage.7de45aa: Slack drafted how to talk to the agent from the docs. Check the summary.
-workspace_apps_manage.9ce07d3: Slack drafted this from the API’s description. Check it, then try the agent.
+workspace_apps_manage.05ca0fa: Slack drafted this from the API’s description. Check it and change what isn’t right.
 workspace_apps_manage.7877378: Slack first talks to it when someone messages it and signs in. To check it now, paste an access token under Try the agent.
 workspace_apps_manage.02e9a21: Slack found a description of this API but couldn’t work it out on its own. It’s filled in below for Slack AI to read.
 workspace_apps_manage.3dcee4d: Slack found where people sign in: {host}.
@@ -31624,6 +31628,8 @@ workspace_apps_manage.a96e32e: Slack identifies this agent by these URLs:
 workspace_apps_manage.1a42740: Slack is reading the docs at the link.
 workspace_apps_manage.195e7a1: Slack keeps only the start of a long response, so it can’t list this one’s parts. Set where the reply is under Advanced, in response.text.
 workspace_apps_manage.b51b4de: Slack keeps what it signs in with encrypted and doesn’t show it, but you can replace it. To sign in another way, remove the agent and add it again.
+workspace_apps_manage.fa09e8a: Slack needs somewhere to send the thread ID. Add {threadId} to the URL, a header or the request under Advanced.
+workspace_apps_manage.e6f82b7: Slack needs to know where the session ID is in the agent’s reply. Set {path} under Advanced.
 workspace_apps_manage.7b55d10: Slack reached the agent
 workspace_apps_manage.b58f962: Slack read its reply
 workspace_apps_manage.49adf86: Slack read the docs and put their text in the box, so you can add detail and try again.
@@ -31632,6 +31638,7 @@ workspace_apps_manage.17c3430: Slack reads the reply once the agent answers
 workspace_apps_manage.7a94212: Slack registers itself
 workspace_apps_manage.5fb2b89: Slack sends messages to this URL. To connect to the agent at another domain, remove it and add it again.
 workspace_apps_manage.30ac05f: Slack sends messages without a key. Choose this only for an agent anyone can use.
+workspace_apps_manage.c8ea25a: Slack sends only the new message
 workspace_apps_manage.510ebda: Slack sends the earlier messages each time
 workspace_apps_manage.42944eb: Slack sends the same key with every message, so the agent sees one account.
 workspace_apps_manage.05df3c8: Slack sent the earlier messages with a follow-up
@@ -31639,7 +31646,7 @@ workspace_apps_manage.4c5a9ba: Slack sent the same conversation ID with a follow
 workspace_apps_manage.56b56ab: Slack signs in as an app
 workspace_apps_manage.ba416b2: Slack signs in as one account for everyone.
 workspace_apps_manage.6995157: Slack uses the new one once you save your changes.
-workspace_apps_manage.1932084: Slack worked this out from the agent’s API. Check it, then try the agent.
+workspace_apps_manage.3028362: Slack worked this out from the agent’s API. Check it and change what isn’t right.
 workspace_apps_manage.30d4b7c: Some of the channels for this app no longer exist or aren’t in your organization. Deny the request and ask for a new one with different channel limits.
 workspace_apps_manage.ecbeb10: Someone already asked for this agent, and an admin hasn’t decided yet.
 workspace_apps_manage.48f88ac: Something else
@@ -31673,9 +31680,10 @@ workspace_apps_manage.c824f05: The agent didn’t accept this key. Check the key
 workspace_apps_manage.45deb1f: The agent didn’t answer in time. Try again, or check that it’s running.
 workspace_apps_manage.e0111cf: The agent didn’t send back a session ID, so each message starts over
 workspace_apps_manage.8f183c4: The agent is limiting requests right now. Wait a moment, then try again.
+workspace_apps_manage.a5b94c3: The agent keeps a session (Slack saves its ID for each thread)
 workspace_apps_manage.536b4ba: The agent keeps a session, and Slack saves its ID for each thread
 workspace_apps_manage.a22cbc9: The agent kept its session for a follow-up
-workspace_apps_manage.2c9cf48: The agent publishes this for Slack. Check it, then try the agent.
+workspace_apps_manage.bee3de4: The agent publishes this for Slack. Check it and change what isn’t right.
 workspace_apps_manage.928515b: The agent rejected the credential. Check the header name and secret.
 workspace_apps_manage.e7b8014: The agent turned Slack’s sign-in away. Go back to Sign in to check the key and where it goes.
 workspace_apps_manage.de3e842: The agent turned the message away as too large.
@@ -31693,9 +31701,11 @@ workspace_apps_manage.ee39282: The credential header name or secret contains cha
 workspace_apps_manage.4a4ce8e: The domains this app has configured aren’t available, so they aren’t listed.
 workspace_apps_manage.0678063: The identity URL must be a valid HTTPS URL on the same domain as the authorization URL.
 workspace_apps_manage.c6786e9: The key or header name has characters that can’t be sent. Check for spaces or line breaks.
+workspace_apps_manage.31f6dfc: The request doesn’t include the earlier messages yet. Add {history} to it under Advanced, or choose “Slack sends only the new message” under Remembers.
+workspace_apps_manage.1ea400f: The request sends the earlier messages with {history}. To send only the new message, remove it from the request under Advanced.
+workspace_apps_manage.25447e4: The request sends the earlier messages with {messages}. To send only the new message, replace it with {message} under Advanced.
 workspace_apps_manage.ce3d7e1: The setup has problems Slack needs fixed before it can send a message.
 workspace_apps_manage.c342f81: The setup isn’t valid. Go back to Conversation to see what to fix.
-workspace_apps_manage.adfe3fa: The setup it publishes has mistakes you can fix in a later step. {next, select, conversation {Next, check how Slack talks to it and try it.} other {Next, choose how Slack signs in.}}
 workspace_apps_manage.20a0fd9: The sign-in server lets Slack set itself up, so there’s nothing to enter.
 workspace_apps_manage.a737c68: The test didn’t work. Check Details to see what happened.
 workspace_apps_manage.51d17d0: The token URL must be a valid HTTPS URL on the same domain as the authorization URL.
@@ -31766,9 +31776,6 @@ workspace_apps_manage.fd2139b: Why do you need it?
 workspace_apps_manage.02bd264: Why, or another way to get this workflow done
 workspace_apps_manage.75498a0: Why, or what you’d approve instead
 workspace_apps_manage.8b99735: Why, or which changes you’d accept
-workspace_apps_manage.9ffcd6e: With a key in the {header} header
-workspace_apps_manage.c1e6064: With a key, sent as a bearer token
-workspace_apps_manage.73b6584: Without signing in
 workspace_apps_manage.4d3d35e: Workflow Builder steps
 workspace_apps_manage.5499346: Workflow Builder steps & triggers
 workspace_apps_manage.205b456: Workspaces
@@ -31798,7 +31805,6 @@ workspace_apps_manage.3e2fe6a: {count, plural, =1 {# workspace} other {# workspa
 workspace_apps_manage.447703c: {name} is now disabled.
 workspace_apps_manage.6765d82: {name} replied: {reply}
 workspace_apps_manage.a0ec92d: {name} wasn’t fully removed. Remove it again to finish.
-workspace_apps_manage.8a94b95: {next, select, conversation {Next, check how Slack talks to it and try it.} other {Next, choose how Slack signs in.}}
 workspace_apps_manage.94b00fe: {permissionCount, plural, =1 {# permission} other {# permissions}} and {domainCount, plural, =1 {# MCP domain} other {# MCP domains}} already approved
 workspace_apps_manage.98acde6: {seconds, plural, =1 {# second} other {# seconds}}
 workspace_apps_manage.5129522: {shownText} and {remaining, plural, =1 {# other} other {# others}}
