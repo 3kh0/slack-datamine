@@ -90,7 +90,7 @@ $130K ARR with no owner, and 9 days since anyone touched it.
 &&e&&!xa.has(l)&&(xa.add(l),decideSpokenHandoff(i,e,void 0,isSingerCodingHandoffGoAheadWords(e)?
 ) are ignored.
 ) that performed expensive computation.
-))),e((0,eD.R3)(i)),e((0,eD.p4)(i?a:void 0)),s(i?
+))),e((0,eD.R3)(s)),e((0,eD.p4)(s?a:void 0)),i(s?
 ). If you meant to render a collection of children, use an array instead.
 )??new Set;S.current.clear(),S.current.set(o??
 )?l.makeImage(e.slice(8),new u.Ay(t,r,n,i),o?
@@ -106,7 +106,7 @@ $130K ARR with no owner, and 9 days since anyone touched it.
 ,onClick:x?w:void 0,onKeyDown:x?S:void 0,role:x?
 ,stateArg:null,context:new Context(a?
 ,teamId:n??void 0,responseType:s?.responseType??
-,threadTs:a||void 0,tsLink:s?
+,threadTs:a||void 0,tsLink:i?
 . Are you sure it was registered?
 . Skipping it!
 . To send only the new message, remove it from the request under Advanced.
@@ -159,6 +159,8 @@ A channel
 A channel shared with people from another company
 A channel where a team shares messages and files
 A channel with this name already exists. Please choose a different name.
+A client ID is required.
+A client secret is required.
 A coding agent works in its own code channel. Add one to this workspace to start.
 A collection must have a reference to the core
 A color string given in the format 
@@ -981,6 +983,7 @@ All messages older than 90 days will be hidden.
 All new messages
 All new messages, mentions or nothing
 All new posts
+All of the messages in this thread will get moved to the channel. Thread participants will be added to the channel if they are not already members.
 All of your saved items will be moved to your to-do list.
 All opportunities
 All organizations
@@ -3428,6 +3431,8 @@ Create a Workflow
 Create a canvas
 Create a channel
 Create a channel and provision a given solution
+Create a channel from this message
+Create a channel from this thread
 Create a code channel
 Create a code channel from thread
 Create a copy
@@ -3911,6 +3916,7 @@ Desktop below the legacy Slackbot mini min version; skipping
 Desktop notification shown
 Desktop notifications
 Desktop perf metrics collection failed
+Destination type
 Destroy local refinements
 Destroyed voice focus transformer
 Detach window
@@ -4720,6 +4726,7 @@ Error setting SlackCRM ACTIVE_EXPERIENCE
 Error setting preferred device labels in local storage
 Error setting preferred devices in local storage
 Error setting seen_onboarding_banner user pref
+Error sharing thread
 Error stopping background worker device during cleanup
 Error storing app stats in local Storage
 Error storing redux in local Storage
@@ -5165,6 +5172,7 @@ Failed to post comment
 Failed to prefetch Slack Scribe context during recording
 Failed to preload app DM
 Failed to preload app metadata; continuing navigation
+Failed to preload the huddle runtime for the prejoin:
 Failed to prepare draft for send
 Failed to prepare the next screen after saving an answer
 Failed to process the recording. Please try again.
@@ -5707,6 +5715,7 @@ Flash fired, red-eye reduction mode
 Flexbox Layout Container Section Handler
 Flexbox Layout Handler
 Flipped Triangle
+Flushing current window restoration data and ignoring all future saves due to app quit
 Fly with the Left and Right arrow keys. Press Space to blast, P to pause, or Escape to close.
 Focus Beats
 Focus areas cleared for the day
@@ -5805,6 +5814,7 @@ Forward workflow
 Forwarded message
 Forwarding email
 Forwarding redux payload to desktop
+Forwards a message to the selected destination
 Found a setup the agent publishes for Slack
 Found a sign-in server
 Found an A2A Agent Card
@@ -6766,6 +6776,7 @@ Initial save was disabled.
 Initialize Calendar Prefs On Mount
 Initialize Socket Manager instance
 Initialize or update the view local state
+Initialize or update the view local state based on a window id
 Initialized summary tracer for huddle
 Initializes channel browser filter
 Initializes people browser filter
@@ -7423,6 +7434,7 @@ Like your sidebar
 Liked what you saw?
 Likely error, unhandled 
 Limit sharing
+Limited Access Record Channel
 Limited access channel
 Limited offer
 Limited to #general channel only
@@ -8730,6 +8742,9 @@ Move tab down
 Move tab up
 Move the JP Pocket Guide V2 flow to a step
 Move them to
+Move this message
+Move this thread
+Move thread to a channel
 Move to Saved
 Move to To-dos
 Move to a channel
@@ -9090,7 +9105,6 @@ No apps are enabled for Slackbot in this channel yet.
 No apps are turned on for Slackbot in this channel yet.
 No apps available for your organization.
 No apps available yet.
-No apps found
 No apps here yet.
 No apps in this filter match your search.
 No apps match your search.
@@ -13041,6 +13055,7 @@ Sign-in hosts
 Sign-in needed
 Sign-in page hidden
 Signal to the desktop that all delegates are ready
+Signals that redux stores have been hydrated during boot
 Signature Success Plan
 Signing in to this agent needs an OAuth client entered by hand, which only an admin can do. Ask an admin to add it.
 Signing in to this agent needs an OAuth client entered by hand, which only an admin can do. Choose another way to sign in, or ask an admin to add it.
@@ -14297,6 +14312,7 @@ The first row of your file should be column names. Be sure to include
 The free plan keeps 10 apps. The rest get switched off.
 The future is yours.
 The handover doc now marks all seven agreements and says who holds the November 29 letter.
+The huddle SDK did not start, so the prejoin cannot complete
 The huddle has ended.
 The huddle language applies to AI notes, transcription and captions.
 The huddle language applies to transcription and captions.
@@ -14689,6 +14705,7 @@ This message has been deleted or does not exist.
 This message was deleted.
 This message was flagged for review by DLP scanning
 This message was removed.
+This message will be moved to the new channel.
 This might take a minute, but an organized list is worth it.
 This number is too large.
 This number is too small.
@@ -16886,6 +16903,7 @@ Your always on work assistant.
 Your answer is ready.
 Your app and operating system versions are no longer supported. Ask your admins for help getting up to date so you can get back to Slack.
 Your app and operating system versions are no longer supported. Update to the latest versions so you can get back to Slack.
+Your app was installed.
 Your approval request has been reviewed.
 Your approval request has been updated.
 Your archived items have been moved to 

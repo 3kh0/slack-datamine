@@ -4972,8 +4972,8 @@ channel_details_apps_tab.c7f73bb: Settings
 channel_details_apps_tab.db6d857: Settings for {appName}
 channel_details_apps_tab.8d886c0: Something went wrong
 channel_details_apps_tab.0ba628a: Try a different search term.
+channel_details_apps_tab.96bfef7: Your app was installed.
 channel_details_apps_tab.cca4a0d: {appName} icon
-channel_details_apps_tab.0b9c03d: {count, plural, =0 {No apps found} =1 {# app found} other {# apps found}}
 channel_details_apps_tab.96c0b7a: {serverName} icon
 channel_details_browse_apps.eccd674: Add an app to your workspace, then turn it on for Slackbot
 channel_details_browse_apps.b79a6a2: Available to install
@@ -4997,6 +4997,8 @@ channel_details_browse_apps.042c862: Try again
 channel_details_browse_apps.cca4a0d: {appName} icon
 channel_details_custom_mcp.bcf3ee0: :t.id},messageMentionToText=(e,t,{convertUnknownSlugToUrl:n,slugFormat:a})=>{let r="channelId"in t?t.channelId:t.channel_id,i="messageTs"in t?t.messageTs:t.message_ts,{label:s,isDisabled:o}=(0,h.Q)(e,{channelId:r,messageTs:i,fetchIfMissing:!1});return n&&t.url&&o?t.url:slugToText(a,s,t.url)},workflowMentionToText=(e,t,{slugFormat:n})=>{let a="functionTriggerId"in t?t.functionTriggerId:t.function_trigger_id,{label:r}=(0,f.q)(e,{functionTriggerId:a,text:t.text||""});return slugToText(n,r,t.url)},attachmentMentionToText=(e,t)=>{let{label:n}=(0,d.g)(e,{element:t});return n}}),"x/Lf":(function(e,t,n){"use strict";n.d(t,{ax:()=>convertBlocksToPlainText,nF:()=>convertMessageToPlainText});var a=n("K5IA"),r=n("JR9E"),i=n("dzOz"),s=n("zKmq"),o=n("CX15"),l=n("C91c"),d=n("LX2e");let isConciseOrMessageSummary=e=>"concise"===e||"message_summary"===e;var c=n("hGED"),u=n("lEU6"),m=n("9XUE"),p=n("2LYo"),h=n("TT24"),f=n("6mBs"),g=n("Zsr8"),_=n("lPs2"),y=n("Tnf3"),A=n("T+0a"),b=n("QNM1"),S=n("ismi"),v=n("xQxj"),w=n("PQ9v"),T=n("RLBt"),E=n("x/y0"),I=n("rvR7"),k=n("4c5v"),C=n("87X/"),R=n("n8+Y"),D=n("VCA+"),M=n("YWUj"),O=n("MvZg"),N=n("eOHx"),F=n("vQBd"),L=n("QgsJ"),P=n("A+jj"),x=n("Fwy8"),U=n("112T"),B=n("2x8n"),j=n("ALx3"),H=n("gDvt"),W=n("naFs"),V=n("9Ele");function convertNumberToLetterIncrement(e){if(e<=0)return"";let t="",n=e;for(;n>0;)t=String.fromCharCode(97+(n-=1)%26)+t,n=Math.floor(n/26);return t}let q=["","c","cc","ccc","cd","d","dc","dcc","dccc","cm","","x","xx","xxx","xl","l","lx","lxx","lxxx","xc","","i","ii","iii","iv","v","vi","vii","viii","ix"];function convertNumberToRomanNumeral(e){if(e<=0)return"";let t=e.toString().split(""),n="";for(let e=2;e>=0;e--)n=(q[parseInt(t.pop()||"0",10)+10*e]||"")+n;return Array(parseInt(t.join("")||"0",10)+1).join("m")+n}var G=n("KxmZ");let K=new l.Ay("block_kit");function getUnorderedListCharacter({indent:e}){return(0,c.A)(e)&&e%3!=0?e%3==1?"◦":e%3==2?"■":"•":"•"}function getOrderedListCharacter({indent:e,incr:t}){return(0,c.A)(e)&&e%3!=0?e%3==1?convertNumberToLetterIncrement(t):e%3==2?convertNumberToRomanNumeral(t):t:t}function maybeGroupEmojies(e){return(0,h.h)((0,u.m)(e))}function convertPreformattedToPlainText(e,t,n){return t.includes(
 channel_details_custom_mcp.0e7137d: A JSONPath expression, such as $.id, is required for the account identifier.
+channel_details_custom_mcp.0547c4b: A client ID is required.
+channel_details_custom_mcp.59491d6: A client secret is required.
 channel_details_custom_mcp.ed5ecc1: A limit has been reached. Waiting a moment before trying again is recommended.
 channel_details_custom_mcp.d26042c: A valid https:// authorization URL is required.
 channel_details_custom_mcp.765fded: A valid https:// identity URL is required.
@@ -7997,12 +7999,6 @@ deeplink_creator_onboarding.518858f: This channel is for everything {channelName
 deeplink_creator_onboarding.c48a1ab: Track and triage bugs
 deeplink_creator_onboarding.9a94131: Track sales deals
 deeplink_creator_onboarding.0db9d80: 👋 Welcome to the {channelName}
-depreactions_banners.fe40da6: This version of the app won’t be supported starting {date}. Ask your admins for help getting up to date. <HelpLink>Learn more</HelpLink>
-depreactions_banners.d4cfda8: This version of the app won’t be supported starting {date}. To continue using Slack, update to the latest version. <HelpLink>Update now</HelpLink>
-depreactions_banners.1c129e0: To keep your data safe and secure, we recommend updating your OS to meet <HelpLink>Slack’s system requirements</HelpLink> by {date}.
-depreactions_banners.d08fb57: To keep your data safe and secure, we recommend updating your OS to meet <HelpLink>Slack’s system requirements</HelpLink> by {date}. Contact your admins for more details.
-depreactions_banners.f70ec00: Your app and operating system versions won’t be supported starting {date}. Ask your admins for help getting up to date. <HelpLink>Learn more</HelpLink>
-depreactions_banners.1413d89: Your app and operating system versions won’t be supported starting {date}. Update them to continue using Slack without interruption. <HelpLink>Learn more</HelpLink>
 depreactions_modals.1e27c65: Get the Slack App
 depreactions_modals.378cbbf: Learn More
 depreactions_modals.490df2e: Skip for Now
@@ -9076,6 +9072,7 @@ enterprise_dashboard.e9b450d: Done
 enterprise_dashboard.58a219d: Done configuring settings in the other tab? Refresh to continue.
 enterprise_dashboard.84add5b: Email
 enterprise_dashboard.82eaed3: Email verified. This app is now ready to use.
+enterprise_dashboard.89d10cd: End date
 enterprise_dashboard.d61fd15: Enter the domain you want to connect. Everyone with an email address on this domain will get access.
 enterprise_dashboard.4fd4631: Enterprise Search
 enterprise_dashboard.c756f6a: Everyone
@@ -11004,6 +11001,7 @@ huddles.b68734c: Added
 huddles.3aa5426: Added to channel
 huddles.47b4492: After 1 minute
 huddles.f2c786e: After 30 seconds
+huddles.8c96af0: After a number of huddles
 huddles.5ce2e6f: Agent
 huddles.64acf7e: Agents
 huddles.6a72085: All
@@ -11144,6 +11142,7 @@ huddles.f4f4473: Disabled
 huddles.70afe9e: Dismiss
 huddles.dc8f3ed: Display as…
 huddles.8a7e323: Do you want people to see and hear you?
+huddles.69f96c8: Does not repeat
 huddles.b352a36: Dolphin
 huddles.e9b450d: Done
 huddles.c97501d: Don’t ask me again
@@ -11162,10 +11161,13 @@ huddles.8f25a85: Effects
 huddles.f059377: Email unavailable. Enter their email to invite them.
 huddles.d9b6d60: Enable mic in browser address bar
 huddles.8e03c97: Enable noise suppression
+huddles.89d10cd: End date
 huddles.cd7800d: End time
 huddles.91856dc: Ends
 huddles.52599ee: Enter new topic
+huddles.e0fe406: Every 2 weeks on {weekday}
 huddles.3b2eb51: Every day
+huddles.bf58ac4: Every week on {weekday}
 huddles.2232117: Every weekday (Monday to Friday)
 huddles.26918a3: Everyone in this huddle will see the same theme.
 huddles.74eba76: Everyone in {channelDisplayName} will have access to the notes and transcript.
@@ -11234,6 +11236,7 @@ huddles.10e0e8a: Hide yourself
 huddles.b1a5954: High
 huddles.70f8bb9: Home
 huddles.0234bb6: Host a team brainstorm from anywhere
+huddles.bd88489: How often
 huddles.1f29fd6: How was the audio and video?
 huddles.a0767c2: Huddle
 huddles.9bdf032: Huddle AI Notes
@@ -11256,6 +11259,7 @@ huddles.6fe65e8: Huddle preferences
 huddles.1b0f2b4: Huddle primary actions
 huddles.a46e780: Huddle request approved
 huddles.b48a76b: Huddle requests expire after {minutes, plural, =1 {# minute} other {# minutes}}.
+huddles.c5b6c3a: Huddle scheduled
 huddles.a548efe: Huddle secondary content
 huddles.e3e2f46: Huddle type
 huddles.e108c1d: Huddle window actions
@@ -11406,6 +11410,7 @@ huddles.2b08798: Number of huddles
 huddles.9ce3bd4: OK
 huddles.6c3a72e: Office
 huddles.e0049a6: On
+huddles.62d53b7: On a date
 huddles.acd844a: On mobile
 huddles.b067a90: Once it joins, {agentName} can:
 huddles.fb8f00c: Once your request has been approved, you can join the huddle
@@ -11867,6 +11872,7 @@ huddles.f088f0b: {count, plural, =1 {Someone is already in the huddle.} other {T
 huddles.5815b45: {count, plural, =1 {Starts in {minutes} min} other {Starts in {minutes} mins}}
 huddles.5f3fd97: {count, plural, =1 {This person is not a member} other {These people are not members}} of {channelName}
 huddles.ae6f20f: {countdown}, {action}
+huddles.d380281: {count} huddles
 huddles.a6becaa: {count} {count, plural, =1 {invitee} other {invitees}}
 huddles.0f124ce: {emoji} Bring external meetings into Slack
 huddles.1a92611: {emoji} Meet with anyone, right in Slack
@@ -11884,6 +11890,8 @@ huddles.a7ea830: {hours}h {minutes}m
 huddles.af6fe33: {huddleTopic} happened
 huddles.6dd3e64: {huddleTopic} happened, but no one joined
 huddles.e60ab3f: {huddleTopic} is happening
+huddles.33a4f5a: {interval, plural, =1 {Every day} other {Every # days}}
+huddles.c5de781: {interval, plural, =1 {Every week} other {Every # weeks}}
 huddles.4335f31: {inviteSenderMemberName} and {numRemaining, plural, =1 {{numRemaining} other} other {{numRemaining} others}}
 huddles.e8203c1: {inviteSenderMemberName} and {otherMemberName}
 huddles.e608790: {inviteSenderMemberName} in {channelName}
@@ -13745,6 +13753,7 @@ live_unfurling.7dc7934: Table preview
 live_unfurling.3ec1ae0: Template
 live_unfurling.b05d96b: Unknown file
 live_unfurling.ff3c42f: Your admins have turned off previews for this link, so it won’t unfurl.
+locked_threads.ca920d4: ),R=al.t(
 make_channel_manager_modal.77dfd21: Cancel
 make_channel_manager_modal.ccc2565: Make Channel Manager
 make_channel_manager_modal.bb2bbdc: Make {memberName} a Channel Manager of {channelName}?
@@ -14110,6 +14119,8 @@ menu.2831506: More conversations
 menu.86c0a35: More options
 menu.c27176b: Move channel
 menu.42283d9: Move conversation
+menu.909aba6: Move thread to a channel
+menu.8d560c0: Move to a channel
 menu.789a046: Move to a thread
 menu.2951b94: Move to new section
 menu.98d183e: Move to section
@@ -17050,7 +17061,6 @@ platform-admin.18001c5: Failed to save app access settings
 platform-admin.0940563: Filter by channel name
 platform-admin.90e40d5: Get started
 platform-admin.e2722c7: Get unlimited apps, including AI assistants
-platform-admin.4fa0338: If you don’t unpublish the workflow it will continue to run but it won’t appear in the workflows tab. Unpublishing will stop the workflow from running until you publish it again in workflow builder.
 platform-admin.6878f62: Learn how to get started connecting your IDP to Slack
 platform-admin.be5f086: Load More Channels
 platform-admin.61afdda: Loading channels
@@ -17070,8 +17080,6 @@ platform-admin.d3d93f1: No one can use the app.
 platform-admin.9bd7a98: Not seeing your workflows? Workflows are a paid feature, so all workflows have been unpublished. Upgrade to a paid plan to publish an unlimited number of workflows. <a>Upgrade Now</a>
 platform-admin.a7d83b8: Only specific channels
 platform-admin.031691a: Only specific people or groups
-platform-admin.ffb4cbc: Remove & Unpublish
-platform-admin.75c6b02: Remove Only
 platform-admin.aa2a08d: Restricted
 platform-admin.efc007a: Save
 platform-admin.943a4ee: Save anyway
@@ -17102,7 +17110,6 @@ platform-admin.abad5d1: Who can use {appName}?
 platform-admin.679a33a: With Slack Pro, you can install unlimited apps, including AI assistants. {bannerCta}
 platform-admin.f837044: With Slack’s Pro plan, you can effortlessly embed conversations with AI assistants.
 platform-admin.205b456: Workspaces
-platform-admin.4dc3277: Would you also like to unpublish?
 platform-admin.cec647d: You don’t have access to this page.
 platform-admin.2266fe4: You’re all caught up
 platform-admin.ba76df8: You’ve reached your limit of 10 installed apps. With Slack Pro, you can install unlimited apps including AI assistants. {bannerCta}
@@ -17124,9 +17131,7 @@ platform-admin.dc48661: {status, select, approved {{decider, select, you {Approv
 platform-admin.58f233d: {text}, opens in new window
 platform-admin.0edc8b1: {unresolvedCount, plural, =1 {# previously-configured channel couldn’t be loaded and will be removed if you save.} other {# previously-configured channels couldn’t be loaded and will be removed if you save.}}
 platform-admin.4b9addc: {usergroupCount, plural, =1 {# group} other {# groups}} and {userCount, plural, =1 {# person} other {# people}}
-platform-admin.1acd3e9: {workflowName} will be removed from all workspaces in your organization, and people won’t be able to use it anymore.
 platform-admin.2864df0: {workflow} has been removed from bookmarks
-platform-admin.50f51ff: {workflow} has been unpublished
 platform_ai.b7d1ca2: AI in Slack is still learning and might not always hit the mark <LearnMoreLink>Learn more</LearnMoreLink>
 platform_ai.6d73be4: About building workflows with AI
 platform_ai.a5bbeb0: Ask for meeting items and update a canvas
@@ -20854,10 +20859,6 @@ share-dialog.6632e5c: Add form
 share-dialog.c8fef35: Advanced Settings
 share-dialog.317baf9: All external people must already be in at least one channel together to share this file.
 share-dialog.d548369: Allow AI use
-share-dialog.40355b2: Allow access to this canvas for {destinationChannelOrMemberName}?
-share-dialog.29c8284: Allow access to this canvas for {memberCount, plural, =1 {{memberCount} person} other {{memberCount} people}} in {destinationChannelOrMemberName}?
-share-dialog.e25fcf6: Allow access to this canvas for {memberCount} people in {lock}{destinationChannelOrMemberName}?
-share-dialog.a27f1ef: Allowing access to the canvas along with forwarding the comment will help people better understand the context. As a reminder, make sure you’re not forwarding sensitive info before sending.
 share-dialog.a8982a2: Also share the {skillCount, plural, one {# skill} other {# skills}} inside with view access
 share-dialog.6aa4322: An email notification containing this message will be sent to {count, plural, =1 {# pending member} other {# pending members}} in {teamName}.
 share-dialog.285cc7f: An unknown error occurred.
@@ -20884,6 +20885,7 @@ share-dialog.39dcdaf: Canvas shared with {member_name}
 share-dialog.5e08acc: Canvas shared with {member_name} and {count, plural, =1 {# other} other {# others}}
 share-dialog.b5d9042: Canvases can be shared in a maximum of 1,000 conversations. Remove people or channels to share in new conversations.
 share-dialog.cf0b694: Can’t share message
+share-dialog.b20ab80: Can’t share thread
 share-dialog.c56e29e: Can’t upload file
 share-dialog.18e03e2: Channels
 share-dialog.75c5d94: Channels with access
@@ -20927,13 +20929,9 @@ share-dialog.518fd1c: Forward prompt
 share-dialog.3391576: Forward this comment
 share-dialog.8687121: Forward this message
 share-dialog.93d8d3b: Forward this private message
-share-dialog.d8d061c: Forward this to someone from {connectedTeamName}?
 share-dialog.bb344d9: Forward this to {destinationChannelOrMemberName}?
 share-dialog.6600666: Forward this to {memberCount, plural, =1 {{memberCount} person} other {{memberCount} people}} in {destinationChannelOrMemberName}?
-share-dialog.13fbfb2: Forward this to {memberCount, plural, =1 {{memberCount} person} other {{memberCount} people}}, including people from {remainingTeamsCount, plural, =0 {{connectedTeam1}} =1 {{connectedTeam1} and {connectedTeam2}} other {{connectedTeam1} and # other organizations}}?
 share-dialog.ad33a31: Forward this to {memberCount} people in {lock}{destinationChannelOrMemberName}?
-share-dialog.13a7861: Forward this to {memberCount} people, including people from {remainingTeamsCount, plural, =0 {{connectedTeam1}} =1 {{connectedTeam1} and {connectedTeam2}} other {{connectedTeam1} and # other organizations}}?
-share-dialog.61c99b0: Forwarding this message makes it available to more people
 share-dialog.74d687c: General access
 share-dialog.b96abc9: General access to this canvas
 share-dialog.9fbba2a: General access to this dashboard
@@ -20941,9 +20939,6 @@ share-dialog.6ebcb3e: General access to this folder
 share-dialog.7bb2aef: General access to this list
 share-dialog.47f25db: General access to this surface
 share-dialog.613f7dd: General access to this template
-share-dialog.7f5fae5: Heads up — only the comment will be shared. The owner of this canvas has limited sharing so only they’ll be able to grant access.
-share-dialog.c1227b2: Heads up — only the comment will be shared. Your admins have restricted canvas sharing, so you can only share with people in your workspace.
-share-dialog.e93d81f: Heads up — only the comment will be shared. {externalTeamName} owns this canvas, so only people from there can grant access.
 share-dialog.697211b: Here’s a shared section to keep all our channels organized.
 share-dialog.98f80be: If you change this channel’s access, your access will change to “Can comment”.
 share-dialog.001c92b: If you change this channel’s access, your access will change to “Can view”.
@@ -20974,6 +20969,7 @@ share-dialog.f4e1241: No items
 share-dialog.10edcb1: No matches found - Try using their email instead
 share-dialog.3348ca6: Nothing to show right now.
 share-dialog.a0d593a: Notify pending members
+share-dialog.9ce3bd4: OK
 share-dialog.b280216: On the free plan, Slack Connect DMs are currently limited to one-on-one conversations. Need to work as a team? <a>Learn more about Slack Connect channels</a>
 share-dialog.a77cef5: One or more organizations in this channel have turned off canvas sharing, so some people here won’t be able to view this canvas.
 share-dialog.06fcc8e: Only 9 people can be in a direct message.
@@ -21049,9 +21045,6 @@ share-dialog.eb29932: Share as prompt and include related skills
 share-dialog.cf664e6: Share entire thread
 share-dialog.0d56d2c: Share template
 share-dialog.838bed2: Share this canvas
-share-dialog.8229186: Share this canvas with someone from {connectedTeamName}?
-share-dialog.47eb6c9: Share this canvas with {memberCount, plural, =1 {{memberCount} person} other {{memberCount} people}}, including people from {remainingTeamsCount, plural, =0 {{connectedTeam1}} =1 {{connectedTeam1} and {connectedTeam2}} other {{connectedTeam1} and # other organizations}}?
-share-dialog.071a0c9: Share this canvas with {memberCount} people, including people from {remainingTeamsCount, plural, =0 {{connectedTeam1}} =1 {{connectedTeam1} and {connectedTeam2}} other {{connectedTeam1} and # other organizations}}?
 share-dialog.684ec39: Share this clip
 share-dialog.a7252ca: Share this dashboard
 share-dialog.79a66cc: Share this file
@@ -21089,6 +21082,7 @@ share-dialog.a0812cb: Template removed from <b>{section}</b> and access updated
 share-dialog.959a9bf: Templates can be shared in a maximum of 1,000 conversations. Remove people or channels to share in new conversations.
 share-dialog.c14e773: The message will only go to people already on Slack.
 share-dialog.724c120: The person you’re sharing this item with will have view access to the full list.
+share-dialog.2708f83: The thread couldn’t be shared.
 share-dialog.82c3ee3: There was a problem updating who can see the queries. Give it another try.
 share-dialog.a946d23: These accounts have been deactivated.
 share-dialog.9409e04: This account has been deactivated.
@@ -21172,16 +21166,15 @@ share-dialog.086aa2d: You’re about to forward a private message from <b>{sourc
 share-dialog.5a9781d: You’re about to forward a private message from <b>{sourceMemberName}</b> to someone from <b>{connectedTeamName}</b>. As a reminder, make sure you’re not forwarding sensitive info before sending.
 share-dialog.83af745: You’re about to forward a private message from <b>{sourceMemberName}</b> to this conversation with external people from {remainingTeamsCount, plural, =0 {<b>{connectedTeam1}</b>} =1 {<b>{connectedTeam1}</b> and <b>{connectedTeam2}</b>} other {<b>{connectedTeam1} and # other organizations</b>}}. As a reminder, make sure you’re not forwarding sensitive info before sending.
 share-dialog.a5d5b48: You’re about to forward a private message from <b>{sourceMemberName}</b>. As a reminder, make sure you’re not forwarding sensitive info before sending.
-share-dialog.7ca6882: You’re about to forward a private message from <b>{sourceMemberName}</b>. Make sure you’re not forwarding sensitive info before sending.
 share-dialog.c6537aa: You’re about to forward a private message to a private channel with external people from {remainingTeamsCount, plural, =0 {<b>{connectedTeam1}</b>} =1 {<b>{connectedTeam1}</b> and <b>{connectedTeam2}</b>} other {<b>{connectedTeam1} and # other organizations</b>}}. As a reminder, make sure you’re not forwarding sensitive info before sending.
 share-dialog.7bc58b6: You’re about to forward a private message to a public channel with external people from {remainingTeamsCount, plural, =0 {<b>{connectedTeam1}</b>} =1 {<b>{connectedTeam1}</b> and <b>{connectedTeam2}</b>} other {<b>{connectedTeam1} and # other organizations</b>}}. As a reminder, make sure you’re not forwarding sensitive info before sending.
 share-dialog.7fb5d3d: You’re about to forward a private message to a public channel. As a reminder, make sure you’re not forwarding sensitive info before sending.
 share-dialog.875ad5d: You’re about to forward a private message to someone from <b>{connectedTeamName}</b>. As a reminder, make sure you’re not forwarding sensitive info before sending.
 share-dialog.1f1972d: You’re about to forward a private message to this conversation with external people from {remainingTeamsCount, plural, =0 {<b>{connectedTeam1}</b>} =1 {<b>{connectedTeam1}</b> and <b>{connectedTeam2}</b>} other {<b>{connectedTeam1} and # other organizations</b>}}. As a reminder, make sure you’re not forwarding sensitive info before sending.
-share-dialog.158df6b: You’re about to forward a private message. As a reminder, Make sure you’re not forwarding sensitive info before sending.
 share-dialog.8ea9a02: You’re about to forward a private message. As a reminder, make sure you’re not forwarding sensitive info before sending.
-share-dialog.9075014: You’re about to forward this comment from a private conversation.
-share-dialog.4437b8d: You’re about to forward this comment.
+share-dialog.d3646ea: You’re about to forward a private thread{authorCount, plural, =0 {} other { started by <b>{authorName}</b>}}, including everyone’s replies, to people from {remainingTeamsCount, plural, =0 {<b>{firstConnectedTeamName}</b>} =1 {<b>{firstConnectedTeamName}</b> and <b>{secondConnectedTeamName}</b>} other {<b>{firstConnectedTeamName} and # other organizations</b>}}. As a reminder, make sure you’re not forwarding sensitive info before sending.
+share-dialog.aa07a5c: You’re about to forward a private thread{authorCount, plural, =0 {} other { started by <b>{authorName}</b>}}, including everyone’s replies, to someone from <b>{firstConnectedTeamName}</b>. As a reminder, make sure you’re not forwarding sensitive info before sending.
+share-dialog.a119ec7: You’re about to forward a private thread{authorCount, plural, =0 {} other { started by <b>{authorName}</b>}}, including everyone’s replies. As a reminder, make sure you’re not forwarding sensitive info before sending.
 share-dialog.3d8bd73: You’re about to forward this from a private conversation.
 share-dialog.e6c4bd4: You’re about to forward this to external people from {remainingTeamsCount, plural, =0 {<b>{connectedTeam1}</b>} =1 {<b>{connectedTeam1}</b> and <b>{connectedTeam2}</b>} other {<b>{connectedTeam1} and # other organizations</b>}}.
 share-dialog.f90453e: dashboard
@@ -21211,8 +21204,6 @@ share-dialog.3b2156f: {name}, and {people_count, plural, =1 {# other} other {# o
 share-dialog.7be448b: {numChannels} selected
 share-dialog.d2d4a3d: {otherTeamName}
 share-dialog.52bf519: {otherTeamName}, and {numOtherTeams} {numOtherTeams, plural, =1 {other team} other {other teams}}
-share-dialog.7423ce8: {paragraph1}<br></br><br></br>Anyone who can access <span className="bold">{destinationChannel}</span> will be able to view the message.
-share-dialog.f2e2869: {paragraph1}<br></br><br></br>Anyone who has access to <span className="bold">{destinationChannel}</span> or to the record in Salesforce will be able to view the message.
 share-dialog.73bd1f0: {teamName} owns this canvas so only people from that organization can grant others access.
 share-dialog.f03758e: {teamName} owns this list so only people from that organization can grant others access.
 share-dialog.ac4f7a0: {teamName} owns this template so only people from that organization can grant others access.
@@ -21874,7 +21865,6 @@ singer.4bba5a7: 15 minutes before
 singer.2046e49: 2 hours
 singer.31bbe88: 30 minutes
 singer.c777f20: 5 minutes before
-singer.15da568: :s.type,interactive:!1,children:(0,i.jsx)(ListSeparator,{})},n);if(
 singer.9db046b: A draft for {name}
 singer.085724b: A duck
 singer.ca76598: A head start for your next task
@@ -27490,9 +27480,11 @@ thinking_steps.e40b3d8: {title}
 thread-share.45cbe55: Thread in direct message
 thread-share.4aabda3: {replyCount, plural, one {# reply} other {# replies}}
 threads.7b918bf: 1 draft
+threads.7a21c21: A channel with this name already exists. Please choose a different name.
 threads.028f04b: Admin controls
 threads.6a72085: All
 threads.598f0ee: All Threads
+threads.efcf791: All of the messages in this thread will get moved to the channel. Thread participants will be added to the channel if they are not already members.
 threads.9d137c9: Allow replies for this thread
 threads.931020f: Also send as direct message
 threads.1b8994e: Also send to <span></span>
@@ -27502,6 +27494,7 @@ threads.dbe6908: Ask Slackbot anything — even about Today
 threads.fffbce7: Ask anything
 threads.1827bf8: Ask me anything about {name}
 threads.41d8a72: At the request of your administrator, file uploads have been disabled on this workspace.
+threads.b52b36b: Back
 threads.77dfd21: Cancel
 threads.fb8124c: Can’t share files
 threads.c56e29e: Can’t upload file
@@ -27510,7 +27503,13 @@ threads.2028d6b: Choose this if you’d like your reply to post in the main conv
 threads.0906f92: Close search
 threads.cbbebee: Continue workflow
 threads.7e9d089: Couldn’t load thread
+threads.9300e6f: Couldn’t move the message to a new channel. Try again in a bit.
+threads.fcd3e64: Couldn’t move the thread to a new channel. Try again in a bit.
 threads.94cd9dc: Couldn’t save the thread name. Try again.
+threads.6e157c5: Create
+threads.e23b218: Create a channel from this message
+threads.3ba829d: Create a channel from this thread
+threads.44e6ef4: Destination type
 threads.f79e1b5: Direct message with {count} others
 threads.281f84a: Edit thread name
 threads.70c9082: File sharing is turned off in external huddles.
@@ -27543,9 +27542,14 @@ threads.0a3ee60: Make threads easier to find. This will be visible to all partic
 threads.5339af6: Members will be able to reply and react
 threads.ebdc3ae: Message Slackbot
 threads.8d53e1f: Messages, replies, and reactions will be removed
+threads.2e02f21: Move this message
+threads.e92dfd2: Move this thread
 threads.9ef61f6: Name thread
 threads.6403f2b: New
+threads.0b4266c: New channel — create a new channel with the members of this thread
+threads.2d24f82: New channel — create a new channel with you as a member
 threads.79e5467: Newer result
+threads.bc98198: Next
 threads.b993b0c: No results
 threads.34c95d1: No unread messages
 threads.c4ec95f: Older result
@@ -27580,6 +27584,7 @@ threads.772a620: Tell Slackbot about yourself. It’ll tailor its answers to you
 threads.14291f4: Tend to your threads
 threads.675f633: That name can’t be used. Try a different one.
 threads.b959baf: That name is too long. Try a shorter one.
+threads.8d5a867: The channel name is invalid. Please choose a different name.
 threads.11316d6: The entire thread, including all replies and reactions, will not be visible to anyone in your organization. Proceed with caution, as this cannot be undone.
 threads.f634648: The thread will still be visible
 threads.100a84d: There’s a policy that doesn’t allow you to message this group.
@@ -27587,6 +27592,7 @@ threads.3c29e4f: There’s a policy that doesn’t allow you to message {memberN
 threads.be4fecf: These organizations are no longer connected.
 threads.4ef1114: This channel is no longer shared with your organization.
 threads.541cf3b: This conversation is for notifications only.
+threads.a08a02d: This message will be moved to the new channel.
 threads.7863f75: Thread
 threads.a36dbc7: Thread moderation
 threads.a28c060: Thread name
@@ -27616,6 +27622,7 @@ threads.c49a07d: When you turn replies off, new messages or emoji reactions can�
 threads.dd0b989: When you turn replies on, new messages or emoji reactions can be added to the thread. You can turn replies off at any time.
 threads.31c4d7c: When you’re ready, ask Slackbot to continue the workflow.
 threads.d3711d1: Workflow continued.
+threads.913709b: You can’t create a channel here right now. You may have reached the channel limit, or you don’t have permission to create channels.
 threads.5caecd4: You don’t have any threads with VIPs
 threads.ac0cc10: Your admins have disabled file upload in this Slack Connect conversation.
 threads.732f940: Your two organizations are no longer connected.
@@ -28950,6 +28957,7 @@ work-objects.106821c: Editing {title}
 work-objects.09ba557: Email Address
 work-objects.d6a1465: Email Details
 work-objects.d37cad6: Email {name}
+work-objects.89d10cd: End date
 work-objects.2a275b6: Error saving to fields
 work-objects.8d98467: Exclude apps, bots, and workflows
 work-objects.cbf8fe6: Exclude automations
@@ -31285,6 +31293,7 @@ workspace_apps_manage.77dfd21: Cancel
 workspace_apps_manage.84d8abf: Cancel Request
 workspace_apps_manage.84837a2: Cancel request
 workspace_apps_manage.30be2e3: Cancel request for {name}?
+workspace_apps_manage.9dd59ff: Canceling…
 workspace_apps_manage.256ad78: Can’t cancel this request.
 workspace_apps_manage.580796b: Can’t open this request here.
 workspace_apps_manage.2162fc3: Can’t reach an agent at this URL. Check the URL and try again.
@@ -31517,6 +31526,7 @@ workspace_apps_manage.6d7f186: Replace Password
 workspace_apps_manage.a55aa91: Replace key
 workspace_apps_manage.23063b5: Replace key for {name}
 workspace_apps_manage.966eaca: Request Anyway
+workspace_apps_manage.3745251: Request canceled
 workspace_apps_manage.55ad5df: Request for {appName} approved.
 workspace_apps_manage.f9c9d8c: Request for {appName} cancelled.
 workspace_apps_manage.72ef570: Request for {appName} denied.
