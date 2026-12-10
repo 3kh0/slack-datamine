@@ -81,6 +81,7 @@ ai.agents.channelAgent.configure: channel_id, custom_instructions, include_all_f
 ai.agents.channelAgent.getConfiguration: channel_id
 ai.alpha.agents.channels.list: cursor, include_closed, limit
 ai.alpha.agents.diveDeeper: channel, message_ts, thread_ts
+ai.alpha.agents.sessions.list: limit
 ai.alpha.agents.sessions.listForChannel: channel_id, cursor, limit
 ai.alpha.agents.stop: channel, message_ts, thread_ts
 ai.alpha.agents.threads.list: include_types, type
@@ -397,7 +398,6 @@ dnd.teamInfo: users
 drafts.bulkDelete: client_last_updated_ts, is_select_all
 drafts.create: attachments, blocks, client_msg_id, date_scheduled, date_stashed, destinations, file_ids, file_permissions, is_from_composer, skip_simple_array_serialization_in_get_form_data, unfurl
 drafts.delete: client_last_updated_ts, draft_id, skip_file_deletion
-drafts.info: draft_id
 drafts.list: is_active, limit
 drafts.listActive: limit, next_ts
 drafts.update: attachments, blocks, client_last_updated_ts, date_scheduled, date_stashed, destinations, draft_id, file_ids, file_permissions, is_from_composer, skip_simple_array_serialization_in_get_form_data, unfurl
