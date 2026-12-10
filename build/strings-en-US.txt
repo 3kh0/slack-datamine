@@ -14,11 +14,6 @@ a11y.9c274da: New external invitation, {date} at {time}: {message}
 a11y.2a789b9: New external invitation: {message}
 a11y.a48cb7b: New external invitation: {message} At {time}.
 a11y.e807692: New external invitation: {message} {date} at {time}.
-a11y.8f78fc4: New mention from {name} in {channelName}, at {time}: {message}
-a11y.0c93dae: New mention from {name} in {channelName}, {date} at {time}: {message}
-a11y.3ad2fd4: New mention from {name} in {channelName}: {message}
-a11y.e1d5058: New mention from {name} in {channelName}: {message} At {time}.
-a11y.5f25291: New mention from {name} in {channelName}: {message} {date} at {time}.
 a11y.1c45427: New, {name} app notification, at {time}: {message}
 a11y.c801429: New, {name} app notification, {date} at {time}: {message}
 a11y.f160cfd: New, {name} app notification: {message}
@@ -887,7 +882,6 @@ activity.ae7b3fb: Scheduled to reply in {location}
 activity.d17da5e: Scrolling for something you might have missed?
 activity.bce0641: Search
 activity.7087888: Search conversations
-activity.992188e: Search debug
 activity.d64ed64: Search pull requests
 activity.787447b: Search: {query}
 activity.aa9f072: See all your unreads in one place
@@ -951,7 +945,6 @@ activity.6ce08d6: To-dos
 activity.ecbef92: To: Thread in {recipient}
 activity.823919e: To: {recipient}
 activity.20550df: Toggle between dense and detailed layouts to review in bulk or dive into the specifics.
-activity.9d2d85e: Toggle between dense and detailed layouts to scan unread messages en masse or dive into the specifics.
 activity.3dc28d3: Toggle mention sub-filters
 activity.1948bf2: Tomorrow
 activity.d11556e: Turn off notifications for replies
@@ -5654,6 +5647,7 @@ channel_sidebar.e23fa2c: Open in floating window
 channel_sidebar.a75732d: Open in new window
 channel_sidebar.03a322d: Open in split view
 channel_sidebar.9ba0201: Open {agentName} on the side
+channel_sidebar.205d47a: Opening the channel…
 channel_sidebar.ca0401e: Other models to compare
 channel_sidebar.e0d1e21: Other unreads
 channel_sidebar.d613d88: PDF
@@ -8628,6 +8622,7 @@ emoji_keywords.356a192: 1
 emoji_keywords.b1d5781: 10
 emoji_keywords.310b86e: 100
 emoji_keywords.ac3478d: 5
+emoji_keywords.ff4a897: ;let LaterPeekView=()=>{let e=(0,b.A)(),t=(0,c.d4)(C.tj),a=(0,c.Z2)(k.ZT),r=(0,c.d4)(k.mD);(0,i.useEffect)(function(){t&&(0,f.Cz)(e)},[]);let s=t?r.todoUnfilteredCount??r.todoCount??a.length:r.uncompletedCount,l=(0,n.jsxs)(
 emoji_keywords.9113c6c: Georgia
 emoji_keywords.35ab1c3: Monaco
 emoji_keywords.35f0051: Montserrat
@@ -13395,6 +13390,7 @@ lists.3be626d: Remove to-do
 lists.ce6f28e: Remove {field}
 lists.12c60b4: Removes
 lists.b633aa5: Rename view
+lists.30a9acd: Replaces each item’s current values
 lists.7f16c8d: Reply in thread
 lists.1a07af9: Reply to {firstName}
 lists.c551b66: Report to Slack
@@ -20923,6 +20919,7 @@ share-dialog.fe25c54: A Workspace Owner has restricted the use of {keyword} mess
 share-dialog.e78c548: AI use
 share-dialog.aba007d: AI use & limit sharing
 share-dialog.2cdd20a: Access Level
+share-dialog.d09e56a: Add Form
 share-dialog.e3320c2: Add a message
 share-dialog.23c9aa1: Add a message, if you’d like.
 share-dialog.0f5b839: Add by channel
@@ -23663,7 +23660,6 @@ slack_connect.1055dea: Invitation no longer active
 slack_connect.9e0807e: Invitation not sent to
 slack_connect.614e86b: Invitation not yet sent to
 slack_connect.988ba74: Invitation sent
-slack_connect.edea330: Invitations to review
 slack_connect.2821ed1: Invite to DM
 slack_connect.8e710dc: Invited to
 slack_connect.65670d8: Invited to direct message:
@@ -23734,7 +23730,6 @@ slack_connect.69bd4ef: View
 slack_connect.efd8355: View All
 slack_connect.6a77416: View All Invitations
 slack_connect.23a6732: View message
-slack_connect.1345c48: View {count} more {count, plural, =1 {invitation} other {invitations}}
 slack_connect.dd90008: We noticed there are more Slack Connect channels in <strong>{remainingSuggestedWorkspacesCount, plural, =1 {# other workspace} other {# other workspaces}}</strong> than there are in this one. Do you want to add this channel to another workspace?
 slack_connect.6e288e7: We noticed there are more Slack Connect channels in your <strong>{suggestedWorkspaceName}</strong> workspace than there are in this one. Do you want to add this channel there instead?
 slack_connect.03b6629: Which workspace should this channel live in?
@@ -24191,7 +24186,6 @@ slack_first_crm.8d60834: Copy forwarding email
 slack_first_crm.d6b45b1: Couldn’t verify email
 slack_first_crm.0e738ec: Create Webhook
 slack_first_crm.ccae248: Create a sales enablement hub
-slack_first_crm.3f20694: Create a web form at any time by clicking on the channel name and opening the Integrations tab.
 slack_first_crm.cfc0611: Create new key
 slack_first_crm.f6678d8: Creating integration
 slack_first_crm.70afe9e: Dismiss
@@ -24210,7 +24204,6 @@ slack_first_crm.031efe8: Enter a valid secret key.
 slack_first_crm.f83312e: Example request copied to clipboard.
 slack_first_crm.001ee79: Failed to update reCAPTCHA setting. Please try again.
 slack_first_crm.f08ab39: Field name
-slack_first_crm.47bf13d: Find form settings and your code snippet by clicking on the channel name and opening the Integrations tab.
 slack_first_crm.7e568a9: First name
 slack_first_crm.bd69568: For security reasons, outgoing emails will be sent from a substituted email address. To send emails from your address, head to admin settings to <link>verify your domain</link>.
 slack_first_crm.6704d62: Form title
@@ -24220,7 +24213,6 @@ slack_first_crm.626c18f: Get in touch with us
 slack_first_crm.d66767e: Get new leads from your existing systems
 slack_first_crm.ed56132: Get new leads from your website
 slack_first_crm.be04dd7: Google asks you to allow Slack to read and send email from your account.
-slack_first_crm.c8a4874: Got It
 slack_first_crm.88b48f3: If you haven’t received the verification email, please double-check your email address or check your spam folder.
 slack_first_crm.a4449ad: If your provider didn’t send a confirmation, you’re all set! Send a test email to your support address to make sure it comes into Slack as a case.
 slack_first_crm.02931f7: Incoming field
@@ -24243,7 +24235,6 @@ slack_first_crm.d643f76: Make sure you use reCAPTCHA v2 keys. Other versions (li
 slack_first_crm.9bb90d5: Manage Salesforce users
 slack_first_crm.89117e1: Manage email connection
 slack_first_crm.93929f9: Manage your support emails directly in a channel
-slack_first_crm.dd218dd: Manage your web form here
 slack_first_crm.f245c7a: Map up to {max} fields. Remove a few, then create the webhook.
 slack_first_crm.cd294d3: Match fields
 slack_first_crm.709a232: Name
@@ -24291,12 +24282,10 @@ slack_first_crm.0601ff9: Set Up Webhook
 slack_first_crm.9386356: Set required fields
 slack_first_crm.b309a22: Set up a lead form
 slack_first_crm.d2254d7: Set up a lead integration
-slack_first_crm.1116d6c: Set up a web form later
 slack_first_crm.47e4ed9: Set up an integration for {leads}
 slack_first_crm.afd8cd2: Set up forwarding
 slack_first_crm.5bb4f18: Setup failed. Something went wrong while setting up customer management.
 slack_first_crm.09ca55c: Share
-slack_first_crm.c472620: Show Me
 slack_first_crm.840cbfb: Shows as the sender of each lead message, and in Workflow Builder.
 slack_first_crm.339b36c: Shows as the sender of each {lead} message, and in Workflow Builder.
 slack_first_crm.6db4dd3: Site key
@@ -27610,7 +27599,7 @@ threads.c56e29e: Can’t upload file
 threads.0162991: Choose this if you’d like your reply to post in the channel, too
 threads.2028d6b: Choose this if you’d like your reply to post in the main conversation, too
 threads.0906f92: Close search
-threads.cbbebee: Continue workflow
+threads.eee2d21: Continue Workflow
 threads.7e9d089: Couldn’t load thread
 threads.9300e6f: Couldn’t move the message to a new channel. Try again in a bit.
 threads.fcd3e64: Couldn’t move the thread to a new channel. Try again in a bit.
