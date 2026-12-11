@@ -622,7 +622,6 @@ activity.30813a1: <span>Thread in</span> {channel}:
 activity.8953288: <t>@channel</t> mention in {channel}
 activity.747da9d: <t>@{mentionName}</t> mention in {channel}
 activity.752f284: @mention
-activity.86339bd: Accepted your invitation to join Slack — take a second to say hello.
 activity.a733b80: Active
 activity.81c0d91: Activity
 activity.4c2f2a5: Activity item actions
@@ -767,7 +766,6 @@ activity.44caf74: Inbox
 activity.11c54a5: Include
 activity.387fd1b: Incomplete
 activity.6306ef7: Invitation
-activity.0825f9a: Joined your workspace. A welcome from you will help them get started.
 activity.6f3a063: Jump to new activity
 activity.ced7d4a: Keep Editing
 activity.666d30f: Keyword mention
@@ -844,6 +842,7 @@ activity.881e743: Pull request
 activity.83d7a6f: Pull requests updated
 activity.a618b4b: Query
 activity.c114158: Reacted to:
+activity.103432f: Reacted {emoji} to:
 activity.f996ddc: Reaction
 activity.16d1d6a: Reactions
 activity.76eec76: Recent
@@ -867,7 +866,6 @@ activity.6db7104: Restore notification
 activity.92a74f8: Reviewed, still open
 activity.425f77f: Right click to edit, rename or delete this view. Drag and drop to reorder.
 activity.bad05b4: Salesforce Channels
-activity.13c4759: Salesforce task
 activity.efc007a: Save
 activity.e2f2287: Save as …
 activity.9a086ec: Save custom views
@@ -983,10 +981,8 @@ activity.923cc4f: You can’t enter more than {maxCharLimit} characters.
 activity.a41b905: You received a Slack notification
 activity.675f0a0: You received an invitation that has been ignored, expired, or is no longer available for another reason.
 activity.ab538ef: You replied
-activity.317dfd8: You set a reminder about this file
 activity.647ea02: You were mentioned {mentionCount} times in {space}
 activity.b42307f: You:
-activity.624103e: You: 
 activity.64bc097: Your one-on-one and group conversations show up here.
 activity.2b2f8b9: Your pull requests
 activity.2266fe4: You’re all caught up
@@ -5496,7 +5492,6 @@ channel_sidebar.aeac7ce: Compare models
 channel_sidebar.34537f2: Connect apps
 channel_sidebar.2a20c75: Conversation
 channel_sidebar.14d7133: Conversation type: {filter}
-channel_sidebar.60d9501: Conversation with {agentName}
 channel_sidebar.c42e662: Conversations in <strong>{usergroupName}</strong> section will move back to the Channels section of your Home sidebar.<br></br><br></br>And don’t worry- you won’t be removed from {channelCount,plural, =1 {this channel} other {any of these {channelCount} channels}} and you can add the section back again in <strong>Preferences</strong>.
 channel_sidebar.81b425a: Conversations in this section will move back to the Channels section of your Home sidebar.
 channel_sidebar.584038e: Conversations to pin
@@ -5860,7 +5855,6 @@ channel_sidebar.6db181e: vPRjs4
 channel_sidebar.8af56de: you
 channel_sidebar.879b0c2: {agentName} needs input
 channel_sidebar.f430633: {appName}, opens in app marketplace
-channel_sidebar.6db181e: {authorName}: {preview}
 channel_sidebar.c2c005b: {badgeCount} unread {badgeCount, plural, =1 {invite} other {invites}}
 channel_sidebar.2d891d6: {channel}, failed to send message
 channel_sidebar.57c546d: {count, plural, =1 {# file} other {# files}}
@@ -5874,6 +5868,7 @@ channel_sidebar.9c2f5b0: {count} most recent (Default)
 channel_sidebar.6ae72e0: {count} {count, plural, =1 {unread highlight} other {unread highlights}}
 channel_sidebar.8b35716: {hours, plural, =1 {# hour} other {# hours}}
 channel_sidebar.82badf9: {maxPicks} of {maxPicks} selected. Uncheck a conversation to pick a different one.
+channel_sidebar.d89cba8: {memberCount, plural, =1 {# person is a member.} other {# people are members.}}
 channel_sidebar.09a22c2: {minutes} min
 channel_sidebar.26d4d69: {name} (you)
 channel_sidebar.a9d2f4b: {numFiles, plural, =1 {# file} other {# files}}
@@ -18196,11 +18191,13 @@ quick_reactions.1cf70a8: Swap these for your favorites. Press enter to customize
 quick_reactions.7ce8ab5: lightbulb icon
 quip.795b770: <span1>{textMatch}</span1>
 quip.4146894: <strong>{orgCount} organizations.</strong>
+quip.6a72085: All
 quip.1225c9b: All comments
 quip.36ebe24: All comments for {title}
 quip.a5814f5: All threads
 quip.77dfd21: Cancel
 quip.bbfa773: Close
+quip.662eae3: Comment filters
 quip.4a12c0a: Connect Google Drive
 quip.5d73cc3: Created by
 quip.d3f0ec6: Created by Slack
@@ -18853,7 +18850,6 @@ recent_page.9fbb94b: Slackbot
 recent_page.b041e19: This is your space. Draft messages, list your to-dos, or keep links and files handy.
 recent_page.a5622b6: VIP unreads
 recent_page.b42307f: You:
-recent_page.624103e: You: 
 recent_page.08ede1d: sent a video clip
 recent_page.d298a2b: sent an audio clip
 recent_page.d123b11: shared a GIF
@@ -19434,7 +19430,6 @@ saved_for_later.6f33bf5: Remove list item
 saved_for_later.576c97b: Remove message
 saved_for_later.3be626d: Remove to-do
 saved_for_later.fcac47f: Remove to-dos for deleted messages?
-saved_for_later.13c4759: Salesforce task
 saved_for_later.c0cfc41: Salesforce tasks
 saved_for_later.efc007a: Save
 saved_for_later.ff62b50: Save a message to keep it here.
@@ -19553,7 +19548,6 @@ search.141e450: +{filtersAppliedCount, plural, =1 {# filter} other {# filters}}
 search.5a0d910: , Remove from recently viewed
 search.44c897a: , Remove from {collection}
 search.a7d298f: , opens in a new tab
-search.4ff0b15: ,[E,M]=(0,i.useState)(!0);(0,i.useEffect)(()=>{E&&l((0,C.b)({interactions:[{component:S,type:v.X8.Impression},{component:v.G7.LaterClearAllButton,type:v.X8.Click}],useCache:!0,cacheFilter:A.kI,reason:
 search.6218311: 3 characters required
 search.7ff2a8e: <b>Connected!</b> Results from connected apps will now start appearing in search. Manage or connect more apps here, anytime.
 search.136972b: <b>Now searching with Slackbot</b> — ask a full question in your own words
@@ -23330,6 +23324,7 @@ slack-docs.9f31e5b: Choose Salesforce data field to insert
 slack-docs.bbfa773: Close
 slack-docs.e7b1823: Collect information in <1>a form</1>
 slack-docs.f89a484: Comment added
+slack-docs.fce06e2: Comments
 slack-docs.f5987d1: Convert to Template
 slack-docs.ad2fd49: Convert to a template
 slack-docs.2f84eea: Copy link
@@ -27789,7 +27784,6 @@ today.23a9769: Remove from list
 today.3be626d: Remove to-do
 today.278c3e3: Request Access to Today
 today.4286b31: Request Today Access
-today.13c4759: Salesforce task
 today.36a33cb: Saved is for everything else
 today.273825b: Saved item
 today.8fec252: Send to Slackbot
