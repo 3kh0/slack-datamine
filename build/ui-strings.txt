@@ -142,8 +142,9 @@ $130K ARR with no owner, and 9 days since anyone touched it.
 :void 0,overlayClassName:e?
 :void 0,role:X?
 :void 0,skipDoneDialog:!0,buttonClassName:t?
+:void 0:e.header?
 ?a:void 0)?
-?t.header:void 0)??e?.header??nR,keyPrefix:t?.prefix??e?.prefix??
+?t.header:void 0)??e?.header??nF,keyPrefix:t?.prefix??e?.prefix??
 ?void 0:v.observedStatus)??f??v?.observedStatus??(v?.summaryDone?
 A DM with someone
 A December 2000 announcement, an October 2001 organizational memo, email signatures, and customer and organizational threads.
@@ -816,6 +817,7 @@ Additional options
 Additions to your channel
 Adds a custom skill category, or renames it if already present
 Adds a step to a workflow
+Adds extra security to sign-in
 Adds item to folder and shows success toast
 Adds membership values to updated flannel channels
 Adds or updates a widget into the store
@@ -2192,7 +2194,6 @@ Caught up on important unreads.
 Caught up on your top highlights
 Cauliflower Gnocchi
 Cayman Islands
-Celebrate the end of year with a boost for your team.
 Cell copied
 CellMeasurer registerChild expects to be passed Element or null
 Cells merged
@@ -2235,6 +2236,7 @@ Change to private channel?
 Change tone
 Change translation language
 Change view
+Change where the key goes
 Changed by Slack AI
 Changed should_show_ia4_tabs: true
 Changes a member
@@ -4295,6 +4297,7 @@ Each person signs in
 Each person signs in the first time they use the agent. To test it now, paste an access token for testing.
 Each person signs in to the agent
 Each person signs in with their own account
+Each person signs in with their own account.
 Each stage needs its own name. Rename the highlighted stages to continue.
 Each task gets a private code channel. Write your task in the input; the agent will ask if it needs you.
 Each user signs in (OAuth 2.0)
@@ -4511,7 +4514,6 @@ Empty files cannot be uploaded.
 Empty quote
 Enable Auto-Merge
 Enable Clog debug mode
-Enable PKCE for enhanced security during the authorization code flow.
 Enable Recording
 Enable Slack Connect to work with other companies
 Enable and update a user group
@@ -5964,6 +5966,7 @@ Get a Forwarding Address
 Get a briefing on your day, prep for meetings, and more. Click here to say hi.
 Get a deep dive on the latest about a record, sourced from inside Slack and beyond.
 Get a detailed agenda, talking points and more.
+Get a head start on the new year with a boost for your team.
 Get a notification in Activity when items change
 Get access to multiple workspaces and advanced search with Enterprise Grid.
 Get access to the Beta
@@ -7009,6 +7012,7 @@ Issue member invites through the add people modal for free teams
 Issue shared channel invites through the add people modal
 It all starts here
 It already knows you and your company.
+It has an Agent Card.
 It has an OpenAPI document, which Slack drafts the setup from.
 It is not possible to have actors with the same id, even if one is destroyed before the next is created. Use 
 It keeps the branch and its commits. Anyone in the channel sees who stopped it.
@@ -7016,6 +7020,7 @@ It looks like not everyone on this huddle has access to this feature just yet.
 It looks like your browser is blocking pop-ups. Please enable popups in order to open the OneDrive file picker.
 It may have started. Check your Speck tasks before you start another.
 It may still be on.
+It publishes how Slack should talk to it.
 It signs in as you, so only you can message or mention it.
 It signs in with your client ID and secret, so only you can message or mention it.
 It slipped, and the customer is waiting on pricing.
@@ -8708,6 +8713,7 @@ More ways to expand
 Morning! No standup required, just ask
 Most JS is disabled
 Most members
+Most model servers and AI gateways offer this kind of API.
 Most popular
 Most recent
 Most recommended
@@ -10131,6 +10137,7 @@ Other prompts to try
 Other queries
 Other related matches
 Other unreads
+Other ways to sign in
 Other workspaces
 Out of blockquote
 Out of callout
@@ -12431,7 +12438,6 @@ Send additional information to agent
 Send an 
 Send an emoji reaction
 Send an invitation to connect
-Send client credentials in an HTTP Basic auth header instead of the POST body.
 Send comment
 Send emails to this channel
 Send emails to this conversation
@@ -12479,6 +12485,7 @@ Sends as you to Speck
 Sends as you to Speck, with a link to the message
 Sends as you to Speck, with your file
 Sends as you to Speck, with your screenshot
+Sends client credentials in the request header
 Sends messages to
 Sends the invitation email to a target member
 Senior Director
@@ -13324,16 +13331,23 @@ Slack registers itself
 Slack request to getSlackObjects timed out
 Slack sends messages to this URL. To connect to the agent at another domain, remove it and add it again.
 Slack sends messages without a key. Choose this only for an agent anyone can use.
+Slack sends messages without signing in.
 Slack sends only the new message
 Slack sends requests to the agent without a credential.
 Slack sends the earlier messages each time
+Slack sends the key as a bearer token, in the Authorization header.
+Slack sends the key in a header.
+Slack sends the key in the URL.
 Slack sends the same key with every message, so the agent sees one account.
 Slack sent the earlier messages with a follow-up
 Slack sent the same conversation ID with a follow-up
 Slack setup is complete!
 Slack signed you out. Sign back in, then try again.
 Slack signs in as an app
+Slack signs in as an app, with a client ID and secret.
 Slack signs in as one account for everyone.
+Slack signs in with a key or token.
+Slack signs in with a username and password.
 Slack still sends its own notifications.
 Slack surface
 Slack template
@@ -15019,7 +15033,6 @@ Toggle mute for channel
 Toggle saved for later state on a list record
 Toggle view-only mode
 Token URL
-Token request URL
 Token states (Butter Chicken)
 Tokyo Night
 Tokyo Sight
@@ -15891,7 +15904,7 @@ Use Emoji
 Use HTTP Basic authentication
 Use Microphone
 Use My Mic Only
-Use PKCE (Proof Key for Code Exchange)
+Use PKCE
 Use Slack AI
 Use Slack Connect for channels and loop everyone in to the conversation, no matter where they work. Give it a try while your team is on a trial.
 Use Slack on the go
@@ -17133,7 +17146,7 @@ Zoom out
 ZoomAudioDevice (Virtual)
 [QUIP] Loading models.
 [React Scan] Failed to load. Must import React Scan before React runs.
-]:void 0)??(t?E[e??
+]:void 0)??(t?P[e??
 ^(?:start|create|open|kick off|spin up|make) (?:a |an |new |a new )?
 addRedundantAudioRecoveryMetricsObserver is deprecated. Access encodedTransformWorkerManager directly via meeting session context.
 also sent to the channel.
