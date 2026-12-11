@@ -22010,8 +22010,6 @@ singer.4855132: Back to Messages
 singer.4e47f50: Back to Now
 singer.3630488: Back to Slackbot
 singer.00e2696: Back to card
-singer.f7b0ca1: Back to catch up
-singer.9a2b781: Back to conversations
 singer.00544f7: Bad response
 singer.03342db: Balanced
 singer.3466a48: Blast
@@ -22049,6 +22047,7 @@ singer.73528f7: Can’t show the browser right now. The task isn’t affected.
 singer.3a27596: Can’t use this screenshot. Remove it to send a task without an image.
 singer.885b7b6: Cards from Singer
 singer.131cf57: Catch me up
+singer.fad94e1: Catch me up on these unread updates. Highlight what needs my attention and link to the messages. Keep it brief.
 singer.8703a74: Catch up
 singer.0459705: Catch-up offers
 singer.7534779: Catching up
@@ -22094,7 +22093,6 @@ singer.c3d6666: Close Astro Singer
 singer.fd71a50: Close Browser
 singer.8962525: Close conversation
 singer.11d16ea: Close meeting controls
-singer.fa0b7b3: Close panel
 singer.cd78b1d: Close quick switcher
 singer.88d86b7: Closed
 singer.a14881f: Closing browser…
@@ -22203,7 +22201,6 @@ singer.f27d86c: Deletes saved sign-ins and site data for every site. Open browse
 singer.c4587b3: Describe a coding task
 singer.dc3decb: Details
 singer.e9e9c62: Device Control and Data Access
-singer.47f0c5a: Dictate a message
 singer.fcd31ff: Did the meeting end?
 singer.5d3bb50: Did {title} end? Stopping in {countdown}.
 singer.fc7f864: Direct message
@@ -22427,8 +22424,6 @@ singer.633201e: Look into this.
 singer.4413fa4: Looking for your note in the meeting…
 singer.f71edd8: Lovely!
 singer.6ad7577: Make a kanban of my Jira issues
-singer.ecb7e36: Make panel larger
-singer.7769590: Make panel smaller
 singer.f03a88b: Manage in huddle
 singer.e5f6134: Mark All Read
 singer.ab23fbe: Mark All as Read
@@ -22512,7 +22507,6 @@ singer.e51f426: Needs your attention
 singer.ab027dc: Needs your okay
 singer.6403f2b: New
 singer.e4cc33d: New Meeting
-singer.e176200: New Slackbot conversation
 singer.10d95f6: New activity lands here when it arrives.
 singer.0eb6323: New activity will show up here.
 singer.1ed2e7b: New message
@@ -22788,7 +22782,6 @@ singer.717009c: Send note, needs attention
 singer.043d0bf: Send note, not started
 singer.28195ff: Send this note in your meeting app, then add a screenshot that shows it.
 singer.61d0e1b: Send to {agent}
-singer.309d88e: Send to {recipient}
 singer.8a69751: Sending to Slackbot…
 singer.f4335d8: Sending your question…
 singer.cf76551: Sending…
@@ -22966,6 +22959,7 @@ singer.82d8143: Task actions
 singer.d023720: Task not sent. Your files are saved here.
 singer.1cc0805: Task output
 singer.090ec5f: Tasks
+singer.31f2ce0: Tell me about this window.
 singer.5826e1d: Tentative
 singer.6298140: Thanks for the feedback
 singer.e054b40: That didn’t go through. Try again.
@@ -31251,6 +31245,7 @@ workflows.badd385: View details
 workflows.b77db0d: View details for {workflowTitle}
 workflows.93eb333: {workflowTitle} workflow
 workspace_apps_manage.c53994e: (Optional)
+workspace_apps_manage.a1fdf1d: (on behalf of a user)
 workspace_apps_manage.bf5b990: (opens in a new tab)
 workspace_apps_manage.0078c20: <b>{appConfigurations,plural,=1{# existing configuration}other{# existing configurations}}</b> will remain until removed.
 workspace_apps_manage.3b8ca78: A Salesforce agent’s card can’t be pasted. Slack reads it through your connected Salesforce org.
@@ -31284,6 +31279,9 @@ workspace_apps_manage.64acf7e: Agents
 workspace_apps_manage.6a72085: All
 workspace_apps_manage.844df14: All channels
 workspace_apps_manage.fb78187: All channels except specific channels
+workspace_apps_manage.712b571: All channels except {channels}
+workspace_apps_manage.79ac60c: Allow {scope}
+workspace_apps_manage.20ab15d: Allow {scope} on behalf of a user
 workspace_apps_manage.61cd52f: An OpenAPI document that opens without signing in.
 workspace_apps_manage.40e2db2: An admin already approved or declined this agent.
 workspace_apps_manage.60fa22b: An admin already approved or denied this request.
@@ -31428,6 +31426,7 @@ workspace_apps_manage.5b83c32: Ex. https://provider.com/oauth/token
 workspace_apps_manage.9356f00: Ex. https://provider.com/userinfo
 workspace_apps_manage.4294832: Example prompts
 workspace_apps_manage.5a21d11: Fill in how Slack sends a message and reads the reply under Advanced, then try the agent.
+workspace_apps_manage.5bf64a2: Filter permissions
 workspace_apps_manage.df251b0: Find
 workspace_apps_manage.e428d5f: Find the agent
 workspace_apps_manage.b74bdee: Finish
@@ -31516,6 +31515,7 @@ workspace_apps_manage.226f5b1: Only you can message or mention it. It signs in w
 workspace_apps_manage.e098580: Only you can message or mention it. It signs in with the username and password you entered.
 workspace_apps_manage.c41a16e: OpenAI-compatible API
 workspace_apps_manage.0c6c410: Optional
+workspace_apps_manage.8b639cc: Optional. Uncheck to leave it out
 workspace_apps_manage.c20e08c: Other permissions
 workspace_apps_manage.0830f6b: Outbound domains
 workspace_apps_manage.311c450: Parameter name
@@ -31592,6 +31592,7 @@ workspace_apps_manage.e8f57e7: Show client secret
 workspace_apps_manage.d0cfe98: Show key
 workspace_apps_manage.044b852: Show password
 workspace_apps_manage.9575876: Show token
+workspace_apps_manage.c907671: Showing {count, plural, =1 {# permission} other {# permissions}}
 workspace_apps_manage.87a47ee: Shown in the agent’s DM to help people get started. Up to 4.
 workspace_apps_manage.ada2e9e: Sign in
 workspace_apps_manage.4cd5be3: Sign-in
@@ -31821,14 +31822,12 @@ workspace_apps_manage.171447c: e.g. X-API-Key
 workspace_apps_manage.f06013c: the agent
 workspace_apps_manage.535abd5: {appName} sees what each connected person can see, and acts in their name.
 workspace_apps_manage.f141697: {appName} sees what each connected person can see, not only where it’s added.
-workspace_apps_manage.9fc2556: {count, plural, =1 {# MCP domain} other {# MCP domains}} already approved
-workspace_apps_manage.b471f41: {count, plural, =1 {# permission} other {# permissions}} already approved
-workspace_apps_manage.2c474aa: {count, plural, =1 {# permission} other {# permissions}} no longer requested
+workspace_apps_manage.f4fe031: {channels} · Not available in DMs
 workspace_apps_manage.3e2fe6a: {count, plural, =1 {# workspace} other {# workspaces}}
+workspace_apps_manage.ea07e7f: {filterName}, {count, plural, =1 {# permission} other {# permissions}}
 workspace_apps_manage.447703c: {name} is now disabled.
 workspace_apps_manage.6765d82: {name} replied: {reply}
 workspace_apps_manage.a0ec92d: {name} wasn’t fully removed. Remove it again to finish.
-workspace_apps_manage.94b00fe: {permissionCount, plural, =1 {# permission} other {# permissions}} and {domainCount, plural, =1 {# MCP domain} other {# MCP domains}} already approved
 workspace_apps_manage.98acde6: {seconds, plural, =1 {# second} other {# seconds}}
 workspace_apps_manage.5129522: {shownText} and {remaining, plural, =1 {# other} other {# others}}
 workspace_apps_manage.2a5607b: {workspaceName} workspace
