@@ -892,15 +892,11 @@ usergroups.search: count, cursor_mark, include_disabled, include_hidden, keyword
 usergroups.update: usergroup
 usergroups.users.list: cursor, limit, team_id, usergroup
 usergroups.users.update: additional_channels, is_shared, usergroup, users
-users.admin.changeURAChannel: channel, user
 users.admin.createSharedInvite: expiration, max_signups, source
 users.admin.inviteBulk: campaign, channels, invites, restricted, source, team_id, ultra_restricted
 users.admin.profileDeidentify: user
 users.admin.removeExpiration: user
-users.admin.removeOwner: user
-users.admin.resendInvitation: invite_id, user
 users.admin.setExpiration: expiration_ts, user
-users.admin.setInactive: user
 users.admin.setOwner: user
 users.admin.updateSharedInvite: code, expiration, notifications_enabled
 users.channelSections.channels.bulkUpdate: insert, remove, skip_simple_array_serialization_in_get_form_data
@@ -919,7 +915,6 @@ users.info: custom_fields_mode, self, team, user, users
 users.inviteRequests.create: channels, requests, restricted, source, team_id, ultra_restricted
 users.invites.addToChannelBulk: channels, invites
 users.invites.lookup: invites
-users.list: limit
 users.listOutgoingInvites: limit
 users.markAllRead: undo_ts
 users.prefs.get: prefs

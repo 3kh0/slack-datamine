@@ -4047,6 +4047,7 @@ channel-email-addresses.48faa2a: Sorry! Something went wrong. Please try again.
 channel-resources.c0ae8f6: Saved
 channel-retention.902773b: Messages in this channel are deleted after {numDays, plural, =1 {# day} other {# days}}
 channel-sidebar-unread-threads.140b367: Add to-do
+channel-sidebar-unread-threads.75a07b1: Comment from {name}
 channel-sidebar-unread-threads.087aeb2: Complete to-do
 channel-sidebar-unread-threads.2f84eea: Copy link
 channel-sidebar-unread-threads.a1a762f: Follow thread
@@ -4057,6 +4058,7 @@ channel-sidebar-unread-threads.c1ee860: Mark as read
 channel-sidebar-unread-threads.68f4145: Message
 channel-sidebar-unread-threads.949184b: Message actions
 channel-sidebar-unread-threads.a1e34f9: More actions
+channel-sidebar-unread-threads.1caf1cf: No unread activity
 channel-sidebar-unread-threads.b3b4d9e: Open in main view
 channel-sidebar-unread-threads.a75732d: Open in new window
 channel-sidebar-unread-threads.03a322d: Open in split view
@@ -4072,9 +4074,10 @@ channel-sidebar-unread-threads.f3c2740: Unread threads for you
 channel-sidebar-unread-threads.a3f32e0: Unreads for you
 channel-sidebar-unread-threads.374ffdd: Unsubscribe from thread
 channel-sidebar-unread-threads.7a3e66c: View all threads
+channel-sidebar-unread-threads.8df5c75: replied to: 
+channel-sidebar-unread-threads.eb19cc4: {count, plural, =1 {# mention in this canvas} other {# mentions in this canvas}}
 channel-sidebar-unread-threads.12f139d: {count, plural, =1 {# mention} other {# mentions}}
 channel-sidebar-unread-threads.aac8075: {count, plural, =1 {# message} other {# messages}}
-channel-sidebar-unread-threads.e9acfc4: {count, plural, =1 {# thread} other {# threads}}
 channel-sidebar-unread-threads.0473ea8: {count, plural, =1 {# unread thread} other {# unread threads}}
 channel-sidebar-unread-threads.da1ced3: {mentionCount, plural, =1 {# mention} other {# mentions}} and {threadCount, plural, =1 {# unread thread} other {# unread threads}}
 channel-threads-prototype.bbfa773: Close
@@ -5503,6 +5506,7 @@ channel_sidebar.37a25a1: Couldn’t update the section.
 channel_sidebar.3ac4864: Create a channel
 channel_sidebar.b2feca2: Create a new channel
 channel_sidebar.330c574: Create a section
+channel_sidebar.337d3f1: Create a section.
 channel_sidebar.2d42591: Create new section
 channel_sidebar.5d73cc3: Created by
 channel_sidebar.e00aa5d: Created {channelSection}.
@@ -5663,6 +5667,7 @@ channel_sidebar.a75732d: Open in new window
 channel_sidebar.03a322d: Open in split view
 channel_sidebar.9ba0201: Open {agentName} on the side
 channel_sidebar.205d47a: Opening the channel…
+channel_sidebar.8b3e6ec: Other code channels
 channel_sidebar.ca0401e: Other models to compare
 channel_sidebar.e0d1e21: Other unreads
 channel_sidebar.d613d88: PDF
@@ -5747,6 +5752,8 @@ channel_sidebar.0f38ffa: Show {count} more
 channel_sidebar.fcfc113: Showing agent sessions.
 channel_sidebar.8f30fab: Showing all channels.
 channel_sidebar.64cdad7: Showing all code channels.
+channel_sidebar.5de438d: Showing all other code channels.
+channel_sidebar.a32af09: Showing all your code channels.
 channel_sidebar.29211e0: Showing fewer canvases and lists.
 channel_sidebar.5f4cc99: Showing fewer code channels.
 channel_sidebar.4bfd7d8: Showing fewer conversations in this section.
@@ -5858,9 +5865,11 @@ channel_sidebar.8af56de: you
 channel_sidebar.879b0c2: {agentName} needs input
 channel_sidebar.f430633: {appName}, opens in app marketplace
 channel_sidebar.c2c005b: {badgeCount} unread {badgeCount, plural, =1 {invite} other {invites}}
+channel_sidebar.3df1ef7: {channelName}, {count, plural, =1 {# mention} other {# mentions}}
 channel_sidebar.2d891d6: {channel}, failed to send message
 channel_sidebar.57c546d: {count, plural, =1 {# file} other {# files}}
 channel_sidebar.12f139d: {count, plural, =1 {# mention} other {# mentions}}
+channel_sidebar.3ac3e22: {count, plural, =1 {# mention} other {# mentions}} in a channel you haven’t joined
 channel_sidebar.accd9c4: {count, plural, =1 {# new message} other {# new messages}}
 channel_sidebar.9cc6424: {count, plural, =1 {# selected} other {# selected}}
 channel_sidebar.2743d1b: {count, plural, =1 {# unread message} other {# unread messages}}
@@ -5873,11 +5882,13 @@ channel_sidebar.82badf9: {maxPicks} of {maxPicks} selected. Uncheck a conversati
 channel_sidebar.d89cba8: {memberCount, plural, =1 {# person is a member.} other {# people are members.}}
 channel_sidebar.09a22c2: {minutes} min
 channel_sidebar.26d4d69: {name} (you)
+channel_sidebar.5934935: {name}, Slack Connect invitation
 channel_sidebar.a9d2f4b: {numFiles, plural, =1 {# file} other {# files}}
 channel_sidebar.3b2e865: {numMutedChannels} channels are now hidden
 channel_sidebar.835c272: {numSelected} of {maxPicks} selected
 channel_sidebar.c4f8e1e: {replyCount, plural, =1 {# reply} other {# replies}}
 channel_sidebar.bdc61e9: {resultCount, plural, =1 {# conversation} other {# conversations}} found
+channel_sidebar.12a0862: {sectionName}, has unreads
 channel_sidebar.4f0f8ed: {sectionName}, huddle in session. Press {keyboardShortcut} to join huddle
 channel_sidebar.3420971: {selectedItemCount} selected
 channel_sidebar.82cb91d: {title}, needs your input
@@ -11723,7 +11734,6 @@ huddles.76ec537: Use this message as a jumping off point for a huddle. On the fr
 huddles.16bb062: Use this message as a jumping off point for a huddle. On the free version of Slack, one other person from the conversation will be able to join.
 huddles.bc17c1f: Video
 huddles.49d7503: Video and audio call with teammates, clients, and partners, even people without a Slack account. When it’s over, the notes and files stay in Slack, ready for follow-up.
-huddles.a9ce3aa: Video and mic settings
 huddles.68b16a6: Video background
 huddles.0709d44: Video didn’t work at all
 huddles.6b36a1a: Video preferences
@@ -14052,6 +14062,7 @@ menu.164ed0a: Channel options
 menu.bbfa773: Close
 menu.8962525: Close conversation
 menu.2dad455: Close conversation: {title}
+menu.af5d69d: Combine all channels
 menu.78b2866: Conversation details
 menu.db62f1e: Conversation options
 menu.af74f7c: Copy
@@ -14176,6 +14187,7 @@ menu.fcb367b: Search in channel
 menu.d8f281a: Search in conversation
 menu.ff178c9: Section settings
 menu.c510d6c: See more
+menu.2fcb43a: Separate your channels
 menu.c7f73bb: Settings
 menu.09ca55c: Share
 menu.f48a6e3: Share contact
@@ -19562,7 +19574,6 @@ search.141e450: +{filtersAppliedCount, plural, =1 {# filter} other {# filters}}
 search.5a0d910: , Remove from recently viewed
 search.44c897a: , Remove from {collection}
 search.a7d298f: , opens in a new tab
-search.4ff0b15: ,[E,M]=(0,i.useState)(!0);(0,i.useEffect)(()=>{E&&l((0,C.b)({interactions:[{component:S,type:v.X8.Impression},{component:v.G7.LaterClearAllButton,type:v.X8.Click}],useCache:!0,cacheFilter:A.kI,reason:
 search.6218311: 3 characters required
 search.7ff2a8e: <b>Connected!</b> Results from connected apps will now start appearing in search. Manage or connect more apps here, anytime.
 search.136972b: <b>Now searching with Slackbot</b> — ask a full question in your own words
@@ -21371,8 +21382,6 @@ shared_channel_invites.d71eb50: You’re unable to accept this invite from the t
 shared_channel_invites.857cefa: You’ve already accepted this invitation to join <strong>#{channelName}</strong> — the channel just needs approval from one of your organization’s admins. You’ll be notified in Slack once the channel is connected. <learn-more-link>Learn more</learn-more-link>
 shared_channels.4a06c25: <b>{channelName}</b> has {count, plural, =1 {a visitor} other {# visitors}} from another workspace in your organization. Visitors can see everything shared in this channel, including what you’re about to send.
 shared_channels.8bad6b5: <link>Review guidelines</link>
-shared_channels.e800d38: <link>{count, plural, =1 {# visitor} other {# visitors}}</link> in this channel {count, plural, =1 {belongs} other {belong}} to your organization but {count, plural, =1 {isn’t a member} other {aren’t members}} of this workspace
-shared_channels.3b89cb7: <link>{count, plural, =1 {# visitor} other {# visitors}}</link> in this channel {count, plural, =1 {belongs} other {belong}} to your organization but {count, plural, =1 {isn’t a member} other {aren’t members}} of {workspaceName}
 shared_channels.5dfe03f: <strong>{firstTeamName}</strong> and <strong>{secondTeamName}</strong> can view this channel, connected through your free trial through <strong>{trialEndDate}</strong>{showTrailingPeriod}
 shared_channels.b98cd66: <strong>{firstTeamName}</strong> and <strong>{secondTeamName}</strong> can view this channel{showTrailingPeriod}
 shared_channels.0651311: <strong>{numConnectedTeams} external organizations</strong> can view this channel, connected through your free trial through <strong>{trialEndDate}</strong>{showTrailingPeriod}
@@ -21413,8 +21422,8 @@ shared_channels.f14ec8f: Share a File
 shared_channels.56c43f3: To rejoin this channel in the future, you’ll need to be added by {ownerTeam} again
 shared_channels.29536b1: Upgrade before your trial ends on {formattedTrialEndDate} to stay connected
 shared_channels.907b3be: View Details
+shared_channels.0dcb602: Visitors are a part of your organization but aren’t members of this workspace.
 shared_channels.9175bc2: You can add them back to this channel later, if you’d like.
-shared_channels.2d904af: You’re a visitor in this channel. It belongs to a workspace you’re not a member of.
 shared_channels.d9ecf84: {currentTeamName} will keep an archived copy of this channel’s contents. If you want to rejoin this channel in the future, your organization will need to be added by {conversationHostTeamName} again.
 shared_channels.e31b007: {memberName} is from {teamName}
 shared_channels.182f30b: {teamToDisconnectName} will keep an archived copy of this channel’s contents. You can add them back to this channel later, if you’d like.
@@ -22061,6 +22070,7 @@ singer.73528f7: Can’t show the browser right now. The task isn’t affected.
 singer.3a27596: Can’t use this screenshot. Remove it to send a task without an image.
 singer.885b7b6: Cards from Singer
 singer.131cf57: Catch me up
+singer.fad94e1: Catch me up on these unread updates. Highlight what needs my attention and link to the messages. Keep it brief.
 singer.8703a74: Catch up
 singer.0459705: Catch-up offers
 singer.7534779: Catching up
@@ -22181,6 +22191,7 @@ singer.d92b74e: Couldn’t save · open the canvas to edit
 singer.55275fb: Couldn’t send your question. Try again.
 singer.052b8ee: Couldn’t send. Try again.
 singer.39e0c56: Couldn’t send. Your draft is saved here.
+singer.5166139: Couldn’t show this
 singer.ee009b5: Couldn’t start the task. Check the agent, then try again.
 singer.ac8f6a8: Countdown’s up to you.
 singer.d3f8c92: Cozy Knit
@@ -22815,6 +22826,7 @@ singer.b93760c: Shared by {name}
 singer.24897bc: Share…
 singer.d97d1ee: Show
 singer.cf0f51d: Show New Activity
+singer.304f8ac: Show Reply
 singer.1f20b7d: Show activity in the island
 singer.11071cf: Show as chart
 singer.ef38f0f: Show as table
@@ -23124,7 +23136,6 @@ singer.d4018bb: Which of my open PRs have waited longest for review?
 singer.bc6b225: While you were quiet
 singer.5fd7559: Who answers
 singer.4973f4c: Win
-singer.7a823cf: Window detached.
 singer.d7a4841: Workflow
 singer.3b4dfc9: Working
 singer.ffc8d10: Working on it…
@@ -24498,6 +24509,7 @@ slackbot-ai.d3f0b43: Discard changes?
 slackbot-ai.02e7917: Disconnect {name}
 slackbot-ai.df0e254: Discover new skills for Slackbot here
 slackbot-ai.647cfa0: Dismiss projects intro
+slackbot-ai.36f3be0: Don’t include selection
 slackbot-ai.24da7bb: Draft email
 slackbot-ai.ee8c45b: Drafts a recap post for your team channel every Friday
 slackbot-ai.4a77481: ENABLE_LOGGING
@@ -24707,6 +24719,7 @@ slackbot-ai.50d0d8d: Shared
 slackbot-ai.3516865: Show full email
 slackbot-ai.4c852b2: Show less
 slackbot-ai.25911d4: Show more
+slackbot-ai.be9e91d: Show selected text
 slackbot-ai.e09212c: Skills
 slackbot-ai.3da4745: Skip
 slackbot-ai.6fc0960: Skip for now
@@ -25229,6 +25242,8 @@ slackbot_ai.04c595f: Ask Slackbot to list next steps and a meeting summary right
 slackbot_ai.bbfa773: Close
 slackbot_ai.70afe9e: Dismiss
 slackbot_ai.a676843: Dismiss channel summary notification
+slackbot_ai.95a88fc: Everyone in #{channelName} can use Slackbot.
+slackbot_ai.a725be7: Everyone in this conversation can use Slackbot.
 slackbot_ai.142045b: Find a time that works for everyone in this thread.
 slackbot_ai.060def2: Find the answer to this question and share it here.
 slackbot_ai.e64b733: Help me respond
@@ -27384,6 +27399,7 @@ team.f5e7924: To interact with a person from another organization, you need to b
 team.2c9c1f7: Unavailable
 team.4b676a0: View Channel
 team.b98795a: View profile
+team.0dcb602: Visitors are a part of your organization but aren’t members of this workspace.
 team.f419aa0: What can you help me with?
 team.74da170: Workspace Admin
 team.345f223: Workspace Owner
@@ -31309,7 +31325,7 @@ workspace_apps_manage.0b47639: Changed by Slack AI
 workspace_apps_manage.18e03e2: Channels
 workspace_apps_manage.0427d7c: Channels to exclude
 workspace_apps_manage.0e9111a: Check URL
-workspace_apps_manage.90f52b8: Check how Slack talks to the agent
+workspace_apps_manage.d5b012b: Check that the agent replies
 workspace_apps_manage.cc42103: Check the OAuth client ID and secret.
 workspace_apps_manage.83d6233: Check the credential. The header name can’t contain spaces or be a standard header like Host, and the secret must be on one line.
 workspace_apps_manage.5b40d58: Check the details and save
@@ -31330,7 +31346,6 @@ workspace_apps_manage.7605fa0: Connect to Slack AI features through MCP servers
 workspace_apps_manage.9dfd396: Connect your Salesforce account to add this agent.
 workspace_apps_manage.ba35830: Connector
 workspace_apps_manage.2e02623: Continue
-workspace_apps_manage.2a20c75: Conversation
 workspace_apps_manage.8e3df45: Copied
 workspace_apps_manage.af74f7c: Copy
 workspace_apps_manage.c0bce50: Couldn’t add this agent. Check the URL and try again.
@@ -31479,7 +31494,6 @@ workspace_apps_manage.36f4ee5: Not set yet. Say where the reply is under Advance
 workspace_apps_manage.ca6e642: Not the reply? Choose another part of the response
 workspace_apps_manage.3f54c59: Nothing asked Slack to sign in, so it sends messages without a key.
 workspace_apps_manage.0b6c2b6: Nothing was found at the address Slack sent the message to. Check the URL.
-workspace_apps_manage.bdb0caf: Nothing. Slack sends each message on its own.
 workspace_apps_manage.11ff1c5: OAuth 2.0
 workspace_apps_manage.608770f: Only an admin can add agents to this workspace, and it doesn’t take requests. Ask an admin to add this one.
 workspace_apps_manage.b8088f8: Only an admin can share agents in this workspace. Ask an admin to share {name}.
@@ -31659,6 +31673,7 @@ workspace_apps_manage.d001574: Submit Request
 workspace_apps_manage.7fcd8d4: Suggested
 workspace_apps_manage.505be18: Suggested prompts
 workspace_apps_manage.c5806c6: Suggested: {kind}.
+workspace_apps_manage.640ab2b: Test
 workspace_apps_manage.6f666c8: Test conversation
 workspace_apps_manage.cc58fe5: Test failed. {error}
 workspace_apps_manage.8de39b4: Test message
@@ -31676,7 +31691,6 @@ workspace_apps_manage.45deb1f: The agent didn’t answer in time. Try again, or 
 workspace_apps_manage.e0111cf: The agent didn’t send back a session ID, so each message starts over
 workspace_apps_manage.8f183c4: The agent is limiting requests right now. Wait a moment, then try again.
 workspace_apps_manage.a5b94c3: The agent keeps a session (Slack saves its ID for each thread)
-workspace_apps_manage.536b4ba: The agent keeps a session, and Slack saves its ID for each thread
 workspace_apps_manage.a22cbc9: The agent kept its session for a follow-up
 workspace_apps_manage.bee3de4: The agent publishes this for Slack. Check it and change what isn’t right.
 workspace_apps_manage.928515b: The agent rejected the credential. Check the header name and secret.
@@ -31702,7 +31716,7 @@ workspace_apps_manage.31f6dfc: The request doesn’t include the earlier message
 workspace_apps_manage.1ea400f: The request sends the earlier messages with {history}. To send only the new message, remove it from the request under Advanced.
 workspace_apps_manage.25447e4: The request sends the earlier messages with {messages}. To send only the new message, replace it with {message} under Advanced.
 workspace_apps_manage.ce3d7e1: The setup has problems Slack needs fixed before it can send a message.
-workspace_apps_manage.c342f81: The setup isn’t valid. Go back to Conversation to see what to fix.
+workspace_apps_manage.e21a631: The setup isn’t valid. Go back to Test to see what to fix.
 workspace_apps_manage.a737c68: The test didn’t work. Check Details to see what happened.
 workspace_apps_manage.51d17d0: The token URL must be a valid HTTPS URL on the same domain as the authorization URL.
 workspace_apps_manage.c209d52: The token server turned this client away. Check the client ID, secret and token URL, then try again.
