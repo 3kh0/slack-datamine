@@ -4,6 +4,12 @@ a11y.aa16061: APP
 a11y.0131aeb: Added you to {channelNameorId} (private channel).
 a11y.ef76f55: Added you to {channelNameorId}.
 a11y.5ce2e6f: Agent
+a11y.898b2d8: At {time}: {message}
+a11y.d5c3a31: External invitation, at {time}: {message}
+a11y.e95924f: External invitation, {date} at {time}: {message}
+a11y.d439854: External invitation: {message}
+a11y.32dfe7b: External invitation: {message} At {time}.
+a11y.54e27e5: External invitation: {message} {date} at {time}.
 a11y.06902eb: New channel invitation, {name}, at {time}: {message}
 a11y.f641b7f: New channel invitation, {name}, {date} at {time}: {message}
 a11y.9a65a56: New channel invitation, {name}: {message}
@@ -14,11 +20,16 @@ a11y.9c274da: New external invitation, {date} at {time}: {message}
 a11y.2a789b9: New external invitation: {message}
 a11y.a48cb7b: New external invitation: {message} At {time}.
 a11y.e807692: New external invitation: {message} {date} at {time}.
+a11y.2ca5a9a: New, at {time}: {message}
+a11y.5930cfd: New, {date} at {time}: {message}
 a11y.1c45427: New, {name} app notification, at {time}: {message}
 a11y.c801429: New, {name} app notification, {date} at {time}: {message}
 a11y.f160cfd: New, {name} app notification: {message}
 a11y.93fd250: New, {name} app notification: {message} At {time}.
 a11y.3fe8a19: New, {name} app notification: {message} {date} at {time}.
+a11y.8c20fc4: New: {message}
+a11y.762dfea: New: {message} At {time}.
+a11y.f064497: New: {message} {date} at {time}.
 a11y.f04df52: SlackConnectInstructionSection
 a11y.8f47c1b: Sorted into {section}
 a11y.905cb32: You
@@ -465,10 +476,14 @@ a11y.091f616: {channelName}, previously {previousChannelName}, {workspaceDescrip
 a11y.9b43a71: {channelName}, previously {previousChannelName}, {workspaceDescription} ({context})
 a11y.195fba1: {channelName}, {workspaceDescription}
 a11y.07bb25d: {channelName}, {workspaceDescription} ({context})
+a11y.5f8b384: {date} at {time}: {message}
 a11y.b593a19: {invitingMemberName} from {invitingTeamName} invited you to direct message.
 a11y.378dcb8: {invitingMemberName} from {invitingTeamName} invited you to direct message: {message}.
 a11y.1bbba31: {invitingMemberName} from {invitingTeamName} invited you to {channelName}.
 a11y.2345fa8: {invitingMemberName} from {invitingTeamName} invited you to {channelName}: {message}.
+a11y.52baca2: {message}
+a11y.99358de: {message} At {time}.
+a11y.224f867: {message} {date} at {time}.
 a11y.a1e63f9: {name} (deactivated)
 a11y.67864ed: {name} (deactivated, { memberCount, plural, =1 {# member} other {# members}})
 a11y.6d539e4: {name} (deactivated, { memberCount, plural, =1 {# member} other {# members}}, {teamName})
@@ -881,6 +896,7 @@ activity.ae7b3fb: Scheduled to reply in {location}
 activity.d17da5e: Scrolling for something you might have missed?
 activity.bce0641: Search
 activity.7087888: Search conversations
+activity.992188e: Search debug
 activity.d64ed64: Search pull requests
 activity.787447b: Search: {query}
 activity.aa9f072: See all your unreads in one place
@@ -21942,6 +21958,7 @@ singer.d660049: Accessibility
 singer.a733b80: Active
 singer.95bf7a4: Active, notifications snoozed
 singer.81c0d91: Activity
+singer.5b1c8a4: Activity dismissed. Messages stay unread.
 singer.2a7a995: Activity has nothing for you right now.
 singer.788afb5: Activity has nothing left for you.
 singer.732a2d8: Activity will fill in as things arrive.
@@ -22035,7 +22052,6 @@ singer.ac9041e: Automatic
 singer.4fae892: Away
 singer.35f483e: Away, notifications snoozed
 singer.b52b36b: Back
-singer.3860116: Back to Input
 singer.2d428bf: Back to Message
 singer.4855132: Back to Messages
 singer.4e47f50: Back to Now
@@ -22078,7 +22094,6 @@ singer.73528f7: Can’t show the browser right now. The task isn’t affected.
 singer.3a27596: Can’t use this screenshot. Remove it to send a task without an image.
 singer.885b7b6: Cards from Singer
 singer.131cf57: Catch me up
-singer.fad94e1: Catch me up on these unread updates. Highlight what needs my attention and link to the messages. Keep it brief.
 singer.8703a74: Catch up
 singer.0459705: Catch-up offers
 singer.7534779: Catching up
@@ -22117,6 +22132,12 @@ singer.0f82e1f: Clean sweep.
 singer.895ce74: Clear Status
 singer.1c18173: Clear skies ahead.
 singer.67bb417: Click Singer anytime to ask.
+singer.8ebe814: Click Slack’s menu bar icon and choose Show Singer or Hide Singer, or press <key>{control}</key> twice from any app.
+singer.00a04d3: Click Slack’s menu bar icon and choose Show Singer or Hide Singer, or press <key>{shortcut}</key> from any app.
+singer.9ede2c1: Click Slack’s menu bar icon and choose Show Singer or Hide Singer, or press <key>{shortcut}</key> in Slack.
+singer.2dedc09: Click Slack’s menu bar icon, or press <key>{control}</key> twice from any app.
+singer.5fd1716: Click Slack’s menu bar icon, or press <key>{shortcut}</key> from any app.
+singer.5f612b6: Click Slack’s menu bar icon, or press <key>{shortcut}</key> in Slack.
 singer.bbfa773: Close
 singer.c3d6666: Close Astro Singer
 singer.fd71a50: Close Browser
@@ -22127,7 +22148,6 @@ singer.cd78b1d: Close quick switcher
 singer.88d86b7: Closed
 singer.a14881f: Closing browser…
 singer.adac693: Code
-singer.0595fcd: Code task started. Your other tasks can keep working.
 singer.58fce01: Code tasks
 singer.29ddc4d: Coding agent
 singer.167e114: Coding agent…
@@ -22268,7 +22288,6 @@ singer.38abf08: Drop to attach
 singer.9ecc5ed: Drop, paste or choose a screenshot
 singer.02c0ce3: Dropping Singer on a window isn’t available here yet. This is a sample.
 singer.13cb39a: Due {date}
-singer.c8e8e21: Each task gets a private code channel. Write your task in the input; the agent will ask if it needs you.
 singer.13f7aee: Earlier
 singer.5301648: Edit
 singer.9f9b55b: Einstein
@@ -22487,6 +22506,7 @@ singer.ae3cd65: Meeting notes
 singer.58b0531: Meeting notes are off
 singer.fb8d903: Meeting notes are ready
 singer.3e63bfe: Meeting recording
+singer.32d7428: Meeting reminder dismissed. You can still find it in Today.
 singer.cf829f1: Meeting reminders
 singer.0d71702: Meeting selection changed. Confirm again before starting.
 singer.1a04629: Meeting thread
@@ -22625,6 +22645,8 @@ singer.efab0ed: Open Slackbot history as card stacks
 singer.4e13562: Open System Settings
 singer.0671514: Open Thread
 singer.c7f5871: Open Transcript
+singer.97f01f9: Open and close
+singer.f1ab7f9: Open and close Singer
 singer.5e59500: Open canvas
 singer.ed441ab: Open channel
 singer.a70ff38: Open in Salesforce
@@ -22684,6 +22706,10 @@ singer.c56c4ce: Prep My Day
 singer.b4b5d50: Prep my day
 singer.73c504a: Preparing meeting notes
 singer.6e87595: Presentation
+singer.166428c: Press <key>{control}</key> twice from any app.
+singer.5b3b94b: Press <key>{shortcut}</key> from any app.
+singer.c3f1e96: Press <key>{shortcut}</key> in Slack, or choose a shortcut for any app in Preferences.
+singer.05b27a9: Press <key>{shortcut}</key> in Slack, or turn on Slack’s menu bar icon in Preferences.
 singer.5dff4d5: Press Ctrl twice to reopen Singer
 singer.49298da: Press Shift+Enter to preview the message.
 singer.f72baf4: Press Shift+F10 to view your calendar.
@@ -22873,11 +22899,6 @@ singer.0286de8: Singer settings
 singer.49fee48: Singer stays still. Panels fade instead of moving.
 singer.51bdbdb: Singer suggests these first. Change them anytime in Settings.
 singer.90f53c3: Singer tools
-singer.dc569b3: Singer’s in Slack. Bring it back by pressing <key>{control}</key> twice.
-singer.6ebd312: Singer’s in Slack. Bring it back with <key>{shortcut}</key>.
-singer.f0906b6: Singer’s in the menu bar. Bring it back by pressing <key>{control}</key> twice.
-singer.c9aa00d: Singer’s in the menu bar. Bring it back with <key>{shortcut}</key> in Slack.
-singer.f370634: Singer’s in the menu bar. Bring it back with <key>{shortcut}</key>.
 singer.e3834e9: Single-Channel Guest
 singer.b715234: Size
 singer.e09212c: Skills
@@ -22938,7 +22959,6 @@ singer.952f375: Start
 singer.87588fb: Start Huddle
 singer.3abdf2f: Start Listening
 singer.a63e551: Start Meeting Assistant
-singer.741f2c3: Start a Different Task
 singer.d71010d: Start a code task
 singer.244c20e: Start a conversation
 singer.f7b6ca5: Start a huddle
@@ -23114,7 +23134,6 @@ singer.fb81ecc: View Answer
 singer.251d073: View Browser
 singer.4494fa7: View PR
 singer.685ed0a: View Profile
-singer.d86289d: View Tasks
 singer.1e03442: View Work
 singer.a172d36: View conversation
 singer.044a38a: View files
@@ -23193,7 +23212,6 @@ singer.85da834: Your recording has stopped. Slack is transcribing the audio and 
 singer.60b3ab6: Your sign-in was saved for future tasks.
 singer.541f836: Your skills
 singer.e239c82: Your tasks
-singer.0d8c0b8: Your tasks will appear here.
 singer.181b32c: Your transcript is saved
 singer.cb00c9e: You’ll see a capsule whenever Slackbot is listening, even when Singer is folded.
 singer.2266fe4: You’re all caught up
@@ -23215,6 +23233,7 @@ singer.4798363: fn + right ⌘
 singer.a7f8e7c: just now
 singer.c9bc849: now
 singer.b6a61f6: replied to a thread
+singer.548e523: shift command o
 singer.f06013c: the agent
 singer.2dac81d: tomorrow
 singer.8af56de: you
@@ -23647,6 +23666,7 @@ slack_connect.1055dea: Invitation no longer active
 slack_connect.9e0807e: Invitation not sent to
 slack_connect.614e86b: Invitation not yet sent to
 slack_connect.988ba74: Invitation sent
+slack_connect.edea330: Invitations to review
 slack_connect.2821ed1: Invite to DM
 slack_connect.8e710dc: Invited to
 slack_connect.65670d8: Invited to direct message:
@@ -23717,6 +23737,7 @@ slack_connect.69bd4ef: View
 slack_connect.efd8355: View All
 slack_connect.6a77416: View All Invitations
 slack_connect.23a6732: View message
+slack_connect.1345c48: View {count} more {count, plural, =1 {invitation} other {invitations}}
 slack_connect.dd90008: We noticed there are more Slack Connect channels in <strong>{remainingSuggestedWorkspacesCount, plural, =1 {# other workspace} other {# other workspaces}}</strong> than there are in this one. Do you want to add this channel to another workspace?
 slack_connect.6e288e7: We noticed there are more Slack Connect channels in your <strong>{suggestedWorkspaceName}</strong> workspace than there are in this one. Do you want to add this channel there instead?
 slack_connect.03b6629: Which workspace should this channel live in?
