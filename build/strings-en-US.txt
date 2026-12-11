@@ -1342,7 +1342,6 @@ agents.aa8e27d: Loading agents…
 agents.fdf3437: Make a copy
 agents.5eaa488: Make a copy to change its instructions.
 agents.bf58d17: Manage
-agents.7568ed8: Manage skills
 agents.92aab76: Markdown file
 agents.a08218f: Meet your custom <span>agents</span>
 agents.33bf571: Meet your mighty <span>sidekicks</span>
@@ -4324,11 +4323,13 @@ channel_details.b229a04: Copy workflow link
 channel_details.377fc99: Copying member names and email addresses isn’t possible for channels with more than {max, number} members.
 channel_details.b07518c: Could not update settings
 channel_details.311e84b: Couldn’t approve requests. Try again.
+channel_details.ddcbc6f: Couldn’t approve. Try again.
 channel_details.87783bb: Couldn’t connect to {name}. The server may be unavailable.
 channel_details.244e85c: Couldn’t connect to {name}. Try disconnecting and reconnecting.
 channel_details.6c3bef3: Couldn’t disable {name}. Try again.
 channel_details.bbd5d41: Couldn’t disconnect {name}. Try again.
 channel_details.3dca9ac: Couldn’t ignore requests. Try again.
+channel_details.2970307: Couldn’t ignore. Try again.
 channel_details.b6c3959: Couldn’t load agents.
 channel_details.ccf4872: Couldn’t reload tools. Try again.
 channel_details.ba4f541: Couldn’t remove {agentName} from this conversation.
@@ -4583,6 +4584,7 @@ channel_details.7fe0248: No apps were found in this channel.
 channel_details.13c3a7a: No changes to save
 channel_details.948cef1: No changes will be made to the channel’s history or members.
 channel_details.b7953dc: No custom instructions yet.
+channel_details.726d6bf: No longer pending
 channel_details.cd0af6c: No matches
 channel_details.436c8f8: No matches found for <strong>{searchTerm}</strong>
 channel_details.fa3e557: No matches found for {searchString}
@@ -4671,6 +4673,7 @@ channel_details.a94e2c7: Remove {skillName}
 channel_details.ffd32b1: Rename this channel
 channel_details.f3f78a1: Rename this code channel
 channel_details.6797a1a: Rename {title}
+channel_details.53e1fd1: Request no longer available
 channel_details.5a71680: Request to Add
 channel_details.87df60d: Resources
 channel_details.a66b508: Restrict
@@ -4785,6 +4788,7 @@ channel_details.6292a4c: There was a problem updating Slackbot for this channel.
 channel_details.4253e4b: There was a problem updating automated messages. Give it another try in a few minutes.
 channel_details.231d1e6: There was an issue connecting to {name}.
 channel_details.833b3c6: There’s a few automations that will make your life easier. Set them up in a flash.
+channel_details.a7c90b8: These requests are no longer available.
 channel_details.97d4661: They can read and reply in this conversation when mentioned.
 channel_details.9966ce4: They will also be able to add apps and workflows and will get an archived copy of the channel’s contents. <a>Learn more about permissions</a>
 channel_details.01f1ed3: They won’t be notified, and they can ask to join again.
@@ -4930,7 +4934,11 @@ channel_details.dd6e66b: {count, plural, one {# request couldn’t be approved b
 channel_details.b22cafa: {count, plural, one {# request couldn’t be approved. Try again.} other {# requests couldn’t be approved. Try again.}}
 channel_details.ca25627: {count, plural, one {# request to join} other {# requests to join}}
 channel_details.5dcd9ca: {count, plural, one {Approve # person?} other {Approve # people?}}
+channel_details.31b4f1a: {count, plural, one {Approved # request.} other {Approved # requests.}}
+channel_details.37464fe: {count, plural, one {Approving # request. This might take a few moments.} other {Approving # requests. This might take a few moments.}}
 channel_details.688bdd8: {count, plural, one {Ignore # request?} other {Ignore # requests?}}
+channel_details.bf1b722: {count, plural, one {Ignored # request.} other {Ignored # requests.}}
+channel_details.dee4812: {count, plural, one {Ignoring # request. This might take a few moments.} other {Ignoring # requests. This might take a few moments.}}
 channel_details.5cf6345: {creatorName} on {createdDate, date, long}
 channel_details.f3acb80: {disconnectingTeamName} is being removed. You’ll get a message from Slackbot when it’s done.
 channel_details.6a9a70f: {firstName}, {secondName}, {numRemaining, plural, =1 {# other} other {# others}}
@@ -5300,6 +5308,7 @@ channel_links.d051707: Link
 channel_links.4bd3e28: No conversations found
 channel_links.2ac28d2: Shared on {date}
 channel_links.2cd1730: Shared {date}
+channel_member_limit.d1fa7b2: You can’t join this channel. Channel membership limit reached.
 channel_modal.d5eb68f: Channel Name
 channel_modal.a2e2a64: For some weird reason, that didn’t work. Please try again to continue.
 channel_modal.709a232: Name
@@ -6510,6 +6519,8 @@ cmd_handlers.f2a8775: your message
 coachmarks.45d891b: Just type and press Enter
 coachmarks.326fe72: Your coworkers will see your messages when they join. Feel free to use your own words instead!
 code-channel-pr-comments.587e74c: Connect to {provider}
+code-channel-pr-comments.dc13f7c: Couldn’t load comments.
+code-channel-pr-comments.1b06a35: Loading comments
 code-channel-pr-comments.63bd63f: PR feedback
 code-channel-pr-comments.9f5cd8a: Retry
 code-channel-pr-comments.1a6927c: View in PR tab
@@ -8391,6 +8402,7 @@ drafts.0295f0b: You’re about to share {comboLabelsList}. Anyone at {remainingT
 drafts.23617c0: You’re about to share {filesCount, plural, =1 {a canvas} other {canvases}} with external people from {remainingTeamsCount, plural, =0 {<b>{connectedTeam1}</b>} =1 {<b>{connectedTeam1}</b> and <b>{connectedTeam2}</b>} other {<b>{connectedTeam1}</b> and # other organizations}}.
 drafts.9baaff8: You’re about to share {filesCount, plural, =1 {a file} other {{filesCount} files}}. When you share {filesCount, plural, =1 {this file} other {these files}}, anyone at {remainingTeamsCount, plural, =0 {<b>{connectedTeam1}</b>} =1 {<b>{connectedTeam1}</b> and <b>{connectedTeam2}</b>} other {<b>{connectedTeam1}</b> and # other organizations}} can share {filesCount, plural, =1 {the file} other {these files}} with other members of their organization.
 drafts.ce5aa66: You’re about to share {filesCount, plural, =1 {a list} other {lists}} with external people from {remainingTeamsCount, plural, =0 {<b>{connectedTeam1}</b>} =1 {<b>{connectedTeam1}</b> and <b>{connectedTeam2}</b>} other {<b>{connectedTeam1}</b> and # other organizations}}.
+drafts.ee16e93: You’ve reached the maximum number of drafts allowed
 drafts.95f5541: You’ve scheduled this for later. Note: the channel you’re sending {comboLabelsList} to ({channelName}) includes external people from {remainingTeamsCount, plural, =0 {<b>{connectedTeam1}</b>} =1 {<b>{connectedTeam1}</b> and <b>{connectedTeam2}</b>} other {<b>{connectedTeam1}</b> and # other organizations}}.
 drafts.ba9e87a: You’ve scheduled this for later. Note: the channel you’re sending {comboLabelsList} to ({channelName}). Anyone at {remainingTeamsCount, plural, =0 {<b>{connectedTeam1}</b>} =1 {<b>{connectedTeam1}</b> and <b>{connectedTeam2}</b>} other {<b>{connectedTeam1}</b> and # other organizations}} can share {otherFileCount, plural, =1 {this file} other {these {otherFileCount} files}} with other members of their organization.
 drafts.d5f955e: You’ve scheduled this for later. Note: the channel you’re sending {filesCount, plural, =1 {a canvas} other {canvases}} to ({channelName}) includes external people from {remainingTeamsCount, plural, =0 {<b>{connectedTeam1}</b>} =1 {<b>{connectedTeam1}</b> and <b>{connectedTeam2}</b>} other {<b>{connectedTeam1}</b> and # other organizations}}.
@@ -8598,6 +8610,7 @@ emoji.e58f7f8: Activities
 emoji.348b89f: Add reaction…
 emoji.fee7d0c: Animals & Nature
 emoji.081ae3f: Custom
+emoji.f88adb3: Emoji that start workflows
 emoji.5d72875: Flags
 emoji.a9704a2: Food & Drink
 emoji.37d705a: Frequently Used
@@ -9952,6 +9965,7 @@ files.28061e1: Enter a section name
 files.f52f553: Enter a skill set name
 files.9869e50: Expand
 files.8d10c69: External
+files.04f874b: External App
 files.705cb64: External file filters
 files.bdfa7dc: Failed to add skill set. Please try again.
 files.88d7798: Failed to copy link. Please try again.
@@ -14250,7 +14264,7 @@ message.9bdf73e: <actor>{actorName}</actor> moved their message {messageSlug} in
 message.1a90974: <actor>{actorName}</actor> moved their message {messageSlug} to {channelName}.
 message.c8cef09: <actor>{actorName}</actor> moved their thread {messageSlug} to {channelName}.
 message.67d28d6: <actor>{actorName}</actor> moved {channelName} to another {orgName} workspace. The contents up until this point are still browsable and available in search.
-message.43e9f12: <firstRequester>{firstRequesterName}</firstRequester> and {otherCount, plural, one {# other} other {# others}} requested to join this channel.
+message.ac2e975: <firstRequester>{firstRequesterName}</firstRequester> and <others>{otherCount, plural, one {# other} other {# others}}</others> requested to join this channel.
 message.1bcda8a: <requester>{requesterName}</requester> requested to join this channel.
 message.0f45926: A deactivated user
 message.51d916f: According to your organization’s policy, you can’t share this file with external people.
@@ -14541,6 +14555,7 @@ message.bd308a5: View message activity…
 message.12f5372: View newer replies
 message.225220d: View paused workflows
 message.33b63d7: View reasoning trace
+message.b78ecab: View requests
 message.39eb5cd: View thread
 message.a0bb7e2: View to-dos
 message.002af3e: View workflow details
@@ -23818,6 +23833,8 @@ slack_connect_hub.001983e: You’ll see the status of invitations you’ve sent 
 slack_connect_hub.e4e4bbc: You’ll see the status of invitations you’ve sent here.
 slack_connect_hub.da38860: close
 slack_connect_hub_next.892dd5b: (direct message)
+slack_connect_hub_next.897585b: <b>What’s next:</b> Once they accept, you can send each other messages. They’ll only have access to this specific conversation.
+slack_connect_hub_next.1a154fc: <b>{profileDisplay}</b> uses Slack, but they’re from an external organization. Invite them to message using Slack Connect. 
 slack_connect_hub_next.95b0e1d: <strong>{formattedMemberCountForDisplay} {count, plural, =1 {member</strong> is from} other {members</strong> are from}}
 slack_connect_hub_next.8374304: Hmm, something went wrong. Try again?
 slack_connect_hub_next.ea878a9: Invitation Sent
@@ -23832,8 +23849,10 @@ slack_connect_hub_next.157c7d9: Other channels
 slack_connect_hub_next.b0c48e6: People you might know at {teamName}
 slack_connect_hub_next.5766f1f: Search for a channel or person
 slack_connect_hub_next.a7191c3: Send Invitation
+slack_connect_hub_next.a39ee72: Send an invitation to connect
 slack_connect_hub_next.9e8825f: Start a conversation by inviting them to join this workspace. If they’re from an external organization, use <link>Slack Connect instead</link>. 
 slack_connect_hub_next.3bff4f9: This organization’s identity has been verified by Slack.
+slack_connect_hub_next.2949c9e: We couldn’t find an account for <b>{profileDisplay}</b>. But you can still invite them to start a conversation.
 slack_connect_hub_next.2f287be: You don’t have permission to start a DM with people outside your company.
 slack_connect_hub_next.d05a303: Your channels
 slack_connect_hub_next.0bc7882: Your conversations
@@ -29486,6 +29505,7 @@ workflow_builder.719ea39: Clear
 workflow_builder.f641dcd: Clear Filter
 workflow_builder.87e328d: Clear Search
 workflow_builder.8b97ba4: Clicks
+workflow_builder.68a82e0: ClientSettings
 workflow_builder.bbfa773: Close
 workflow_builder.54c7462: Close AI workflows banner
 workflow_builder.91fd90e: Close activity side panel
