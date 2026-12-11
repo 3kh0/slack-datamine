@@ -1357,8 +1357,8 @@ agents.1756acc: No one at your organization will be able to use this skill unles
 agents.c2e3ac1: No results for "{query}"
 agents.f01097f: No skills found
 agents.6eef664: None
+agents.b1e5359: Not Now
 agents.8b02f3d: Not connected
-agents.e457149: Not now
 agents.14f4e66: Note for the admin
 agents.8f6bd06: Nothing to show here yet.
 agents.c67a89d: Nothing turned up
@@ -1647,7 +1647,6 @@ ai_apps.156b60d: About {agentName}
 ai_apps.bbd3e6e: About {appName}
 ai_apps.51b5c8d: Active in {count, plural, one {# channel or DM} other {# channels and DMs}}
 ai_apps.61cc55a: Add
-ai_apps.70e99c7: Add Agents
 ai_apps.2fd97f5: Add agent
 ai_apps.1f7f16d: Add an Agent
 ai_apps.5ce2e6f: Agent
@@ -1741,7 +1740,6 @@ ai_apps.bb1f603: Open {appName}
 ai_apps.1718e55: Open {name} agent
 ai_apps.5a281e6: Opening a sandbox signs you in with your confirmed email.
 ai_apps.3ae9cb0: Pin {name} to top bar
-ai_apps.28efb42: Pinned by admin
 ai_apps.86b41d6: Pinned by you
 ai_apps.9bef397: Pinned by your admin
 ai_apps.6fe36ed: Popular agents
@@ -1774,7 +1772,6 @@ ai_apps.ea86ba7: There aren’t any sidekicks matching your search criteria.
 ai_apps.196ce5f: There was a problem loading agents. Please try again.
 ai_apps.06245fe: This app hasn’t shared a privacy policy link. Contact the developer directly for more information.
 ai_apps.2b76d52: This tool uses generative AI, which can produce inaccurate or harmful responses. Review for accuracy and safety before using.
-ai_apps.35c58ac: Toggle all agents
 ai_apps.ad5058d: Too many sandboxes are being set up right now. Try again later.
 ai_apps.2c37bbe: Try these prompts:
 ai_apps.c21b577: Unpin {name}
@@ -1802,7 +1799,6 @@ ai_apps.2f2bbaa: {isConnecting, select, true {Connecting…} other {Connect}}
 ai_apps.a2629ba: {name}, pinned
 ai_apps.0c8333b: {sandboxName} and everything in it will be deleted. This can’t be undone.
 ai_apps.cc1489e: {used} of {max} used
-ai_apps.60a9601: {visible} of {total} Agents
 ai_workspace_setup.e450199:  Welcome to #{name}
 ai_workspace_setup.2e8bbf3: Advanced settings
 ai_workspace_setup.77dfd21: Cancel
@@ -1986,6 +1982,7 @@ app_action_picker.67786fd: Opening {connector_name} settings
 app_action_picker.ffd32b1: Rename this channel
 app_action_picker.bbe877a: Request an MCP server
 app_action_picker.430b38b: Slack
+app_action_picker.a1801c8: Start a call with {appName}
 app_action_picker.d9a37db: Start huddle
 app_action_picker.ef98f1f: Start or join huddle
 app_action_picker.c90c34e: Tip: double click to upload
@@ -3345,7 +3342,6 @@ block_kit.b205065: Message from {author}.
 block_kit.9cd0231: Missed call.
 block_kit.a1e34f9: More actions
 block_kit.86c0a35: More options
-block_kit.07dbad0: More options for {primary_text}
 block_kit.e9cc6d0: No results found.
 block_kit.96357c1: Only 1 table can be attached to each message. 
 block_kit.99119c2: Open full table
@@ -3462,6 +3458,7 @@ block_kit.0134330: {label}, {selectionText}
 block_kit.dc70958: {label}: {control}
 block_kit.c4cbff2: {language} code block.
 block_kit.5e5f65a: {name} button
+block_kit.05dfd61: {name} button, {menuName} menu button
 block_kit.bcafb30: {name} call, {participantCount, plural, =1 {# person} other {# people}} joined.
 block_kit.32b8da8: {name} call.
 block_kit.1e38b98: {name} checkbox group
@@ -6164,7 +6161,6 @@ classic_nav.c47ae15: Help
 classic_nav.c05ea34: Help, with {unreads, plural, =1 {# unread} other {# unreads}}
 classic_nav.eff152e: Hide workspace switcher
 classic_nav.90ccd64: History
-classic_nav.615e0f7: History Navigation
 classic_nav.8c99a8e: How does this impact your current use of Slack or how could it potentially improve your use of Slack in the future?
 classic_nav.2e29f8d: How would you describe the search results you’re seeing?
 classic_nav.a0767c2: Huddle
@@ -6404,11 +6400,13 @@ client.27129a2: {viewName} collapsed
 client_error_screens.c828370: <a>Check the Slack service</a> to make sure it’s not a Slack issue.
 client_error_screens.1cfdfef: <a>Restart Slack</a>. Sometimes that’s all it takes.
 client_error_screens.bcb2fef: <a>Try our suggestions for troubleshooting</a> connection issues.
+client_error_screens.e6de983: Continue to Your Workspace
 client_error_screens.cce7155: Reload
 client_error_screens.34b1507: Reload Slack
 client_error_screens.7e08abd: This is one of those times when we’re not sure what went wrong, but we do have some suggestions that might help.
 client_error_screens.5c545dd: We’re having trouble loading your workspace
 client_error_screens.34ac7fd: Your current network has blocked this workspace.
+client_error_screens.a0a573b: Your workspace is joining an organization!
 cmd_handlers.ae237f2: *{agent_name}* can be added in Channel Settings.
 cmd_handlers.8ebc66c: *{agent_name}* can be removed in Channel Settings.
 cmd_handlers.ee6c628: *{cmd}* can only invite a user to a single channel.
@@ -11438,7 +11436,6 @@ huddles.bebbb31: Nothing scheduled yet. Want to meet with people at a later time
 huddles.6cb59d6: Notification timing
 huddles.060af2a: Notify me for all-day events
 huddles.f2e92f6: Now you can stay organized, plan ahead, and follow up after meetings from here in Slack.
-huddles.2b08798: Number of huddles
 huddles.9ce3bd4: OK
 huddles.6c3a72e: Office
 huddles.e0049a6: On
@@ -14238,6 +14235,7 @@ menu.10dad62: Unstar channel
 menu.7c11f7e: Unstar conversation
 menu.419b007: View agent profile
 menu.02fc0cf: View agents & apps
+menu.acdf387: View app details
 menu.fa4fe5f: View channel details
 menu.da9ea9a: View channel insights
 menu.2c07fc7: View conversation details
@@ -14246,6 +14244,7 @@ menu.80b8479: View in Slack Marketplace
 menu.4d66568: View members
 menu.225220d: View paused workflows
 menu.b98795a: View profile
+menu.7f25898: View {quipLabel} details
 menu.d7a4841: Workflow
 menu.9dda926: Workflow options ready
 menu.ee43020: Workflows with Salesforce data
@@ -14984,6 +14983,20 @@ messages_action_items.c551b66: Report to Slack
 messages_action_items.ec85297: Restore response
 messages_action_items.00e8abf: Summarize message
 messages_action_items.bfa17ca: Summarize thread
+migration_blocker_page.9ee1132:  You’ll receive an email when it’s all done.
+migration_blocker_page.e6de983: Continue to Your Workspace
+migration_blocker_page.3b75a0e: It’s moving day! Your workspace is being migrated into an Enterprise Grid organization, and will be temporarily unavailable until the process is complete.
+migration_blocker_page.1858aae: It’s moving day! Your workspace is being migrated into the <b>{enterpriseName}</b> Enterprise Grid organization, and will be temporarily unavailable until the process is complete.
+migration_blocker_page.340dcc2: Migration status is only visible to owners and admins.
+migration_blocker_page.b66aec6: Starting today, your workspace is part of an organization. That means you can now message and share files with anyone in the organization — even if you’re not on the same workspace. Continue to your workspace, and we’ll show you what’s new.
+migration_blocker_page.7129d15: Starting today, your workspace is part of the <b>{enterprise_name}</b> organization. That means you can now message and share files with anyone at {enterprise_name} — even if you’re not in the same workspace. Continue to your workspace, and we’ll show you what’s new.
+migration_blocker_page.75968ad: The {teamName} workspace is joining an organization!
+migration_blocker_page.cecef0c: The {teamName} workspace is joining {enterpriseName}!
+migration_blocker_page.7f425d9: View migration status
+migration_blocker_page.7d85f1d: Welcome to Slack Enterprise Grid!
+migration_blocker_page.52a6cfa: Your workspace has just been upgraded to Slack Enterprise Grid, which makes it simpler for large organizations to work together.
+migration_blocker_page.a0a573b: Your workspace is joining an organization!
+migration_blocker_page.1c1ee41: Your workspace is joining {enterpriseName}!
 missing_slug.9674f98: Source {sourceNumber}, {label}
 missing_slug.3b43bfc: channel not found
 missing_slug.3e22566: file not found
@@ -15204,7 +15217,6 @@ modernselling.e8ad397: Close deals faster — right here
 modernselling.ef8d2ac: Closing within the next …
 modernselling.6dc658f: Collaborate with my team on deals and accounts
 modernselling.76e5b1b: Collaborate with your team and track your sales prospects as you move them from being new leads all the way to paying customers.
-modernselling.e86864b: Collapse Sales Tracker
 modernselling.897ff24: Company is a required field. Match a column to Company to continue.
 modernselling.2f49793: Condition
 modernselling.51fad57: Confirm integration switch
@@ -15315,7 +15327,6 @@ modernselling.51afbf1: Exclude the person who created the opportunity
 modernselling.4f23c07: Exclude the person who made the update
 modernselling.fd504ca: Existing sales notifications will stop sending to channels not in those workspaces. The people who created the notifications won’t be notified.
 modernselling.f9047ef: Existing sales notifications will stop sending to those channels. The people who created the notifications won’t be notified.
-modernselling.9000764: Expand Sales Tracker
 modernselling.b7d2491: Explore your trial
 modernselling.5f24bd8: Export full member list
 modernselling.b151065: Export started…
@@ -17104,6 +17115,7 @@ platform-admin.18001c5: Failed to save app access settings
 platform-admin.0940563: Filter by channel name
 platform-admin.90e40d5: Get started
 platform-admin.e2722c7: Get unlimited apps, including AI assistants
+platform-admin.4fa0338: If you don’t unpublish the workflow it will continue to run but it won’t appear in the workflows tab. Unpublishing will stop the workflow from running until you publish it again in workflow builder.
 platform-admin.6878f62: Learn how to get started connecting your IDP to Slack
 platform-admin.be5f086: Load More Channels
 platform-admin.61afdda: Loading channels
@@ -17123,6 +17135,8 @@ platform-admin.d3d93f1: No one can use the app.
 platform-admin.9bd7a98: Not seeing your workflows? Workflows are a paid feature, so all workflows have been unpublished. Upgrade to a paid plan to publish an unlimited number of workflows. <a>Upgrade Now</a>
 platform-admin.a7d83b8: Only specific channels
 platform-admin.031691a: Only specific people or groups
+platform-admin.ffb4cbc: Remove & Unpublish
+platform-admin.75c6b02: Remove Only
 platform-admin.aa2a08d: Restricted
 platform-admin.efc007a: Save
 platform-admin.943a4ee: Save anyway
@@ -17153,6 +17167,7 @@ platform-admin.abad5d1: Who can use {appName}?
 platform-admin.679a33a: With Slack Pro, you can install unlimited apps, including AI assistants. {bannerCta}
 platform-admin.f837044: With Slack’s Pro plan, you can effortlessly embed conversations with AI assistants.
 platform-admin.205b456: Workspaces
+platform-admin.4dc3277: Would you also like to unpublish?
 platform-admin.cec647d: You don’t have access to this page.
 platform-admin.2266fe4: You’re all caught up
 platform-admin.ba76df8: You’ve reached your limit of 10 installed apps. With Slack Pro, you can install unlimited apps including AI assistants. {bannerCta}
@@ -17174,7 +17189,9 @@ platform-admin.dc48661: {status, select, approved {{decider, select, you {Approv
 platform-admin.58f233d: {text}, opens in new window
 platform-admin.0edc8b1: {unresolvedCount, plural, =1 {# previously-configured channel couldn’t be loaded and will be removed if you save.} other {# previously-configured channels couldn’t be loaded and will be removed if you save.}}
 platform-admin.4b9addc: {usergroupCount, plural, =1 {# group} other {# groups}} and {userCount, plural, =1 {# person} other {# people}}
+platform-admin.1acd3e9: {workflowName} will be removed from all workspaces in your organization, and people won’t be able to use it anymore.
 platform-admin.2864df0: {workflow} has been removed from bookmarks
+platform-admin.50f51ff: {workflow} has been unpublished
 platform_ai.b7d1ca2: AI in Slack is still learning and might not always hit the mark <LearnMoreLink>Learn more</LearnMoreLink>
 platform_ai.6d73be4: About building workflows with AI
 platform_ai.a5bbeb0: Ask for meeting items and update a canvas
@@ -17661,15 +17678,22 @@ priority_manage.8b55f8b: Add {memberName}
 priority_manage.8374304: Hmm, something went wrong. Try again?
 priority_manage.e963907: Remove
 priority_manage.8654e9f: Remove {memberName}
+privacy_mode.d7c4e8b: Anything outside Slack
 privacy_mode.c90bd15: Blur again
+privacy_mode.97e7370: Canvases, lists and files
+privacy_mode.3f84e38: Check your screen before every customer demo, and only reveal what you’ve already checked.
 privacy_mode.fc7f864: Direct message
 privacy_mode.6d6234b: Group DM
+privacy_mode.b83578a: I Understand
+privacy_mode.97bd986: It blurs DMs, group DMs and private channels. It’s still improving, and it doesn’t blur:
 privacy_mode.dd327fa: Privacy Mode is off.
 privacy_mode.ea0b12d: Privacy Mode is on
 privacy_mode.38e8656: Privacy Mode is on for an external demo. All conversations stay blurred. <a>Turn off</a>
 privacy_mode.a584fc5: Privacy Mode is on. Sensitive content stays blurred.
 privacy_mode.6f420cd: Privacy Mode is on. Sensitive content stays blurred. <a>Turn off</a>
+privacy_mode.af9251f: Privacy Mode makes demos safer, not safe
 privacy_mode.dcfabac: Private channel
+privacy_mode.2df6bb1: Public channels, including their names
 privacy_mode.569d597: Unblur this channel for now
 privacy_mode.2ae9907: Unblur this conversation for now
 private_message_forwarding.b0a9821: Ok
@@ -20357,6 +20381,7 @@ search.56b71e8: Videos
 search.69bd4ef: View
 search.a52fc2a: View all results
 search.36d9162: View all {totalCountStr} results
+search.acdf387: View app details
 search.21cffcf: View as dense
 search.12e66ad: View as detailed
 search.22829a6: View full search
@@ -21382,11 +21407,17 @@ shared_channels.690a451: <strong>{numExternalMembers} external {totalExtMembers,
 shared_channels.86ed774: <strong>{numExternalMembers} external {totalExtMembers, plural, =1 {person} other {people}}</strong> {totalExtMembers, plural, =1 {is} other {are}} from {teamName}{showTrailingPeriod}
 shared_channels.239e887: <strong>{teamName}</strong> can view this channel, connected through your free trial through <strong>{trialEndDate}</strong>{showTrailingPeriod}
 shared_channels.5751171: <strong>{teamName}</strong> can view this channel{showTrailingPeriod}
+shared_channels.b783be0: Ask in DM
+shared_channels.45d82c9: Ask your workspace owner to enable AI search
 shared_channels.77dfd21: Cancel
+shared_channels.4058649: Change Settings
 shared_channels.672d82d: Copy Link
 shared_channels.2ee30cf: Edit Message
+shared_channels.45d2649: Enable AI search for your workspace <link>Manage access</link>
+shared_channels.17b5a7b: Got it. We won’t ask again.
 shared_channels.60809f9: Is it OK to send this?
 shared_channels.c2e9847: Link copied
+shared_channels.7c36f14: Manage Shared Channels
 shared_channels.72bb708: Manage Slack Connect Invitations
 shared_channels.50160ef: Remove Organization
 shared_channels.9c20c86: Remove your organization
@@ -21397,6 +21428,7 @@ shared_channels.2d19925: Send a Message
 shared_channels.2f05bc5: Send later
 shared_channels.dae3301: Send now
 shared_channels.e2d6f6d: Send this now?
+shared_channels.f14ec8f: Share a File
 shared_channels.56c43f3: To rejoin this channel in the future, you’ll need to be added by {ownerTeam} again
 shared_channels.29536b1: Upgrade before your trial ends on {formattedTrialEndDate} to stay connected
 shared_channels.907b3be: View Details
@@ -25178,7 +25210,6 @@ slackbot-mini.17dc9a8: Meeting
 slackbot-mini.470bbc4: Meeting Assistant will record and transcribe audio from your microphone and computer speakers using AI. Please ensure all meeting participants have been informed.
 slackbot-mini.0dc60af: Meeting Notes
 slackbot-mini.f8a8cd8: Meeting assistant
-slackbot-mini.64a6810: Meeting detected
 slackbot-mini.216ddf6: Meeting notes generated
 slackbot-mini.2428053: Microphone
 slackbot-mini.e36f592: More Options
