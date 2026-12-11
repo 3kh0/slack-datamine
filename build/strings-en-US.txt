@@ -784,6 +784,7 @@ activity.6cfc3da: List update:
 activity.33ce417: Loading…
 activity.18334ba: Looks like you’re reliably finding your unread DMs here. Do you want to hide the DMs tab in the navigation bar on the left?
 activity.a3098b8: Mark Complete
+activity.1b83163: Mark all as read
 activity.ccf3a5a: Mark as Read
 activity.c1ee860: Mark as read
 activity.5eeffe7: Mark as unread
@@ -934,6 +935,7 @@ activity.86d7caa: This view will be removed from Activity.
 activity.bc2c3a6: This will clear all notifications matching your current filters that are older than this one.
 activity.d7fc2f5: This will clear all notifications older than this one from your activity feed.
 activity.7863f75: Thread
+activity.9723544: Thread actions
 activity.36a0e9e: Thread in a direct message
 activity.ec63ff0: Thread in {channel}
 activity.83d8a5b: Thread in {listItem}
@@ -1176,16 +1178,16 @@ agentforce.92ebd91: View Message History
 agentforce.19ec917: Visit Agent Builder
 agents.c20ef61: "{setName}" removed from Slackbot
 agents.c7fdb45: "{skillName}" duplicated
-agents.b6e8be0: "{skillSetName}" copied
 agents.a3e0872: +{count}
+agents.a043f53: A scan found potentially unsafe instructions in this skill. Review the full instructions carefully before making a copy.
 agents.50d6325: A-Z
 agents.6b21fb7: About
 agents.61cc55a: Add
 agents.3dbe20b: Add a new skill
+agents.fb2c404: Add a shared skill
 agents.766aa04: Add a skill to Slackbot
 agents.9cbb3e6: Add an example prompt
 agents.6e95c79: Add new skills
-agents.d61f09b: Add skill
 agents.d531d05: Add to Slackbot
 agents.6b2fa0f: Add your first skill
 agents.aa3a255: Added to Slackbot.
@@ -1235,15 +1237,16 @@ agents.e8e82df: Contains {count, plural, one {# skill} other {# skills}}
 agents.0e73834: Copied to clipboard
 agents.b7c3ca0: Copied!
 agents.2f84eea: Copy link
-agents.a896165: Copy of {skillSetName}
 agents.2ce3176: Copy this link to share the skill
 agents.d946478: Couldn’t create a share link. Please try again.
 agents.1715565: Couldn’t deactivate the skill. Please try again.
 agents.0d9ea1c: Couldn’t load agent sessions.
+agents.5100cca: Couldn’t load this skill. The link may have expired.
 agents.e4be515: Couldn’t load this skill. Try again later.
 agents.f269841: Couldn’t load your skills.
 agents.1392fdc: Couldn’t reactivate the skill. Please try again.
 agents.9a03fa8: Couldn’t send your request. Please try again.
+agents.44431ea: Create Skill
 agents.89ed988: Create a Custom Agent
 agents.644f22b: Create a Sidekick
 agents.86250ff: Create a copy
@@ -1252,9 +1255,7 @@ agents.79b4473: Create a skill
 agents.c71c295: Create a skill set
 agents.aa609a0: Create external link
 agents.03d1805: Create from scratch
-agents.f7fc4f0: Create skill
 agents.3cde32a: Create with Slackbot
-agents.7474aae: Create your own
 agents.5d73cc3: Created by
 agents.d3f0ec6: Created by Slack
 agents.8c29271: Created by you
@@ -1301,7 +1302,7 @@ agents.722130b: External Skill
 agents.bdfa7dc: Failed to add skill set. Please try again.
 agents.6d2ddee: Failed to add skill. Please try again.
 agents.88d7798: Failed to copy link. Please try again.
-agents.3e91f94: Failed to copy skill set. Please try again.
+agents.57033ba: Failed to create skill set. Please try again.
 agents.ae413b7: Failed to create skill. Please try again.
 agents.1dfd031: Failed to duplicate skill. Please try again.
 agents.96f5f37: Failed to load skill details.
@@ -1321,6 +1322,7 @@ agents.9be6b90: Generating response…
 agents.c7cefb8: Get more from {skillName}
 agents.410bbfd: Give Slackbot instructions on how you work. Slackbot applies the right skill automatically when it’s relevant.
 agents.086158f: Give feedback
+agents.3c382cc: Help me create a new skill: {description}
 agents.f8c2483: Hide details
 agents.d6fbc9d: Import
 agents.64751c7: Import a markdown file
@@ -1354,15 +1356,12 @@ agents.88ac2cf: Most recent
 agents.71b35d4: Most relevant
 agents.a126722: Needs attention
 agents.bb1fb35: New Conversation
-agents.8709855: New Skill
 agents.7f031b1: New conversation
 agents.472d469: No available apps
 agents.1756acc: No one at your organization will be able to use this skill unless you reactivate it.
 agents.c2e3ac1: No results for "{query}"
 agents.9d7789c: No sessions yet
-agents.926a64f: No skills added yet
 agents.f01097f: No skills found
-agents.fbae275: No skills match
 agents.6eef664: None
 agents.8b02f3d: Not connected
 agents.e457149: Not now
@@ -1413,6 +1412,7 @@ agents.c551b66: Report to Slack
 agents.b67e629: Request Reactivation
 agents.6e46c61: Review & Add
 agents.590797e: Review the full skill before adding it to your Slackbot
+agents.64f4f2c: Review these links before making a copy. Be cautious with unfamiliar websites or unexpected destinations.
 agents.dfb674a: Reviewing findings…
 agents.0be7207: Revoke
 agents.a556a92: Revoke external links
@@ -1424,7 +1424,6 @@ agents.efc007a: Save
 agents.c0ae8f6: Saved
 agents.78a31d0: Say what you changed or why you need it back.
 agents.502b0d6: Search skills
-agents.dbcf499: Search your skills
 agents.1a6a5ba: Searching…
 agents.2941c5c: See all
 agents.72b68db: See {agentName}’s info, sessions, and settings
@@ -1471,6 +1470,7 @@ agents.0bf3639: Slackbot skill
 agents.26f58c2: Slackbot skill · {count, plural, one {{formattedCount} use} other {{formattedCount} uses}}
 agents.7499900: Slackbot skill · {creator}
 agents.831898c: Slackbot skill · {creator} · {count, plural, one {{formattedCount} use} other {{formattedCount} uses}}
+agents.89f84c0: Slackbot skills aren’t available in this workspace, so this skill can’t be added.
 agents.419e9c4: Slackbot will use these skills to respond to relevant prompts.
 agents.698a7e6: Slackbot will use this skill to respond to relevant prompts.
 agents.d9e043a: Slackbot won’t use it for anyone. Any admin or Skill Manager can reactivate it.
@@ -1502,7 +1502,6 @@ agents.768e0c1: Title
 agents.e580145: To share this prompt, add a space before the slash “/”.
 agents.24345a1: Today
 agents.cef2fe0: Try Again
-agents.8b38093: Try a different search or clear your filters.
 agents.042c862: Try again
 agents.2aec248: Try this skill
 agents.8807c2b: Turn off
@@ -1537,7 +1536,6 @@ agents.4a46181: View Instructions
 agents.5559dd0: View only
 agents.519fd31: View profile for {name}
 agents.ca42112: View skill
-agents.ee0c10d: View skill set
 agents.e9901dc: View version history
 agents.38c7397: Want to share your own prompt?
 agents.66246ea: Websites and links mentioned in this skill
@@ -1553,13 +1551,17 @@ agents.e6777d9: You don’t have access to this private skill.
 agents.60bd3cf: You don’t have access to this private skill. As an admin, you can give yourself access.
 agents.ff06487: You don’t have access to this skill.
 agents.a7bcbb0: You don’t have any skills yet.
+agents.8e8f7f0: Your admin has restricted who can create canvases, so you can’t make a copy of this skill.
+agents.63e62a9: Your admin has restricted who can create skills, so you can’t make a copy of this skill.
 agents.d55d488: Your available agents
+agents.7cc773f: Your organization doesn’t have access to add skills from share links yet.
 agents.b58833f: Your personal AI agent
 agents.541f836: Your skills
 agents.68d409a: Your workspace
 agents.032aefe: You’re already one impressive human. Together with AI agents, you’ll be a force to be reckoned with. Browse agents that take the grunt work out of your day, and the guesswork out of decisions.
 agents.f139bf3: You’re getting an early look at Sidekicks! They’re still warming up, but they can already help automate tasks, pull in the right info, and keep work moving. Take a spin through the gallery or build your own to see what’s possible.
 agents.9f7823f: You’re getting an early look at custom agents! They’re still warming up, but they can already help automate tasks, pull in the right info, and keep work moving. Take a spin through the gallery or build your own to see what’s possible.
+agents.6d245a3: [New skill set]
 agents.b9f9b32: [New skill]
 agents.0608c40: agent
 agents.d1e6a41: an external organization
@@ -9355,6 +9357,7 @@ express_templates.18e03e2: Channels
 express_templates.c9e000c: Configuration Requested
 express_templates.e9b450d: Done
 express_templates.f672104: Emoji reactions
+express_templates.f4e73c2: Form Preview
 express_templates.f9a7172: Form Responses
 express_templates.6f091e5: Form questions
 express_templates.f16d095: Give Feedback
@@ -12027,7 +12030,6 @@ ia4.e2d397a: Canvases
 ia4.18e03e2: Channels
 ia4.7b58a34: Channels keep your work focused, by giving each topic, project or team its own space. {currentStep} of {totalSteps}
 ia4.ba1ce2f: Channels keep your work focused, by giving each topic, project or team its own space.<steps></steps>
-ia4.d97ab26: Check It Out
 ia4.a2940df: Choose a color below. Come back to your profile anytime you want to customize your Slack or update your preferences. {currentStep} of {totalSteps}
 ia4.12f9c17: Choose a color below. Come back to your profile anytime you want to customize your Slack or update your preferences.<steps></steps>
 ia4.d696a61: Close and give feedback
@@ -12769,22 +12771,6 @@ listbox_with_contextual_actions.bb70a04: {modifierKey} + up, move {label} up
 lists.0661992:  (Archive)
 lists.f86e3ae:  (Archived)
 lists.607f2de:  of 
-lists.c9a5b9f: #account-acme
-lists.83e205f: #account-digital-ventures
-lists.66fcc02: #account-evergreen-tech
-lists.50658f5: #account-global-industries
-lists.cb24531: #account-globetech-solutions
-lists.6ee9bb0: #account-innovate-now
-lists.14ac99f: #account-modern-solutions
-lists.0c6d668: #account-swift-supplies
-lists.2d40a00: #account-tech-innovators
-lists.59a34bf: #account-techstart-inc
-lists.ffda179: #all-company-meeting
-lists.df4a193: #finance-office-hours
-lists.4b7723a: #project-end-of-year-report
-lists.7ec60e5: #project-m-a-records
-lists.8c2d9c3: #project-payroll-cleanup
-lists.b07e20a: #team-onboarding
 lists.a39f761: .0
 lists.97a15a5: .00
 lists.aa45629: .000
@@ -13132,6 +13118,7 @@ lists.0ae3704: Has new comment
 lists.67f9949: Has {replyCount, plural, =1 {# comment} other {# comments}}
 lists.2dd297c: Hidden Fields
 lists.5b3268c: Hidden fields
+lists.994b0b1: Hidden fields will not appear in form
 lists.d26e808: Hidden: {count}
 lists.97a6379: Hide archived items
 lists.08c1e02: Hide field
@@ -13688,6 +13675,7 @@ lists.125d4b2: {count, plural, =1 {View {count} comment} other {View {count} com
 lists.53a45e4: {count} {count, plural, =1 {item} other {items}}
 lists.110b060: {count} {count, plural, one {item} other {items}} updated
 lists.870984d: {date} at {time}
+lists.c51d5fc: {disallowedFieldCount, plural, =1 {# field is} other {# fields are}} not supported: {names}. Unsupported fields will not be available in the form.
 lists.424a8a7: {emojiName}, {voteCount} {voteCount, plural, =1 {vote} other {votes}}
 lists.32a4f40: {emojiRating} out of {maxEmoji} {emojiName}
 lists.863ed03: {emoji}
@@ -16970,7 +16958,6 @@ placeholder-unfurls.a3f80b8: Canvas
 placeholder-unfurls.bbfa773: Close
 placeholder-unfurls.658b3ee: Create a video recording
 placeholder-unfurls.4c74e8d: Create an audio recording
-placeholder-unfurls.941b0a9: Geeta Joshi
 placeholder-unfurls.95802da: Insert
 placeholder-unfurls.a1fffaa: List
 placeholder-unfurls.ff325cb: Opportunity
@@ -20282,8 +20269,6 @@ search.3b3ce71: This channel’s content is not available.
 search.1e0f92f: This could be a connection issue, or just a little blip.
 search.d24d692: This is taking a while but we haven’t given up yet…
 search.e256dfc: This is your last AI search preview
-search.8ed6711: This link does not come from data in your Slack workspace. Make sure you trust this link before continuing.
-search.d4ad99b: This link opens a website outside of Slack. It was used as a source by Slackbot to answer your question.
 search.1b47853: This month
 search.c41dda6: This source has been disabled by your organization administrator for AI answers.
 search.7b72883: This week
@@ -20411,7 +20396,6 @@ search.737b20e: Your templates (internal)
 search.717e343: Your top MCP connectors
 search.48d58d1: Your workspaces
 search.8f82f9f: You’re about to forward AI-generated content. As a reminder, make sure you’re not forwarding sensitive info before sending because it may include info that not everyone has access to.
-search.987c85d: You’re leaving Slack
 search.94cd30e: You’re seeing this because you asked a question or used at least four words in your search.
 search.13105f4: Z to A
 search.c0fc188: ^{keyboardNumber}
@@ -26906,7 +26890,6 @@ tabbed-channel.48b8b99: Can’t add this file
 tabbed-channel.c56e29e: Can’t upload file
 tabbed-channel.eb20283: Channel and DM tabs can have up to 100 total folders, folder items, pins, or workflows. To add another, remove one of those items from the conversation’s tabs or folders.
 tabbed-channel.2ced57f: Chat
-tabbed-channel.d97ab26: Check It Out
 tabbed-channel.1913553: Clear text
 tabbed-channel.2a98199: Clear text to default to file name
 tabbed-channel.adac693: Code
@@ -26949,7 +26932,6 @@ tabbed-channel.30baa24: Folder
 tabbed-channel.b2ce023: Folder name
 tabbed-channel.f13d1ec: Folder name can’t be longer than 256 characters.
 tabbed-channel.2da47d9: From huddles
-tabbed-channel.9d872e7: Get everyone on the same page. Literally.
 tabbed-channel.f16d095: Give Feedback
 tabbed-channel.07c2964: Google Drive
 tabbed-channel.90ccd64: History
@@ -27088,7 +27070,6 @@ tabbed-channel.6491e6e: When you share <b>{fileName}</b> here, anyone in this co
 tabbed-channel.095becf: When you share a canvas here, anyone in {channel} can access it.
 tabbed-channel.9e4a19b: When you share a list here, anyone in {channel} can access it.
 tabbed-channel.07eaded: When you share a surface here, anyone in {channel} can access it.
-tabbed-channel.579219d: With canvases, your team can stay up to date on need-to-know info like team resources, meeting notes, and more. <a>Learn more about canvases</a>
 tabbed-channel.d7a4841: Workflow
 tabbed-channel.825ce9e: Workflows
 tabbed-channel.795256e: Workflows & tasks
