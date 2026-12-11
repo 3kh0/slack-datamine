@@ -5003,11 +5003,9 @@ channel_details_browse_apps.b52b36b: Back
 channel_details_browse_apps.c0774ce: Browse apps
 channel_details_browse_apps.fd6c3eb: Install
 channel_details_browse_apps.fc2e498: Install {appName}
-channel_details_browse_apps.4acb3cd: Matches your server
 channel_details_browse_apps.89b41d5: No apps available yet.
 channel_details_browse_apps.3e24846: No apps match your search.
 channel_details_browse_apps.0d9b27b: Reinstall to grant access
-channel_details_browse_apps.a76c52a: Search the app directory
 channel_details_browse_apps.a558cc3: Something went wrong loading apps.
 channel_details_browse_apps.042c862: Try again
 channel_details_browse_apps.cca4a0d: {appName} icon
@@ -5069,7 +5067,6 @@ channel_details_custom_mcp.91a23e9: Identity URL (optional)
 channel_details_custom_mcp.1ecb667: Identity configuration is only available when dynamic client registration is selected.
 channel_details_custom_mcp.7cb06ff: Input schema
 channel_details_custom_mcp.45507f1: JSONPath to the unique user ID, e.g. $.id
-channel_details_custom_mcp.303ff25: Load this server’s tools before submitting.
 channel_details_custom_mcp.529b1dc: Loading tools. This can take up to 30 seconds.
 channel_details_custom_mcp.d3ebc15: No auth
 channel_details_custom_mcp.db2d30e: No existing app found. Enter the server details.
@@ -5104,17 +5101,11 @@ channel_details_custom_mcp.6713011: Start with your MCP server URL
 channel_details_custom_mcp.2dacf65: Submit
 channel_details_custom_mcp.25bdf98: Submitting…
 channel_details_custom_mcp.76c61d6: That URL couldn’t be found. Check the name and try again.
-channel_details_custom_mcp.506a243: The admin approval request couldn’t be submitted. Try again.
 channel_details_custom_mcp.a629b0c: The app could not be started due to an error.
-channel_details_custom_mcp.af652d2: The app couldn’t be installed. Try again.
 channel_details_custom_mcp.852f5ef: The app was created, but installation was unsuccessful.
 channel_details_custom_mcp.d46a65a: The app was created, but the admin approval request could not be submitted.
 channel_details_custom_mcp.f1480ff: The authentication provider could not be registered. Try again.
-channel_details_custom_mcp.61175d4: The connection couldn’t be started. Try again.
-channel_details_custom_mcp.5674089: The connection didn’t finish. Connect to try again.
 channel_details_custom_mcp.d67042f: The registration request was declined by the server.
-channel_details_custom_mcp.c989b6f: The sign-in window is taking too long. Try connecting again.
-channel_details_custom_mcp.12f7b85: The tools couldn’t be loaded from this server. Check that it’s reachable.
 channel_details_custom_mcp.32abaf7: There was an error connecting to the server.
 channel_details_custom_mcp.bb27504: These tools will be shared with anyone who reviews this app.
 channel_details_custom_mcp.7393899: This URL can’t be used because it resolves to a restricted IP address range.
@@ -5127,7 +5118,6 @@ channel_details_custom_mcp.a59d8d1: This server hasn’t allowlisted Slack’s r
 channel_details_custom_mcp.9cb6841: This server is already available as an app
 channel_details_custom_mcp.50801b7: This server isn’t allowed
 channel_details_custom_mcp.8e761d5: This server requested sign-in credentials, so it may not work without them.
-channel_details_custom_mcp.1fbb010: This server’s tools list is too large to save.
 channel_details_custom_mcp.979bb1a: Token URL
 channel_details_custom_mcp.ee683b3: Tools loaded.
 channel_details_custom_mcp.042c862: Try again
@@ -5140,8 +5130,6 @@ channel_details_custom_mcp.e758dd1: You have successfully connected
 channel_details_custom_mcp.9099b7f: You won’t be able to change this later. Leaving the workspace will remove your ability to access and manage this app.
 channel_details_custom_mcp.6a4d65d: Your admin has declined a request for this MCP, so it can’t be added to your workspace. Contact your admin if you think this is a mistake.
 channel_details_custom_mcp.57eeec3: Your admin has declined this MCP for the selected workspace, so it can’t be installed there. Choose another workspace, or contact your admin if you think this is a mistake.
-channel_details_custom_mcp.ab1dff6: Your browser blocked the sign-in window. Allow pop-ups for Slack and try again.
-channel_details_custom_mcp.5194ebb: You’ve reached the limit of connected accounts for this server. Disconnect one and try again.
 channel_details_custom_mcp.a377a02: a 20-character code
 channel_details_custom_mcp.bdd4951: https://accounts.example.com/oauth2/authorize
 channel_details_custom_mcp.2fbce08: https://accounts.example.com/oauth2/token
@@ -9378,6 +9366,7 @@ express_templates.18e03e2: Channels
 express_templates.c9e000c: Configuration Requested
 express_templates.e9b450d: Done
 express_templates.f672104: Emoji reactions
+express_templates.f4e73c2: Form Preview
 express_templates.f9a7172: Form Responses
 express_templates.6f091e5: Form questions
 express_templates.f16d095: Give Feedback
@@ -13140,6 +13129,7 @@ lists.0ae3704: Has new comment
 lists.67f9949: Has {replyCount, plural, =1 {# comment} other {# comments}}
 lists.2dd297c: Hidden Fields
 lists.5b3268c: Hidden fields
+lists.994b0b1: Hidden fields will not appear in form
 lists.d26e808: Hidden: {count}
 lists.97a6379: Hide archived items
 lists.08c1e02: Hide field
@@ -13697,6 +13687,7 @@ lists.125d4b2: {count, plural, =1 {View {count} comment} other {View {count} com
 lists.53a45e4: {count} {count, plural, =1 {item} other {items}}
 lists.110b060: {count} {count, plural, one {item} other {items}} updated
 lists.870984d: {date} at {time}
+lists.c51d5fc: {disallowedFieldCount, plural, =1 {# field is} other {# fields are}} not supported: {names}. Unsupported fields will not be available in the form.
 lists.424a8a7: {emojiName}, {voteCount} {voteCount, plural, =1 {vote} other {votes}}
 lists.32a4f40: {emojiRating} out of {maxEmoji} {emojiName}
 lists.863ed03: {emoji}
@@ -18320,7 +18311,6 @@ quip_collab.9514666: 1 instance replaced
 quip_collab.c216284: 1 instance replaced.
 quip_collab.dd5fd83: 1 instance skipped.
 quip_collab.5a3e265: 1 instance within a card skipped.
-quip_collab.d92a298: 1 instance within a formula skipped.
 quip_collab.48fecf3: 1 instance within a mention skipped.
 quip_collab.bcb602b: <b>Click</b> for options
 quip_collab.1b59f06: <b>Drag</b> to move
@@ -18800,7 +18790,6 @@ quip_collab.f72503f: {count} instances replaced
 quip_collab.92e1961: {count} instances replaced.
 quip_collab.e49c038: {count} instances skipped.
 quip_collab.09f133b: {count} instances within cards skipped.
-quip_collab.7758974: {count} instances within formulas skipped.
 quip_collab.fd71679: {count} instances within locked content skipped.
 quip_collab.4e01f33: {count} instances within mentions skipped.
 quip_collab.cca1c74: {font_color} font color
