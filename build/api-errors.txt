@@ -12,6 +12,7 @@ agents.bindings.update: a2a_agent_already_installed, a2a_card_parse_failed, a2a_
 agents.socialProof.info: agent_disabled, method_not_found, not_agent_app, not_bot_user, user_not_found
 agents.threads.rename: agent_session_not_found, channel_not_found, invalid_name, invalid_name_punctuation, invalid_name_specials, invalid_timestamp, method_not_found, name_too_long, not_thread_agent_session
 ai.alpha.canvas.computeDraftDiff: canvas_ai_disabled_for_user, canvas_not_found, compute_failed, invalid_operations, permission_denied
+ai.alpha.canvas.resolveDraft: canvas_ai_disabled_for_user, canvas_ai_excluded, canvas_locked, canvas_mismatch, canvas_not_found, canvas_too_large, channel_not_found, invalid_denial_reason, invalid_sections, not_a_canvas_edit, unknown_method
 ai.alpha.canvases.drafts.view: canvas_ai_disabled_for_user, canvas_not_found, channel_not_found, draft_expired, draft_stale, draft_unavailable, unknown_method
 ai.alpha.digest.addToDigest: channel_subscription_limit_reached, invalid_channels, missing_channel
 ai.alpha.sidekicks.setChannelRestriction: app_edit_disabled, app_not_found, channel_ids_not_allowed, channel_ids_required, channel_not_found, channel_restriction_managed_by_admin, channel_restriction_requires_app_access, channel_restriction_unavailable, internal_error, invalid_channel_esc, invalid_channel_type, invalid_permission_type, named_entities_cannot_be_empty, not_a_sidekick, not_in_channel, permission_denied, too_many_channel_ids, user_not_found, usergroup_not_found
@@ -26,7 +27,7 @@ ai.alpha.slackbot.createSlackbotInitiatedThread: analytics_context_expired, anal
 ai.alpha.slackbot.googleDocEditPreview: document_too_large, document_unavailable, edit_expired, edit_stale, edit_unavailable, google_auth_failed, unknown_method
 ai.alpha.slackbot.skills.requestReactivation: access_denied, admin_unavailable, feature_disabled, file_not_found, message_too_long, not_a_skill, request_failed
 ai.alpha.slackbot.skills.updateMetadata: category_inactive, custom_category_not_found, file_not_found, not_a_skill, skill_support_disabled, too_many_mcp_servers, update_failed
-ai.alpha.surfaces.addCommentPin: comments_not_enabled, file_not_found, invalid_card_id, invalid_position, pin_limit_reached, thread_create_failed
+ai.alpha.surfaces.addCommentPin: comments_not_enabled, file_not_found, invalid_card_id, invalid_position, pin_limit_reached, thread_create_failed, user_pin_limit_reached
 ai.alpha.surfaces.deleteVersion: delete_failed, file_not_found, not_allowed, surface_edits_not_enabled, version_is_current, version_not_found
 ai.alpha.surfaces.removeCommentPin: comments_not_enabled, file_not_found, not_pin_creator, pin_has_replies, pin_not_found, pin_remove_failed, reply_check_failed
 ai.alpha.surfaces.restoreVersion: content_unavailable, file_not_found, head_changed, not_allowed, restore_failed, surface_edits_not_enabled, version_not_found
