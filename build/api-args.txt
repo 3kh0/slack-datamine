@@ -111,7 +111,8 @@ ai.alpha.sidekicks.rewritePrompt: instructions
 ai.alpha.sidekicks.setChannelRestriction: app, channel_ids, channel_restriction_mode, expected_channel_id
 ai.alpha.sidekicks.testPrompt: effort, history, instructions, knowledge, model, name, persona
 ai.alpha.sidekicks.update: app, avatar_temp_id, effort, instructions, knowledge, model, name, persona, tools
-ai.alpha.singer.browsers.viewer: expected_revision, task_id
+ai.alpha.singer.browsers.control: acknowledge_unknown, action, expected_revision, task_id
+ai.alpha.singer.browsers.info: task_id
 ai.alpha.singer.voiceWindow: client_session_id, operation, transcript_item_id
 ai.alpha.singer.windowConversation: surface_id
 ai.alpha.slackbot.channelMemory.delete: channel_id, memory_id
@@ -164,11 +165,13 @@ ai.alpha.surfaces.generateActionDraft: action, card_context, file_id
 ai.alpha.surfaces.getContent: file_id, version_id
 ai.alpha.surfaces.getData: file_id, source
 ai.alpha.surfaces.getDraft: thread_ts, version
+ai.alpha.surfaces.getSourcesShared: file_id
 ai.alpha.surfaces.listVersions: file_id
 ai.alpha.surfaces.openCardComment: card_id, card_title, file_id
 ai.alpha.surfaces.removeCommentPin: file_id, pin_id
 ai.alpha.surfaces.rename: file_id, title
 ai.alpha.surfaces.restoreVersion: file_id, version_id
+ai.alpha.surfaces.setSourcesShared: file_id, is_sources_shared
 ai.alpha.surfaces.storageGet: file_id, key, scope
 ai.alpha.surfaces.storageList: file_id, prefix, scope
 ai.alpha.surfaces.storageSet: file_id, key, scope, value
@@ -460,6 +463,7 @@ files.createCanvas: loosen_validation, markdown, title
 files.createExternal: create_slack_file, filename, mime_type, open_edit, service_stub
 files.createSkillCanvas: markdown, title
 files.delete: file, is_draft
+files.disableRestrictedSharing: file_id
 files.docs.create: title
 files.docs.fetchAccessLevelForUsers: file_id, users
 files.docs.setEditor: file
@@ -467,6 +471,8 @@ files.docs.setNonOwnerEditability: file, non_owner_editability
 files.docs.unsetEditor: file
 files.edit: file, title
 files.embedWithPermissions: access_level, channel_id, embedded_canvas_id, parent_canvas_id
+files.enableRestrictedSharing: file_id
+files.external.checkForUpdates: file_ids
 files.external.checkPermission: app_id, channel_id, file_id, trigger_id
 files.external.getOrCreate: app_id, external_url, target_team_id
 files.external.getProviders: query_source
@@ -480,6 +486,7 @@ files.generateAltText: file_id
 files.generateThumbnails: id, offset_ms
 files.getContentHtml: file_id
 files.getMetadata: file_id, limit, offset, type
+files.getOverview: file_id
 files.getProviderPreviewUrlForFileStore: file_url, provider_token
 files.getShareCounts: file_id
 files.getShares: file_id, limit, share_type
@@ -499,15 +506,21 @@ files.recentlyDeleted: file_type
 files.refresh: file
 files.requestPermission: file_id, request_type
 files.retranscribe: file_id, locale
+files.revokePermission: channel_id, file_id, revoke_nonmember_private_channel, team_id, user_id
 files.revokePublicURL: file
+files.setExcludeFromSlackAi: exclude_from_slack_ai, file_id
 files.setSensitivityLabel: file_id, sensitivity_label_id
 files.sharedPublicURL: file
 files.undelete: file_id
 files.unlock: file_id
 files.unshare: channel, file
+files.updatePermission: file_id, team_id
 files.uploadExternal: blocks, broadcast, channels, initial_comment, link, thread_ts, title
 folders.create: description, folder_type, title
 folders.items.add: file_ids, folder_id
+folders.items.remove: file_ids, folder_id
+folders.items.reorder: center, folder_id, left, right
+folders.update: description, folder_id
 functions.get: function_ids
 functions.list: cursor, function_type, limit
 functions.shortcuts.copy: title, trigger_id, workflow_id
@@ -649,6 +662,7 @@ quip.history.getVersions: file_id, limit, newest_created_usec, oldest_created_us
 quip.history.restoreVersion: file_id, sequence, version_id
 quip.lookupFileId: quip_thread_id
 quip.lookupThreadIds: file_ids
+quip.thread.archiveAll: channel_id
 quip.thread.mark: channel_id, mark_unread, thread_ts, ts
 quip.thread.synchronize: channel_id, thread_ts
 quip.unfurl: acknowledged_private_share, file_id, url
@@ -835,6 +849,7 @@ slackbot.skills.library.add: app_id, skill_id
 slackbot.skills.library.remove: app_id, skill_id
 slackbot.skills.list: cursor, limit
 slackbot.suggestions.list: channel_id, limit, message_ts, type
+slackbot.suggestions.listForDesktop: channel_id, desktop_context, limit
 slides.update: content, id, title
 solutions.collaborators.add: collaborator_ids, solution_template_id
 solutions.collaborators.get: solution_template_id
@@ -938,11 +953,13 @@ users.upgradeGuests.request: channels, reason_for_upgrade, users
 views.get: view_id
 visits.list: checksum, limit
 visits.record: client_now_ms, visits
+workObjects.editComment: comment, comment_id, entity_id, entity_url, thread_root_id
 workObjects.editEntity: channel_id, entity_id, entity_url, message_ts
 workObjects.getComments: cursor, entity_id, entity_url, thread_root_id
 workObjects.getEntity: appearance, channel_id, client_req_id, entity_id, entity_url, force_refetch, lookup_function, message_ts
 workObjects.openEmbedLink: entity_id, url
 workObjects.performDraftAction: action_id, channel_id, entity_id, message_ts, state
+workObjects.postComment: comment, entity_id, entity_url
 workObjects.publishEntity: channel_id, entity_id, message_ts, state
 workflows.activity.export: filters, workflow_id
 workflows.activity.get: workflow_execution_id, workflow_id
