@@ -2830,6 +2830,7 @@ assistant.a75732d: Open in new window
 assistant.23e52b0: Open your device’s system preferences and grant microphone access to Slack. If you’ve already done so, quit and reopen Slack.
 assistant.e9ff581: Opened your conversation with Slackbot
 assistant.81b3a55: Or just ask me anything else!
+assistant.5eae06d: Out of date
 assistant.92ad62c: Paste memories here…
 assistant.b37554f: People
 assistant.acad07a: Perfect moment for a quick win — or a long rabbit hole.
@@ -22916,6 +22917,7 @@ singer.d49825d: Review and edit before sending
 singer.d4ee688: Review in Conversation
 singer.86a9586: Review requested
 singer.6481492: Review your message in Slack to finish sending.
+singer.b1b3926: Run
 singer.73989d9: Running
 singer.5f4b3e9: Salesforce
 singer.083d406: Sample desktop
@@ -27086,13 +27088,11 @@ suggested_channel_preview.c1b8def: {count, plural, =1 {# person is} other {# peo
 suggested_channel_preview.77d6f27: {inviterName} {count, plural, =0 {is} =1 {and # other is} other {and # others are}} part of the conversation in 
 surface-draft-pane.bbfa773: Close
 surface-draft-pane.e8dca10: Slackbot is painting a surface for you…
-surface-tab.70404ab: AI-generated. Review for accuracy.
 surface-tab.859005b: Add To-do
 surface-tab.93cccf5: Add a person or channel
 surface-tab.79b2d52: Add a to-do
 surface-tab.310efbc: Ask Slackbot
 surface-tab.6972aea: Automate this
-surface-tab.92d41f5: Back to Current
 surface-tab.77dfd21: Cancel
 surface-tab.153d7a5: Comment
 surface-tab.fb2d626: Comment {pinNumber}
@@ -27112,7 +27112,6 @@ surface-tab.cafe8fd: Couldn’t send the message, so it’s saved as a draft.
 surface-tab.209fe7a: Couldn’t write a draft. You can write your own.
 surface-tab.56b3710: Couldn’t write a to-do. You can write your own.
 surface-tab.4fc0e2b: Current
-surface-tab.a3df9c8: Dashboard actions
 surface-tab.2fa37cc: Dashboard title
 surface-tab.63272ff: Dashboard tools
 surface-tab.f6fdbe4: Delete
@@ -27123,20 +27122,21 @@ surface-tab.c99ba17: Delete version {title}
 surface-tab.a706abd: Draft saved
 surface-tab.9996af5: Enter a title.
 surface-tab.09fef5d: Failed
+surface-tab.1ca34b9: Generated {ago}
 surface-tab.02e3c3e: Generated {dateTime}
+surface-tab.24f7909: Loading dashboard…
+surface-tab.757df13: Loading surface…
 surface-tab.b8043fa: Loading versions…
-surface-tab.16fd2e0: Make Current
 surface-tab.68f4145: Message
 surface-tab.9cf1b68: Message sent
 surface-tab.86c0a35: More options
 surface-tab.e2d0d4a: No comments on this surface yet.
 surface-tab.9035ed3: No data sources were recorded for this surface.
 surface-tab.d8fcfe9: No earlier versions yet.
-surface-tab.28d886f: Only you can see this. Others see the current version.
 surface-tab.a75732d: Open in new window
 surface-tab.03a322d: Open in split view
 surface-tab.c0a8060: Original
-surface-tab.8e9a775: Past version saved {dateTime}
+surface-tab.5eae06d: Out of date
 surface-tab.43ad838: Press Enter to comment.
 surface-tab.a618b4b: Query
 surface-tab.56e3bad: Refresh
@@ -27147,6 +27147,8 @@ surface-tab.be97bcf: Renamed to {title}
 surface-tab.2db3986: Renamed to “{title}” by {name}
 surface-tab.02f5c8e: Report title
 surface-tab.c8be3c8: Report tools
+surface-tab.b1b3926: Run
+surface-tab.26bb502: Run this skill?
 surface-tab.efc007a: Save
 surface-tab.cc1316d: Save Draft
 surface-tab.9bc2575: Send
@@ -27154,7 +27156,8 @@ surface-tab.dc2661e: Send a message
 surface-tab.09ca55c: Share
 surface-tab.163d817: Showing
 surface-tab.2eb56be: Sources
-surface-tab.b7fae81: Surface actions
+surface-tab.8fa0262: Surface has no content
+surface-tab.8b6955f: Surface not found
 surface-tab.ca0599c: The dashboard couldn’t be refreshed.
 surface-tab.1bcb208: The dashboard couldn’t be refreshed. It was last fully refreshed {ago}.
 surface-tab.313a769: The dashboard owner’s Salesforce isn’t connected.
@@ -27169,6 +27172,7 @@ surface-tab.d86b278: The refresh didn’t finish. The dashboard was last fully r
 surface-tab.cc402dc: This data source isn’t allowed in dashboards.
 surface-tab.84c3359: This data source’s tool isn’t available.
 surface-tab.983db17: This link can’t be opened from a dashboard.
+surface-tab.571bdd7: This will run “{name}” by {owner} in your Slackbot conversation.
 surface-tab.ae79ea1: To
 surface-tab.7d1eece: To use this skill link, ask Slackbot to edit this dashboard and name the skill it should run.
 surface-tab.bd0cd99: To use this skill link, ask Slackbot to edit this report and name the skill it should run.
@@ -27176,10 +27180,10 @@ surface-tab.7939660: To-do
 surface-tab.2e71505: To-dos aren’t available for you yet.
 surface-tab.e5fd9aa: Unknown error
 surface-tab.07b032b: Unread
+surface-tab.9418194: Updating dashboard…
 surface-tab.a239107: Versions
 surface-tab.41034b4: View drafts
 surface-tab.23a6732: View message
-surface-tab.17fbfdf: View {count, plural, =1 {# comment thread} other {# comment threads}}
 surface-tab.1c8b33a: Writing a draft…
 surface-tab.3d2a70e: Writing a to-do…
 surface-tab.dc87d17: You can’t add more comments to this dashboard.
@@ -27189,7 +27193,7 @@ surface-tab.a78b438: Your admins haven’t turned on Slackbot’s AI for you, so
 surface-tab.cfe2c16: You’ve reached your comment limit for this dashboard.
 surface-tab.6eb5373: You’ve reached your comment limit for this report.
 surface-tab.522c3ee: {count, plural, =0 {No replies yet} =1 {# reply} other {# replies}}
-surface-tab.f75263e: {count, plural, =1 {# comment thread} other {# comment threads}}
+surface-tab.8edf62c: {count, plural, =1 {# source} other {# sources}}
 surface-tab.27a52a8: {failed} of {total} data sources didn’t refresh.
 surface-tab.9595c4c: {failed} of {total} data sources didn’t refresh. The dashboard was last fully refreshed {ago}.
 surface-tab.9ab0272: {label} · {link}
@@ -30556,6 +30560,7 @@ workflow_builder.e21466f: Route your workflow based on emoji reactions
 workflow_builder.bf9911c: Row order
 workflow_builder.52d0b35: Rows
 workflow_builder.34a0219: Rows (max {max})
+workflow_builder.b1b3926: Run
 workflow_builder.ee8c401: Run another workflow
 workflow_builder.6883bd0: Run once on first reaction
 workflow_builder.c240c10: Run when the message is about
