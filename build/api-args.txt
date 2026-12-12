@@ -24,7 +24,7 @@ admin.apps.lookup: app_ids, enterprise_id, include_configured_domains, include_n
 admin.apps.permissions.list: app_id
 admin.apps.permissions.set: app_id, channel_restriction_mode, permission_type
 admin.apps.productivity.list: suite, token
-admin.apps.requests.list: app_ids, certified, cursor, enterprise_id, legacy_integrations, limit, team_id
+admin.apps.requests.list: app_ids, certified, cursor, enterprise_id, limit, team_id
 admin.apps.restrict: app_id, enterprise_id, team_id
 admin.apps.restricted.list: legacy_integrations, limit
 admin.canvases.publishTemplate: file_id, publish_sales_template
@@ -371,7 +371,7 @@ conversations.replies: channel, include_tombstones, limit, oldest, ts
 conversations.requestSharedInvite.deny: invite_id, message
 conversations.revokeSharedInvite: invite_id
 conversations.setProperties: channel_id, props
-conversations.setPurpose: channel, name_tagging, purpose
+conversations.setPurpose: channel, purpose
 conversations.setTeams: channel, internal_team_ids, upgrade_to_org_wide
 conversations.setTopic: channel, topic
 conversations.sharedInviteAcceptanceEligibility: team_id
@@ -621,7 +621,7 @@ meetings.sharedContent.check: channel_id, meeting_ids
 meetings.update: channel_id, event_link_id, files, meeting_id
 meetings.usersetdata: event_link_id, insights_thread_ts, meeting_id, slackbot_thread_ts
 megaphone.journeys.dismiss: journey_key, notification
-megaphone.notifications.list: critical_only
+megaphone.notifications.list: critical_only, event
 megaphone.setNotificationAsSeen: action
 messages.sent.list: client_req_id, count, cursor, search_session_id, view
 moderation.flags.create: channel_details_flagged, channel_id, item_id, item_team_id, profile_fields_flagged, profile_image_flagged, profile_status_flagged, reason, skip_simple_array_serialization_in_get_form_data, type
@@ -718,6 +718,7 @@ search.modules.files: canvas_template_type_filter, count, exclude_org_visible, f
 search.modules.workObjects: client_req_id, highlight, query, query_rewrite_disabled, search_only_my_channels, sort, sort_dir
 search.save: slackbot_thread_ts, terms, type
 search.team: query
+seasonalDelight.getConfig: data_types
 sfdc.activities.list: item_types, next_limit, owned_by_me, page_key, past_limit, record_id, relative_date_range, salesforce_org_id
 sfdc.activities.listForUser: include_completed, limit, salesforce_org_id
 sfdc.agentforce.channelAgent.configure: channel_id, handoff, knowledge_source
