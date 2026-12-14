@@ -903,7 +903,6 @@ activity.a3fd551: Select options
 activity.022a3be: Select reads
 activity.732651d: Select unreads
 activity.a2e9e4b: Selected ({selectedDraftIdsLength})
-activity.2468a43: Selected, {position} of {size}
 activity.4e5cf5e: Selected. 
 activity.35f49dc: Sent
 activity.3643c43: Sent, {count, plural, =1 {# scheduled} other {# scheduled}}
@@ -966,7 +965,6 @@ activity.6584e89: Unmute channel
 activity.2c24b95: Unmute conversation
 activity.e6ba0dd: Unreads
 activity.59cdce6: Unreads only
-activity.f40c1f7: Unselected, {position} of {size}
 activity.73bb4e1: Unselected. 
 activity.c716ce0: Use the "Cleared items" filter to access these once cleared.
 activity.9c7b544: User group
@@ -1461,6 +1459,7 @@ agents.dfe9847: Run this skill on a schedule
 agents.c9ef66b: Run {skill} and send me the results.
 agents.d0edfb6: Sales
 agents.efc007a: Save
+agents.fe5ccc4: Save or discard your changes before making a copy.
 agents.c0ae8f6: Saved
 agents.78a31d0: Say what you changed or why you need it back.
 agents.502b0d6: Search skills
@@ -2524,7 +2523,8 @@ assistant.2fb1a25: All conversations with Slackbot
 assistant.fed9fb0: Also delete this file summary everywhere
 assistant.098042d: Always good to see the human half of this arrangement.
 assistant.bfc19c2: An AI file summary will be ready here soon…
-assistant.36d1466: An admin has turned off Slackbot memory, so Slackbot isn’t saving new details about you from your Slack activity. This setting still applies to memory for your projects.
+assistant.2aead7f: An admin has turned off Slackbot memory, so Slackbot isn’t saving new details about you from your Slack activity.
+assistant.ba42bbb: An admin has turned off Slackbot memory, so Slackbot isn’t saving new details about you from your Slack activity. This setting still applies to your projects’ memory and to sorting your conversations into projects.
 assistant.30891c3: Another conversation is still moving to a channel. Wait a moment, then try again.
 assistant.d5eeea0: Answer sharing has been disabled by your organization.
 assistant.84fb69f: Anytime your recap channels have new messages, refresh to get the latest.
@@ -5520,6 +5520,7 @@ channel_sidebar.fd2e1d1: A section made for you
 channel_sidebar.61cc55a: Add
 channel_sidebar.1248403: Add apps
 channel_sidebar.b9b41b0: Add channels
+channel_sidebar.bc4f997: Add coworkers
 channel_sidebar.70af8a4: Add to Section
 channel_sidebar.a39dd6d: Add to section
 channel_sidebar.e86e9a3: Added a thread in {channel} to {section}.
@@ -10516,6 +10517,7 @@ flexpane.bbfa773: Close
 flexpane.7bf06ef: Close history
 flexpane.2178df3: Collapse view
 flexpane.1e80870: Expand view
+flexpane.d1589cb: Loading secondary view…
 flexpane.1c59135: Primary view actions
 flexpane.95d06fe: Secondary view actions
 flexpane.a09052c: View options
@@ -11206,7 +11208,9 @@ huddles.23c9aa1: Add a message, if you’d like.
 huddles.9c0b0b2: Add a title
 huddles.dfbc285: Add a topic
 huddles.843f3cd: Add at least one participant to schedule this huddle.
+huddles.bc4f997: Add coworkers
 huddles.cf05eca: Add reaction
+huddles.045d5e6: Add teammates to huddle 1:1
 huddles.c282876: Add topic
 huddles.b68734c: Added
 huddles.3aa5426: Added to channel
@@ -11422,6 +11426,7 @@ huddles.a2d4f4d: Great job!
 huddles.820314c: Guests can’t use the Meeting Assistant in this huddle.
 huddles.18cfc67: Guests can’t use the Meeting Assistant.
 huddles.54d4df9: Hang tight
+huddles.abc0ea9: Happening now
 huddles.ac53bc2: Happy Bass
 huddles.d83b652: Has
 huddles.0c092f0: Has {count, plural, =1 {{count} file type} other {{count} file types}}
@@ -11516,13 +11521,11 @@ huddles.953e5f3: Join huddle in {channelEntity}
 huddles.232deee: Join huddle in {channelName}
 huddles.a8d4503: Join huddle with {allMemberNames}
 huddles.4bba5c1: Join huddle with {senderName}
-huddles.92fb4ec: Join on this device
 huddles.186866d: Join when ready.
 huddles.810c18e: Join when you’re ready!
 huddles.32439b4: Join whenever you’re ready
 huddles.d3eea13: Join without microphone
 huddles.43a1c62: Joined
-huddles.2f7f2f8: Joined on another device
 huddles.0839e85: Joining a huddle?
 huddles.6eb7417: Joining from outside your organization
 huddles.00eecbe: Joining from your workspace
@@ -11533,6 +11536,7 @@ huddles.cca1b33: Just you in the huddle #{channelName}
 huddles.d4d9e38: Keep editing
 huddles.bd8210a: Key features
 huddles.6990f01: LIVE
+huddles.4bd1809: Last month and older
 huddles.76c1ed9: Last week
 huddles.28e6f54: Layouts
 huddles.824d76b: Learn more
@@ -11727,6 +11731,7 @@ huddles.46155e2: Show huddle thread
 huddles.25911d4: Show more
 huddles.55db756: Show more live huddles
 huddles.d525601: Show thread
+huddles.1f724b2: Showing filtered huddles
 huddles.89bc3d2: Side-by-side
 huddles.f38d892: Side-by-side (opens in a new window)
 huddles.61fd08f: Sign Out
@@ -11766,6 +11771,7 @@ huddles.5fb7e17: Start a huddle in this channel?
 huddles.4f13701: Start a huddle in thread…
 huddles.fffb811: Start a huddle in {channelName}
 huddles.ab77772: Start a huddle in<slack-channel-name>{channel}</slack-channel-name>?
+huddles.4a189cd: Start a huddle with {memberName}
 huddles.b18405d: Start a huddle with<person-name>{person}</person-name>?
 huddles.d9a37db: Start huddle
 huddles.e52ecee: Start huddle in {channelName}
@@ -12392,6 +12398,7 @@ ia4.d10d288: Switch workspace, other workspaces have new messages
 ia4.50405cb: Thanks for your feedback!
 ia4.35ed7de: There was a problem opening your pocket agent. Give it another try.
 ia4.bb12e8a: Threads
+ia4.68dbbf8: To-dos & drafts
 ia4.1e16d05: To-dos & saved
 ia4.24345a1: Today
 ia4.7d5fadf: Today - Action Items
@@ -13889,6 +13896,10 @@ lists.0f90295: {value} of {ratingColumnMax}
 lists.aeb7664: {value} of {ratingColumnMax}, {emojiLabel}
 lists.97c1e37: {versionLabel}, current version
 lists.4f16036: {viewName}, {viewCount}
+lists.8f65951: {viewName}, {viewCount}, default
+lists.9a799dc: {viewName}, {viewCount}, default, selected
+lists.66ebde2: {viewName}, {viewCount}, my default
+lists.85c6ac6: {viewName}, {viewCount}, my default, selected
 lists.c921e50: {viewName}, {viewCount}, selected
 lists.7cbc1b0: ⌘ Click
 lists.362e018: ⌘ Opt Click
@@ -16243,7 +16254,6 @@ modernselling.5548ae4: days
 modernselling.28a8c9d: does not contain
 modernselling.d6ee4cf: does not equal
 modernselling.8cfa56f: ends with
-modernselling.a1e8770: equal to
 modernselling.712db7f: every weekday (Monday to Friday)
 modernselling.abc5877: excluding the person who created the opportunity
 modernselling.b2fd2f0: excluding the person who made the update
@@ -16253,9 +16263,6 @@ modernselling.e5f3c2f: fiscal quarters
 modernselling.bcafa9f: fiscal year
 modernselling.ab7bf76: fiscal years
 modernselling.2db18e1: fourth
-modernselling.2fa709f: greater than
-modernselling.65bc30c: greater than or equal to
-modernselling.d4ebf95: has any of
 modernselling.a0b0baa: has changed
 modernselling.3220c50: has changed at least by
 modernselling.97fc373: has changed at most by
@@ -16265,13 +16272,11 @@ modernselling.b8f74b0: has changed to earlier
 modernselling.34b0a9c: has changed to future
 modernselling.182c0d5: has decreased
 modernselling.7e91cb2: has increased
-modernselling.7906278: has none of
 modernselling.1fc0c75: has not changed for
 modernselling.57878ee: has passed
 modernselling.b47f363: is
 modernselling.a312037: is a missing field
 modernselling.b42a472: is after
-modernselling.e7805d2: is any of
 modernselling.78653f7: is before
 modernselling.9023f52: is empty
 modernselling.704e8ca: is equal to
@@ -16280,7 +16285,6 @@ modernselling.4fd9ee0: is greater than
 modernselling.04ba37a: is less than
 modernselling.caa9133: is me
 modernselling.96ba3e1: is new
-modernselling.72db7ea: is none of
 modernselling.e82fdbe: is not
 modernselling.8e5ab35: is not empty
 modernselling.8f8b173: is not exactly all of
@@ -16291,15 +16295,12 @@ modernselling.e4d675c: is worth at least {amount}
 modernselling.8955782: is {opportunityName}
 modernselling.213ed3e: last
 modernselling.c4a9438: last week
-modernselling.6bb2aa9: less than
-modernselling.1b70920: less than or equal to
 modernselling.bed54cb: managers of account owners of applicable opportunities
 modernselling.3266c3b: managers of opportunity owners of applicable opportunities
 modernselling.021710f: month
 modernselling.f149431: months
 modernselling.edee940: next
 modernselling.f3619af: next week
-modernselling.2b3d1f2: not equal to
 modernselling.7a488e5: on an account people who roll up to you own
 modernselling.b132d8a: opportunity owners of applicable opportunities
 modernselling.7fec6ac: owned by people who roll up to you
@@ -17469,8 +17470,10 @@ prefs.bbfa773: Close
 prefs.36a5cc4: Cmd
 prefs.1df39aa: Compact
 prefs.b65463c: Connect
+prefs.aa27afd: Connect Gmail
 prefs.4c0c87f: Connect Gmail or Outlook to log your emails with contacts and leads.
 prefs.c9f72c9: Connect Gmail to log your emails with contacts and leads.
+prefs.5bd3ff1: Connect Outlook
 prefs.de984c4: Connected to {eacConnectedEmail}
 prefs.8e3df45: Copied
 prefs.b7c3ca0: Copied!
@@ -18684,7 +18687,6 @@ quip_collab.db24830: Paste
 quip_collab.1dda065: Paste as
 quip_collab.372a2b4: Paste options menu hidden
 quip_collab.f91f868: Paste options menu showing
-quip_collab.170a28a: Period
 quip_collab.ed212fa: Placeholder
 quip_collab.bbb40a6: Plain Text
 quip_collab.def585c: Powerpoint file icon
@@ -18702,7 +18704,6 @@ quip_collab.0874421: Purple40
 quip_collab.136e586: Purple5
 quip_collab.51f2bf6: Purple60
 quip_collab.91744f2: Purple70
-quip_collab.309028a: Quote
 quip_collab.5ca6547: Reactions cannot span multiple sections.
 quip_collab.233f6f1: Red10
 quip_collab.896f378: Red20
@@ -19289,17 +19290,14 @@ salesforce_connections.0ef9e6f: Access Requested
 salesforce_connections.7fdfcee: Authentication with Salesforce failed. Try signing in again.
 salesforce_connections.0223ba9: Bring Salesforce data into Slack
 salesforce_connections.bbfa773: Close
-salesforce_connections.6e461da: Collaborate with your team on sales, support and marketing, without leaving Slack.
 salesforce_connections.45ab5d5: Connect another org
 salesforce_connections.b059ecf: Connect your other Salesforce orgs
 salesforce_connections.c2f9b7b: Connected
 salesforce_connections.2e02623: Continue
-salesforce_connections.1400e89: Customer management and teamwork in one place
 salesforce_connections.771e05f: Disconnected
 salesforce_connections.053eb86: Dismiss Salesforce sign-in reminder
 salesforce_connections.33dd9d0: Dismiss Sign In Reminder
 salesforce_connections.e9b450d: Done
-salesforce_connections.a7c7b7b: Follow up with leads, track opportunities and respond to support cases without leaving Slack
 salesforce_connections.7db43e0: Ladder to the cloud
 salesforce_connections.c9fa8db: Loading Salesforce connections
 salesforce_connections.86c95c5: No Salesforce connections found. Add or modify connections in <a-manage>Salesforce organization settings</a-manage>.
@@ -19310,7 +19308,6 @@ salesforce_connections.848d80c: Not signed in
 salesforce_connections.8e1d4be: Now that you’re signed in to {orgName}, you can keep track of all the records you care about — right in Slack.
 salesforce_connections.ac51d96: Powered by Salesforce, included with Business+
 salesforce_connections.0fa5cfd: Request Access
-salesforce_connections.683ce0e: Request access to customer management in Slack
 salesforce_connections.10607ec: Request denied.
 salesforce_connections.168996e: Request sent
 salesforce_connections.5f4b3e9: Salesforce
@@ -19338,17 +19335,14 @@ salesforce_connections.f86793e: This Salesforce account is already linked to ano
 salesforce_connections.5081e81: To see this {thing} sign in to {orgName}.
 salesforce_connections.6b6be71: To see this {thing} sign in to {orgName}. To start a conversation with the {recordTypeLabel} team, <a>view the {recordTypeLabel} channel</a>.
 salesforce_connections.678765c: Try again or restart Slack. If the problem continues, <a-contact>contact us</a-contact>.
-salesforce_connections.8b0cac4: Use AI to research accounts, prep for meetings and more
 salesforce_connections.f6b48b6: User mapping has been disabled for this connection. Contact your Salesforce admin.
 salesforce_connections.4048692: We weren’t able to process your request. Please try again.
-salesforce_connections.1c5a24a: Working on sales, support, or marketing? Send a request to your team for access to get started.
 salesforce_connections.d067847: You don’t have access to customer management
 salesforce_connections.262b554: You don’t have access to this org in Slack. Ask your Salesforce admin to assign you the Slack Access permission set.
 salesforce_connections.06e03ad: Your Salesforce account does not have sufficient API access. Contact your Salesforce admin.
 salesforce_connections.e6c6aad: Your Salesforce account does not have sufficient access. Contact your Salesforce admin.
 salesforce_connections.5c6063e: Your Salesforce account is frozen or inactive. Contact your Salesforce admin.
 salesforce_connections.36d05d7: Your Slack email matched multiple Salesforce users. Try signing in again or contact your Salesforce admin.
-salesforce_connections.33284ab: Your team is already using these features on its current plan
 salesforce_connections.38b62be: list
 salesforce_connections.275a700: record
 salesforce_connections.3fe49be: ✅ You’re all set
@@ -19545,6 +19539,8 @@ saved_for_later.c721bd3: To-do deleted
 saved_for_later.c627389: To-do deleted. The message stays in the conversation.
 saved_for_later.6fb60e8: To-do details
 saved_for_later.6ce08d6: To-dos
+saved_for_later.68dbbf8: To-dos & drafts
+saved_for_later.5126f34: To-dos & drafts sections
 saved_for_later.1e16d05: To-dos & saved
 saved_for_later.5c5e7e6: To-dos & saved sections
 saved_for_later.37ec956: To-dos is for tasks, and Saved is for everything else
@@ -23926,7 +23922,7 @@ slack_connect_hub.730b32c: Invite people from outside {selfOrgOrTeamName} to the
 slack_connect_hub.a3d371e: Invite to Join Slack
 slack_connect_hub.b4874f2: Join the 100,000+ organizations working in Slack Connect
 slack_connect_hub.e8f65c6: Kyelie Baxter
-slack_connect_hub.824d76b: Learn more
+slack_connect_hub.378cbbf: Learn More
 slack_connect_hub.767d650: Learn more about Slack Connect
 slack_connect_hub.33519ea: Manage Slack Connect
 slack_connect_hub.72bb708: Manage Slack Connect Invitations
@@ -24314,7 +24310,6 @@ slack_first_crm.b51ca8b: List template with avatars of team members and status l
 slack_first_crm.ce5bad8: Loading Email-to-Case configuration experience…
 slack_first_crm.1ccaf29: Loading your Salesforce fields…
 slack_first_crm.d219c68: Location
-slack_first_crm.3f1bd9c: Log your emails
 slack_first_crm.d643f76: Make sure you use reCAPTCHA v2 keys. Other versions (like v3) are not supported.
 slack_first_crm.9bb90d5: Manage Salesforce users
 slack_first_crm.89117e1: Manage email connection
@@ -26025,9 +26020,7 @@ slackforce.9f5cd8a: Retry
 slackforce.7e09bc0: Review your current pipeline
 slackforce.d663461: Run a pipeline update.
 slackforce.8fdb33b: Sales Hub
-slackforce.fcc9a72: Sales Hub is no longer available. The Salesforce org was disconnected.
 slackforce.9762a89: Sales Tracker
-slackforce.513cb1a: Sales Tracker is no longer available. The Salesforce org was disconnected.
 slackforce.0c4464d: Sales stages
 slackforce.9fc4092: Sales tracker setup ready. Press continue to proceed.
 slackforce.5f4b3e9: Salesforce
@@ -26109,8 +26102,6 @@ slackforce.980c5db: Slackbot can review your pipeline each week, update records 
 slackforce.9fbe5e4: Slackbot couldn’t check your Slack admin’s settings, so it didn’t load this record. Try again in a few minutes.
 slackforce.b548eab: Slackbot created lead and opportunity records for you. Open the Sales Tracker to check them out.
 slackforce.21374e6: Slackbot created {lead} and {opportunity} records for you. Open the Sales Tracker to check them out.
-slackforce.bbc5200: Slackbot found info that could be used to set up your Sales Tracker.
-slackforce.50325d0: Slackbot found info that could be used to set up your Sales Tracker. Taking you there shortly.
 slackforce.f37703a: Slackbot found {count} records based on conversations in your workspace. Want to add them to the Sales Tracker? Your current conversation will be saved.
 slackforce.31881a0: Slackbot is AI and can make mistakes.
 slackforce.0e766c5: Slackbot will search in Slack and connected accounts for people and companies that might have been mentioned in a sales context. It will create new leads or opportunities based on that info.
@@ -26160,7 +26151,6 @@ slackforce.657fb31: Switched to creating a new {account} record
 slackforce.bc8a890: Switched to creating a new {contact} record
 slackforce.60e7e80: Sync list
 slackforce.221ca63: Syncing…
-slackforce.81131f4: Taking you there in {countdown}…
 slackforce.8218eb8: Taking you to the Sales Tracker now…
 slackforce.7bb0ddf: Task
 slackforce.82d8143: Task actions
@@ -27998,6 +27988,7 @@ today.804eb5a: Good morning, {firstName}!
 today.c8a4874: Got It
 today.5b8027f: Got it
 today.75b8883: Guests ({numGuests})
+today.abc0ea9: Happening now
 today.68edd11: Head back to Home
 today.3534844: Hello, {firstName}!
 today.8fab06d: Hide past events
@@ -29046,6 +29037,7 @@ view.bb12e8a: Threads
 view.018514a: Timeline
 view.b04ecd5: To give {name} a task, just ask in chat.
 view.6ce08d6: To-dos
+view.68dbbf8: To-dos & drafts
 view.1e16d05: To-dos & saved
 view.24345a1: Today
 view.7d5fadf: Today - Action Items
