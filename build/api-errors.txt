@@ -25,7 +25,7 @@ ai.alpha.slackbot.channelSkills.addSkill: channel_not_enabled, channel_not_found
 ai.alpha.slackbot.channelSkills.getConfiguration: channel_not_enabled, channel_not_found, restricted_action
 ai.alpha.slackbot.channelSkills.removeSkill: channel_not_enabled, channel_not_found, failed_to_remove_skill, restricted_action
 ai.alpha.slackbot.channelSkills.setCustomInstructions: channel_not_enabled, channel_not_found, failed_to_set_custom_instructions, restricted_action
-ai.alpha.slackbot.createSlackbotInitiatedThread: analytics_context_expired, analytics_context_not_allowed, analytics_context_not_found, channel_not_found, message_initialization_failed, not_in_experiment, not_slackbot_task, onboarding_in_progress, slackbot_ai_disabled, slackbot_ai_emergency_stop_enabled, slackbot_dm_not_found, task_fetch_failed, trigger_not_found
+ai.alpha.slackbot.createSlackbotInitiatedThread: analytics_context_expired, analytics_context_not_allowed, analytics_context_not_found, channel_not_found, crm_pulse_item_fetch_failed, crm_pulse_item_not_found, message_initialization_failed, not_in_experiment, not_slackbot_task, onboarding_in_progress, slackbot_ai_disabled, slackbot_ai_emergency_stop_enabled, slackbot_dm_not_found, task_fetch_failed, trigger_not_found
 ai.alpha.slackbot.googleDocEditPreview: document_too_large, document_unavailable, edit_expired, edit_stale, edit_unavailable, google_auth_failed, unknown_method
 ai.alpha.slackbot.skills.requestReactivation: access_denied, admin_unavailable, feature_disabled, file_not_found, message_too_long, not_a_skill, request_failed
 ai.alpha.slackbot.skills.updateMetadata: category_inactive, custom_category_not_found, file_not_found, not_a_skill, skill_support_disabled, too_many_mcp_servers, update_failed
@@ -165,6 +165,7 @@ subscriptions.thread.mark: channel_not_found, invalid_timestamp, message_not_fou
 subteams.info: subteam_not_found, user_removed_from_team
 tasksV2.create: cannot_see_task, channel_not_found, invalid_arguments, invalid_title, message_has_task, message_not_found, task_not_found, user_not_found
 tasksV2.info: task_not_found
+tasksV2.labels.create: invalid_name, label_create_conflict, too_many_labels
 tasksV2.lists.addTask: access_denied, already_in_list, invalid_option_id, not_task_list, task_not_found, too_many_lists, too_many_tasks
 tasksV2.lists.checkShare: access_denied, channel_not_found, invalid_arguments, not_task_list, task_not_found
 tasksV2.lists.info: invalid_cursor, not_task_list
