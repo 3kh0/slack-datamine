@@ -1667,7 +1667,6 @@ ai-translations.4318047: Don’t suggest translating {locale}
 ai-translations.a1e34f9: More actions
 ai-translations.8d2f481: Note: Translations are visible only to you — others will only see the original.
 ai-translations.8832e44: Nothing to translate here.
-ai-translations.6b4cb5c: Search to add languages
 ai-translations.2fce269: See original
 ai-translations.4223825: See translation
 ai-translations.9bd2205: Set as default translation language
@@ -2223,7 +2222,6 @@ app_details.1d06648: {appName} is installed on {teamName}
 app_details.2a4c7f0: ‘{appName}’ will be able to do
 app_details.96cb78d: ‘{appName}’ will be able to view
 app_dialog.b16c7ac: (optional)
-app_dialog.0997bad: Header Icon
 app_dialog.2dacf65: Submit
 app_dialog.ab90d9d: This field is required.
 app_dialog.26dc55d: We had some trouble connecting. <a>Try again?</a>
@@ -3578,6 +3576,7 @@ bookmarks-bar.831d942: Heads up — Channel Agent can’t access Google Docs add
 bookmarks-bar.a1d0a08: Last edited by 
 bookmarks-bar.d051707: Link
 bookmarks-bar.4da8e1d: Link name can’t be longer than 257 characters.
+bookmarks-bar.df680dd: Message from {authorName}
 bookmarks-bar.709a232: Name
 bookmarks-bar.a711999: New folder
 bookmarks-bar.e963907: Remove
@@ -6576,8 +6575,6 @@ cmd_handlers.f2a8775: your message
 coachmarks.45d891b: Just type and press Enter
 coachmarks.326fe72: Your coworkers will see your messages when they join. Feel free to use your own words instead!
 code-channel-pr-comments.587e74c: Connect to {provider}
-code-channel-pr-comments.dc13f7c: Couldn’t load comments.
-code-channel-pr-comments.1b06a35: Loading comments
 code-channel-pr-comments.63bd63f: PR feedback
 code-channel-pr-comments.9f5cd8a: Retry
 code-channel-pr-comments.1a6927c: View in PR tab
@@ -6592,6 +6589,7 @@ code-channel-review-request.6a49261: View PR #{prNumber}
 code-channel-review-request.5d5e06a: Your review couldn’t be requested on {provider} because your account isn’t connected to Slack. <link>Connect</link>
 code-channel-review-request.7407055: {name} tried to request your review on {provider}, but your account isn’t connected to Slack. <link>Connect</link>
 code-channel-review-request.1db130a: {provider} connected
+code-channel-review-request.0d603c3: {reviewers}, you’ve been asked by {requester} to review PR {pr}.
 code-channel-review-submitted.9be1668: Changes requested
 code-channel-review-submitted.094e3ef: PR approved
 code-channels-browser.8e389b3: 1. Select an agent
@@ -7266,7 +7264,6 @@ conversations_archive.2aac3a4: Channel archive suggestion
 countries.9113c6c: Georgia
 countries.35ab1c3: Monaco
 countries.35f0051: Montserrat
-countries.f648c72: Nauru
 create-gdoc-dialog.23c9aa1: Add a message, if you’d like.
 create-gdoc-dialog.6e157c5: Create
 create-gdoc-dialog.604987f: Create a Google Document
@@ -8708,7 +8705,6 @@ emoji_keywords.ac3478d: 5
 emoji_keywords.9113c6c: Georgia
 emoji_keywords.35ab1c3: Monaco
 emoji_keywords.35f0051: Montserrat
-emoji_keywords.f648c72: Nauru
 emoji_keywords.2bb6b98: active
 emoji_keywords.32e6c5c: airplane
 emoji_keywords.9280ae1: anniversary
@@ -9781,6 +9777,8 @@ file-details.bbfa773: Close
 file-details.d98f377: Conversation Details
 file-details.07c59b4: Conversations
 file-details.11576d0: Conversations {count}
+file-details.b25d732: Couldn’t load more conversations
+file-details.d60651a: Couldn’t load more tabs
 file-details.47aa827: Created on {date}
 file-details.5be0d11: Created {date}
 file-details.55f8ebc: Description
@@ -9799,15 +9797,24 @@ file-details.3a55dfc: If the problem persists, please <a>drop us a line.</a>
 file-details.09e871c: Images
 file-details.ced7d4a: Keep Editing
 file-details.a1fffaa: List
+file-details.e0007e2: Loaded more conversations
+file-details.ad84b8f: Loaded more tabs
 file-details.6853c98: Member
 file-details.bc98198: Next
+file-details.f963014: Open folder
+file-details.de56739: Open tab
 file-details.5501cfb: Owned by {ownerName}
 file-details.5d20d0f: References
+file-details.eba2ff5: Reloaded conversations
+file-details.c281920: Reloaded tabs
 file-details.efc007a: Save
 file-details.5e05441: Search Results
 file-details.abeed86: Show More
+file-details.efddf40: Show More Conversations
+file-details.258b3e7: Show More Tabs
 file-details.ec9f630: Skill
 file-details.c105e0b: Starred Items
+file-details.2a4d562: Tabs
 file-details.3ec1ae0: Template
 file-details.35f7092: This file was deleted.
 file-details.923e580: This file was not found.
@@ -10168,6 +10175,7 @@ files.f98ad93: Oops! We couldn’t restore that file.
 files.a125e01: Open <strong>{fileType}</strong> in <strong>{appName}</strong>
 files.a483263: Open containing folder
 files.f11b878: Open file
+files.f963014: Open folder
 files.052269b: Open in browser
 files.a75732d: Open in new window
 files.016cea3: Open in {productName}
@@ -10485,10 +10493,18 @@ form_inputs.61cc55a: Add
 form_inputs.77dfd21: Cancel
 form_inputs.381c4bf: Clear Filters
 form_inputs.d7decf1: Filter
-form_inputs.9be9f7b: Loading {count, plural, =1 {# more entry} other {# more entries}}
+form_inputs.cea50fc: Loading complete. {count, plural, =1 {# invalid entry} other {# invalid entries}}.
+form_inputs.cc9f12f: Loading complete. {count, plural, =1 {# unknown entry} other {# unknown entries}}.
+form_inputs.7c7462a: Loading complete. {unknownCount, plural, =1 {# unknown entry} other {# unknown entries}}, {invalidCount, plural, =1 {# invalid entry} other {# invalid entries}}.
 form_inputs.7c72728: No items selected
+form_inputs.8a84021: Press Enter to resolve
 form_inputs.e963907: Remove
+form_inputs.0c132b4: Still loading {count, plural, =1 {# more entry} other {# more entries}}
+form_inputs.fb03349: Still loading, {processedCount} of {totalCount, plural, =1 {# entry} other {# entries}} processed
 form_inputs.8281e22: {legendText} <r1>(optional)</r1>
+form_inputs.72ef74c: {tokenLabel} added. All entries resolved
+form_inputs.571a455: {tokenLabel} added. No unknown entries left
+form_inputs.da07c66: {tokenLabel} added. {count, plural, =1 {# unknown entry left} other {# unknown entries left}}
 free_to_plus_trials.b7d2491: Explore your trial
 free_to_plus_trials.d3292d0: Free for {trialLength} days
 free_to_plus_trials.04e7217: See what you can do
@@ -11186,6 +11202,7 @@ huddles.365bb3a: Are you still there?
 huddles.410bf23: Are you sure?
 huddles.9ca5ce5: As system notifications
 huddles.310efbc: Ask Slackbot
+huddles.58578c3: Ask Slackbot (Only you)
 huddles.05665c9: Ask a question…
 huddles.894fce4: Ask whoever shared this huddle with you for a new link.
 huddles.6cb933f: Ask whoever shared this huddle with you for another way to join.
@@ -11608,7 +11625,6 @@ huddles.9bfe4f0: Raised hand
 huddles.16d1d6a: Reactions
 huddles.93031d1: Reactions, now with extra flair
 huddles.f70f386: Recent huddles
-huddles.0e2aa68: Record audio clip
 huddles.e963907: Remove
 huddles.893e7e5: Remove from huddle
 huddles.f48dfed: Remove sticker
@@ -13007,6 +13023,7 @@ lists.859bbf5: Attach a list
 lists.0c431f4: Attach file
 lists.805137f: Attach or drop a file
 lists.67fbdff: Aubergine
+lists.d4dcc59: Auto-close old channels according to certain rules
 lists.c8f3b83: Available workflows
 lists.b52b36b: Back
 lists.74f3969: Before
@@ -13060,7 +13077,6 @@ lists.04f4379: Collaboratively manage projects, prioritize issues, organize requ
 lists.84eb913: Collect responses in a form
 lists.1d0c830: Color
 lists.fce06e2: Comments
-lists.b0678b9: Comments on {recordName}
 lists.c07bfa8: Comments only
 lists.ea96354: Compare Plans
 lists.1f5a1ab: Complete
@@ -14576,7 +14592,6 @@ message.2fce269: See original
 message.6dcd151: Send Message
 message.6e74862: Send reply to this channel
 message.9205419: Send reply to this conversation
-message.4ba3fa7: Sent with {logo}
 message.057b83a: Share Message
 message.b90f51d: Share canvas…
 message.ce629e9: Share comment…
@@ -14762,6 +14777,7 @@ message.9c040b7: uploaded {uploader_name_possessive_html} file
 message.8f111b4: uploaded {uploader_name_possessive_html} image
 message.6bbd44e: uploaded {uploader_name_possessive_html} post
 message.0a1517b: uploaded {uploader_name_possessive_html} {file_pretty_name} snippet
+message.687b76d: via {logo}
 message.925def0: {authorName} on {date} in {channelName}: {messageText}
 message.3fc0ac5: {authorName} on {date} in {channelName}: {messageText}, 
 message.c822b10: {authorName} replied to a thread in {channelName} on {date}: {messageText}
@@ -15926,6 +15942,7 @@ modernselling.0f38ffa: Show {count} more
 modernselling.f5136d2: Sign in with a <b>system user account</b>.
 modernselling.3da4745: Skip
 modernselling.55e2fd1: Skip import
+modernselling.36fa031: Slack CRM can only be shared with people who already have access. Someone with permission to configure Salesforce can add new people.
 modernselling.b6fee9b: Slack can use my message history and any connected calendars to create Salesforce records
 modernselling.be6aa14: Slack will stay signed as the system user so the Sales team can set up notifications for opportunities in the Salesforce org.
 modernselling.61e8901: Slackbot added your leads and opportunities to the Sales Tracker. Now you can work with Slackbot to close some deals.
@@ -16524,8 +16541,6 @@ multi_file_upload.4881d01: Add file
 multi_file_upload.bbfa773: Close
 multi_file_upload.5bb4934: Edit file details
 multi_file_upload.aef7e4b: Untitled file
-multi_select_v2_preview.db24830: Paste
-multi_select_v2_preview.b37554f: People
 native_apps_entry_points.af6f2a6: <a>Get the Slack app</a> to see notifications from your other workspaces
 native_apps_entry_points.af86902: Get the mobile app
 native_apps_entry_points.3d3bf52: Open the Slack App
@@ -17204,6 +17219,7 @@ platform-admin.18001c5: Failed to save app access settings
 platform-admin.0940563: Filter by channel name
 platform-admin.90e40d5: Get started
 platform-admin.e2722c7: Get unlimited apps, including AI assistants
+platform-admin.4fa0338: If you don’t unpublish the workflow it will continue to run but it won’t appear in the workflows tab. Unpublishing will stop the workflow from running until you publish it again in workflow builder.
 platform-admin.6878f62: Learn how to get started connecting your IDP to Slack
 platform-admin.be5f086: Load More Channels
 platform-admin.61afdda: Loading channels
@@ -17223,6 +17239,8 @@ platform-admin.d3d93f1: No one can use the app.
 platform-admin.9bd7a98: Not seeing your workflows? Workflows are a paid feature, so all workflows have been unpublished. Upgrade to a paid plan to publish an unlimited number of workflows. <a>Upgrade Now</a>
 platform-admin.a7d83b8: Only specific channels
 platform-admin.031691a: Only specific people or groups
+platform-admin.ffb4cbc: Remove & Unpublish
+platform-admin.75c6b02: Remove Only
 platform-admin.aa2a08d: Restricted
 platform-admin.efc007a: Save
 platform-admin.943a4ee: Save anyway
@@ -17253,6 +17271,7 @@ platform-admin.abad5d1: Who can use {appName}?
 platform-admin.679a33a: With Slack Pro, you can install unlimited apps, including AI assistants. {bannerCta}
 platform-admin.f837044: With Slack’s Pro plan, you can effortlessly embed conversations with AI assistants.
 platform-admin.205b456: Workspaces
+platform-admin.4dc3277: Would you also like to unpublish?
 platform-admin.cec647d: You don’t have access to this page.
 platform-admin.2266fe4: You’re all caught up
 platform-admin.ba76df8: You’ve reached your limit of 10 installed apps. With Slack Pro, you can install unlimited apps including AI assistants. {bannerCta}
@@ -17274,7 +17293,9 @@ platform-admin.dc48661: {status, select, approved {{decider, select, you {Approv
 platform-admin.58f233d: {text}, opens in new window
 platform-admin.0edc8b1: {unresolvedCount, plural, =1 {# previously-configured channel couldn’t be loaded and will be removed if you save.} other {# previously-configured channels couldn’t be loaded and will be removed if you save.}}
 platform-admin.4b9addc: {usergroupCount, plural, =1 {# group} other {# groups}} and {userCount, plural, =1 {# person} other {# people}}
+platform-admin.1acd3e9: {workflowName} will be removed from all workspaces in your organization, and people won’t be able to use it anymore.
 platform-admin.2864df0: {workflow} has been removed from bookmarks
+platform-admin.50f51ff: {workflow} has been unpublished
 platform_ai.b7d1ca2: AI in Slack is still learning and might not always hit the mark <LearnMoreLink>Learn more</LearnMoreLink>
 platform_ai.6d73be4: About building workflows with AI
 platform_ai.a5bbeb0: Ask for meeting items and update a canvas
@@ -25350,7 +25371,6 @@ slackbot-home.dce6cd8: You can view your chat history with Slackbot anytime.
 slackbot-home.ad4e269: You have {unreadCount, plural, =1 {# unread} other {# unreads}} today
 slackbot-home.ad043f3: Your AI teammate has a new home
 slackbot-home.ec5a54d: Your Slackbot history lives here
-slackbot-home.c8dc8de: Your Slackbot todo list
 slackbot-home.2ea4229: Your day, summarized in seconds
 slackbot-home.8b4ca3d: Your sidebar is tucked away while you work side by side. Bring it back anytime with this button.
 slackbot-home.27e90df: at
@@ -25486,38 +25506,27 @@ slackbot_channel.6a9d57a: Couldn’t remove this response. Please try again.
 slackbot_channel.0d975f9: Couldn’t restore this response. Only the person who removed it, a channel manager, or an admin of this channel’s workspace can restore it.
 slackbot_channel.cff04a7: Response removed.
 slackbot_channel.39fc721: Undo
-slackbot_nux_carousel.efdfbe9: Accepted setups will show up here.
 slackbot_nux_carousel.f995b13: Added to your todo list
 slackbot_nux_carousel.25342fe: Any other priorities I should be aware of?
 slackbot_nux_carousel.2fd0950: Anything else I should know? Share more about yourself…
-slackbot_nux_carousel.578b5b6: Carousel progress
 slackbot_nux_carousel.eb758b2: Couldn’t load this right now.
 slackbot_nux_carousel.e9b450d: Done
 slackbot_nux_carousel.6b51c3f: From Slackbot onboarding
-slackbot_nux_carousel.f798a77: Go to step {step}
-slackbot_nux_carousel.9a2a581: Here are a few things to set up based on your priorities.
-slackbot_nux_carousel.ac55825: Looks good
 slackbot_nux_carousel.bc98198: Next
-slackbot_nux_carousel.5cc1819: Next recommendation
 slackbot_nux_carousel.a4cf971: Next slide
 slackbot_nux_carousel.6d745b3: No thanks
 slackbot_nux_carousel.2f35ceb: Nope
-slackbot_nux_carousel.d137e38: Previous recommendation
 slackbot_nux_carousel.8e53512: Previous slide
 slackbot_nux_carousel.4faa65b: Recommendations
-slackbot_nux_carousel.785a060: Recommended based on {basis}
 slackbot_nux_carousel.9bc2575: Send
 slackbot_nux_carousel.09ca55c: Share
 slackbot_nux_carousel.d70f21e: Share more with Slackbot
 slackbot_nux_carousel.ade5a4d: Skip Slackbot onboarding
 slackbot_nux_carousel.e15779c: Slackbot onboarding
 slackbot_nux_carousel.b0d2ef9: Step {step} of {total}
-slackbot_nux_carousel.994273a: Thanks — I’ll factor that in
 slackbot_nux_carousel.042c862: Try again
 slackbot_nux_carousel.7b0d81e: Yep
-slackbot_nux_carousel.c8dc8de: Your Slackbot todo list
 slackbot_nux_carousel.490528f: there
-slackbot_nux_carousel.beb8fc4: {position} of {total}
 slackbotpagesidebarlink.2b166e1: Meet Slackbot
 slackforce.d35fd9d: (no content)
 slackforce.49b20da: (no subject)
@@ -27862,6 +27871,7 @@ threads.d1c4501: Last reply {time_ago}
 threads.f67a9fb: Learn about threads
 threads.84ef5a7: Loading more messages…
 threads.6598160: Loading more replies
+threads.433e72b: Loading replies…
 threads.06dd1ba: Loading threads…
 threads.c566964: Loading thread…
 threads.d8465ec: Locked thread
