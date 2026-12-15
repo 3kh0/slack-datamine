@@ -9197,6 +9197,7 @@ enterprise_dashboard.c1f83f9: Credential saved with the agent
 enterprise_dashboard.081ae3f: Custom
 enterprise_dashboard.f6c846a: Daily schedule overview
 enterprise_dashboard.e890865: Default org-wide channel
+enterprise_dashboard.1164a62: Delete {name}
 enterprise_dashboard.a3521f0: Docs steps in Workflow Builder
 enterprise_dashboard.e9b450d: Done
 enterprise_dashboard.58a219d: Done configuring settings in the other tab? Refresh to continue.
@@ -24465,7 +24466,6 @@ slackbot-ai.b2cc26c: Adding canvases
 slackbot-ai.891e9d6: Agenda
 slackbot-ai.6a72085: All
 slackbot-ai.6c9bd7a: All conversations
-slackbot-ai.8e66636: An organized recap of your day, sent each evening
 slackbot-ai.b8e4dd2: App details
 slackbot-ai.1b56b1a: App limit reached. Turn one off to add another.
 slackbot-ai.2e429f0: App status
@@ -24570,7 +24570,6 @@ slackbot-ai.02e7917: Disconnect {name}
 slackbot-ai.df0e254: Discover new skills for Slackbot here
 slackbot-ai.647cfa0: Dismiss projects intro
 slackbot-ai.36f3be0: Don’t include selection
-slackbot-ai.ee8c45b: Drafts a recap post for your team channel every Friday
 slackbot-ai.4a77481: ENABLE_LOGGING
 slackbot-ai.4173a96: Edit details
 slackbot-ai.c64cdc6: Edit draft email
@@ -24587,7 +24586,6 @@ slackbot-ai.3ec414f: Email draft updated
 slackbot-ai.d696749: Email not sent. Sending from Slack isn’t available, but you can still open or copy this draft.
 slackbot-ai.82a8f06: Email sent
 slackbot-ai.ee3eca1: Email {current} of {total}, {subject}
-slackbot-ai.ff9d950: End-of-day wrap-up
 slackbot-ai.438a8eb: Enter the prompt that you want the task to run
 slackbot-ai.cba3a11: Enterprise search
 slackbot-ai.f52a251: Every Monday · {time}
@@ -24605,8 +24603,6 @@ slackbot-ai.6ce6c51: Files
 slackbot-ai.078d6d8: Filter by unread chats; {n, plural, one {# unread} other {# unread}}
 slackbot-ai.ae6d5dc: Find a conversation
 slackbot-ai.0838954: Find a conversation…
-slackbot-ai.0b00c20: Finds messages you haven’t answered and drafts replies
-slackbot-ai.b9af02b: Follow-up reminders
 slackbot-ai.3f66052: From
 slackbot-ai.9239ee2: General
 slackbot-ai.bd2cb05: Get Started
@@ -24836,7 +24832,6 @@ slackbot-ai.325ca2e: Today’s calendar events
 slackbot-ai.28660e3: Toggle task active state
 slackbot-ai.1948bf2: Tomorrow
 slackbot-ai.97304bf: Topic tracker
-slackbot-ai.c952053: Tracks the topics you care about across channels
 slackbot-ai.cef2fe0: Try Again
 slackbot-ai.6eb1f1b: Try Business+ at No Extra Cost
 slackbot-ai.0ba628a: Try a different search term.
@@ -24904,6 +24899,7 @@ slackbot-ai.ed26324: {count, plural, =1 {# task found} other {# tasks found}}
 slackbot-ai.473b95a: {count, plural, =1 {# tool} other {# tools}}
 slackbot-ai.49f452f: {count, plural, =1 {{totalCountStr} result found} other {{totalCountStr} results found}}
 slackbot-ai.c598756: {count, plural, one {# conversation found} other {# conversations found}}
+slackbot-ai.bc8d0df: {count, plural, one {# person you work with uses} other {# people you work with use}} Slackbot tasks
 slackbot-ai.7edf653: {count, plural, one {# source} other {# sources}}
 slackbot-ai.7e20641: {current} of {total}
 slackbot-ai.870984d: {date} at {time}
@@ -27402,6 +27398,7 @@ tasks_v2.ed2100e: A task list is a list in Slack. Only you can see it until you 
 tasks_v2.81c0d91: Activity
 tasks_v2.f05c281: Add to a list
 tasks_v2.58f8357: Added to {lists}.
+tasks_v2.025047e: Another label already has that name.
 tasks_v2.9b5641a: Anyone
 tasks_v2.3562777: Ask
 tasks_v2.bb2279f: Assigned to
@@ -27418,6 +27415,7 @@ tasks_v2.c5bf8fd: Change assignees
 tasks_v2.d48b410: Change labels
 tasks_v2.8f7b061: Change lists
 tasks_v2.d37851c: Change who it’s waiting on
+tasks_v2.0fc0694: Color for {name}
 tasks_v2.fce06e2: Comments
 tasks_v2.742a634: Comments in
 tasks_v2.2a9bccc: Comments on this task in {list}. Only people with access to {list} see them.
@@ -27433,6 +27431,7 @@ tasks_v2.a3a22e3: Couldn’t mark it handled. Try again.
 tasks_v2.20d0239: Couldn’t move “{title}”. Try again.
 tasks_v2.9badd02: Couldn’t remove the task from the list. Try again.
 tasks_v2.29f4403: Couldn’t rename the task. Try again.
+tasks_v2.0c7796a: Couldn’t save the labels. Try again.
 tasks_v2.ff9e7dd: Couldn’t send them the task in a DM, so it’s still in {list}. You can remove it without keeping them.
 tasks_v2.527a57d: Couldn’t share the message with {name}. Try again.
 tasks_v2.c651230: Couldn’t update the assignees. Try again.
@@ -27442,16 +27441,20 @@ tasks_v2.bd444a3: Create List
 tasks_v2.00c7859: Create Task
 tasks_v2.49cbe0d: Create and Share
 tasks_v2.f1f1450: Create task
+tasks_v2.1164a62: Delete {name}
+tasks_v2.120af50: Deleted labels come off every task that has them.
 tasks_v2.e9b450d: Done
 tasks_v2.a824586: Don’t Assign
 tasks_v2.145caf2: Due
 tasks_v2.06cb901: Due soonest
+tasks_v2.9cddcaa: Edit labels
 tasks_v2.de2b0c1: Everyone with access to {list} will see this task.
 tasks_v2.da3142c: Filter by assignee
 tasks_v2.7fed9f6: Filter by label
 tasks_v2.00d3c93: Filter with {label}, {assignee}, {author} and any words in a title.
 tasks_v2.46c78ec: Filter with {open}, {closed}, {label}, {assignee}, {author} and any words in a title.
 tasks_v2.96e5782: Filters
+tasks_v2.44c70de: Guests can’t change labels:
 tasks_v2.b6bd42e: In progress
 tasks_v2.59b51a8: It’s your message, so it goes straight in.
 tasks_v2.2228985: Labels
@@ -27475,6 +27478,7 @@ tasks_v2.17b2b83: New task
 tasks_v2.d044282: Newest
 tasks_v2.8bdea32: No activity yet.
 tasks_v2.8110358: No due date
+tasks_v2.c357b99: No labels yet. Type a new label’s name when you pick a task’s labels.
 tasks_v2.e542695: No tasks
 tasks_v2.148ba2d: Nobody
 tasks_v2.aa258cc: Nobody is waiting on you.
@@ -27485,6 +27489,7 @@ tasks_v2.f54aebe: Nothing in progress.
 tasks_v2.3ff4883: Nothing queued.
 tasks_v2.5462f77: Only people in the conversation this message came from can share it. Ask one of them to add it.
 tasks_v2.484db51: Only people in the conversation this message came from can share it. Ask one of them to share it with {name}.
+tasks_v2.9412743: Only the person who made these, or an admin, can change them:
 tasks_v2.64fe846: Only you
 tasks_v2.c59354c: Only you can see this list.
 tasks_v2.90ae34b: Open Comments
@@ -27516,6 +27521,7 @@ tasks_v2.083b37f: Share the task with {name} in a DM from you?
 tasks_v2.2bb9f41: Shared with you by {name}
 tasks_v2.9539775: Sharing settings don’t allow this message to be shared with {name}.
 tasks_v2.4da4974: Sharing settings don’t allow this message to be shared.
+tasks_v2.94bc740: Some of the labels changed. Check them and try again.
 tasks_v2.8447efd: Some of the list’s labels changed. Check them and try again.
 tasks_v2.c31f4db: Some people with access to {list} may not be able to see this message. They’ll see the task, including its title, but not the message. The thread stays in #{channel}.
 tasks_v2.fda7612: Some people with access to {list} may not be able to see this message. They’ll see the task, including its title, but not the message. The thread stays in the conversation it came from.
@@ -29960,6 +29966,7 @@ workflow_builder.73d8824: Delete this step?
 workflow_builder.f544858: Delete workflow
 workflow_builder.fa7cc3c: Delete {emojiName} emoji
 workflow_builder.214d485: Delete {label}
+workflow_builder.1164a62: Delete {name}
 workflow_builder.7cdc1bc: Deleted {fileType}
 workflow_builder.d46c75d: Deleting a list item
 workflow_builder.53577bb: Deny
