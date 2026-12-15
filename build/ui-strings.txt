@@ -234,6 +234,7 @@ A username and password
 A valid channel name is required.
 A valid frequency is required
 A variable with this name already exists
+A workflow will post every new lead that comes in from your webhook. Your team will use this message to confirm that the lead should be saved to Salesforce.
 A2A agent
 ACTIVE_EXPERIENCE state machine fetch timed out
 ADBE AnchorPoint
@@ -681,6 +682,7 @@ Add item
 Add item to list
 Add items to the list template
 Add lead or contact
+Add leads from your lead generation tool
 Add leads with Slackbot
 Add leads, contacts, or users
 Add link
@@ -2411,7 +2413,6 @@ Check the details and save
 Check the facts about you
 Check unreads after the user sends a message
 Check upcoming close dates
-Check where each field goes in Salesforce.
 Check whether a task can go into a task list
 Check who can use this app and try again.
 Check your browser settings to make sure Slack has permission to access your camera, and try again.
@@ -3851,6 +3852,7 @@ Delete It
 Delete Message
 Delete Notification
 Delete Project
+Delete Reminder
 Delete View
 Delete Workflow
 Delete Workflow by ID
@@ -3886,7 +3888,6 @@ Delete message
 Delete message attachment
 Delete project
 Delete project?
-Delete reminder
 Delete resource
 Delete sandbox?
 Delete section
@@ -4339,6 +4340,7 @@ Each person signs in with their own account.
 Each stage needs its own name. Rename the highlighted stages to continue.
 Each task gets a private code channel. Write your task in the input; the agent will ask if it needs you.
 Each user signs in (OAuth 2.0)
+Each variable in the JSON sent by your webhook has been assigned to a suggested matching Salesforce field, or needs your input to choose a field.
 Earlier changes
 Earliest date created
 Earliest due date
@@ -5526,6 +5528,7 @@ Fetching relevant record options via searchRecordTypes failed!
 Fetching the upload queue for the active team
 Fewer User Details
 Field Name
+Field in Salesforce
 Field name
 Field not available
 Field options
@@ -5538,7 +5541,6 @@ File a support ticket to change or manage plan
 File actions
 File copied; diff unavailable
 File does not belong to your team
-File icon
 File is not available in this environment. Try opening the link in a web browser.
 File is too large.
 File link
@@ -6045,7 +6047,6 @@ Get links shared in a channel
 Get members from flannel by query
 Get mpims from flannel by query
 Get new leads from a webhook
-Get new leads from your existing systems
 Get new leads from your website
 Get new teammates for resurrected user welcome
 Get notifications
@@ -6735,6 +6736,7 @@ Image not available
 Image of Slackbot
 Image overlay text
 Image provided without URL hash:
+Implement your new webhook URL
 Import & export data
 Import CSV
 Import CSV as a list
@@ -6812,7 +6814,7 @@ Included keywords
 Included with service subscription
 Includes me
 Including external people
-Incoming field
+Incoming variable
 Incorrect edge source!
 Incorrect incidency!
 Incorrect usage of 
@@ -7254,7 +7256,6 @@ Keep tabs on your important messages
 Keep teams organized and on track
 Keep the Tasks v2 task lookup of a shown message fresh
 Keep the pasted content as plain-text Markdown
-Keep this URL private. Anyone who has it can send leads to this channel.
 Keep track of who agreed to do what.
 Keep track of your downloads
 Keep track of your to-dos
@@ -7416,11 +7417,9 @@ Layout: List
 Lazily loaded component that supports code splitting
 Lead form
 Lead marked 
-Lead message
 Lead statuses
 Leads from your webhook
 Leads from your webhook are posted here by its workflow.
-Leads sent to it are posted in this channel, with a button to add each one to Salesforce.
 Leads, contacts, or users
 Lean Left
 Lean Right
@@ -8366,8 +8365,8 @@ Marshall Islands
 Master agreements
 Match all conditions
 Match any condition
-Match fields
 Match type: exact (name+emoji), name-exact, keyword, or fuzzy:score
+Match webhook variables to Salesforce fields
 Matches your server
 Matching messages
 Material Theme
@@ -8919,7 +8918,6 @@ NOT team
 Nailed it.
 Name Recording
 Name and URL
-Name and format
 Name copied
 Name display
 Name hidden
@@ -9058,6 +9056,7 @@ New installations and reinstalls are restricted. Existing installations keep wor
 New key or token
 New lead
 New leads
+New leads are posted here by its workflow.
 New line inserted
 New lines below
 New list
@@ -10318,13 +10317,11 @@ Past month
 Paste Menu Handler
 Paste a Google Drive link
 Paste a link
-Paste a sample request
-Paste a sample to see how new leads will look.
+Paste a sample webhook request from your lead collection tool
 Paste across cells
 Paste as
 Paste as text instead?
 Paste failed: Maximum of 100 cells reached. Please reduce your paste size and try again.
-Paste one lead in JSON, as your system sends it. Next, Slack matches its fields to Salesforce.
 Paste options menu hidden
 Paste options menu showing
 Paste the Agent card URL to connect it. You may need to add authentication info too.
@@ -11903,6 +11900,7 @@ Run skill
 Run task
 Run task now
 Run the side effects of removing a view
+Run this command to test this URL and send a sample lead to your leads channel.
 Run this skill?
 Run use case
 Run when the message is about
@@ -11984,7 +11982,6 @@ Salesforce channels only
 Salesforce connection settings
 Salesforce data
 Salesforce data field
-Salesforce field
 Salesforce list
 Salesforce list view
 Salesforce list view link
@@ -12663,6 +12660,7 @@ Set Background
 Set Copy Permission
 Set Error State
 Set Meet Slackbot skill slot complete
+Set Reminder
 Set Salesforce organizations received from sfdc.integration.listOrgs
 Set Status
 Set Teams as your default calling provider
@@ -12783,6 +12781,7 @@ Set to true when quick reactions tip should not be shown
 Set unread VIP threads for channel
 Set up SCIM user management
 Set up a project channel
+Set up a webhook to save leads from your lead gen tool to your CRM in Slack. New leads will also be shared in this channel for review.
 Set up a workflow in seconds
 Set up advanced security
 Set up authentication
@@ -12795,6 +12794,8 @@ Set up your Slack
 Set up your channel and bring the right collaborators together
 Set up your connection
 Set up your first channel
+Set up your in-channel announcement
+Set up your lead collection tool to send a webhook to this endpoint URL when new lead information is collected.
 Set up your space
 Set up your workflow
 Set whether ArchivesBanner is showing summarize variant for a channel
@@ -13039,6 +13040,7 @@ Show AI Agents in top bar
 Show Admin
 Show Agents in direct messages
 Show All Open Tasks
+Show Channels in Activity
 Show Conversation
 Show Customize CRM object names saved toast
 Show Drafts & sent
@@ -13088,7 +13090,6 @@ Show attribution when a delegate sends a message on your behalf
 Show audio and video preview
 Show automatic summary of uploaded files
 Show captions
-Show channels in Activity
 Show client secret
 Show comments in a synced state
 Show conversations
@@ -13186,7 +13187,6 @@ Showing updates from past 30 days
 Shown Fields
 Shows a Slackbot-in-channels educational nudge under a channel message, if the user is eligible
 Shows a verified badge on this skill set.
-Shows as the sender of each lead message, and in Workflow Builder.
 Shows the flexpane profile for humans or messages for bots
 Shutdown already in progress, ignoring disconnect request
 Shutter priority
@@ -13333,6 +13333,7 @@ Skip Slackbot onboarding
 Skip Step
 Skip for Now
 Skip for now
+Skip notification for Albert
 Skip notification for in-progress streaming message
 Skip the Contract
 Skip the note
@@ -13993,9 +13994,12 @@ Stay up to date from anywhere with the Slack mobile app
 Stellar flying.
 Step 1 of 2
 Step 1 of 3
+Step 1 of 4
 Step 2 of 2
 Step 2 of 3
-Step 3 of 3
+Step 2 of 4
+Step 3 of 4
+Step 4 of 4
 Step delete failed
 Step details
 Step duplicated
@@ -17294,7 +17298,6 @@ Your update was saved, but you no longer have access to view this record.
 Your updated card was sent, but the earlier one is still scheduled. Delete it in Drafts & sent.
 Your updates to this will be lost. We hate to see hard work go to waste.
 Your video is being processed and will be available to download soon.
-Your webhook is live
 Your work may slow down with more tab-switching and fewer connected apps.
 Your work on a project can be public or private. Make this one private to test things out or public so your team can find it.
 Your work will not be saved.
