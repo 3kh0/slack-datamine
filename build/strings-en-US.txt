@@ -1458,7 +1458,7 @@ agents.202fbc0: Recent agents
 agents.5f0500c: Recently updated
 agents.9ef9375: Recommended
 agents.3e70200: Recommended integrations for skill
-agents.304b14b: Remove file
+agents.307dde7: Remove File
 agents.33d3066: Remove from Slackbot
 agents.f2b5df5: Remove {fileName}
 agents.c551b66: Report to Slack
@@ -2706,7 +2706,6 @@ assistant.d887e24: Generative AI is constantly improving
 assistant.c1a55ff: Get a daily briefing
 assistant.3737292: Get caught up
 assistant.a30a142: Get started with Slackbot
-assistant.fccefe7: Get the AI scoop on this channel
 assistant.7987aab: Getting the highlights…
 assistant.086158f: Give feedback
 assistant.ad2cfa9: Give me a brief summary of what I missed in {channelName}.
@@ -3020,7 +3019,6 @@ assistant.5b49d1d: Successfully detected and assigned
 assistant.2697b32: Suggest what’s missing from this canvas.
 assistant.70d2e05: Suggested channels
 assistant.9763dad: Summarize
-assistant.f184fd7: Summarize Channel
 assistant.cfb53c9: Summarize DM
 assistant.1b8962f: Summarize channel
 assistant.9b468da: Summarize custom date range
@@ -4189,6 +4187,7 @@ channel-email-addresses.48faa2a: Sorry! Something went wrong. Please try again.
 channel-resources.c0ae8f6: Saved
 channel-retention.902773b: Messages in this channel are deleted after {numDays, plural, =1 {# day} other {# days}}
 channel-sidebar-unread-threads.140b367: Add to-do
+channel-sidebar-unread-threads.75a07b1: Comment from {name}
 channel-sidebar-unread-threads.087aeb2: Complete to-do
 channel-sidebar-unread-threads.2f84eea: Copy link
 channel-sidebar-unread-threads.a1a762f: Follow thread
@@ -4199,6 +4198,7 @@ channel-sidebar-unread-threads.c1ee860: Mark as read
 channel-sidebar-unread-threads.68f4145: Message
 channel-sidebar-unread-threads.949184b: Message actions
 channel-sidebar-unread-threads.a1e34f9: More actions
+channel-sidebar-unread-threads.1caf1cf: No unread activity
 channel-sidebar-unread-threads.b3b4d9e: Open in main view
 channel-sidebar-unread-threads.a75732d: Open in new window
 channel-sidebar-unread-threads.03a322d: Open in split view
@@ -4214,6 +4214,8 @@ channel-sidebar-unread-threads.f3c2740: Unread threads for you
 channel-sidebar-unread-threads.a3f32e0: Unreads for you
 channel-sidebar-unread-threads.374ffdd: Unsubscribe from thread
 channel-sidebar-unread-threads.7a3e66c: View all threads
+channel-sidebar-unread-threads.8df5c75: replied to: 
+channel-sidebar-unread-threads.eb19cc4: {count, plural, =1 {# mention in this canvas} other {# mentions in this canvas}}
 channel-sidebar-unread-threads.12f139d: {count, plural, =1 {# mention} other {# mentions}}
 channel-sidebar-unread-threads.aac8075: {count, plural, =1 {# message} other {# messages}}
 channel-sidebar-unread-threads.0473ea8: {count, plural, =1 {# unread thread} other {# unread threads}}
@@ -5483,6 +5485,7 @@ channel_sidebar.130cd7f: Classic
 channel_sidebar.fb99bef: Clear out the clutter and hide {numMutedChannels} {numMutedChannels, plural, =1 {muted channel} other {muted channels}} from view. They’ll only pop up again if someone mentions you.
 channel_sidebar.247fd63: Clear selection
 channel_sidebar.a46f533: Close split view
+channel_sidebar.af6f23d: Close workflow
 channel_sidebar.adac693: Code
 channel_sidebar.49bcd35: Code channel
 channel_sidebar.dd6947b: Code channels
@@ -5529,7 +5532,6 @@ channel_sidebar.edfe0b5: Edit default preferences
 channel_sidebar.4a66d14: Everything
 channel_sidebar.b31a999: Everything else
 channel_sidebar.d5c5f1d: Everything else that’s unread
-channel_sidebar.1414032: External Connections
 channel_sidebar.dd85482: Failed to send message
 channel_sidebar.05821d7: Failed to update your pinned conversations.
 channel_sidebar.ae31ad5: Featured
@@ -5685,7 +5687,6 @@ channel_sidebar.886cbff: Priority
 channel_sidebar.dcfabac: Private channel
 channel_sidebar.80b1a07: Ready to get organized?
 channel_sidebar.76eec76: Recent
-channel_sidebar.f9957cc: Recent apps
 channel_sidebar.95c6a85: Recent files
 channel_sidebar.4da0da0: Recently visited
 channel_sidebar.8438010: Recents
@@ -5735,7 +5736,6 @@ channel_sidebar.695efce: Sessions you’ve read that were active in the last day
 channel_sidebar.1410691: Set up your channel and bring the right collaborators together
 channel_sidebar.09ca55c: Share
 channel_sidebar.a9d3b7b: Share {userGroupName}
-channel_sidebar.a757aeb: Shared Channels
 channel_sidebar.d97d1ee: Show
 channel_sidebar.d5fa83b: Show Pinned
 channel_sidebar.dad918c: Show Threads section
@@ -5769,6 +5769,7 @@ channel_sidebar.9c96af1: Star conversation
 channel_sidebar.7da90c4: Star conversation with {memberName}
 channel_sidebar.e61561a: Starred
 channel_sidebar.e0a80c8: Start a direct message
+channel_sidebar.40d40e0: Suggested: pin {agentName}
 channel_sidebar.7da602c: Switch mode
 channel_sidebar.03f749c: Teammates who aren’t on Slack yet will get your messages by email
 channel_sidebar.5f84b8c: Temporarily mute…
@@ -5856,7 +5857,6 @@ channel_sidebar.6d3a200: has a draft message
 channel_sidebar.b21e6ea: has unread messages
 channel_sidebar.fd18d0a: has unreads
 channel_sidebar.4dc31fe: has unsent messages
-channel_sidebar.468aa1c: huddle in session
 channel_sidebar.e4b074a: muted
 channel_sidebar.943992d: private channel
 channel_sidebar.4762ca5: recap channel
@@ -8886,7 +8886,6 @@ emoji_keywords.6c6bb34: xmas
 emoji_keywords.6b3bebb: yoga
 emoji_keywords.8af56de: you
 emoji_keywords.9229881: zoom
-emoji_names.1f310bb: )||e}let f=(0,i.useCallback)(e=>{let{currentTarget:t}=e,a=makeFilterFn(t);n(e);let i=(0,s.LQ)(t,a);i&&(i?.type==="radio"&&i.name?findSelectedRadioButton(i,t).focus():i.focus())},[n]),g=(0,i.useCallback)(e=>{let{currentTarget:t}=e,n=makeFilterFn(t);o(e);let a=(0,s.Fp)(t,n);a&&(a?.type==="radio"&&a.name?findSelectedRadioButton(a,t).focus():a.focus())},[o]),_=(0,i.useCallback)(e=>{let{target:t,currentTarget:n}=e,{firstElementChild:a,lastElementChild:i}=n,r=t===a;if(u(e),r||t===i){if(r)return void f(e);g(e)}},[f,g,u]),y=(0,i.useCallback)(e=>{m(e)},[m]),b=c?0:-1;return(0,a.jsxs)("div",{role:"none",onFocus:_,onBlur:y,style:p,...h,ref:e,children:[(0,a.jsx)("div",{className:"offscreen","aria-hidden":"true",tabIndex:b}),t,(0,a.jsx)("div",{className:"offscreen","aria-hidden":"true",tabIndex:b})]})};ManagedTabNavigationContainer.displayName="ManagedTabNavigationContainer";let d=(0,o.A)(({ref:e,...t})=>(0,a.jsx)(ManagedTabNavigationContainer,{...t,refToForward:e}));n.d(t,{},{A:d,K:ManagedTabNavigationContainer})}),DurG:(function(e,t,n){"use strict";var a=n("q1tI"),i=n("/9+4"),r=n("o0Ml"),s=n("c5r0");function Refocus({onFocus:e,onBlur:t,onFocusedElementRemoved:n,children:o}){let{isFocusTransitioning:l}=(0,a.useContext)(s.Ay),{windowRef:d}=(0,a.useContext)(r._0),c=(0,a.useRef)(null),u=(0,a.useRef)(null),m=(0,a.useRef)(null),p=(0,a.useCallback)(()=>{m.current&&(m.current.disconnect(),m.current=null)},[]);(0,a.useEffect)(()=>()=>p(),[p]);let h=(0,a.useCallback)(e=>{if(!c.current)return;let t=u.current;if(!t||l())return;let a=d.deref();if(a&&a.document.activeElement&&t!==a.document.activeElement&&a.document.activeElement!==a.document.body){u.current=null;return}!e.some(e=>Array.from(e.removedNodes).some(e=>e.contains(t)))||e.some(e=>Array.from(e.addedNodes).some(e=>e.contains(t)))&&t.closest("body")||(n?.({currentTarget:c.current,target:t}),u.current=null)},[l,n,d]),f=(0,a.useCallback)(t=>{let{currentTarget:n,target:a}=t;if(!n.contains(a)){u.current=null;return}u.current=a,c.current!==n&&(c.current=n,p(),m.current=new MutationObserver(h),m.current.observe(c.current,{childList:!0,subtree:!0})),e?.(t)},[p,h,e]),g=(0,a.useCallback)(e=>{let{currentTarget:n,relatedTarget:a}=e;a&&n.contains(a)||(u.current=null),t?.(e)},[t]);return(0,i.A)(o,{onFocus:f,onBlur:g})}n.d(t,{},{A:Refocus})}),sq5a:(function(e,t,n){"use strict";var a,i=n("nKUr"),r=n("q1tI"),s=n("BHdc"),o=n("d73N"),l=n("PpMy"),d=n("nBSn"),c=n("WK7U"),u=n("iTBo"),m=n("Byuf");let p=new l.Ay("sk_banner");var h=((a={}).left="left",a.center="center",a.right="right",a);let f={elementName:"close",elementType:15,action:21,onClick:{enableClogAction:!0}},g=new Map([["default","slack-logo"],["info","info"],["success","check-circle"],["error","warning"],["warning","warning"]]),Alert=({align:e="left",autoClogProps:t={},className:n,heading:a,icon:l,customIcon:h,id:_,level:y="default",type:b="boxed",children:A,"data-qa":S,isIconVisible:v=!0,showCloseButton:w=!1,onClose:T,ariaLabelForCloseBtn:E})=>{let I=(0,u.f)(c.j.Alert),[k,C]=(0,r.useState)(!1),R=(0,s.A)("c-alert",{"c-alert--boxed":"boxed"===b,"c-alert--inline_boxed":"inline_boxed"===b,"c-alert--nested_box":"nested_box"===b,"c-alert--flush":"flush"===b,"c-alert--inline":"inline"===b,"c-alert--level_default":"default"===y,"c-alert--level_info":"info"===y,"c-alert--level_success":"success"===y,"c-alert--level_warning":"warning"===y,"c-alert--level_error":"error"===y,"c-alert--align_left":"left"===e,"c-alert--align_center":"center"===e,"c-alert--align_right":"right"===e,"c-alert--multiline":!!a},n,I),D=g.get(y)||"slack-logo",N=(h||D)&&"inline"!==b,O=(0,r.useCallback)(()=>{C(!0),T?.()},[T]);return k?null:(0,i.jsx)(o.A,{...t,elementType:10,children:(0,i.jsxs)("div",{className:R,id:_,"data-qa":S,"data-qa-alert":!0,"data-qa-alert-level":y,"data-qa-alert-type":b,"data-qa-alert-align":e,children:[v&&N&&(h||(0,i.jsx)("div",{className:"c-alert__icon",children:(0,i.jsx)(m.Ah,{name:l||D,size:"nested_box"===b?"inherit":"20","data-qa-alert-icon":!0,"data-qa-alert-icon-type":l||D})})),(0,i.jsxs)("span",{className:"c-alert__message","data-qa-alert-message":!0,children:[!!a&&(0,i.jsx)("strong",{className:"c-alert__heading","data-qa-alert-heading":!0,children:a}),A]}),w&&(0,i.jsx)("div",{className:"c-alert__close","data-qa":"alert_close_btn",children:(0,i.jsx)(d.A,{onClick:O,type:"ghost","aria-label":E??p.t("Dismiss"),autoClogProps:f,size:"small",icon:"close"})})]})})};Alert.displayName="Alert",Alert.displayName="Alert",n.d(t,{},{AO:h,Ay:Alert})}),BRVm:(function(e,t,n){"use strict";var a,i=n("nKUr"),r=n("q1tI"),s=n("BHdc"),o=((a={}).black="black",a.red="red",a.white="white",a.blue="blue",a.minGray="min_gray",a.themed="themed",a.inverseThemed="inverse_themed",a.education="education",a.inverseEducation="inverse_education",a.dimmed="dimmed",a);let l={pill:["c-badge--pill"],circle:["c-badge--circle"],dot:["c-badge--dot","c-badge--pill"]},d={black:"c-badge--black",red:"c-badge--red",white:"c-badge--white",blue:"c-badge--blue",min_gray:"c-badge--min_gray",themed:"c-badge--themed",inverse_themed:"c-badge--inverse_themed",education:"c-badge--education",inverse_education:"c-badge--inverse_education",dimmed:"c-badge--dimmed"},c=r.memo(({className:e,count:t,maxCount:n=9,style:a="black",shape:r="pill",displayAsHovered:o=!1})=>{if(!t||t<0)return null;let c=t>n?
 emoji_names.310b86e: 100
 emoji_names.32e6c5c: airplane
 emoji_names.4f468a6: art
@@ -11684,8 +11683,8 @@ huddles.7fcd8d4: Suggested
 huddles.505be18: Suggested prompts
 huddles.861edba: Suggestions
 huddles.2ddb027: Summarize the conversation so far
+huddles.191e875: Switch to This Device
 huddles.f76c3e4: Switch to This Tab
-huddles.2849f68: Switch to this device
 huddles.4615308: Switch to this huddle?
 huddles.71cbafb: Take meeting notes
 huddles.65a09f1: Take notes in canvas
@@ -11779,8 +11778,8 @@ huddles.c34014e: Unmute mic
 huddles.da15692: Unmute microphone
 huddles.2eba6a0: Unpin
 huddles.523baab: Upcoming
+huddles.ed39441: Use Both Devices
 huddles.794b563: Use Microphone
-huddles.b11095f: Use both devices
 huddles.3eb16ed: Use camera only
 huddles.2c01a4f: Use microphone only
 huddles.6e65c8a: Use this message as a jumping off point for a huddle with anyone in <strong>{channelName}</strong>. Huddles with more than 2 people are a paid feature, available with your free trial through {trialEndDate}.
@@ -22921,6 +22920,7 @@ singer.e2b6f61: Still respects Slack’s Do Not Disturb and VIP settings.
 singer.673dc5a: Still sending. Your draft is saved here.
 singer.fc3bb0e: Still waiting for Slackbot. Your message is saved here.
 singer.9e25347: Stop
+singer.77327e6: Stop Recording
 singer.80c5e79: Stop Task
 singer.901fca9: Stop and Make Notes
 singer.962101f: Stop and hide
