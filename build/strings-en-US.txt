@@ -624,6 +624,7 @@ activity.30813a1: <span>Thread in</span> {channel}:
 activity.8953288: <t>@channel</t> mention in {channel}
 activity.747da9d: <t>@{mentionName}</t> mention in {channel}
 activity.752f284: @mention
+activity.86339bd: Accepted your invitation to join Slack — take a second to say hello.
 activity.a733b80: Active
 activity.81c0d91: Activity
 activity.4c2f2a5: Activity item actions
@@ -770,6 +771,7 @@ activity.44caf74: Inbox
 activity.11c54a5: Include
 activity.387fd1b: Incomplete
 activity.6306ef7: Invitation
+activity.0825f9a: Joined your workspace. A welcome from you will help them get started.
 activity.6f3a063: Jump to new activity
 activity.ced7d4a: Keep Editing
 activity.666d30f: Keyword mention
@@ -858,7 +860,6 @@ activity.881e743: Pull request
 activity.83d7a6f: Pull requests updated
 activity.a618b4b: Query
 activity.c114158: Reacted to:
-activity.103432f: Reacted {emoji} to:
 activity.f996ddc: Reaction
 activity.16d1d6a: Reactions
 activity.76eec76: Recent
@@ -1002,8 +1003,10 @@ activity.651fbb3: You completed this to-do
 activity.a41b905: You received a Slack notification
 activity.675f0a0: You received an invitation that has been ignored, expired, or is no longer available for another reason.
 activity.ab538ef: You replied
+activity.317dfd8: You set a reminder about this file
 activity.647ea02: You were mentioned {mentionCount} times in {space}
 activity.b42307f: You:
+activity.624103e: You: 
 activity.64bc097: Your one-on-one and group conversations show up here.
 activity.2b2f8b9: Your pull requests
 activity.2266fe4: You’re all caught up
@@ -2533,7 +2536,6 @@ assistant.c282876: Add topic
 assistant.10e8bb7: Add {numChannels, plural, =0 {Channels} =1 {# Channel} other {# Channels}}
 assistant.3360365: Admins are in control
 assistant.6a72085: All
-assistant.e03726c: All Set
 assistant.8c7802b: All aboard the recap express
 assistant.2fb1a25: All conversations with Slackbot
 assistant.fed9fb0: Also delete this file summary everywhere
@@ -2588,7 +2590,6 @@ assistant.86d8a14: Choose Channels to Mute
 assistant.4df126e: Choose an option to kickstart your work:
 assistant.448e715: Choose channels
 assistant.7ab2517: Choose channels for your recap
-assistant.ccc9061: Choose how to sort your recap channels
 assistant.6e4dd2b: Citations were helpful and relevant
 assistant.ad9c808: Citations were missing or linked to irrelevant messages
 assistant.0a6cd6e: Citations were missing or linked to irrelevant sources
@@ -2784,7 +2785,6 @@ assistant.49b3256: Manage Plan
 assistant.c6f8370: Manage Recap
 assistant.fd8f622: Manage channels
 assistant.3e72d26: Manage recap
-assistant.3b88c80: Manage which channels are included anytime. Your next recap will be ready automatically at <strong>7 AM</strong>.
 assistant.928e084: Mark Read
 assistant.5794db5: Mark Recap Read
 assistant.9b0903f: Mark Recap Unread
@@ -2832,8 +2832,6 @@ assistant.6d86712: New messages
 assistant.b3d9d5b: New messages in {channelList}
 assistant.947336e: New messages in {channelList} and {numberOfOtherChannels, plural, =1 {# more channel} other {# more channels}}
 assistant.d044282: Newest
-assistant.bc98198: Next
-assistant.d971c87: Nice! {channelCount, plural, =1 {{channelCount} channel} other {{channelCount} channels}} added 🎉
 assistant.1f691e6: Nice, you’ve already set up your daily recap! Your next recap will be ready at {time}.
 assistant.e4eafbb: Night mode in Slack is a whole mood.
 assistant.816c52f: No
@@ -2941,7 +2939,6 @@ assistant.0144dae: Search results
 assistant.7be281a: Searching Slack conversations…
 assistant.2fce269: See original
 assistant.bde5201: See text
-assistant.f25e57c: See your summaries in a predictable order or just focus on the newest.
 assistant.79e2876: Send a message in this conversation first, then try again.
 assistant.d97d1ee: Show
 assistant.42c9c92: Show details
@@ -3349,7 +3346,6 @@ bbm.de33883: Has new messages
 bbm.4bab2d8: More
 bbm.bc98198: Next
 bbm.9dfd349: Preferences
-bbm.07413c2: Simplified layout mode enabled
 bbm.205b456: Workspaces
 bbm.7a10659: {currentTeamName}
 bbm.63ddc4e: {currentTeamName} navigation
@@ -3872,6 +3868,7 @@ calendar.83a5624: Attachment
 calendar.6771ade: Attachments
 calendar.ae6c616: Available times
 calendar.15f4023: Be there soon
+calendar.108b00d: Beta:
 calendar.f0f556a: Calendar event
 calendar.77dfd21: Cancel
 calendar.39a32b6: Change how often
@@ -3986,6 +3983,7 @@ calendar.0c49a68: Please enter valid time
 calendar.f9ee373: Post in the huddle thread that I’m heading out
 calendar.50f9428: Previous
 calendar.237dfa0: Private
+calendar.d693790: Prototype:
 calendar.9e2ff6c: RSVP
 calendar.3cd073a: Record Notes
 calendar.9b98e1a: Recording
@@ -3999,6 +3997,7 @@ calendar.9ebf0ea: Select a Calendar
 calendar.dc2661e: Send a message
 calendar.167f907: Send meeting artifacts…
 calendar.09ca55c: Share
+calendar.0e368e7: Share feedback in {channel}.
 calendar.9cfe7f0: Share this meeting with
 calendar.7244df4: Slack Huddle
 calendar.8d886c0: Something went wrong
@@ -4010,6 +4009,8 @@ calendar.42a8f65: Success
 calendar.70d2e05: Suggested channels
 calendar.76e2986: Summarize with Slackbot
 calendar.bc5dd04: Sunday
+calendar.81c7776: This feature is still being built. Expect rough edges.
+calendar.e4e56c4: This feature is still being polished.
 calendar.50f8111: This file is already attached.
 calendar.0ee5e5c: This will turn off the calendar updates you see in the sidebar. You can turn these back on or adjust at any time in preferences.
 calendar.7863f75: Thread
@@ -4033,7 +4034,9 @@ calendar.0926521: We had trouble connecting. <a>Try again?</a>
 calendar.d880b56: We let everyone in the huddle know you’re on your way.
 calendar.9678c69: We let everyone in the huddle know you’re on your way. Want to send a quick note, too?
 calendar.5656b9b: Wednesday
+calendar.f550f5c: We’re trying this out, so it may change or go away.
 calendar.b0fab2b: When to notify
+calendar.636f518: Work in progress:
 calendar.5397e05: Yes
 calendar.d05337b: You can attach up to {max} files per meeting.
 calendar.69d3eea: You can not see meeting details because you are not invited to this private meeting
@@ -6530,8 +6533,6 @@ cmd_handlers.f2a8775: your message
 coachmarks.45d891b: Just type and press Enter
 coachmarks.326fe72: Your coworkers will see your messages when they join. Feel free to use your own words instead!
 code-channel-pr-comments.587e74c: Connect to {provider}
-code-channel-pr-comments.dc13f7c: Couldn’t load comments.
-code-channel-pr-comments.1b06a35: Loading comments
 code-channel-pr-comments.63bd63f: PR feedback
 code-channel-pr-comments.9f5cd8a: Retry
 code-channel-pr-comments.1a6927c: View in PR tab
@@ -6717,10 +6718,10 @@ code-comment-composer.77dfd21: Cancel
 code-comment-composer.153d7a5: Comment
 code-comment-composer.0d7ce3c: Comment added to your message draft in Messages
 code-comment-composer.9bc2575: Send
-code-file-diff.d0aafa5: Changed since last view
 code-file-diff.8e3df45: Copied
 code-file-diff.adb0aaa: Copy filepath
 code-file-diff.8eefdd5: Generated
+code-file-diff.f2f8570: Updated
 code-file-diff.f357562: Viewed
 code-request-reviewers-button.23c9aa1: Add a message, if you’d like.
 code-request-reviewers-button.77dfd21: Cancel
@@ -8703,7 +8704,6 @@ emoji_keywords.0e93069: child
 emoji_keywords.0e37d72: chilling
 emoji_keywords.46e505c: christmas
 emoji_keywords.ef4d54d: cinema
-emoji_keywords.14e1083: citation
 emoji_keywords.c19ab8d: clap
 emoji_keywords.f9551d5: clapper
 emoji_keywords.2bbed95: climbing
@@ -8886,6 +8886,7 @@ emoji_keywords.6c6bb34: xmas
 emoji_keywords.6b3bebb: yoga
 emoji_keywords.8af56de: you
 emoji_keywords.9229881: zoom
+emoji_names.1f310bb: )||e}let f=(0,i.useCallback)(e=>{let{currentTarget:t}=e,a=makeFilterFn(t);n(e);let i=(0,s.LQ)(t,a);i&&(i?.type==="radio"&&i.name?findSelectedRadioButton(i,t).focus():i.focus())},[n]),g=(0,i.useCallback)(e=>{let{currentTarget:t}=e,n=makeFilterFn(t);o(e);let a=(0,s.Fp)(t,n);a&&(a?.type==="radio"&&a.name?findSelectedRadioButton(a,t).focus():a.focus())},[o]),_=(0,i.useCallback)(e=>{let{target:t,currentTarget:n}=e,{firstElementChild:a,lastElementChild:i}=n,r=t===a;if(u(e),r||t===i){if(r)return void f(e);g(e)}},[f,g,u]),y=(0,i.useCallback)(e=>{m(e)},[m]),b=c?0:-1;return(0,a.jsxs)("div",{role:"none",onFocus:_,onBlur:y,style:p,...h,ref:e,children:[(0,a.jsx)("div",{className:"offscreen","aria-hidden":"true",tabIndex:b}),t,(0,a.jsx)("div",{className:"offscreen","aria-hidden":"true",tabIndex:b})]})};ManagedTabNavigationContainer.displayName="ManagedTabNavigationContainer";let d=(0,o.A)(({ref:e,...t})=>(0,a.jsx)(ManagedTabNavigationContainer,{...t,refToForward:e}));n.d(t,{},{A:d,K:ManagedTabNavigationContainer})}),DurG:(function(e,t,n){"use strict";var a=n("q1tI"),i=n("/9+4"),r=n("o0Ml"),s=n("c5r0");function Refocus({onFocus:e,onBlur:t,onFocusedElementRemoved:n,children:o}){let{isFocusTransitioning:l}=(0,a.useContext)(s.Ay),{windowRef:d}=(0,a.useContext)(r._0),c=(0,a.useRef)(null),u=(0,a.useRef)(null),m=(0,a.useRef)(null),p=(0,a.useCallback)(()=>{m.current&&(m.current.disconnect(),m.current=null)},[]);(0,a.useEffect)(()=>()=>p(),[p]);let h=(0,a.useCallback)(e=>{if(!c.current)return;let t=u.current;if(!t||l())return;let a=d.deref();if(a&&a.document.activeElement&&t!==a.document.activeElement&&a.document.activeElement!==a.document.body){u.current=null;return}!e.some(e=>Array.from(e.removedNodes).some(e=>e.contains(t)))||e.some(e=>Array.from(e.addedNodes).some(e=>e.contains(t)))&&t.closest("body")||(n?.({currentTarget:c.current,target:t}),u.current=null)},[l,n,d]),f=(0,a.useCallback)(t=>{let{currentTarget:n,target:a}=t;if(!n.contains(a)){u.current=null;return}u.current=a,c.current!==n&&(c.current=n,p(),m.current=new MutationObserver(h),m.current.observe(c.current,{childList:!0,subtree:!0})),e?.(t)},[p,h,e]),g=(0,a.useCallback)(e=>{let{currentTarget:n,relatedTarget:a}=e;a&&n.contains(a)||(u.current=null),t?.(e)},[t]);return(0,i.A)(o,{onFocus:f,onBlur:g})}n.d(t,{},{A:Refocus})}),sq5a:(function(e,t,n){"use strict";var a,i=n("nKUr"),r=n("q1tI"),s=n("BHdc"),o=n("d73N"),l=n("PpMy"),d=n("nBSn"),c=n("WK7U"),u=n("iTBo"),m=n("Byuf");let p=new l.Ay("sk_banner");var h=((a={}).left="left",a.center="center",a.right="right",a);let f={elementName:"close",elementType:15,action:21,onClick:{enableClogAction:!0}},g=new Map([["default","slack-logo"],["info","info"],["success","check-circle"],["error","warning"],["warning","warning"]]),Alert=({align:e="left",autoClogProps:t={},className:n,heading:a,icon:l,customIcon:h,id:_,level:y="default",type:b="boxed",children:A,"data-qa":S,isIconVisible:v=!0,showCloseButton:w=!1,onClose:T,ariaLabelForCloseBtn:E})=>{let I=(0,u.f)(c.j.Alert),[k,C]=(0,r.useState)(!1),R=(0,s.A)("c-alert",{"c-alert--boxed":"boxed"===b,"c-alert--inline_boxed":"inline_boxed"===b,"c-alert--nested_box":"nested_box"===b,"c-alert--flush":"flush"===b,"c-alert--inline":"inline"===b,"c-alert--level_default":"default"===y,"c-alert--level_info":"info"===y,"c-alert--level_success":"success"===y,"c-alert--level_warning":"warning"===y,"c-alert--level_error":"error"===y,"c-alert--align_left":"left"===e,"c-alert--align_center":"center"===e,"c-alert--align_right":"right"===e,"c-alert--multiline":!!a},n,I),D=g.get(y)||"slack-logo",N=(h||D)&&"inline"!==b,O=(0,r.useCallback)(()=>{C(!0),T?.()},[T]);return k?null:(0,i.jsx)(o.A,{...t,elementType:10,children:(0,i.jsxs)("div",{className:R,id:_,"data-qa":S,"data-qa-alert":!0,"data-qa-alert-level":y,"data-qa-alert-type":b,"data-qa-alert-align":e,children:[v&&N&&(h||(0,i.jsx)("div",{className:"c-alert__icon",children:(0,i.jsx)(m.Ah,{name:l||D,size:"nested_box"===b?"inherit":"20","data-qa-alert-icon":!0,"data-qa-alert-icon-type":l||D})})),(0,i.jsxs)("span",{className:"c-alert__message","data-qa-alert-message":!0,children:[!!a&&(0,i.jsx)("strong",{className:"c-alert__heading","data-qa-alert-heading":!0,children:a}),A]}),w&&(0,i.jsx)("div",{className:"c-alert__close","data-qa":"alert_close_btn",children:(0,i.jsx)(d.A,{onClick:O,type:"ghost","aria-label":E??p.t("Dismiss"),autoClogProps:f,size:"small",icon:"close"})})]})})};Alert.displayName="Alert",Alert.displayName="Alert",n.d(t,{},{AO:h,Ay:Alert})}),BRVm:(function(e,t,n){"use strict";var a,i=n("nKUr"),r=n("q1tI"),s=n("BHdc"),o=((a={}).black="black",a.red="red",a.white="white",a.blue="blue",a.minGray="min_gray",a.themed="themed",a.inverseThemed="inverse_themed",a.education="education",a.inverseEducation="inverse_education",a.dimmed="dimmed",a);let l={pill:["c-badge--pill"],circle:["c-badge--circle"],dot:["c-badge--dot","c-badge--pill"]},d={black:"c-badge--black",red:"c-badge--red",white:"c-badge--white",blue:"c-badge--blue",min_gray:"c-badge--min_gray",themed:"c-badge--themed",inverse_themed:"c-badge--inverse_themed",education:"c-badge--education",inverse_education:"c-badge--inverse_education",dimmed:"c-badge--dimmed"},c=r.memo(({className:e,count:t,maxCount:n=9,style:a="black",shape:r="pill",displayAsHovered:o=!1})=>{if(!t||t<0)return null;let c=t>n?
 emoji_names.310b86e: 100
 emoji_names.32e6c5c: airplane
 emoji_names.4f468a6: art
@@ -10438,6 +10439,7 @@ form_inputs.8a84021: Press Enter to resolve
 form_inputs.e963907: Remove
 form_inputs.0c132b4: Still loading {count, plural, =1 {# more entry} other {# more entries}}
 form_inputs.fb03349: Still loading, {processedCount} of {totalCount, plural, =1 {# entry} other {# entries}} processed
+form_inputs.3dfe35e: {count, plural, =1 {# character} other {# characters}} remaining
 form_inputs.8281e22: {legendText} <r1>(optional)</r1>
 form_inputs.72ef74c: {tokenLabel} added. All entries resolved
 form_inputs.571a455: {tokenLabel} added. No unknown entries left
@@ -10509,7 +10511,6 @@ growl.4b14f80: You have an approval request.
 growl.65799b3: a message from {name}
 growl.97e2118: and 
 growl.2bb9882: was invited to join {workspaceName} — take a second to say hello.
-growl.ddaf302: { username } is requesting your approval.
 growl.159f799: {memberName} is inviting you to a huddle
 guided_trials.a97850c:  (discount applied)
 guided_trials.277f46e:  Keep your whole team connected to Salesforce data and workflows—right from Slack.
@@ -17375,7 +17376,6 @@ prefs.df70fc7: Production
 prefs.a49698c: Recap
 prefs.fd316b7: Recently viewed
 prefs.9ef9375: Recommended
-prefs.f211652: Remind me to add an image description on image uploads
 prefs.ae8c393: Reminders
 prefs.b899848: Reminders from Later
 prefs.ba486a5: Reminders from to-dos
@@ -17447,7 +17447,6 @@ prefs.5397e05: Yes
 prefs.40ffef2: You can also change the zoom level by pressing {cmdKey} +/-
 prefs.caa8542: You can improve the way you use Slack by learning our {keyboardShortcutsLink}.
 prefs.94747cd: You can switch now, before everyone gets the update.
-prefs.3ff59a1: Your admin has alt text reminders turned on for this workspace
 prefs.dcf07a3: Your browser does not support desktop notifications. <a>Try using our app instead.</a>
 prefs.de598e8: Your emails with contacts and leads are saved to the matching records.
 prefs.7597767: Your emails with contacts and leads aren’t logged.
@@ -18205,7 +18204,6 @@ quip_collab.bcb602b: <b>Click</b> for options
 quip_collab.1b59f06: <b>Drag</b> to move
 quip_collab.b553375: A new comment selection cannot contain other comments or reactions.
 quip_collab.cbc4c14: A new reaction selection cannot contain other reactions or comments.
-quip_collab.8a5d078: AI generated content inaccurately. Take extra care verifying other content in this message.
 quip_collab.159f9f5: AI gutter entrypoint
 quip_collab.a85e90f: ALT
 quip_collab.d89450c: Add Comment
@@ -18224,6 +18222,7 @@ quip_collab.cf05eca: Add reaction
 quip_collab.e30eff9: Alt
 quip_collab.13eb288: Anchor Link Not Copied
 quip_collab.3dcc5ef: Another User
+quip_collab.abde7a7: App icon
 quip_collab.b5fdccd: Applied {style_name}
 quip_collab.befde54: Apr
 quip_collab.a039390: April
@@ -18256,6 +18255,7 @@ quip_collab.2cc16b0: Callouts cannot contain collapsed sections.
 quip_collab.8a80d45: Callouts cannot contain columns or other callouts.
 quip_collab.77dfd21: Cancel
 quip_collab.1708dfd: Canvas icon
+quip_collab.28f526c: Canvas not found
 quip_collab.443c9a4: Canvas preview
 quip_collab.6862eea: Captioned image container
 quip_collab.4d4ce73: Card
@@ -18322,7 +18322,6 @@ quip_collab.3d4c9eb: Deleted list view
 quip_collab.d92706a: Deleted {removed}
 quip_collab.912fc14: Divider
 quip_collab.e214b8a: Document
-quip_collab.a8be039: Document icon
 quip_collab.e9b450d: Done
 quip_collab.ebb44af: Download original
 quip_collab.0d84b3e: Drag to move
@@ -18427,6 +18426,7 @@ quip_collab.442dd36: Links cannot span multiple sections.
 quip_collab.a1fffaa: List
 quip_collab.b8a965c: List icon
 quip_collab.8cad8be: List link
+quip_collab.e18715f: List not found
 quip_collab.227f6ae: List record icon
 quip_collab.8328e23: List record link
 quip_collab.4156128: Loading search results
@@ -18438,6 +18438,7 @@ quip_collab.b5148a6: Magenta40
 quip_collab.98d9de2: Magenta5
 quip_collab.f2008a7: Magenta60
 quip_collab.6384162: Magenta70
+quip_collab.d4c2398: Magic Wand Icon
 quip_collab.c4ba082: Mar
 quip_collab.433632e: March
 quip_collab.23e67fc: Markdown
@@ -18537,7 +18538,6 @@ quip_collab.b5daec3: Salesforce Data Mention
 quip_collab.77985e5: Salesforce List
 quip_collab.9127d48: Salesforce Record
 quip_collab.365d15c: Salesforce Report
-quip_collab.a50a762: Salesforce data
 quip_collab.6b782d4: Sat
 quip_collab.17063c5: Saturday
 quip_collab.efc007a: Save
@@ -18577,7 +18577,6 @@ quip_collab.3ec1ae0: Template
 quip_collab.d3596ce: Text file icon
 quip_collab.734c65a: This canvas was deleted
 quip_collab.937efb2: This content contains sections that are referenced elsewhere with Live Paste. Deleting this content will prevent future updates from syncing in those documents
-quip_collab.e67acf4: This content was deleted
 quip_collab.3cfc6dc: This file was deleted
 quip_collab.2f54a9a: This item was deleted
 quip_collab.154830b: This list view was deleted
@@ -18624,7 +18623,6 @@ quip_collab.de84147: View full screen
 quip_collab.4f1a723: View in Slack
 quip_collab.db84d98: View reactions
 quip_collab.39eb5cd: View thread
-quip_collab.4d53b72: Warning icon
 quip_collab.23408b1: Wed
 quip_collab.5656b9b: Wednesday
 quip_collab.37619fc: White
@@ -18643,27 +18641,18 @@ quip_collab.4499686: Yellow70
 quip_collab.da24830: Yesterday
 quip_collab.9bd4fb7: anchor link
 quip_collab.cffa50a: and
-quip_collab.002f47e: app citation
 quip_collab.7aa1583: canvas
-quip_collab.e6d38f9: canvas citation
 quip_collab.fbe7d7b: channel
-quip_collab.14e1083: citation
 quip_collab.49f033e: date button
 quip_collab.aa1f83f: date button with reminder set
 quip_collab.f1c573b: date button with reminder set for {reminder_text}
-quip_collab.7f4b5f1: deleted {type} link
 quip_collab.53e1894: editing enabled
 quip_collab.971c419: file
-quip_collab.d8fc8a5: file citation
-quip_collab.6482108: inaccurate {type} link
 quip_collab.a26aafc: insert
 quip_collab.4f0aa52: link
 quip_collab.38b62be: list
-quip_collab.c5c16c9: list citation
 quip_collab.6f9b9af: message
-quip_collab.bc73e1b: message citation
 quip_collab.943992d: private channel
-quip_collab.cb4cb08: private {type} link
 quip_collab.085f484: reader view
 quip_collab.5e69dfc: salesforce data
 quip_collab.12dea96: user
@@ -18684,7 +18673,6 @@ quip_collab.4c3e465: {replaced} of {total} instances replaced
 quip_collab.d94d3e1: {section_style} Section Menu
 quip_collab.7a3e0ad: {style} disabled
 quip_collab.18c4cf9: {style} enabled
-quip_collab.fb0349b: {type} link
 quip_collab.01ba688: {value} selected ({index} of {total})
 quip_embedded_ui.3fae218: Based on this content
 quip_embedded_ui.776db20: Edit with AI
@@ -18752,6 +18740,7 @@ recent_page.9fbb94b: Slackbot
 recent_page.b041e19: This is your space. Draft messages, list your to-dos, or keep links and files handy.
 recent_page.a5622b6: VIP unreads
 recent_page.b42307f: You:
+recent_page.624103e: You: 
 recent_page.08ede1d: sent a video clip
 recent_page.d298a2b: sent an audio clip
 recent_page.d123b11: shared a GIF
@@ -23298,6 +23287,7 @@ skills-button.307503e: No need to remember the prompt.
 skills-button.e09212c: Skills
 slack-connect.6861dee: Invite them to your team.
 slack-connect.28de16a: Start a direct message using Slack Connect.
+slack-connect-email.56d35b2: :arrow-right: Here’s the original email conversation:
 slack-connect-email.2e86f6b: Would you like to post the email in this channel?
 slack-docs.bfba369:  Insert a variable
 slack-docs.686318b: <b>Versions older than {days} days are hidden</b>
@@ -25107,7 +25097,6 @@ slackbot-home.adab509: Calendar
 slackbot-home.f0f556a: Calendar event
 slackbot-home.131cf57: Catch me up
 slackbot-home.eb19a62: Channels, apps, and notifications tailored to you
-slackbot-home.fbf5791: Connect your apps to Slackbot
 slackbot-home.8dc7b2b: Daily briefing
 slackbot-home.060597f: Describe how you want your sidebar to look
 slackbot-home.09bf3cb: Draft a meeting invite
@@ -25551,7 +25540,9 @@ slackforce.729ef7a: Couldn’t load your tasks.
 slackforce.f5ed2fb: Couldn’t mark task complete. Try again.
 slackforce.8c15a6e: Couldn’t mark {title} as done. Try again.
 slackforce.948f5c4: Couldn’t mark {title} as incomplete. Try again.
+slackforce.b96df64: Couldn’t open this draft. Try again.
 slackforce.3f4bfac: Couldn’t reopen task. Try again.
+slackforce.c375815: Couldn’t save your changes. Try again.
 slackforce.afa3e69: Couldn’t update this workflow. Try again later.
 slackforce.dabdf3b: Create a channel for one of my records and link it to the record. Ask me which record.
 slackforce.21648bb: Create a channel for {record} and link it to the record.
@@ -26098,6 +26089,10 @@ slackforce.ead6c01: There was a problem setting up customer management. Please c
 slackforce.2c92ba3: There was a problem. Try again later.
 slackforce.de77e3f: There’s no activity to show yet.
 slackforce.a60d9c9: Thinking…
+slackforce.d0ad166: This draft expired. Ask Slackbot again.
+slackforce.9e38c61: This draft is being updated. Try again in a moment.
+slackforce.37807db: This draft is no longer available. Ask Slackbot again.
+slackforce.47b266f: This draft was already approved or canceled.
 slackforce.7e57338: This field has formatting that can’t be saved here. Edit it in Salesforce instead.
 slackforce.e3e503e: This file cannot be previewed.
 slackforce.939ee45: This file is too big to open in Slack.
@@ -28765,6 +28760,8 @@ user_groups.5a26e82: Add group channels as a section in Home
 user_groups.b515032: Add members
 user_groups.2bfb0f0: All members of a user group are automatically added to its default channels.
 user_groups.2255068: All the right conversations - organized just for your team
+user_groups.29d2c0a: Are you sure you want to remove <strong>{label}</strong> as a default channel for the <strong>{groupName}</strong> user group?
+user_groups.67e5cf8: Are you sure you want to remove <strong>{label}</strong> from the <strong>{groupName}</strong> user group?
 user_groups.b52b36b: Back
 user_groups.77dfd21: Cancel
 user_groups.9417380: Channel results
@@ -28781,6 +28778,7 @@ user_groups.4fcd39a: Create Group
 user_groups.151a06b: Create User Group
 user_groups.d65ded9: Deactivate
 user_groups.f1b8cee: Deactivate group
+user_groups.2e2b478: Deactivate {groupName}?
 user_groups.e9af454: Edit Channels
 user_groups.924fc4e: Edit Details
 user_groups.891acc4: Edit Members
@@ -28797,6 +28795,7 @@ user_groups.5b8027f: Got it
 user_groups.77d1830: Group has been updated.
 user_groups.4013a15: Group members are added to these channels automatically.
 user_groups.c0392b2: Handle
+user_groups.609da3a: If you deactivate this user group, you won’t be able to use <strong>{groupName}</strong> or view a list of its members. You can reactivate this group at any time.
 user_groups.ced7d4a: Keep Editing
 user_groups.4cf54dc: Member removed from group.
 user_groups.1cb449c: Members
@@ -28814,6 +28813,8 @@ user_groups.2ddd60e: People results
 user_groups.a0fb821: Purpose
 user_groups.7d903e8: Regular members only
 user_groups.e963907: Remove
+user_groups.b11986a: Remove default channel?
+user_groups.d9df43a: Remove from group?
 user_groups.6d4d6e6: Remove from group…
 user_groups.efc007a: Save
 user_groups.28abc03: Search by name
@@ -28857,7 +28858,6 @@ video_scrubber.371f46f: Time scrubber
 view.1e318b3: AI analysis
 view.fc7ba35: AI assistant
 view.81c0d91: Activity
-view.61cc55a: Add
 view.5642921: Add an agent
 view.4e7afeb: Admin
 view.5ce2e6f: Agent
@@ -28875,7 +28875,6 @@ view.0124bb7: Agents & tools
 view.39c519b: All Channels
 view.844df14: All channels
 view.7aeeec0: All people
-view.f1c375e: Anything {agentName} missed?
 view.fc4a695: App
 view.7c3d598: App Details
 view.b8e4dd2: App details
@@ -28897,8 +28896,6 @@ view.1e38158: Channel preview
 view.66c7734: Chart
 view.8610e3e: Charts
 view.2ced57f: Chat
-view.f477cb9: Check facts
-view.7ed2590: Check the facts about you
 view.bbfa773: Close
 view.749776f: Close Channel
 view.a8c64a7: Code Channels
@@ -28921,7 +28918,6 @@ view.b24ffc1: Conversation with {imMemberName} summary from {startDate} to {endD
 view.76c34c3: Conversation with {imMemberName} summary of last 7 days
 view.9c5bd5b: Conversation with {imMemberName} summary of unreads
 view.0da0106: Conversation with {imMemberName} summary on {startDate}
-view.578ad30: Couldn’t save that mark. Try again.
 view.3c7746e: Created by agents
 view.1641c52: Ctrl Alt Click
 view.fc762b5: Ctrl Click
@@ -28980,19 +28976,14 @@ view.56e2f5d: Later
 view.d051707: Link
 view.a1fffaa: List
 view.57c9502: Lists
-view.dfe60ca: Load more
 view.80d7e98: Loading the wiki…
 view.6311650: Managed by you
-view.e954cbb: Mark each fact right or wrong. {agentName} uses your marks to test itself.
-view.13018e3: Marked right
-view.6d263eb: Marked wrong
 view.0c77aee: Media
 view.e5f7f38: Meeting details
 view.b23a193: Meetings
 view.1cb449c: Members
 view.68f4145: Message
 view.967ae6d: Metadata users list
-view.ec6f5c1: Missed fact added
 view.4bab2d8: More
 view.58c85a4: More agents sidebar
 view.86c0a35: More options
@@ -29008,14 +28999,12 @@ view.55ffd95: My tasks
 view.c1418c2: New Workflow
 view.1ed2e7b: New message
 view.bc98198: Next
-view.0caea46: No facts about you yet.
 view.cac330d: No projects yet
 view.1562a21: No tasks yet
 view.b54a538: Nothing saved yet
 view.8d3fe6b: Nothing written yet
 view.c18f8f2: Notification
 view.753a22b: Notifications
-view.6ab14bd: One line is enough
 view.57d4066: OneDrive & SharePoint
 view.a75732d: Open in new window
 view.03a322d: Open in split view
@@ -29046,7 +29035,6 @@ view.4ef507f: Related Channels List
 view.3857d09: Related Threads List
 view.b87a192: Reminder
 view.87df60d: Resources
-view.954daa8: Right
 view.d0edfb6: Sales
 view.8fdb33b: Sales Hub
 view.9762a89: Sales Tracker
@@ -29109,7 +29097,6 @@ view.4fa8cc8: Tools
 view.7e13bd1: Topic
 view.07e4f9c: Topics
 view.5bcd602: Transcript
-view.042c862: Try again
 view.39fc721: Undo
 view.2c7170d: Unified Directory
 view.e6ba0dd: Unreads
@@ -29130,7 +29117,6 @@ view.5d7024a: Workflow Editor
 view.a5a8719: Workflow details
 view.825ce9e: Workflows
 view.47c0d09: Worth knowing
-view.346a2f5: Wrong
 view.961c830: You and {member} are no longer connected.
 view.3f3c77d: You and {member} are not connected. To message them, you’ll need to send an invitation.
 view.96d5259: You are viewing messages from {app_name} which has been removed from your workspace
@@ -29516,7 +29502,6 @@ workflow_builder.91032ad: 20
 workflow_builder.e1822db: 50
 workflow_builder.450ddec: 75
 workflow_builder.5100a8a: 9+
-workflow_builder.45029cf: ;let u8=new WeakMap,u5=new WeakSet,u9=new WeakMap,u7=new Map;function holdPeek(e){u7.set(e,(u7.get(e)??0)+1)}function releasePeek(e){if(!e)return;let t=(u7.get(e)??0)-1;t>0?u7.set(e,t):(u7.delete(e),e.released?.())}function closePeekChain(e){let t=e;for(;t;){t.close();let e=u9.get(t);u9.delete(t),t=e}}function singer_entity_trigger_elementOf(e){return e?1===e.nodeType?e:e.parentElement:null}function watchTyping(e){!e||u5.has(e)||(u5.add(e),e.addEventListener(
 workflow_builder.5228b08: <b>Be sure to keep your request URL secure</b>, as anyone with the link will have the ability to trigger your workflow.
 workflow_builder.81758f3: <b>Goal:</b> <i>Briefly explain what this workflow achieves</i>
 workflow_builder.28c45f1: <b>Heads up:</b> For privacy reasons, keywords that are @ mentions of users won’t start this workflow.
@@ -29707,6 +29692,7 @@ workflow_builder.479b61f: Any file type
 workflow_builder.55201ac: Any status
 workflow_builder.8b89522: Anything else you want to add?
 workflow_builder.31c83eb: App ID:
+workflow_builder.abde7a7: App icon
 workflow_builder.7bc477c: Apply conditional filtering so that you’re left with objects that meet your criteria.
 workflow_builder.91db069: Approval requested
 workflow_builder.7b2c7f1: Approve
