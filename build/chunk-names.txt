@@ -45,6 +45,7 @@ client-activity-conversations-peek
 client-activity-empty-view
 client-activity-huddles
 client-activity-inbox-view
+client-activity-list-view
 client-activity-pull-requests
 client-activity-sidebar-prototype-view
 client-admin-requests-view
@@ -256,6 +257,7 @@ client-sales-home-list-view-browser
 client-sales-home-view
 client-sales-log-activity-view
 client-sales-notifications-view
+client-sales-tracker-view
 client-saved-view
 client-search-empty-view
 client-search-in-channel-view
@@ -1348,6 +1350,7 @@ page-search-view
 page-setup-page
 page-slack-connect-invitation-view
 page-slackiversary-carousel
+page-today-v2
 page-unreads-view
 persona-bridge-builder
 persona-card-bridge-builder
@@ -1413,6 +1416,9 @@ shared-js_lib_slack-kit_src_components_reorderable-options-list_reorderable-opti
 shared-js_modern_app_free-willy_free-willy-sdk_huddle-perf_metrics-tags_ts-js_modern_app_free-9e6223
 shared-js_modern_community_hero-banner_hero-banner_tsx
 shared-js_modern_components_WIP_ia_avatar-stack_tsx-js_modern_components_huddle_channel-heade-fc6aa8
+shared-js_modern_components_WIP_tabbed-channels_components_add-tab-menu_add-tab-menu_tsx
+shared-js_modern_components_WIP_tabbed-channels_components_draggable-tabs_draggable-droppable-dbd4d5
+shared-js_modern_components_WIP_tabbed-channels_hooks_use-prefill-dm-canvas-channel-tab_ts-js-be5d91
 shared-js_modern_components_WIP_tabbed-channels_hooks_use-slackbot-skills-tab-new-badge_ts-js-536960
 shared-js_modern_components_WIP_tabbed-channels_hooks_use-tab-view_ts
 shared-js_modern_components_WIP_tabbed-channels_thunks_handle-tab-change_ts-js_modern_compone-fe5881
@@ -1439,7 +1445,7 @@ shared-js_modern_components_channel-details-modals_apps-in-channel-modal_apps-in
 shared-js_modern_components_channel-details-modals_get-integrations-sections_ts-js_modern_com-962fb6
 shared-js_modern_components_channel-details-modals_manage-channel-tabs_manage-channel-tabs_tsx
 shared-js_modern_components_channel-details-modals_slackbot-integrations-tab_add-custom-mcp-p-bc0901
-shared-js_modern_components_channel-sidebar_display-rules-indicator_use-is-sidebar-view-headi-542f1a
+shared-js_modern_components_channel-sidebar_display-rules-indicator_use-is-sidebar-view-headi-326170
 shared-js_modern_components_checklist-popout_sidebar-popout_create-checklist-sidebar-popout_t-c428d3
 shared-js_modern_components_code-channels-browser_filter-code-channels-by-name_ts-js_modern_c-6bb076
 shared-js_modern_components_composer-page_utility_is-empty-ops_ts-js_modern_components_privat-8bec00
@@ -1467,7 +1473,7 @@ shared-js_modern_components_lists_subcomponents_import-modal_lists-import-modal_
 shared-js_modern_components_lists_subcomponents_views_grid-view_todos_todos-date-column_tsx-j-352da8
 shared-js_modern_components_media_stream-manager_canvas-utils_ts-js_projects_client-v2_compon-3a5c5f
 shared-js_modern_components_megaphone_dispatcher_dispatcher-modal_tsx
-shared-js_modern_components_megaphone_space-configs_todos-top-page-header-desktop_ts-js_moder-8b2730
+shared-js_modern_components_megaphone_space-configs_todos-top-page-header-desktop_ts-js_moder-ec40fa
 shared-js_modern_components_message-attachment_custom-attachments_mcp-app_mcp-app-tool-result-18cdda
 shared-js_modern_components_message-list_day-divider_tsx-js_modern_components_message-pane-in-ba6fbc
 shared-js_modern_components_message-pane-input_message-pane-input-channel-join-banner_channel-6b39ef
@@ -1479,6 +1485,7 @@ shared-js_modern_components_portable_quip-popout_quip-comment-stream-view_tsx
 shared-js_modern_components_saved-for-later_bookmarks_bookmarks-page_tsx
 shared-js_modern_components_saved-for-later_later-todos-ui_row-renderers_later-todo-row_tsx-j-323db6
 shared-js_modern_components_saved-for-later_saved-for-later-page_tsx
+shared-js_modern_components_saved-for-later_subcomponents_todo-inline-composer_todo-inline-co-d23c75
 shared-js_modern_components_search_filters_search-filter-celebration_tsx-js_modern_components-fb2013
 shared-js_modern_components_search_filters_search-filter-in_tsx-js_modern_components_search_f-f319c7
 shared-js_modern_components_search_search-filter-sort_tsx
@@ -1499,6 +1506,7 @@ shared-js_modern_components_slack-ai_summaries_ai-summary-details_ai-summary-det
 shared-js_modern_components_slack-connect-hub_components_slack-connect-manage-menu_can-user-s-765f91
 shared-js_modern_components_slack-connect-hub_invites_slack-connect-page_tsx-js_projects_clie-9d4bf0
 shared-js_modern_components_slack-connect-hub_invites_slack-connect-received-channel-invite_t-7a0e7f
+shared-js_modern_components_slackbot-ai_agent-tasks_agent-tasks-tab-coachmark_tsx-js_projects-1e918d
 shared-js_modern_components_slackbot-ai_agent-tasks_task-template-prompts_tsx-js_modern_compo-36e0ed
 shared-js_modern_components_slackbot-ai_completers_use-draft-safe-skill-completer_ts-js_proje-889c8c
 shared-js_modern_components_slackbot-ai_components_paywall_slackbot-ai-upgrade-paywall_tsx
@@ -1509,6 +1517,10 @@ shared-js_modern_components_slackbot-ai_views_slackbot-ai-history-tab-view_tsx
 shared-js_modern_components_slackbot-ai_views_slackbot-ai-skills-tab-view_tsx
 shared-js_modern_components_tasks-v2_task-v2-status_ts-js_modern_components_tasks-v2_use-clos-4f68f8
 shared-js_modern_components_threads-view_utility_get-default-minimum-visible-ts_ts-js_modern_-c47b80
+shared-js_modern_components_today-crm_generate-insights-button_tsx-js_modern_components_today-acf593
+shared-js_modern_components_today-v2_layout-v2_agenda_agenda-content_tsx
+shared-js_modern_components_today-v2_today-v2_tsx
+shared-js_modern_components_today-v2_today-view-header_tsx
 shared-js_modern_components_unreads-view_catchup_catchup-list_tsx
 shared-js_modern_components_unreads-view_catchup_hooks_use-catchup-activity-feed_ts-js_modern-28a78c
 shared-js_modern_components_upgrades_sf-embed_explore-paid-features_paid-features-config-hooks_ts
@@ -1519,7 +1531,7 @@ shared-js_modern_components_upgrades_upgrades-kit_components_trials_trials-peek-
 shared-js_modern_desktop_singer-meeting-host_tsx
 shared-js_modern_generated_types_api_methods_ai_alpha_slackbot_skillCategories_list_ts-js_mod-e69c42
 shared-js_modern_generated_types_api_methods_apps_datasources_external_fieldreferences_list_t-20a059
-shared-js_modern_generated_types_api_methods_files_external_check-for-updates_ts-js_modern_co-c8d260
+shared-js_modern_generated_types_api_methods_conversations_move-tab_ts-js_modern_generated_ty-298654
 shared-js_modern_generated_types_api_methods_usergroups_create_ts-js_projects_client-v2_compo-c98f65
 shared-js_modern_redux_actions_help-actions_ts-js_modern_components_flexpane_help-article_hel-5f77c4
 shared-js_modern_redux_actions_open-apps-browser-modal_ts
@@ -1529,6 +1541,7 @@ shared-js_modern_redux_stores_apps-about-info-store_selectors_ts-js_modern_compo
 shared-js_modern_redux_stores_bookmarks-store_thunks_ensure-bookmarks-are-present_ts-js_moder-15f107
 shared-js_modern_redux_stores_modern-selling-store_thunks_open-edit-workflow_ts-js_projects_s-bdf161
 shared-js_modern_redux_stores_slack-connect-prefs-store_selectors_ts
+shared-js_modern_redux_stores_state-machines-store_thunks_slack-crm-onboarding_fetch-slack-cr-2866a0
 shared-js_modern_redux_stores_tasks-v2-store_thunks_ts
 shared-js_modern_redux_stores_workflows-store_thunks_slackbot-tasks_handle-create_ts
 shared-js_modern_utility_snippet-file-types_ts
@@ -1539,6 +1552,7 @@ shared-js_projects_client-v2_components_agentic-ia_browse-and-find_toolbar_brows
 shared-js_projects_client-v2_components_agentic-ia_browse-and-find_toolbar_browse-toolbar_tsx
 shared-js_projects_client-v2_components_agentic-ia_slackbot-jellyfish_slackbot-jellyfish_tsx
 shared-js_projects_client-v2_components_find-tab_browse-sidebar_browse-sidebar_tsx
+shared-js_projects_client-v2_components_ia2022_activity_hooks_use-hidden-default-views_ts-js_-a740b5
 shared-js_projects_client-v2_components_ia4_sidebar-header_tsx
 shared-js_projects_client-v2_components_ia4_views_browse-channels-view_tsx
 shared-js_projects_client-v2_components_ia4_views_browse-people-view_tsx
@@ -1550,6 +1564,7 @@ shared-js_projects_client-v2_components_meeting-assistant_hooks_use-meeting-audi
 shared-js_projects_sales-home_components_bulk-grid_bulk-grid-list-view_tsx
 shared-js_projects_sales-home_components_downmarket-crm-in-product-surveys_common-survey-slid-8dbd72
 shared-js_projects_sales-home_components_header_elements_sales-home-header_tsx-js_projects_sa-3b2e7a
+shared-js_projects_sales-home_components_upcoming-overdue-tasks_constants_ts-js_projects_sale-d6db4b
 shared-js_projects_sales-home_utils_is-migrating-org-present_ts-js_projects_sales-home_compon-9b1943
 shared-js_projects_salesforce-connections_salesforce-sign-in_sign-into-salesforce-org-dialog_tsx
 shared-js_projects_salesforce-records_components_record-view_record-view-contents_tsx-js_proj-843d04
@@ -1620,9 +1635,11 @@ vendors-js_modern_generated_block-kit-types_ts_clog-enum-tables-js_modern_genera
 vendors-js_modern_generated_types_api_methods_admin_agents_a2a_list_ts-js_modern_generated_ty-624039
 vendors-js_modern_generated_types_api_methods_admin_agents_a2a_list_ts-js_modern_generated_ty-d49282
 vendors-js_modern_generated_types_api_methods_admin_enterpriseSearch_connectors_delete-config-585a33
-vendors-js_modern_generated_types_api_methods_ai_alpha_singer_browsers_control_ts-js_modern_g-6aeeb6
+vendors-js_modern_generated_types_api_methods_ai_alpha_singer_browsers_control_ts-js_modern_g-eeda0b
 vendors-js_modern_generated_types_api_methods_apps_datasources_external_fieldreferences_list_-3355a8
-vendors-js_modern_generated_types_api_methods_conversations_joinRequests_approve-all_ts-js_mo-29ef92
+vendors-js_modern_generated_types_api_methods_conversations_joinRequests_approve-all_ts-js_mo-78a515
+vendors-js_modern_generated_types_api_methods_sfdc_activities_list-recent-updates_ts-js_moder-533dc7
+vendors-js_modern_generated_types_api_methods_sfdc_objectLabels_list_ts-js_modern_generated_t-690e05
 vendors-js_modern_generated_types_api_methods_slackbot_mcp_call-tool_ts-js_modern_generated_t-360065
 vendors-node_modules_amazon-chime-sdk-js_build_audiovideocontroller_DefaultAudioVideoController_js
 vendors-node_modules_bidi-js_dist_bidi_mjs
@@ -1638,7 +1655,7 @@ vendors-node_modules_d3-path_src_path_js-node_modules_d3-scale_src_index_js
 vendors-node_modules_dagre-d3-es_src_dagre_index_js
 vendors-node_modules_echarts_core_js-node_modules_echarts_lib_chart_bar_install_js-node_modul-26c1b4
 vendors-node_modules_es-toolkit_dist_compat_array_uniqBy_mjs
-vendors-node_modules_es-toolkit_dist_predicate_isNil_mjs-js_modern_generated_types_api_method-a0700f
+vendors-node_modules_es-toolkit_dist_predicate_isNil_mjs-node_modules_react-aria_dist_private-80e8bc
 vendors-node_modules_fflate_esm_browser_js-_dafb1
 vendors-node_modules_framer-motion_dist_es_animation_animate_index_mjs-node_modules_framer-mo-d96d0e
 vendors-node_modules_framer-motion_dist_es_components_MotionConfig_index_mjs-node_modules_fra-a97806
