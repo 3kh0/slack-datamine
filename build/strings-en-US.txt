@@ -687,7 +687,6 @@ activity.9dadc8b: Couldn’t load pull requests from {host}
 activity.67de2cf: Couldn’t load your pull requests
 activity.e1300fe: Couldn’t send that to the agent. Try again.
 activity.0a6ccae: Create Custom View
-activity.e10018d: Create a custom view
 activity.c47e98c: Create a new view
 activity.1641c52: Ctrl Alt Click
 activity.fc762b5: Ctrl Click
@@ -698,7 +697,6 @@ activity.0e8e35d: DMs
 activity.5b0cc5b: DMs now show up in Activity, too.
 activity.12ca681: DMs tab now hidden. You can bring it back in Preferences, if you’d like.
 activity.621b5f9: Date created
-activity.7247402: Default suggestions
 activity.9427904: Default views can’t be deleted.
 activity.f6fdbe4: Delete
 activity.fe4ee97: Delete View
@@ -753,7 +751,6 @@ activity.26a352f: Got a particular project that spans a few conversations? Set a
 activity.5b8027f: Got it
 activity.89f7e32: Group mention
 activity.fed3a0a: Has unread replies
-activity.3e16d85: Hidden views
 activity.34d8b60: Hide
 activity.a9688fd: Hide DMs Tab
 activity.ecbd18c: Hide view
@@ -934,9 +931,7 @@ activity.66f0993: Sort: {sort}, your pull requests
 activity.8f47c1b: Sorted into {section}
 activity.e0a80c8: Start a direct message
 activity.8df669a: Step {currentStepNum} of {totalStepCount}
-activity.794966b: Suggested views
 activity.861edba: Suggestions
-activity.5129760: Suggestions from your sidebar
 activity.bfa17ca: Summarize thread
 activity.7bb0ddf: Task
 activity.14291f4: Tend to your threads
@@ -1082,6 +1077,8 @@ add-to-slack.efc007a: Save
 add-to-slack.9c7483f: Search channels
 add-to-slack.35f49dc: Sent
 add-to-slack.03cd6f5: {count, plural, =1 {# member} other {# members}}
+admin_billing.32a1efb: Your plan will be switched back to Pro and you will not be charged for Business+.
+admin_billing.5436db5: Your team has free access to {trialProductName} features until <strong>{trialEndDate}</strong>.
 advanced-search.323426d: A direct message
 advanced-search.9d84a1b: Account types
 advanced-search.97c89a4: Action
@@ -1330,6 +1327,7 @@ agents.2639c93: Edit example prompt
 agents.5a08d3c: Edit skill
 agents.593257e: Edit skill set
 agents.6d9f89a: Edited {timeStr}
+agents.90303d8: Ended
 agents.98ababc: Evaluating…
 agents.2971751: Example prompt
 agents.b718f8c: Experimental
@@ -1569,6 +1567,7 @@ agents.07b032b: Unread
 agents.b711fce: Untitled Agent
 agents.c1a01a8: Untitled Sidekick
 agents.2dd7710: Untitled Skill
+agents.55c4f84: Untitled session
 agents.764f0aa: Untitled skill set
 agents.cde237c: Up to {maxCount} files at a time
 agents.c3599bf: Updated {timeStr}
@@ -1703,6 +1702,7 @@ ai-translations.f078b8e: translation available,
 ai-translations.ad7bc62: translation available.
 ai_apps.a081cb6: <strong>Access updated.</strong> You can make changes anytime from the app’s <about-link>About tab.</about-link>
 ai_apps.6b21fb7: About
+ai_apps.156b60d: About {agentName}
 ai_apps.bbd3e6e: About {appName}
 ai_apps.51b5c8d: Active in {count, plural, one {# channel or DM} other {# channels and DMs}}
 ai_apps.61cc55a: Add
@@ -1763,6 +1763,7 @@ ai_apps.bbfc8d3: Learn more about {agentName}
 ai_apps.9ecde87: Load More
 ai_apps.33ce417: Loading…
 ai_apps.bf58d17: Manage
+ai_apps.3ca4794: Manage connection
 ai_apps.bbc4a7c: Manage top bar agents
 ai_apps.68f4145: Message
 ai_apps.08db676: More about app permissions
@@ -1872,11 +1873,8 @@ ai_workspace_setup.04a2122: Confirm
 ai_workspace_setup.5301648: Edit
 ai_workspace_setup.342a4bc: Edit channel name
 ai_workspace_setup.94484e3: Invite your teammates
-ai_workspace_setup.82a4d7c: Review Content
 ai_workspace_setup.59d743a: Review settings for #{name}
 ai_workspace_setup.8ef2309: Review the channel resources
-ai_workspace_setup.6d3b439: Review your channel resources
-ai_workspace_setup.c19ce10: The resources in this channel are AI generated and visible to everyone who joins the channel. Feel free to personalize it to your team.
 ai_workspace_setup.74f6aec: This channel was setup as a place to align, brainstorm, and discuss
 ai_workspace_setup.7e13bd1: Topic
 all_company_name_templates.f39293e: Add company handbook
@@ -2117,6 +2115,7 @@ app_card.715da18: {installer} added {appName} to this workspace.
 app_card.cc74b71: {installer} configured {appName} to post in this channel.
 app_card.f51aecb: {username} created this workflow. 
 app_connections.c1f3b71: Connecting
+app_connections.3ca4794: Manage connection
 app_connections.2f2bbaa: {isConnecting, select, true {Connecting…} other {Connect}}
 app_detail.bbfa773: Close
 app_details.41325da: 9RxF
@@ -2522,6 +2521,7 @@ assistant.072c734: AI is turned on for your team
 assistant.38afe4e: AI is used to generate responses, so some information may be inaccurate. Give feedback
 assistant.da8bf9a: AI is used to generate responses, so some information may be inaccurate. Please give feedback — it matters, a lot.
 assistant.9c9490d: AI notes were returned quickly
+assistant.81a08d0: AI permissions
 assistant.8804ce6: AI-generated answers may be inaccurate.
 assistant.03dddf5: Accurate information
 assistant.834f111: Action items were helpful and assigned correctly
@@ -2779,6 +2779,7 @@ assistant.6c19a47: Listening…
 assistant.d19f9cd: Loading conversation history
 assistant.9bc152e: Look at you go
 assistant.1f56bf0: Lost network connection. We’re attempting to reconnect…
+assistant.61e404e: Manage AI
 assistant.4fc6e86: Manage AI Permissions
 assistant.49b3256: Manage Plan
 assistant.c6f8370: Manage Recap
@@ -2809,8 +2810,8 @@ assistant.a1e34f9: More actions
 assistant.d622191: More detail
 assistant.473710d: More details
 assistant.71b35d4: Most relevant
-assistant.a0d104b: Move and invite
-assistant.8d560c0: Move to a channel
+assistant.2700f52: Move and Invite
+assistant.aafcf2a: Move to a Channel
 assistant.e8b2001: Move to main window
 assistant.1768765: Moving your conversation — messages may take a moment to appear.
 assistant.0f09734: Mute
@@ -3144,6 +3145,7 @@ assistant.ada792f: Where will this canvas take you today?
 assistant.fcdbc0f: Who are we if we can’t change our minds?
 assistant.55dcee8: With recap keeping you in the loop, you can stay focused and get to them later, without fear of missing out.
 assistant.d7a4841: Workflow
+assistant.d90ec0b: Workspace Settings
 assistant.432fa10: Workspace settings
 assistant.d3b2af5: Writing stuff…
 assistant.5397e05: Yes
@@ -4173,6 +4175,7 @@ channel-sidebar-unread-threads.8df5c75: replied to:
 channel-sidebar-unread-threads.eb19cc4: {count, plural, =1 {# mention in this canvas} other {# mentions in this canvas}}
 channel-sidebar-unread-threads.12f139d: {count, plural, =1 {# mention} other {# mentions}}
 channel-sidebar-unread-threads.aac8075: {count, plural, =1 {# message} other {# messages}}
+channel-sidebar-unread-threads.e9acfc4: {count, plural, =1 {# thread} other {# threads}}
 channel-sidebar-unread-threads.0473ea8: {count, plural, =1 {# unread thread} other {# unread threads}}
 channel-sidebar-unread-threads.da1ced3: {mentionCount, plural, =1 {# mention} other {# mentions}} and {threadCount, plural, =1 {# unread thread} other {# unread threads}}
 channel-threads-prototype.bbfa773: Close
@@ -4406,6 +4409,7 @@ channel_details.22b1f08: Conversation details for {displayName}
 channel_details.365dba1: Conversation details for {displayName} {customStatusEmoji} {customStatusText}
 channel_details.5a7d1a2: Conversation details for {displayName}, VIP
 channel_details.863c0e7: Conversation name
+channel_details.e7c57d1: Conversation names can’t contain the punctuation you included.
 channel_details.8e3df45: Copied
 channel_details.b7c3ca0: Copied!
 channel_details.2a4dc3f: Copy Huddle Link
@@ -4521,6 +4525,7 @@ channel_details.a3e2206: For 1 week
 channel_details.360ba56: For 48 hours
 channel_details.658d8de: For some reason, your changes weren’t saved. Please try again.
 channel_details.fe89027: For some weird reason, that didn’t work.
+channel_details.a2e2a64: For some weird reason, that didn’t work. Please try again to continue.
 channel_details.0473152: For some weird reason, we can’t find that channel. Reloading Slack might clear things up. If it doesn’t, please <a>drop us a line</a>.
 channel_details.e6e156e: For some weird reason, we can’t find those workspaces. Reloading Slack might clear things up. If it doesn’t, please <a>drop us a line</a>.
 channel_details.42603b2: For some weird reason, we couldn’t add or remove those workspaces. Reloading Slack might clear things up. If it doesn’t, please <a>drop us a line</a>.
@@ -4670,6 +4675,7 @@ channel_details.b9e78ce: Muted
 channel_details.709a232: Name
 channel_details.24a3adc: Name hidden
 channel_details.e940cd5: Name this conversation
+channel_details.8a6322e: Name your conversation with {channelName}. This will be visible to all participants.
 channel_details.a3b4254: Needs approval
 channel_details.a126722: Needs attention
 channel_details.bc98198: Next
@@ -5047,6 +5053,7 @@ channel_details.bf1b722: {count, plural, one {Ignored # request.} other {Ignored
 channel_details.dee4812: {count, plural, one {Ignoring # request. This might take a few moments.} other {Ignoring # requests. This might take a few moments.}}
 channel_details.5cf6345: {creatorName} on {createdDate, date, long}
 channel_details.f3acb80: {disconnectingTeamName} is being removed. You’ll get a message from Slackbot when it’s done.
+channel_details.6a9a70f: {firstName}, {secondName}, {numRemaining, plural, =1 {# other} other {# others}}
 channel_details.0d5ef35: {managerCount, plural, =1 {# other} other {# others}}
 channel_details.e2456fd: {managerOne} and {managerTwo}
 channel_details.658ee6f: {managerOne}, {managerTwo} and {managerThree}
@@ -5287,25 +5294,55 @@ channel_header.3044650: View {memberCount, plural, =1 {# member} other {all # me
 channel_header.8af56de: you
 channel_header.391e42d: {agentAppCount, plural, =1 {# agent & app in this channel} other {# agents & apps in this channel}}
 channel_header.a7ea830: {hours}h {minutes}m
+channel_insights.239ebf7: 10 mins
 channel_insights.81c0d91: Activity
+channel_insights.6548c61: Activity chart lines
+channel_insights.cccd1d9: Activity count type
+channel_insights.9226a6d: Activity interval
 channel_insights.3281188: CSV
+channel_insights.3529a7d: Channel insights
+channel_insights.a76536e: Channel insights loaded
+channel_insights.52ddd79: Channel membership over time
+channel_insights.f231bd9: Channel views
 channel_insights.728298d: Daily
 channel_insights.c65ea4a: Date range
 channel_insights.808d7dc: Default
+channel_insights.dc352d2: Exporting channel insights
 channel_insights.99d6336: Last 24 hours
 channel_insights.9f79684: Last 3 months
 channel_insights.df833fe: Last 7 days
+channel_insights.1e84a81: Last hour
 channel_insights.9cce45b: Last month
+channel_insights.3cf4d8d: Last year
+channel_insights.47c61c4: Loading channel insights
 channel_insights.1cb449c: Members
 channel_insights.53bc967: Membership
+channel_insights.f612d56: Message posts
+channel_insights.6d752d4: Message reactions
 channel_insights.d31edb7: Monthly
+channel_insights.fd9b359: No activity in this date range.
+channel_insights.d802d23: No data
+channel_insights.1bf30ec: No membership data in this date range
+channel_insights.3b3372a: Other date ranges aren’t available right now
+channel_insights.84f13de: People posted
+channel_insights.9716227: People reacted
+channel_insights.3ac682c: People viewed
 channel_insights.a2a5bde: Sort by
+channel_insights.ebd62be: Total activity
+channel_insights.547d453: Unable to load Activity
+channel_insights.b09c5b0: Unable to load Membership
+channel_insights.fd94b49: Unable to load channel insights
+channel_insights.e48c087: Unique people
+channel_insights.c170aa3: Updated {time}
 channel_insights.69bd4ef: View
 channel_insights.158f3da: Weekly
 channel_insights.9ef0a58: carousel
 channel_insights.03cd6f5: {count, plural, =1 {# member} other {# members}}
 channel_insights.cecb29d: {count, plural, =1 {# reaction} other {# reactions}}
 channel_insights.45d5eeb: {count, plural, =1 {# reply} other {# replies}}
+channel_insights.44566ab: {date}, {time}
+channel_insights.2dc96d9: {seriesName} hidden
+channel_insights.194a73a: {seriesName} shown
 channel_invite.0a72f7a: <strong>{invitingUser}</strong> will be notified that their request to invite <strong>{requestedInviteeEmail}</strong> has been denied. You can optionally add a reason for the denial below.
 channel_invite.61cc55a: Add
 channel_invite.c9414f7: Add a note (optional)
@@ -5389,6 +5426,7 @@ channel_links.2ac28d2: Shared on {date}
 channel_links.2cd1730: Shared {date}
 channel_member_limit.d1fa7b2: You can’t join this channel. Channel membership limit reached.
 channel_modal.d5eb68f: Channel Name
+channel_modal.a2e2a64: For some weird reason, that didn’t work. Please try again to continue.
 channel_modal.709a232: Name
 channel_modal.b1e5359: Not Now
 channel_modal.22c637a: Start Free Trial
@@ -5511,7 +5549,6 @@ channel_sidebar.1248403: Add apps
 channel_sidebar.b9b41b0: Add channels
 channel_sidebar.70af8a4: Add to Section
 channel_sidebar.a39dd6d: Add to section
-channel_sidebar.0c9cb2d: Add to sidebar
 channel_sidebar.e86e9a3: Added a thread in {channel} to {section}.
 channel_sidebar.f2d2ef2: Added {count, plural, =1{# conversation} other {# conversations}} to {section}.
 channel_sidebar.6404090: Added {count, plural, =1{# item} other {# items}} to {section}.
@@ -5582,7 +5619,6 @@ channel_sidebar.3ac4864: Create a channel
 channel_sidebar.b2feca2: Create a new channel
 channel_sidebar.330c574: Create a section
 channel_sidebar.2d42591: Create new section
-channel_sidebar.253da1e: Create your first section
 channel_sidebar.5d73cc3: Created by
 channel_sidebar.e00aa5d: Created {channelSection}.
 channel_sidebar.b93c63f: Currently in <span>Starred</span>
@@ -5896,7 +5932,6 @@ channel_sidebar.855822a: Until tomorrow
 channel_sidebar.c99407b: Untitled conversation
 channel_sidebar.e32fc01: Update Section
 channel_sidebar.76ce93f: Updated conversations in {channelSection}.
-channel_sidebar.7251404: Use sections to keep your sidebar neat and tidy.
 channel_sidebar.1597df5: VIP messages
 channel_sidebar.a5622b6: VIP unreads
 channel_sidebar.931e1a4: View all
@@ -5938,6 +5973,7 @@ channel_sidebar.6d3a200: has a draft message
 channel_sidebar.b21e6ea: has unread messages
 channel_sidebar.fd18d0a: has unreads
 channel_sidebar.4dc31fe: has unsent messages
+channel_sidebar.468aa1c: huddle in session
 channel_sidebar.e4b074a: muted
 channel_sidebar.943992d: private channel
 channel_sidebar.4762ca5: recap channel
@@ -6069,6 +6105,7 @@ channel_tabs.9293271: Resources in this channel can only be updated by a Channel
 channel_tabs.c789783: Resources in this channel can only be updated by the Channel Creator or Workspace Admins/Owner.
 channel_tabs.ee7b408: Search by agent name or description
 channel_tabs.b527299: Select agents
+channel_tabs.797579a: Select channel
 channel_tabs.c52c0c7: Set Up
 channel_tabs.4ca602c: Set as default for huddle notes
 channel_tabs.e0a318f: Share record
@@ -6761,6 +6798,7 @@ code-channels-browser.cef2fe0: Try Again
 code-channels-browser.3deb745: Type
 code-channels-browser.44fe220: Type: {sessionType}
 code-channels-browser.07b032b: Unread
+code-channels-browser.55c4f84: Untitled session
 code-channels-browser.92d5954: Upload to prompt
 code-channels-browser.0c77991: View on GitHub
 code-channels-browser.3b4dfc9: Working
@@ -8185,6 +8223,7 @@ desktop-app-menu.3697024: What’s new
 desktop-app-menu.b3e3b7a: Workflow Builder
 desktop-app-menu.825ce9e: Workflows
 desktop-app-menu.4ca0a75: Workspace
+desktop-app-menu.d90ec0b: Workspace Settings
 dev_build_link_popover.ff936d8: Auth Me Now
 dev_build_link_popover.cc2e8af: Open Link in Browser
 dev_build_link_popover.3e44c92: Switch
@@ -9131,6 +9170,7 @@ enterprise_dashboard.310b86e: 100
 enterprise_dashboard.ba30fd9: 250
 enterprise_dashboard.e1822db: 50
 enterprise_dashboard.f83a383: 500
+enterprise_dashboard.f240bb0: <b>Generating CSV.</b> It will be sent to you in Slack when it’s ready.
 enterprise_dashboard.f1bb2ce: <span>{absoluteChange, number}</span>
 enterprise_dashboard.b637770: <span>{absoluteChange, number}</span> (+{percentChangeString})
 enterprise_dashboard.11c00d5: <span>{absoluteChange, number}</span> (-{percentChangeString})
@@ -9348,6 +9388,7 @@ enterprise_dashboard.9dcdc33: Token host
 enterprise_dashboard.042c862: Try again
 enterprise_dashboard.85b032b: Try reopening Google Admin, check the client ID and scopes, then save and verify again.
 enterprise_dashboard.3deb745: Type
+enterprise_dashboard.94dedb2: Unable to export your CSV. Please try again later.
 enterprise_dashboard.c13bce6: Unable to load channels
 enterprise_dashboard.4ef7d73: Uncategorized
 enterprise_dashboard.8579c49: Uninstalling {appName}.
@@ -9752,6 +9793,7 @@ file.f1ec2b1: Show in Finder
 file.062d3be: Transcript processing {loadingSpinner}
 file.a4d0af5: Transcription failed. Try again
 file.5fe0d1d: Translate file summary
+file.c170aa3: Updated {time}
 file.dd092fe: View Raw
 file.acd24e8: View canvas details
 file.53fb218: View comments
@@ -9952,6 +9994,7 @@ files.5ff1a2c: Added on {readableTs}
 files.aa3a255: Added to Slackbot.
 files.b1f76e1: Added {file} to {section}.
 files.6e3a78d: Added {readableTs}
+files.af3d09a: All Files
 files.f7857dc: All files
 files.f102dfc: Another team owns this canvas. Canvases from external organizations can’t be viewed by members of {currentWorkspaceOrgName}.
 files.9422680: Another team owns this canvas. Canvases from this organization can’t be viewed by members of {currentWorkspaceOrgName}.
@@ -9975,6 +10018,7 @@ files.310efbc: Ask Slackbot
 files.41d8a72: At the request of your administrator, file uploads have been disabled on this workspace.
 files.193abce: At the request of your administrator, only images can be uploaded to this workspace.
 files.11a56bb: At the request of your administrator, only {types} can be uploaded to this workspace.
+files.ae85e4e: Attach a file
 files.6a35b7e: Attach an email
 files.67fbdff: Aubergine
 files.acdac20: Audio
@@ -10093,6 +10137,7 @@ files.f52f553: Enter a skill set name
 files.9869e50: Expand
 files.8d10c69: External
 files.04f874b: External App
+files.705cb64: External file filters
 files.bdfa7dc: Failed to add skill set. Please try again.
 files.88d7798: Failed to copy link. Please try again.
 files.dbd3de0: Failed to remove skill. Please try again.
@@ -10110,7 +10155,9 @@ files.fdd55aa: Files from huddles
 files.4c9bc17: Files results
 files.7580afa: Files shared across multiple channels you’re in
 files.ae519c8: Files you access that have new activity
+files.d4e317b: Files you recently viewed or modified will appear here.
 files.4235944: Files, links, and AI notes from huddles will show up here.
+files.3a245af: Filter by file type
 files.1c07a41: Filter files
 files.649aa73: Flamingo
 files.b2ce023: Folder name
@@ -10181,6 +10228,7 @@ files.f849f7a: No files found
 files.d2b916f: No files here yet
 files.d8dcc4b: No huddle files yet
 files.d756b1f: No label
+files.d5de322: No recent files in {appName}
 files.b993b0c: No results
 files.274b8df: No suggestions yet
 files.cb02233: Nothing to see here
@@ -10251,20 +10299,28 @@ files.277e2db: Revoke It
 files.5f9545e: Revoke public file link
 files.efc007a: Save
 files.d882158: Save for later
+files.ecb0c02: Search PDFs
 files.7bdf54f: Search all Google Drive files
 files.f13689f: Search all OneDrive & SharePoint files
+files.0b6f5a0: Search all {title} in Slack
 files.f06497a: Search canvases
+files.ef37afa: Search documents
 files.be62a6f: Search emails
 files.ec88257: Search files
 files.196bcf9: Search folders
 files.783209d: Search huddle files
+files.47c2952: Search images
 files.dc2d29e: Search lists
 files.c65d2d0: Search media
+files.6d73d26: Search presentations
 files.502b0d6: Search skills
+files.c8f32bb: Search spreadsheets
 files.81a5120: Search surfaces
+files.bb21b68: Search {appName}
 files.f480985: Selected skills
 files.ac56fe4: Sensitivity label
 files.09ca55c: Share
+files.7f49ff4: Share files from {connector_name}
 files.687c04c: Share folder
 files.7ef8b0d: Share skill set
 files.b93760c: Shared by {name}
@@ -10309,6 +10365,7 @@ files.e027306: Sync Members
 files.af190d8: Tableau Next previews aren’t displayed in canvases shared with external users.
 files.3ec1ae0: Template
 files.c8c121f: That didn’t work
+files.4d6fee4: There was a problem connecting to {appName}.
 files.dd6dba0: There was a problem loading these files
 files.24783dc: This canvas is already attached to this channel
 files.4209196: This canvas was created from a huddle being transcribed and summarized by AI. Deleting the canvas will delete the transcript as well.
@@ -10321,6 +10378,8 @@ files.2cda597: This feature is in development and not yet available to your orga
 files.2504a07: This feature is still being rolled out so your organization may not be able to view this canvas yet.
 files.5fe9cba: This file has already been restored.
 files.8ce6ec7: This file is already attached to this channel
+files.0589fac: This file is hidden because it was uploaded more than {limitInDays} days ago. <a>Start a free trial</a> to view.
+files.9f3cbf6: This file is hidden because it was uploaded more than {limitInDays} days ago. <a>Upgrade to a paid plan</a> to view.
 files.35f7092: This file was deleted.
 files.923e580: This file was not found.
 files.1139932: This folder is empty. Add files to get started.
@@ -10343,6 +10402,7 @@ files.cef2fe0: Try Again
 files.be367ba: Try a different filter.
 files.0ba628a: Try a different search term.
 files.1bdc3a2: Try a different search.
+files.a929a24: Try adjusting your search.
 files.042c862: Try again
 files.8807c2b: Turn off
 files.26563ef: Turn on
@@ -10350,6 +10410,7 @@ files.b6ba94d: Turn on this skill set
 files.0efb168: Turn on to let Slackbot use these skills
 files.0e2d9b0: URL
 files.72936d0: Unable to create preview.
+files.d622619: Unable to load files
 files.39fc721: Undo
 files.09d516b: Unknown email app
 files.621521f: Untitled
@@ -10369,6 +10430,8 @@ files.4f1a723: View in Slack
 files.5559dd0: View only
 files.b98795a: View profile
 files.c69dfe8: View skill set details
+files.1ebb1fc: We couldn’t add this file as a tab. Please try again.
+files.19c2c72: We couldn’t insert this file. Please try again.
 files.1f4727b: We couldn’t load more files.
 files.5c6032b: We couldn’t load the {tableauSubtype}. Try again later.
 files.53ace38: We couldn’t load your huddle files. Try again later.
@@ -10402,6 +10465,7 @@ files.971c419: file
 files.19f49d8: images
 files.fd3e3d9: loading…
 files.f6e1857: videos
+files.0fad572: {appName} files results
 files.a9da31b: {count, plural, =0 {Skill removed, no skills selected} one {Skill removed, # skill selected} other {Skill removed, # skills selected}}
 files.976e5d8: {count, plural, =1 {# attachment} other {# attachments}}
 files.cdc180c: {count, plural, one {# skill selected} other {# skills selected}}
@@ -10592,7 +10656,12 @@ guided_trials.ad81c89: 24/7 support with four-hour first response time
 guided_trials.f3f8d57: 24/7 support within 4 hours
 guided_trials.d70d4ea: <s>{price} per person/month</s>
 guided_trials.76768ab: <strong>Group huddles aren’t available for much longer</strong>
+guided_trials.c282af1: <strong>Messages and files will be hidden on {trialEndDate}.</strong> Upgrade to keep message history older than 90 days searchable.
+guided_trials.79d8c8c: <strong>Messages older than 90 days will be hidden soon.</strong> Upgrade to keep all of your message and file history searchable. <strong><learnMoreLink>Learn more</learnMoreLink></strong>
+guided_trials.e0941b4: <strong>Messages older than 90 days will be hidden soon.</strong> We recommend {planName} to keep all of your message and file history searchable.
+guided_trials.7798f61: <strong>Messages older than 90 days will be hidden soon.</strong> We recommend {planName} to keep all of your message and file history searchable. <explainLink>Explain my upgrade options</explainLink>
 guided_trials.219c8bb: <strong>Review Plan</strong>
+guided_trials.dea29c5: <strong>{messageCount} messages and files will be hidden on {trialEndDate}.</strong> Upgrade to keep message history older than 90 days searchable.
 guided_trials.df455fb: <strong>{price}</strong> per person/month
 guided_trials.8081a78: AI Image
 guided_trials.ff3bb80: AI image
@@ -10774,6 +10843,7 @@ guided_trials.9452032: Search {messageCount} messages older than <div>90 days</d
 guided_trials.f25ce1b: Security
 guided_trials.7d35166: Security features for more control, visibility and flexibility
 guided_trials.2854c31: Security image
+guided_trials.0cd0ae1: See Plans
 guided_trials.c462b3b: See Upgrade Options
 guided_trials.561fef0: See full comparison
 guided_trials.04e7217: See what you can do
@@ -12194,6 +12264,7 @@ ia4.77c33ad: Edit workspace details
 ia4.5090a9e: Emoji
 ia4.293ab83: Even more time-saving tools
 ia4.c756f6a: Everyone
+ia4.f462e88: Expand sidebar
 ia4.b718f8c: Experimental
 ia4.1bcb17e: External organization
 ia4.439b67b: External organizations
@@ -12693,6 +12764,7 @@ jp_pocket_guide.afbe524: Draft a customizable email to welcome your team to Slac
 jp_pocket_guide.e9ed78b: Email template preview
 jp_pocket_guide.b396d20: Explore tutorials
 jp_pocket_guide.abe410f: Failed to load image. Please try another file.
+jp_pocket_guide.ad565d9: Feature
 jp_pocket_guide.64e2053: File must be less than {maxFileSize} MB.
 jp_pocket_guide.31df1ec: Find help anytime
 jp_pocket_guide.fe6ee7f: Finishing setup first makes their onboarding better.
@@ -12732,6 +12804,7 @@ jp_pocket_guide.6ca50ee: Private — only specific people
 jp_pocket_guide.be25250: Productivity & Project Management
 jp_pocket_guide.9afadaf: Public — anyone in {workspaceName}
 jp_pocket_guide.efc007a: Save
+jp_pocket_guide.8327e8e: Security and compliance
 jp_pocket_guide.ce0a0a4: See all apps
 jp_pocket_guide.3960700: Set up your Slack
 jp_pocket_guide.1551317: Show template preview
@@ -14143,6 +14216,7 @@ menu.e5a176a: Active only
 menu.43c3d1c: Add a workflow
 menu.25d4d70: Add agents to DMs
 menu.d19a3ef: Add an agent to this channel
+menu.d6cfda9: Add app to your top bar
 menu.7744218: Add template to channel
 menu.987ed17: Add to VIP
 menu.e9efe2a: Add to channel
@@ -14150,6 +14224,7 @@ menu.fbe71e2: Add to recap
 menu.a39dd6d: Add to section
 menu.63c9e0b: Advanced options
 menu.5ce2e6f: Agent
+menu.b02d736: Agent settings
 menu.efb1d59: Agents added to direct messages
 menu.14251dd: Agents removed from direct messages
 menu.6a72085: All
@@ -14162,6 +14237,7 @@ menu.c0774ce: Browse apps
 menu.2190a3b: Browse channels
 menu.124c499: Browse external connections
 menu.524932e: Browse files
+menu.7bd6043: Canvas details
 menu.c1ecc60: Change to a private channel
 menu.c24b99e: Channel details
 menu.164ed0a: Channel options
@@ -14169,6 +14245,7 @@ menu.bbfa773: Close
 menu.8962525: Close conversation
 menu.2dad455: Close conversation: {title}
 menu.af5d69d: Combine all channels
+menu.78b2866: Conversation details
 menu.db62f1e: Conversation options
 menu.af74f7c: Copy
 menu.dc6bf85: Copy channel email address
@@ -14179,8 +14256,8 @@ menu.f0e73b6: Copy section link
 menu.3ac4864: Create a channel
 menu.079c316: Create a code channel
 menu.ecbbfdc: Create a code channel from thread
+menu.e0bed59: Create a private channel
 menu.2d42591: Create new section
-menu.253da1e: Create your first section
 menu.7d3bd16: Created by me
 menu.1641c52: Ctrl Alt Click
 menu.fc762b5: Ctrl Click
@@ -14190,6 +14267,7 @@ menu.78cdab3: Customized
 menu.27d0323: Delete section
 menu.dc3decb: Details
 menu.e1d7e00: Don’t want to see this anymore?
+menu.f771385: Edit Salesforce Notifications
 menu.edfe0b5: Edit default preferences
 menu.81759a7: Edit notifications
 menu.aea819e: Edit settings
@@ -14204,6 +14282,7 @@ menu.96a7faa: Flag conversation name
 menu.85a3f9f: Flag conversation topic
 menu.b648590: Go to app
 menu.34d8b60: Hide
+menu.dfb77ca: Hide conversation
 menu.9511ac6: Hide {imChannelMemberName}
 menu.efcd2cf: Inactive channels
 menu.cc3aa90: Invite to public or private channels
@@ -14215,9 +14294,12 @@ menu.c766e79: Leave all temporary channels
 menu.74a796c: Leave channel
 menu.48ce9cd: Leave huddle
 menu.33ce417: Loading…
+menu.f12eac1: Main view
+menu.5495ac3: Manage Salesforce orgs
 menu.6504edd: Manage VIPs
 menu.5b7111c: Manage apps
 menu.bd145d0: Manage conversations
+menu.93307b6: Manage memories
 menu.6e08f35: Manage section
 menu.7568ed8: Manage skills
 menu.f2c2a80: Manage tasks
@@ -14252,11 +14334,16 @@ menu.3a4727a: Mute channel
 menu.d261547: Mute conversation
 menu.ec5a2c9: Muted conversations
 menu.09c8ea4: New activity within the last 30 days
+menu.a388818: New window
 menu.522fe5b: No messages in at least 30 days
 menu.753a22b: Notifications
 menu.a97e173: Notify you about…
 menu.abac53b: Only badge the channel when someone @mentions you
 menu.6cd2cfc: Only get notified if someone @mentions you personally
+menu.2b2df31: Open app details
+menu.fc8e543: Open canvas details
+menu.489fd24: Open channel details
+menu.61ec70d: Open conversation details
 menu.5a99577: Open in Slackbot
 menu.e23fa2c: Open in floating window
 menu.c103886: Open in home
@@ -14309,6 +14396,7 @@ menu.bfa17ca: Summarize thread
 menu.090ec5f: Tasks
 menu.3ec1ae0: Template
 menu.37f0297: Unhide
+menu.ba475a6: Unhide conversation
 menu.9d4a0f0: Unhide {imChannelMemberName}
 menu.c313beb: Unmute all conversations
 menu.2c24b95: Unmute conversation
@@ -14317,7 +14405,10 @@ menu.e6ba0dd: Unreads
 menu.59cdce6: Unreads only
 menu.10dad62: Unstar channel
 menu.7c11f7e: Unstar conversation
+menu.419b007: View agent profile
+menu.02fc0cf: View agents & apps
 menu.fa4fe5f: View channel details
+menu.da9ea9a: View channel insights
 menu.2c07fc7: View conversation details
 menu.dac6cd8: View full profile
 menu.80b8479: View in Slack Marketplace
@@ -14326,6 +14417,8 @@ menu.225220d: View paused workflows
 menu.b98795a: View profile
 menu.d7a4841: Workflow
 menu.9dda926: Workflow options ready
+menu.ee43020: Workflows with Salesforce data
+menu.37acf9d: You do not have permissions. Please contact your admin.
 menu.7cbc1b0: ⌘ Click
 menu.362e018: ⌘ Opt Click
 menu_file.05bc1ed: Admin mode
@@ -14413,6 +14506,7 @@ message.babb525: Connect to apps
 message.2e02623: Continue
 message.b52c1e1: Conversation marked as unread from this message
 message.863c0e7: Conversation name
+message.49f7649: Conversation topic has been flagged
 message.2f84eea: Copy link
 message.a117154: Copy link to thread
 message.26902ef: Copy message
@@ -15192,7 +15286,6 @@ modernselling.c3cd636: Actions
 modernselling.be793dd: Actions for {title}
 modernselling.85905e0: Activity saved to Salesforce.
 modernselling.61cc55a: Add
-modernselling.3547b81: Add 1 lead or up to 50 contacts
 modernselling.43fc414: Add Calculation
 modernselling.4803c23: Add Condition
 modernselling.55f9626: Add Field
@@ -15210,10 +15303,8 @@ modernselling.8ef4cbe: Add a new integration
 modernselling.d54e64c: Add an object
 modernselling.233fb21: Add by CSV
 modernselling.af07e88: Add by name
-modernselling.6da0b4b: Add contact
 modernselling.039c631: Add field
 modernselling.2e01970: Add individually
-modernselling.ca281e1: Add lead or contact
 modernselling.d37992a: Add leads with Slackbot
 modernselling.0a6b5a8: Add metric
 modernselling.c7afdd6: Add missing details
@@ -15224,7 +15315,6 @@ modernselling.5525beb: Add people individually
 modernselling.0b0ee25: Add people to Slack CRM
 modernselling.730c3b9: Add sort
 modernselling.96f14af: Add team members to help your sales team stay in the know with less effort.
-modernselling.e4c800b: Add up to 50 contacts
 modernselling.7de2155: Add with Slackbot
 modernselling.b68734c: Added
 modernselling.82c1bda: Added {formattedDate}
@@ -15237,7 +15327,6 @@ modernselling.c53a2d8: Advanced conditions
 modernselling.79ba5e1: After
 modernselling.7d74063: After…
 modernselling.16c1a37: All List Views
-modernselling.cba5aa6: All Salesforce orgs
 modernselling.d619968: All Set!
 modernselling.bdf1692: All Suggested Records
 modernselling.844df14: All channels
@@ -15348,7 +15437,6 @@ modernselling.6c6e03b: Connected 👍
 modernselling.1dbb352: Connection error
 modernselling.715b815: Contact field for {column} column
 modernselling.f3de23d: Contact field mapping
-modernselling.3db5ac1: Contact your admin to update your permissions.
 modernselling.5758fcd: Contacts and leads
 modernselling.2e02623: Continue
 modernselling.5b5bef0: Continue without saving changes?
@@ -15426,7 +15514,6 @@ modernselling.9c05f58: Enter text
 modernselling.35eb7c5: Enter the number of days or months for which the field has not changed
 modernselling.7f2f6a1: Error
 modernselling.c7f1694: Error - {objectLabelLowercase} was not saved.
-modernselling.44fc8bc: Error creating record
 modernselling.5a81a0e: Error loading file
 modernselling.4226378: Error loading list data
 modernselling.b33892c: Error — {recordLabelLowercase} wasn’t saved.
@@ -15517,7 +15604,6 @@ modernselling.08c1e02: Hide field
 modernselling.c96a4c9: Hide fields
 modernselling.5bc98c6: Hide: {count}
 modernselling.4913e21: I don’t use another CRM tool
-modernselling.6f30e98: Identifying key decisions and action items…
 modernselling.97fd6a7: If this happens, you’ll need to add this org again and recreate any Sales notifications you set up.
 modernselling.bad4f82: If you change which object is used for {opportunities}, existing admin-suggested {opportunity} lists will be cleared and you’ll need to set up new ones.
 modernselling.18fe711: If you reconnect this Salesforce organization, a Sales Admin will need to re-map the opportunity object and everyone will need to recreate notifications.
@@ -15578,7 +15664,6 @@ modernselling.1677f04: Login to Add
 modernselling.61b8995: Login to Salesforce
 modernselling.d379b92: Looks like you are using custom objects. To create this notification, please add additional stage values to ensure notifications will send as expected
 modernselling.3d53a4f: Looks like you don’t have access to this list
-modernselling.bcac645: Looks like you don’t have permission to create records in {name}.
 modernselling.8d43a8f: Looks like you don’t have permission to log activities in {name}.
 modernselling.6439d23: Make sure all the fields are correct.
 modernselling.3e17b90: Make sure deals stay on track
@@ -15687,7 +15772,6 @@ modernselling.b1e5359: Not Now
 modernselling.3265f09: Not available in Slack
 modernselling.fe85dac: Not mapped
 modernselling.6a3261b: Not yet sent
-modernselling.e40199d: Nothing to display
 modernselling.c67a89d: Nothing turned up
 modernselling.9046bd7: Notification ID copied to clipboard.
 modernselling.06d7a11: Notification created by {admin}
@@ -15787,7 +15871,6 @@ modernselling.debc655: Preview your Leads
 modernselling.094104d: Preview your {contacts}
 modernselling.3303dc3: Preview your {leads}
 modernselling.52b3519: Private channels only
-modernselling.bbfa256: Problem getting info from Salesforce
 modernselling.e63451d: Processing
 modernselling.905b9c9: Processing your file…
 modernselling.df70fc7: Production
@@ -15914,7 +15997,6 @@ modernselling.05aae77: Select all that apply
 modernselling.72b4c74: Select an environment
 modernselling.7ab41f2: Select an integration for {orgName}
 modernselling.205941a: Select an opportunity object first to start mapping opportunity fields.
-modernselling.5b20ebc: Select an org
 modernselling.8aa2111: Select field…
 modernselling.1862e58: Select member
 modernselling.766c0fe: Select number format
@@ -16034,7 +16116,6 @@ modernselling.8f63de5: The opportunity field selections you’ve made will be cl
 modernselling.b535ffc: The org you logged into has already been added
 modernselling.1db2a69: The {opportunity} field selections you’ve made will be cleared.
 modernselling.7bb00ad: There are no available Salesforce licenses to assign to this user.
-modernselling.163943d: There are no fields for {recordLabel}.<br></br>Ask your admin for help.
 modernselling.08f019e: There are no options compatible with this field.
 modernselling.b30a3c0: There aren’t any items in this list that you can view.
 modernselling.720ccc4: There aren’t any related lists assigned to this record
@@ -16161,7 +16242,6 @@ modernselling.3a97738: Warning: this list may contain more records than are show
 modernselling.1fb04ac: We can not load your records because there was a problem connecting to {selectedUserOrgName}.
 modernselling.8f2e48d: We encountered a problem while loading. <br></br>Try refreshing and if the problem persists, you can always access the list view in Salesforce.
 modernselling.bcd57c9: We’ll notify you when the import is complete.
-modernselling.5eff30d: We’re not sure what went wrong. Try again, or contact your admin.
 modernselling.8d88085: We’ve created a sample contact for you to check out. Use contact records to keep track of interactions with prospective customers.
 modernselling.02d479a: We’ve created a sample {contact} record for you to check out. Use {contact} records to keep track of interactions with prospective customers.
 modernselling.abc9584: What are you hoping to accomplish with Slack CRM?
@@ -16187,14 +16267,11 @@ modernselling.c93ce84: Yes, I use my other CRM tools less
 modernselling.5f1d6a6: You can ask Slackbot to customize your lead statuses and opportunity stages to match your team’s sales process.
 modernselling.728d5fb: You can come back to your sales settings to make changes for your team any time.
 modernselling.2c8c042: You can view your metrics here, and add to or edit them as your needs change
-modernselling.a63dc95: You can’t add related records when the person you select in the <i>{whoIdFieldName}</i> field is a lead.
 modernselling.e90a101: You currently don’t have access to any Salesforce orgs. Request the Slack Elevate permission from a Salesforce Admin to view information in the Sales tab.
 modernselling.8470d25: You don’t have access to any other Salesforce lists
 modernselling.4387188: You don’t have permission to view the items in this list
 modernselling.96f560d: You have unsaved changes. Close without saving?
 modernselling.673f3fe: You haven’t set up notifications…yet
-modernselling.3666e1b: You may select up to {maxContact, plural, =1 {# contact} other {# contacts}}
-modernselling.d9fd751: You may select {maxLead, plural, =1 {# lead} other {# leads}} or up to {maxContact, plural, =1 {# contact} other {# contacts}}
 modernselling.cd19321: You must have at least one allowed Salesforce object
 modernselling.ebc4d9e: You must select at least {min, plural, =1 {# object} other {# objects}}
 modernselling.996e625: You need Slack Sales Elevate permission to see Salesforce lists. Contact a Slack administrator to get access.
@@ -16509,6 +16586,8 @@ msg_input.9ded355: Drag and drop into the composer
 msg_input.ae7b279: Edit link
 msg_input.db39d98: Editing is not permitted
 msg_input.a9203bb: Hide attachment
+msg_input.0019cdf: Message not scheduled
+msg_input.625c269: Message not sent
 msg_input.4c4c583: No connection.
 msg_input.39a4360: Now you can easily share charts and graphs, tables, and more in your messages.
 msg_input.9ce3bd4: OK
@@ -16532,6 +16611,7 @@ msg_input.11b80ad: To keep things running smoothly, there’s a limit on the num
 msg_input.b77115a: Trying to add a link? Use {commandKey} + {vKey} instead
 msg_input.2899ad0: Trying to add a link? Use {modifierKey} + V instead.
 msg_input.0e2d9b0: URL
+msg_input.0535bda: Your team isn’t able to send messages right now. Review any apps or webhooks that may be sending a high-volume of messages. <learnMoreLink>Learn more</learnMoreLink> about message limits.
 msg_input.820fdaa: [Name]
 msg_input.3134da9: [channel purpose]
 msg_input.e4aa54d: [next steps]
@@ -17051,21 +17131,63 @@ pages_downloads.26d9c28: Windows
 pages_downloads.27fe7f5: With the Slack desktop app, your team is easier to find — no need to juggle browser tabs.
 pages_downloads.cd6fdcb: macOS
 pages_oauth.d4998b9: Search for channels
+paid_onboarding.3b2b1a6: ADVANCED SECURITY
+paid_onboarding.3d14df0: About your plan
+paid_onboarding.2988506: Advanced controls, plus Slack’s default encryption, help you keep data secure — even in the most regulated industries.
+paid_onboarding.5289d15: All about {planName}
+paid_onboarding.f95bde5: An unlimited archive lets you see and search all of your team's public messages and files.
+paid_onboarding.8300b96: Automate routine tasks — no technical skills required
+paid_onboarding.d67ad36: Check out these help articles about individual features. 
 paid_onboarding.1f91c53: Compare Free and Slack Pro Plans
 paid_onboarding.4437087: Compare Pro and Business+ Plans
 paid_onboarding.a4c41c6: Compare plans
+paid_onboarding.3d5b2b1: Connect all your apps and daily tools
 paid_onboarding.5508e99: Enter your payment details to keep these premium features after your trial ends.
+paid_onboarding.b8753e2: Enterprise-grade security and administration
 paid_onboarding.bccfa70: Explore AI features
+paid_onboarding.7c7af05: Explore {planName} Features
+paid_onboarding.852c9cd: Find the information you need, when you need it
 paid_onboarding.90e40d5: Get started
 paid_onboarding.2396c7a: HUDDLES
 paid_onboarding.ad03c5b: It’s the last day of your trial
 paid_onboarding.eecb12c: I’m Ready to Upgrade
+paid_onboarding.e469f23: Last week to explore {planName} features
 paid_onboarding.824d76b: Learn more
+paid_onboarding.71d872b: Learn more about each feature
+paid_onboarding.cf515e1: Make the most of AI
+paid_onboarding.c75df61: Make the most of AI in Slack
 paid_onboarding.d76f155: No credit card required — you won’t be charged unless you upgrade to keep the Pro plan. If you choose not to, <strong>you’ll automatically go back to the free version of Slack after {trialExpiryDate}.</strong>
+paid_onboarding.7696b05: SLACK CANVAS
+paid_onboarding.c8f7b82: SLACK CONNECT
+paid_onboarding.9d29495: Schedule meetings, file tickets, track tasks, and more, by bringing the tools your team already uses into Slack.
+paid_onboarding.e84a567: See how AI can make your workday that much more pleasant and productive.
+paid_onboarding.684cd48: See what’s available to make your workday more pleasant and productive.
+paid_onboarding.3aff332: Slack Connect makes collaborating with external people and clients as fast and simple as working with in-house teams.
+paid_onboarding.5f49381: Solve problems aloud as a group, in real time
+paid_onboarding.3beee40: Stay on the same page
+paid_onboarding.b583bd2: These articles give you an in depth look at individual features available in your plan. AI features are available based on your admin’s settings.
+paid_onboarding.d0b745c: UNLIMITED APPS
+paid_onboarding.7f13072: UNLIMITED MESSAGES
+paid_onboarding.cfbb56b: Unlock unlimited canvases to create product briefs, onboarding docs, and more right in Slack.
+paid_onboarding.6529b57: Unlock working at scale with Slack
 paid_onboarding.935af2c: Upgrade Now
 paid_onboarding.dbb15a1: WORKFLOWS
+paid_onboarding.b5072eb: Want to learn more?
 paid_onboarding.75b036c: Want to stay on Slack Pro?
+paid_onboarding.6c0afa9: When it’s easier to talk things out together, try an audio-first huddle with more people ⁠— you can share your screen, annotate and enable live captions.
+paid_onboarding.7bbe328: With Workflow Builder, free up your team’s time with automated workflows to triage requests, share statuses, and more.
 paid_onboarding.ed9c140: With a paid plan, your team can…
+paid_onboarding.3741464: Work with external organizations more easily
+paid_onboarding.01e804b: You recently started a trial for the Business+ plan. Check out the features you and your organization now have access to.
+paid_onboarding.0412735: Your organization is on a free trial of the Pro plan for the next <strong>{trialDaysLeft} days</strong>. Upgrade now to keep your team running smoothly.
+paid_onboarding.399b985: Your organization is on a free trial of the Pro plan through <strong>{trialEndDate}</strong>. Upgrade now to keep your team running smoothly.
+paid_onboarding.e20a756: Your organization is on a free trial of the {planName} plan through <strong>{trialEndDate}</strong>. Here’s what you get:
+paid_onboarding.bb12177: Your organization is on a free trial of the {planName} plan through <strong>{trialEndDate}</strong>. If your team finds these features useful, you can upgrade at anytime.
+paid_onboarding.887d87a: Your organization now has full access to AI features in Slack. See what’s available to supercharge your team.
+paid_onboarding.4a94b27: Your organization unlocked access to premium features. See what’s available to make your workday that much more pleasant and productive.
+paid_onboarding.5f75e73: Your plan will automatically renew to Business+ in {daysLeft} {daysLeft, plural, =1 {day} other {days}} when your trial ends. You can  <adminBillingLink>manage your plan in billing.</adminBillingLink>
+paid_onboarding.858b2d5: Your team has unlocked premium features
+paid_onboarding.4c25def: You’ve got advanced AI features
 pdf.3a956e2: 0 results
 pdf.bbfa773: Close
 pdf.df251b0: Find
@@ -17103,9 +17225,13 @@ placeholder-unfurls.ca6d0e3: Stage
 placeholder-unfurls.ffbaf58: video
 plan_change.a6f47e0: Upgrade
 plan_change.05a4e85: Upgrade Plan
+plan_recommendation.12dcbd9: <bold>Business+</bold> also keeps your team protected with advanced security.
+plan_recommendation.8c25780: <bold>Pro</bold> also gives your team room to grow.
 plan_recommendation.a2decb9: AI and security features are only available on Business+. Upgrade to keep these popular features.
 plan_recommendation.d738853: AI conversation summaries
+plan_recommendation.63dfc07: All your messages, decisions, and updates at your fingertips
 plan_recommendation.317b7e3: Based on your team’s usage, we have a plan recommendation
+plan_recommendation.e4c18f8: Connect over 2,600 apps and keep everything in one place
 plan_recommendation.70afe9e: Dismiss
 plan_recommendation.b90c89c: Everything in Free, and:
 plan_recommendation.3b31cd9: Everything in Pro, and:
@@ -17113,8 +17239,13 @@ plan_recommendation.b46e160: Explain My Options
 plan_recommendation.385e21e: External group conversations
 plan_recommendation.a44269f: Features your team used are included on Pro, at a lower price.
 plan_recommendation.801d002: Group meetings
+plan_recommendation.1935fdd: How does Business+ compare to other plans?
+plan_recommendation.d06726f: How does Pro compare to other plans?
+plan_recommendation.db54974: Includes
+plan_recommendation.1492f10: Instantly connect over audio or video and share screens
 plan_recommendation.af4c766: Keep the momentum going with <highlight>Business+</highlight>
 plan_recommendation.315a673: Keep the momentum going with <highlight>Pro</highlight>
+plan_recommendation.232c06f: Protect your workspace with secure sign in and onboarding
 plan_recommendation.9ef9375: Recommended
 plan_recommendation.42579e6: SAML SSO
 plan_recommendation.754843b: SAML-based single sign-on
@@ -17125,12 +17256,27 @@ plan_recommendation.20ffc4d: Start with Pro
 plan_recommendation.61eebfc: The productivity features your team has been using are included on Pro, at a lower price.
 plan_recommendation.e61dbdc: This plan is recommended based on how your team used Slack during your trial.
 plan_recommendation.dfe8d5f: Unlimited app integrations
+plan_recommendation.d4f4584: Unlimited history
 plan_recommendation.f0b81df: Unlimited message history
 plan_recommendation.935af2c: Upgrade Now
 plan_recommendation.f66cfee: We recommend the <highlight>Business+</highlight> plan
 plan_recommendation.62bd0ea: We recommend the <highlight>Pro</highlight> plan
+plan_recommendation.2de4944: What happens if I don’t upgrade?
+plan_recommendation.a28b0b3: Your AI teammate, ready to help you get things done
 plan_recommendation.5a946f1: Your team’s been actively using AI tools that come with Business+. Upgrade to keep these popular features.
 plan_recommendation.03d3456: Your trial ends in {daysRemaining, plural, one {# day} other {# days}}
+plan_recommendation.3a26f1f: {count, plural, one {AI recap} other {AI recaps}}
+plan_recommendation.7e055c0: {count, plural, one {AI search} other {AI searches}}
+plan_recommendation.307bfd3: {count, plural, one {AI summary} other {AI summaries}}
+plan_recommendation.9aa23d1: {count, plural, one {Agent installed} other {Agents installed}}
+plan_recommendation.ca797c4: {count, plural, one {Canvas created} other {Canvases created}}
+plan_recommendation.5bb550c: {count, plural, one {Group meeting} other {Group meetings}}
+plan_recommendation.de97929: {count, plural, one {List created} other {Lists created}}
+plan_recommendation.67d99b8: {count, plural, one {MCP server installed} other {MCP servers installed}}
+plan_recommendation.5160f5d: {count, plural, one {Message sent} other {Messages sent}}
+plan_recommendation.22acd1e: {count, plural, one {Shared channel} other {Shared channels}}
+plan_recommendation.3c4a1bc: {count, plural, one {Skill used} other {Skills used}}
+plan_recommendation.6c288c4: {count, plural, one {Slackbot prompt} other {Slackbot prompts}}
 platform-admin.94386aa: <strong>Workflows are a paid feature.</strong> Upgrade to a paid plan to use workflows. <a>Upgrade Now</a>
 platform-admin.4e7afeb: Admin
 platform-admin.8e5ad00: Admin isn’t available
@@ -17311,18 +17457,47 @@ plug_and_play_sections.37a79dd: channels and direct messages
 plug_and_play_sections.8507097: channels or people you check in on every day
 plug_and_play_sections.2643886: company-wide channels
 plug_and_play_sections.682d8f3: occasional, just for fun channels
+pnp_salesforce_embed_growth.f46bcdd: AI Search, translations, workflow generation, and more.
+pnp_salesforce_embed_growth.ebc0454: AI for the whole team
+pnp_salesforce_embed_growth.e452f52: Automate access with built-in security
+pnp_salesforce_embed_growth.9de3f70: Catch up quickly and reduce noise with automated summaries and daily recaps
+pnp_salesforce_embed_growth.79d0f37: Centralize channel management and posting permissions
 pnp_salesforce_embed_growth.ea96354: Compare Plans
 pnp_salesforce_embed_growth.a4c41c6: Compare plans
 pnp_salesforce_embed_growth.196acb8: Data management
 pnp_salesforce_embed_growth.e965edc: Do more with Business+
+pnp_salesforce_embed_growth.7ee463e: Easily export messages and explore flexible data residency options
+pnp_salesforce_embed_growth.ad85f46: Ensure data residency compliance and get unlimited data exports.
+pnp_salesforce_embed_growth.4bcb11a: Experience the premium AI features of Business+ for {costPerMonth} per person/month.
+pnp_salesforce_embed_growth.ae61291: Explore the premium features of our most popular plan for free with a 30-day trial. After that, you’ll be charged {costPerMonth} per person/month.
+pnp_salesforce_embed_growth.9f6e8c6: Explore the premium features of our most popular plan for free with a {trialDuration}-day trial. After that, you’ll be charged {costPerMonth} per person/month.
+pnp_salesforce_embed_growth.7d75313: Find answers, prep meetings, and simplify your workday with ease
 pnp_salesforce_embed_growth.de75c18: Get Slack AI, advanced security, global compliance tools, and more
+pnp_salesforce_embed_growth.cea811e: Get Slackbot, your personal AI agent
+pnp_salesforce_embed_growth.d159b7f: Get access to AI and more with Business+
+pnp_salesforce_embed_growth.72a47e2: Get the premium features of Business+ for {costPerMonth} per person/month
+pnp_salesforce_embed_growth.e29e43c: Get the premium features of the Business+ plan for {costPerMonth} per person/month.
+pnp_salesforce_embed_growth.fb02199: Keep teams organized and on track
+pnp_salesforce_embed_growth.28e88cf: Let your team owner know that you’re interested.
+pnp_salesforce_embed_growth.b2b0de3: Manage your team members and permissions via SCIM and SAML-SSO
+pnp_salesforce_embed_growth.b2074b4: On Business+, you’ll get access to AI search, translation, recaps and more.
 pnp_salesforce_embed_growth.f82e4ec: Premium Salesforce integration
 pnp_salesforce_embed_growth.e1035fb: Request Upgrade
+pnp_salesforce_embed_growth.54b1c49: SSO with any provider and SCIM user management.
+pnp_salesforce_embed_growth.2411204: Scale and connect globally
+pnp_salesforce_embed_growth.02fdaac: Scale securely with Business+
 pnp_salesforce_embed_growth.8d886c0: Something went wrong
+pnp_salesforce_embed_growth.6464ce3: Stay data compliant and audit-ready
+pnp_salesforce_embed_growth.2b91ae1: Summarize in seconds
+pnp_salesforce_embed_growth.133978b: Take back your time with powerful AI tools
+pnp_salesforce_embed_growth.284bbf6: Team governance
+pnp_salesforce_embed_growth.6e89c5d: Translate messages and more to work across global barriers
 pnp_salesforce_embed_growth.6260d1c: Try Business+ at no extra cost
 pnp_salesforce_embed_growth.df3b6ff: Unlimited message and file history
+pnp_salesforce_embed_growth.985b967: Unlock AI and more with Business+
 pnp_salesforce_embed_growth.e3330f1: Upgrade Requested
 pnp_salesforce_embed_growth.4d665fe: Work securely with external organizations
+pnp_salesforce_embed_growth.9875907: {totalCount, plural, =1 {{totalCount} teammate has requested Business+} other {{totalCount} teammates have requested Business+}}
 prefs.a488d0b: <strong>Note:</strong> You can set notification keywords and change your workspace-wide settings in your <a>Preferences</a>.
 prefs.c11adfd: @you, @channel, @here
 prefs.dbadfe6: A Workspace Owner has restricted who can post to {channelName} to admins and/or owners. These notifications can not be ignored.
@@ -17567,6 +17742,7 @@ pricing_plans.f402d1a: 1:1 external messages
 pricing_plans.0ae406f: 1:1 meetings
 pricing_plans.4a275f9: 90 days of message history
 pricing_plans.d738853: AI conversation summaries
+pricing_plans.65c29fd: AI daily recaps
 pricing_plans.5faa154: AI file summaries
 pricing_plans.4721064: AI search
 pricing_plans.da27c2f: AI workflow generation
@@ -17604,6 +17780,7 @@ pricing_plans.e896b13: This offer is for Slack teams that are based in India and
 pricing_plans.b8fc5fb: Unfortunately, no. Slack is built for teams, so you’ll get the most out of paid slack when you all use it together. To upgrade Slack, you’ll need to upgrade your entire workspace at once.
 pricing_plans.dfe8d5f: Unlimited app integrations
 pricing_plans.f0b81df: Unlimited message history
+pricing_plans.c8a37f7: Up to 10 apps
 pricing_plans.360e471: We can automatically downgrade you to the Free plan at your next renewal date. Your subscription will remain active at its current level through the end of the billing period that you’ve already paid for.
 pricing_plans.df56831: We want to add new users to our team. How will that be billed?
 pricing_plans.ac11fcf: We’ll make a prorated charge to your credit card to cover your new team member’s account for the remainder of the current billing period.
@@ -17770,6 +17947,7 @@ promotions.c0cd53d: 24/7 support with 4-hr. first response time
 promotions.7026b0c: 24/7 support, 4-hour first response time
 promotions.2141138: 90-day history
 promotions.a151e2f: 90-day limit
+promotions.ded3f4a: <gradient>AI</gradient>
 promotions.efc3818: A designated Customer Success Manager, specialized programs, and our fastest support — live help via Help Agent, chat, phone, and an emergency hotline, with 24/7/365 15-minute target response for business-stopping issues.
 promotions.560040c: AI
 promotions.4ba9e3e: AI Workflow generation
@@ -17838,8 +18016,6 @@ promotions.e766d95: Call on AI to take a specific action or kick things off.
 promotions.e2d397a: Canvases
 promotions.25192ae: Catch up on channels and threads in one click.
 promotions.b824607: Catch up on documents in a flash with smart AI summaries of files shared in Slack.
-promotions.faecbe3: Channel overview canvas has been added to your channel
-promotions.0da5c14: Channel overview canvas has been added to your channel <emoji></emoji>
 promotions.18e03e2: Channels
 promotions.f56b880: Channels bring order and clarity to work — you can create them for every project, topic, or team.
 promotions.2adbfe8: Check out these premium features while your organization still has access.
@@ -17963,6 +18139,7 @@ promotions.1aefadc: Get {discountPercent}% off all plans
 promotions.06a7b2e: Give AI a prompt to instantly create a workflow template
 promotions.a485d94: Go to feature
 promotions.cf8ffaf: Granular roles
+promotions.e8a9b0b: Group Huddles
 promotions.801d002: Group meetings
 promotions.5171657: Group meetings with AI notes
 promotions.8be1a57: Have group discussions you’d have in the office right in Slack.
@@ -18012,6 +18189,7 @@ promotions.f1702b4: Messages
 promotions.385b4b2: Most Popular
 promotions.9fbdb38: Native data loss prevention
 promotions.0577226: Native device management
+promotions.9323d59: Need Help With Something Else?
 promotions.bc98198: Next
 promotions.1e11f0c: Not eligible for Success Plans
 promotions.bfca330: Not included
@@ -18041,6 +18219,7 @@ promotions.416083e: Recap your noisiest channels daily
 promotions.3c09b61: Record Edits
 promotions.c39b8ee: Record Search
 promotions.4fe529a: Record unfurls & click to detail view
+promotions.856a7e5: Request These Features
 promotions.168996e: Request sent
 promotions.021fcff: Require 2FA for all members to keep data secure
 promotions.d1220c9: Retrieve analytics data for a given date, presented as a compressed JSON file.
@@ -18056,6 +18235,7 @@ promotions.7602b90: Search across all your apps
 promotions.87cbe09: Search across your full message history
 promotions.5780530: Search the way you speak
 promotions.f25ce1b: Security
+promotions.8327e8e: Security and compliance
 promotions.c462b3b: See Upgrade Options
 promotions.d4de75a: See all Plan Benefits
 promotions.2c42621: Session duration
@@ -18799,6 +18979,7 @@ quote_reply.0a88c2c: Quoting {author}, message unavailable: {quote}
 quote_reply.b760bad: Quoting {author}: {quote}
 quote_reply.d7600d9: Unknown author
 quote_reply.976e5d8: {count, plural, =1 {# attachment} other {# attachments}}
+r2p_upvote.7ba5b73: I Want More
 r2p_upvote.f64cb9f: I Want This
 r2p_upvote.c26bf60: Requested
 r2p_upvote_banner.bbfa773: Close
@@ -18842,22 +19023,11 @@ recordchannels.c02b948: A fresh channel
 recordchannels.85dfa32: Account
 recordchannels.61cc55a: Add
 recordchannels.7e0101a: Add Channel
-recordchannels.0b9c93c: Add URL
 recordchannels.d3ccb61: Add a Salesforce list
 recordchannels.83445b6: Add a channel
-recordchannels.51dfefd: Add amount
 recordchannels.901e486: Add channel
-recordchannels.3ae7469: Add date
-recordchannels.8fc16bb: Add date and time
-recordchannels.33537ab: Add email
-recordchannels.f6033ce: Add number
-recordchannels.3c4922c: Add percent
-recordchannels.98f08e6: Add phone number
-recordchannels.30a8091: Add record
 recordchannels.bd870f0: Add related channel
 recordchannels.2b602f7: Add related list
-recordchannels.d580a6b: Add text
-recordchannels.55a8a6b: Add time
 recordchannels.e9efe2a: Add to channel
 recordchannels.fff8d0d: Add your team
 recordchannels.5066b4c: Added {memberName}
@@ -18941,7 +19111,6 @@ recordchannels.b993b0c: No results
 recordchannels.776de68: No {relatedRecordTypePlural} to display
 recordchannels.5798946: None selected
 recordchannels.6f8d747: Not mapped to a person in Slack
-recordchannels.441287b: Nothing entered
 recordchannels.3182333: Nothing new to summarize
 recordchannels.9ce3bd4: OK
 recordchannels.2a32b8e: Oops! Converting this channel is not possible because this channel is shared with an external organization.
@@ -18954,7 +19123,6 @@ recordchannels.2a40a0a: Open it in Salesforce
 recordchannels.2914af8: Open {item} in Salesforce
 recordchannels.ff325cb: Opportunity
 recordchannels.67d19bf: Organize any channels related to <strong>{recordName}</strong>. Related channels are also used to generate AI summaries about this record.
-recordchannels.0d0972a: Other conversations where this {recordType} was shared will appear in this tab
 recordchannels.8b91ad9: Person in Salesforce
 recordchannels.c40810f: Quick Actions
 recordchannels.d181398: Quickly find a list of all related messages and channels in one place. By connecting channels you also make your AI summaries more powerful.
@@ -18989,9 +19157,6 @@ recordchannels.2941c5c: See all
 recordchannels.9f74b69: See all {total} fields
 recordchannels.bcff88e: See all {total} {itemSeeAllType}
 recordchannels.47c77bf: See less
-recordchannels.3d9d97f: See {recordType} activity, fields, the team, and related lists here
-recordchannels.cf01ef7: Select option
-recordchannels.a45bc27: Select option(s)
 recordchannels.09ca55c: Share
 recordchannels.e0a318f: Share record
 recordchannels.e8db64c: Shoot. It looks like this {recordLabel} may have moved or been deleted. You can try searching in Salesforce to find where it went.
@@ -19024,7 +19189,6 @@ recordchannels.7f6da10: This list can’t be viewed in Slack
 recordchannels.a76e2d2: This may take a few minutes. The channel will be unavailable during conversion.
 recordchannels.433c2f2: This record can’t be viewed in Slack
 recordchannels.810ccf1: To start a conversation with the {recordLabel} team, <a>view the {recordLabel} channel</a>.
-recordchannels.3102310: Type or select
 recordchannels.9a0fa8b: Unable to add {memberName}
 recordchannels.4faa748: Unable to sync record.
 recordchannels.fb50df7: Unable to sync related conversations.
@@ -19061,7 +19225,6 @@ recordchannels.96ff55a: related to {recordName}
 recordchannels.ef89a3a: rocket
 recordchannels.69cae4c: {count, plural, =1 {<link># agent</link> is} other {<link># agents</link> are}} in this channel.
 recordchannels.06a9518: {recordName} will no longer be connected to this channel.
-recordchannels.d1fc335: {recordType} details tab
 recordchannels.27d682f: {recordType} team
 referral_welcome_modal.64a324d: Easily create custom workflows
 referral_welcome_modal.baeb154: Get answers from your team’s conversations and connected tools
@@ -19183,10 +19346,8 @@ salesforce-kit.d401f77: Edit in Salesforce
 salesforce-kit.f44c879: Ex. Account
 salesforce-kit.8d032f1: Ex. {objectType}
 salesforce-kit.7b52c18: Keep typing…
-salesforce-kit.e8aafb8: Leads, contacts, or users
 salesforce-kit.f4e1241: No items
 salesforce-kit.a2a2aa4: No matching objects
-salesforce-kit.3dbb73b: No more than {max, plural, =1 {# attendee} other {# attendees}} can be added
 salesforce-kit.3754d4e: No object types
 salesforce-kit.cf68386: Object type selector
 salesforce-kit.5d6776c: Search for any type of record
@@ -19302,6 +19463,7 @@ saved_for_later.41888e0: Clear reminder
 saved_for_later.3747707: Clear to-do
 saved_for_later.aa52703: Clear to-dos
 saved_for_later.e4115be: Coming soon
+saved_for_later.262eab3: Complete all
 saved_for_later.1981c4c: Complete all overdue to-dos?
 saved_for_later.db45c7b: Complete all to-dos?
 saved_for_later.087aeb2: Complete to-do
@@ -19422,7 +19584,6 @@ saved_for_later.9a3ea05: Something went wrong. Please try again.
 saved_for_later.adc4e96: Sort
 saved_for_later.a2a5bde: Sort by
 saved_for_later.bae7d5b: Status
-saved_for_later.d483f00: Summary: {reminderText}
 saved_for_later.1cba192: Table: {table}
 saved_for_later.70c111e: The future is yours.
 saved_for_later.734c65a: This canvas was deleted
@@ -20473,15 +20634,12 @@ segmented_team_creation.4550f68: Choose a plan
 segmented_team_creation.b0bf6d1: Recommended for you
 select.247fd63: Clear selection
 select.6e157c5: Create
-select.37a0215: Creating record…
 select.7b52c18: Keep typing…
 select.97a3774: Missing edit permissions
 select.f4e1241: No items
 select.b993b0c: No results
 select.6bf5da9: Options
-select.df34720: Search for {fieldApiName}
 select.08d7aa3: Select an option
-select.e735876: Type to search or create…
 select.4548321: Type to search…
 send_btn.c74e0f4: Don’t like the change? You can always switch back in <Link>your preferences</Link>.
 send_btn.c8a4874: Got It
@@ -20783,6 +20941,7 @@ setup_straight_to_paid.2a72e25: Get {discountPercent}% off {plan}
 setup_straight_to_paid.5171657: Group meetings with AI notes
 setup_straight_to_paid.bf87494: Huddle window with six people talking over audio and video
 setup_straight_to_paid.053cbb9: Icons for Google Drive, Outlook, Zoom, DocuSign, Adobe and Jira connected to Slack icon
+setup_straight_to_paid.2877ba0: Make collaborating with outside partners and clients as fast and simple as working with in-house teams.
 setup_straight_to_paid.aa8c6b5: Members connect to Slack securely through a cloud, which unlocks.
 setup_straight_to_paid.5e4d19f: Menu in Slack channel with option to view history from the very beginning
 setup_straight_to_paid.3bcef9a: Not ready for a paid plan?
@@ -21734,6 +21893,7 @@ sidekicks.9e7621a: Add a prompt to test your sidekick.
 sidekicks.44da555: Add instructions to test your agent
 sidekicks.a397ce6: Add instructions to test your sidekick
 sidekicks.5ce2e6f: Agent
+sidekicks.b02d736: Agent settings
 sidekicks.e26c4f0: Agent type
 sidekicks.6a72085: All
 sidekicks.2145086: All custom agents
@@ -21865,7 +22025,6 @@ singer.4bba5a7: 15 minutes before
 singer.2046e49: 2 hours
 singer.31bbe88: 30 minutes
 singer.c777f20: 5 minutes before
-singer.15da568: :s.type,interactive:!1,children:(0,i.jsx)(ListSeparator,{})},n);if(
 singer.e994d95: <name>Ask Slackbot</name> <typed>“{query}”</typed>
 singer.9db046b: A draft for {name}
 singer.085724b: A duck
@@ -22164,6 +22323,7 @@ singer.39e0c56: Couldn’t send. Your draft is saved here.
 singer.5166139: Couldn’t show this
 singer.ee009b5: Couldn’t start the task. Check the agent, then try again.
 singer.d3f8c92: Cozy Knit
+singer.bab2d26: Create Canvas
 singer.daaf089: Create Channel
 singer.bd444a3: Create List
 singer.6ac4a1e: Create a canvas
@@ -22371,6 +22531,7 @@ singer.db5c797: Later duration
 singer.4ad48a0: Launch
 singer.7e3520a: Leave
 singer.054ef1f: Leave Channel
+singer.526cb74: Less
 singer.f71054e: Let Slack check the meeting window
 singer.49419b4: Let VIPs speak up in Quiet
 singer.d7b0e9c: Let everyone know Slackbot will record and transcribe this meeting. You can share this note in the meeting.
@@ -23652,6 +23813,7 @@ slack_connect.378cbbf: Learn More
 slack_connect.824d76b: Learn more
 slack_connect.767d650: Learn more about Slack Connect
 slack_connect.7f82472: Learn more about removing connections
+slack_connect.526cb74: Less
 slack_connect.09b2882: Let’s Go
 slack_connect.c2e9847: Link copied
 slack_connect.1fc0a0e: Link has been disabled
@@ -25121,7 +25283,6 @@ slackbot-home.a4e013e: Following your conversation with {label}
 slackbot-home.d42da2e: Following your group conversation
 slackbot-home.90e40d5: Get started
 slackbot-home.043d199: Get the most out of Slack
-slackbot-home.f5efeda: Give it a moment and try again.
 slackbot-home.195fa87: Give me my daily briefing
 slackbot-home.f1ef7c1: Good afternoon, {firstName}!
 slackbot-home.43e305a: Good evening, {firstName}!
@@ -25147,9 +25308,11 @@ slackbot-home.8544be2: Learn how {teamName} uses Slack
 slackbot-home.b68899f: Loading calendar
 slackbot-home.6792019: Looking at {label}
 slackbot-home.15ed0bb: Meeting prep
+slackbot-home.3c48649: More room to work
 slackbot-home.0217856: No meetings
 slackbot-home.396cc16: No meetings today
 slackbot-home.877e551: Not using your view as context. Turn back on anytime.
+slackbot-home.e65ed66: Past conversations, tasks, and skills. Open the sidebar anytime.
 slackbot-home.20984a5: Popular first moves for teams like mine
 slackbot-home.5ecde2f: Prep for tomorrow
 slackbot-home.fa508e6: Prep for your next meeting
@@ -25198,7 +25361,9 @@ slackbot-home.c49696a: You can control what appears here in your <link>workspace
 slackbot-home.dce6cd8: You can view your chat history with Slackbot anytime.
 slackbot-home.ad4e269: You have {unreadCount, plural, =1 {# unread} other {# unreads}} today
 slackbot-home.ad043f3: Your AI teammate has a new home
+slackbot-home.ec5a54d: Your Slackbot history lives here
 slackbot-home.2ea4229: Your day, summarized in seconds
+slackbot-home.8b4ca3d: Your sidebar is tucked away while you work side by side. Bring it back anytime with this button.
 slackbot-home.27e90df: at
 slackbot-home.db3d405: on
 slackbot-home.490528f: there
@@ -25411,11 +25576,9 @@ slackforce.5d10dd9: Add profile details
 slackforce.b22f873: Add records and open Sales Tracker
 slackforce.7c101fb: Add sales data from outside Slack
 slackforce.70af8a4: Add to Section
+slackforce.30001db: Add to Sidebar
 slackforce.eec8273: Add your own sales data
 slackforce.cfdca78: Add {subject} Manually
-slackforce.0ae84aa: Added:
-slackforce.2399034: Affected opportunities still show the previous stage name and can be updated manually on the Sales Tracker.
-slackforce.e2ea236: Affected {opportunities} still show the previous stage name and can be updated manually on the Sales Tracker.
 slackforce.891e9d6: Agenda
 slackforce.9c3c6d3: Agenda menu
 slackforce.3c51efc: Agenda moved to Sales Hub
@@ -25462,7 +25625,6 @@ slackforce.77dfd21: Cancel
 slackforce.bd2615c: Can’t load email
 slackforce.f7cbc69: Can’t load email.
 slackforce.75e8b24: Can’t open Slackbot. Try again.
-slackforce.a1fc03a: Can’t pause more than 100 workflows. Resume one first.
 slackforce.9254c4b: Case
 slackforce.eccd8c2: Cases
 slackforce.1e7439b: Catch me up on every touch with a record: meetings, tasks, and logged calls, in order. Ask me which record.
@@ -25472,10 +25634,11 @@ slackforce.b3dd54a: Catch up on this past week
 slackforce.4738afd: Catch up on {record}
 slackforce.732c212: Change Owner
 slackforce.a158434: Change owner without saving changes?
+slackforce.9b473f2: Changes apply to everyone in this channel. A workflow that’s paused doesn’t post here, and nothing is sent later.
 slackforce.0bbe9ed: Changes saved
-slackforce.9f585a5: Changes were not saved. Try again in a few minutes.
 slackforce.dcad163: Check my open deals and leads and flag the ones that have gone quiet or are missing a next step.
 slackforce.b6fde03: Check my open {opportunity} and {lead} records and flag the ones that have gone quiet or are missing a next step.
+slackforce.e8e015c: Choose which workflows post here
 slackforce.9f768fc: Choose who to connect email for.
 slackforce.67300d0: Clear search
 slackforce.bbfa773: Close
@@ -25489,7 +25652,6 @@ slackforce.0774bc9: Collapse email from {sender}
 slackforce.1b370eb: Collapse thinking steps
 slackforce.d051ff5: Company brief
 slackforce.1798b3b: Completed
-slackforce.0a3b2ca: Completed, {count} task{count, plural, one {} other {s}}
 slackforce.d44c9d7: Compose email
 slackforce.aa27afd: Connect Gmail
 slackforce.39c9a72: Connect Gmail for everyone on your domain. A Google Workspace admin has to approve it, and you can send them a link.
@@ -25510,15 +25672,12 @@ slackforce.cceed25: Contact · New
 slackforce.b0dd615: Contacts
 slackforce.3a9c265: Contacts won’t get invited to your Slack workspace or be notified that they’ve been added to your list.
 slackforce.2e02623: Continue
-slackforce.959a0cf: Continue to setup
 slackforce.bc0deaf: Contract review
 slackforce.ebde28c: Convert Lead
 slackforce.ed70e7e: Convert lead to opportunity
-slackforce.a9e96af: Convert to new opportunity
 slackforce.55b2a52: Convert {lead}
 slackforce.7443337: Convert {lead} to {opportunity}
 slackforce.2f84eea: Copy link
-slackforce.4f746b2: Could not load your tasks.
 slackforce.9255fba: Couldn’t connect to Salesforce
 slackforce.c146bb7: Couldn’t create a new account record
 slackforce.bbeaad6: Couldn’t create a new contact record
@@ -25538,7 +25697,6 @@ slackforce.ee30d74: Couldn’t load files
 slackforce.1f8665c: Couldn’t load files from Salesforce. <RetryLink>Retry</RetryLink>
 slackforce.4b9da08: Couldn’t load more. <TryAgainLink>Try again</TryAgainLink>
 slackforce.730de4f: Couldn’t load objects.
-slackforce.870d1ee: Couldn’t load paused workflows
 slackforce.84cafa9: Couldn’t load preview
 slackforce.749b73f: Couldn’t load records.
 slackforce.1dabd38: Couldn’t load related fields.
@@ -25549,7 +25707,6 @@ slackforce.f5ed2fb: Couldn’t mark task complete. Try again.
 slackforce.8c15a6e: Couldn’t mark {title} as done. Try again.
 slackforce.948f5c4: Couldn’t mark {title} as incomplete. Try again.
 slackforce.3f4bfac: Couldn’t reopen task. Try again.
-slackforce.afa3e69: Couldn’t update this workflow. Try again later.
 slackforce.dabdf3b: Create a channel for one of my records and link it to the record. Ask me which record.
 slackforce.21648bb: Create a channel for {record} and link it to the record.
 slackforce.57fefb4: Create a {slackSurface} of my current pipeline
@@ -25689,8 +25846,11 @@ slackforce.be6e1f9: Gmail is connected for your team. Turn on email logging to s
 slackforce.5b8027f: Got it
 slackforce.0aeb051: Great! I’m going to look for recent conversations, messages, or events related to sales. I’ll use what I find to add records to the Sales Tracker.
 slackforce.ebb7e14: Group name
+slackforce.c483efe: Help me add new leads and opportunities to my pipeline.
 slackforce.d9e0fd8: Help me import records into my Sales Tracker using the {skillName} skill
+slackforce.bb1ed55: Help me prepare for an upcoming customer meeting using the {skillName}.
 slackforce.cda38a2: Help me prepare for my next customer meeting using the {skillName}.
+slackforce.eb45380: Help me update a customer’s details in Salesforce.
 slackforce.e8188bd: Help me update a record in Salesforce.
 slackforce.1238dad: Help me update a record. Ask me which one and what changed.
 slackforce.90f4f06: Help me update {record}. Ask me what changed.
@@ -25747,7 +25907,6 @@ slackforce.dfe60ca: Load more
 slackforce.d98cd74: Loading more activity
 slackforce.feb9b06: Loading more files
 slackforce.e396956: Loading record…
-slackforce.1ad7977: Loading workflows
 slackforce.33ce417: Loading…
 slackforce.1811461: Log emails with your contacts and leads, for you or your whole team.
 slackforce.59bdb25: Log emails with your contacts and leads.
@@ -25773,9 +25932,9 @@ slackforce.e431301: More actions for “{update}”
 slackforce.86c0a35: More options
 slackforce.260ff8a: Move down
 slackforce.795434c: Move failed
+slackforce.aa97b37: Move stage {position} up
 slackforce.b4f57cd: Move up
 slackforce.ed9225a: Name a company. I’ll write you a one-page brief.
-slackforce.f4371ef: Name of stage {position}
 slackforce.3a7087e: Negotiate
 slackforce.6403f2b: New
 slackforce.1d19564: New Account
@@ -25797,7 +25956,6 @@ slackforce.ea33854: No filters available
 slackforce.58348de: No matching updates from past 30 days
 slackforce.78996e5: No sales-related conversations found.
 slackforce.fac5d99: No suggestions found in Slack
-slackforce.89a950f: No workflows yet
 slackforce.b1e5359: Not Now
 slackforce.98aa8fe: Nothing to show for these filters.
 slackforce.f0217a3: Notify the new owner
@@ -25810,6 +25968,8 @@ slackforce.8ffd960: Older than {count} days
 slackforce.3f3c7e0: Onboarding options
 slackforce.9f51bbc: Once imported, contacts will be stored in Salesforce.
 slackforce.405bf70: One or more files could not be uploaded. You can attach up to {maxEmailAttachments} files per email.
+slackforce.4af2659: One or more workflows failed to load, this list may be incomplete
+slackforce.6c10ebe: One or more workflows failed to save, please try again later
 slackforce.8f7b174: Only for you. Nothing is sent later.
 slackforce.89f228b: Only some people in {org} can open this list view.
 slackforce.1eea181: Only you can open this list view.
@@ -25851,8 +26011,6 @@ slackforce.8c85c11: PDFs
 slackforce.6e1e7bc: Past Activity
 slackforce.3e77087: Pause this workflow
 slackforce.c7dfb6f: Paused
-slackforce.03d7a68: Paused this workflow for you.
-slackforce.a28d3eb: Paused workflows
 slackforce.5c57aa8: People you might know
 slackforce.32b1d5a: Pipeline
 slackforce.b08805c: Pipeline report
@@ -25908,12 +26066,12 @@ slackforce.83aebcc: Reload data
 slackforce.e548910: Reload files
 slackforce.1ee9319: Reloading activity
 slackforce.020ef6a: Reloading files
-slackforce.c331654: Removed:
 slackforce.3168529: Rename how CRM objects appear across Slack. Applies to your default language only.
 slackforce.d630b87: Replace your opportunity stages?
 slackforce.adf40b2: Replace your {opportunity} stages?
 slackforce.51a1ecd: Reply to Email
 slackforce.59d488d: Research a customer
+slackforce.1e553bc: Research a customer using the {skillName}.
 slackforce.e2bf920: Research leads, accounts and more
 slackforce.8982bc5: Research my lead {lead} and draft my first message to them.
 slackforce.d7d00af: Research my leads and opportunities using the {skillName}.
@@ -25923,15 +26081,11 @@ slackforce.7efcf1d: Research {name} and draft my first message to them.
 slackforce.434c698: Research {recordName} in Slack
 slackforce.44c57ab: Reset
 slackforce.ae256b1: Resume this workflow
-slackforce.07ca91b: Resumed this workflow
 slackforce.9f5cd8a: Retry
 slackforce.7e09bc0: Review your current pipeline
 slackforce.d663461: Run a pipeline update.
 slackforce.8fdb33b: Sales Hub
-slackforce.fcc9a72: Sales Hub is no longer available. The Salesforce org was disconnected.
 slackforce.9762a89: Sales Tracker
-slackforce.513cb1a: Sales Tracker is no longer available. The Salesforce org was disconnected.
-slackforce.c7e4eca: Sales Tracker updated
 slackforce.0c4464d: Sales stages
 slackforce.9fc4092: Sales tracker setup ready. Press continue to proceed.
 slackforce.5f4b3e9: Salesforce
@@ -25991,12 +26145,10 @@ slackforce.e0a318f: Share record
 slackforce.15188b0: Share the Sales Tracker with teammates to give them access to customer management.
 slackforce.50a279d: Show all
 slackforce.07b8728: Show all open tasks
-slackforce.922ab0b: Show completed tasks
 slackforce.d94dfbe: Show fewer
 slackforce.84b8a08: Show fewer details
 slackforce.6d79faa: Show more details
 slackforce.fb18328: Show past events
-slackforce.ee611fd: Show recently completed tasks
 slackforce.f51980f: Show up prepared to every meeting
 slackforce.45eb3ac: Showing updates from past 30 days
 slackforce.ada2e9e: Sign in
@@ -26018,7 +26170,6 @@ slackforce.31881a0: Slackbot is AI and can make mistakes.
 slackforce.0e766c5: Slackbot will search in Slack and connected accounts for people and companies that might have been mentioned in a sales context. It will create new leads or opportunities based on that info.
 slackforce.a6b22ec: Slackbot will search in Slack and connected accounts for people and companies that might have been mentioned in a sales context. It will create new {lead} or {opportunity} records based on that info.
 slackforce.ee37909: Slackbot’s message
-slackforce.23a8ef9: Some of your changes were not applied. Try again in a few minutes.
 slackforce.e8b0dc6: Some types of records can’t be viewed in Slack. To see this list, open it in Salesforce.
 slackforce.8d886c0: Something went wrong
 slackforce.bc8bb4b: Something went wrong drafting the email
@@ -26034,8 +26185,6 @@ slackforce.e1f3547: Sort editor
 slackforce.e8a0fe9: Spreadsheets
 slackforce.9e0f704: Stage moved to position {position} of {total}
 slackforce.69452d8: Stage removed
-slackforce.a2a4d7a: Stage rename saved, but some opportunities didn’t update automatically
-slackforce.4a9c391: Stage rename saved, but some {opportunities} didn’t update automatically
 slackforce.d0a7ce8: Stages picked for your type of business
 slackforce.2dfa660: Standard
 slackforce.952f375: Start
@@ -26080,12 +26229,12 @@ slackforce.4e64bfa: The request timed out. You can compose the email manually.
 slackforce.6b18b88: The specified Salesforce org doesn’t exist
 slackforce.438a121: The stages most sales teams start with
 slackforce.076b46c: The stages your team uses now
+slackforce.d3200ef: There are no workflows configured for this channel
 slackforce.690377a: There was a problem loading all recent updates. <ReloadLink>Reload</ReloadLink>
-slackforce.5be4f97: There was a problem saving all of your changes
-slackforce.79b0a1a: There was a problem saving your changes
 slackforce.b64b877: There was a problem searching for sales records. Give it another try.
 slackforce.ead6c01: There was a problem setting up customer management. Please contact your admin for help.
 slackforce.de77e3f: There’s no activity to show yet.
+slackforce.b2529c2: These workflows post updates about this channel’s Salesforce record.
 slackforce.a60d9c9: Thinking…
 slackforce.7e57338: This field has formatting that can’t be saved here. Edit it in Salesforce instead.
 slackforce.e3e503e: This file cannot be previewed.
@@ -26106,6 +26255,7 @@ slackforce.51b173a: To stay within the limit for stages, these stages will be re
 slackforce.4faa886: To stay within the limit for stages, these stages will be renamed and keep their {opportunities}:
 slackforce.7e7fbc8: To:
 slackforce.01d44a1: Today’s agenda
+slackforce.eb05f65: Toggle {workflowTitle} notifications
 slackforce.f520bc9: Top of mind
 slackforce.ab7d7d7: Track the follow-ups, next steps and tasks that need doing to move your sales cycle forward.
 slackforce.7940363: Track your customer accounts together
@@ -26131,7 +26281,6 @@ slackforce.50eac36: Unqualified
 slackforce.efbcfdc: Untitled {object} record
 slackforce.de5c425: Upcoming and Overdue
 slackforce.4301f16: Upcoming and overdue
-slackforce.4d934f9: Upcoming and overdue, {count} task{count, plural, one {} other {s}}
 slackforce.5288a3b: Update a customer’s details
 slackforce.1a45fa7: Update a record
 slackforce.bea7122: Update and research your CRM in the flow of work. <link>Take the tour</link>
@@ -26146,6 +26295,7 @@ slackforce.626d759: Update the {opportunity} record from {meeting}
 slackforce.5932090: Update {recordName} information
 slackforce.91f1e41: Update {recordName}'s information
 slackforce.2cfbb3d: Update {record}
+slackforce.c170aa3: Updated {time}
 slackforce.3ee96d8: Upgrade to manage sales in Slack
 slackforce.29d5c83: Upgrade to view this Salesforce List
 slackforce.09cc3f1: Upload attachment
@@ -26193,17 +26343,15 @@ slackforce.1afe52c: Who they are, recent activity, and where the {opportunity} r
 slackforce.3a7becf: Work with Slackbot
 slackforce.968769f: Work with Slackbot, {title}
 slackforce.dd10738: Work your records with Slackbot
-slackforce.46eb24f: Workflows will appear here when they are paused.
+slackforce.7383ba8: Workflows with Salesforce Data
 slackforce.ffc8d10: Working on it…
 slackforce.b60c9ad: Write me a one-page brief on a company I’m meeting with. Ask me which company.
 slackforce.107ebe1: Write your own prompt
 slackforce.905cb32: You
 slackforce.6325945: You can refresh and try again in a few minutes.
-slackforce.48f2492: You have no tasks.
 slackforce.96f560d: You have unsaved changes. Close without saving?
 slackforce.b019003: You moved a record to a new stage. I’ll lay out the next two or three moves to keep it going.
 slackforce.2707a4c: You moved {record} to {stage}. I’ll lay out the next two or three moves to keep it going.
-slackforce.250a696: You won’t get messages from these workflows. Messages you miss won’t be sent later.
 slackforce.df6a78e: Your AI sales agent
 slackforce.d2fecb4: Your CSV file is ready for import
 slackforce.c0e01b1: Your Sales Hub is ready to go.
@@ -26249,7 +26397,6 @@ slackforce.50c8361: {attachmentCount, plural, =1 {# file} other {# files}}
 slackforce.324794f: {attachmentCount, plural, =1 {Toggle file} other {Toggle # files}}
 slackforce.be2b7ea: {contacts} won’t get invited to your Slack workspace or be notified that they’ve been added to your list.
 slackforce.6a1e97c: {count, plural, =1 {# suggestion} other {# suggestions}}
-slackforce.e847f8a: {count} task{count, plural, one {} other {s}}
 slackforce.30eade9: {currentStep} of {totalSteps}
 slackforce.8e101a3: {filterCount} applied
 slackforce.3986905: {from} → {to}
@@ -26566,14 +26713,11 @@ solutions_onboarding.130aed7: Add project brief
 solutions_onboarding.9871aa9: Add project details here
 solutions_onboarding.5cc5173: Add project tasks here
 solutions_onboarding.072b88b: Add project tracker
-solutions_onboarding.c9f9d14: Add tasks associated with your project to this tracker and give them a status, assignee and more.<br></br><br></br>Bookmarks like this one can be seen by everyone in the channel.
-solutions_onboarding.a0e41f2: Add to this template so teammates can get up to speed on the project.<br></br><br></br>Bookmarks like this one can be seen by everyone in the channel.
 solutions_onboarding.a2bb4ae: Add your whole team
 solutions_onboarding.6e6ddae: Avatars of various people
 solutions_onboarding.44b972e: Canvas template
 solutions_onboarding.23b1960: Edit List
 solutions_onboarding.9e5b0cb: Everyone in the channel will be able to see this list, so it’s a great place for shared tasks or priorities.
-solutions_onboarding.8601df7: Fill out your project brief
 solutions_onboarding.8b31fa3: Host weekly syncs
 solutions_onboarding.d0429b3: Huddle in Slack
 solutions_onboarding.1581ff3: Huddles are the quickest way to meet with your team. Start a voice or video huddle from any conversation
@@ -26587,7 +26731,6 @@ solutions_onboarding.55c0cd1: Once you feel comfortable with the channel’s set
 solutions_onboarding.3c8e2af: Project Tracker
 solutions_onboarding.4d89a20: Project tracker
 solutions_onboarding.5e5c0f9: Ready to invite the team?
-solutions_onboarding.e7246e3: Set up your new project tracker
 solutions_onboarding.7f46721: Start Editing
 solutions_onboarding.f2e492f: Talk it out in a huddle
 solutions_onboarding.9ec7e4c: This canvas is visible to everyone in the channel, so you’ll want to tailor the content to fit your team’s needs.
@@ -27039,8 +27182,8 @@ surface-tab.dc87d17: You can’t add more comments to this dashboard.
 surface-tab.156c663: You can’t add more comments to this report.
 surface-tab.5ff5cd7: Your admins haven’t turned on Slackbot’s AI for you, so write this message yourself.
 surface-tab.a78b438: Your admins haven’t turned on Slackbot’s AI for you, so write this to-do yourself.
-surface-tab.cfe2c16: You’ve reached your comment limit for this dashboard.
-surface-tab.6eb5373: You’ve reached your comment limit for this report.
+surface-tab.ee323ed: You’ve reached your comment limit for this dashboard. You can still reply to existing comments.
+surface-tab.0576fab: You’ve reached your comment limit for this report. You can still reply to existing comments.
 surface-tab.522c3ee: {count, plural, =0 {No replies yet} =1 {# reply} other {# replies}}
 surface-tab.8edf62c: {count, plural, =1 {# source} other {# sources}}
 surface-tab.27a52a8: {failed} of {total} data sources didn’t refresh.
@@ -27057,11 +27200,9 @@ tabbed-channel.87c639d: Add List
 tabbed-channel.26bba8c: Add Source
 tabbed-channel.13d8a22: Add Tab
 tabbed-channel.e97f15f: Add a bookmark
-tabbed-channel.f3631c2: Add a dashboard or surface
 tabbed-channel.56e6692: Add a link
 tabbed-channel.ad3dc64: Add a resource
 tabbed-channel.c7f902b: Add a tab
-tabbed-channel.3a132bd: Add and Edit Channel Tabs
 tabbed-channel.ea13c55: Add existing canvas
 tabbed-channel.dcf76ac: Add file as a tab?
 tabbed-channel.57517bd: Add file or link to folder
@@ -27075,8 +27216,8 @@ tabbed-channel.bfad960: Add to folder
 tabbed-channel.03c8413: Add to saved
 tabbed-channel.140b367: Add to-do
 tabbed-channel.d4bf886: Add trusted sources for the agent
+tabbed-channel.536f339: Add workflow
 tabbed-channel.3eebc28: Added {fileName} to folder <link>{folderName}</link>
-tabbed-channel.6c62409: Added {itemName} to <link>{folderName}</link>
 tabbed-channel.ffb2e62: Adding…
 tabbed-channel.578e4b2: Additional access needed
 tabbed-channel.d08f055: Agent Sessions
@@ -27094,7 +27235,6 @@ tabbed-channel.e7ebd04: Both you and {member} will have access to what you add h
 tabbed-channel.77dfd21: Cancel
 tabbed-channel.3de65b9: Cannot add tab.
 tabbed-channel.a3f80b8: Canvas
-tabbed-channel.73efb32: Canvas or list
 tabbed-channel.873f93d: Canvas results
 tabbed-channel.48b8b99: Can’t add this file
 tabbed-channel.1a92327: Can’t add this skill as a tab
@@ -27110,33 +27250,26 @@ tabbed-channel.2f84eea: Copy link
 tabbed-channel.55acc83: Create New Canvas
 tabbed-channel.785f99c: Create New List
 tabbed-channel.7582cb7: Create a folder
-tabbed-channel.4a130f7: Customize resources
 tabbed-channel.ad28fd6: Customize tabs
 tabbed-channel.5ee4664: Delete folder
 tabbed-channel.9438458: Delete link
 tabbed-channel.dc3decb: Details
 tabbed-channel.df0e254: Discover new skills for Slackbot here
 tabbed-channel.70afe9e: Dismiss
-tabbed-channel.93961e2: Do more with Pro
 tabbed-channel.6d8d09f: Draft a meeting agenda
 tabbed-channel.94dbf85: Draft it quick with AI
 tabbed-channel.d9869a5: Draft meeting agenda for {channelName}
-tabbed-channel.f4fbaf1: Drag files, canvases, and lists in here too!
 tabbed-channel.5f9de18: Drag or add files, lists, and canvases to keep things organized.
-tabbed-channel.c09068e: Easily find your team’s important files and links
 tabbed-channel.efe0dfb: Easily find your team’s important links
 tabbed-channel.ae7b279: Edit link
-tabbed-channel.bc6aa15: Edit resources
-tabbed-channel.86170c7: Edit tabs
-tabbed-channel.e376342: Email import
 tabbed-channel.4735583: Emails
 tabbed-channel.3aac306: Everyone in the channel will be able to view <b>{fileTitle}</b> once it’s added as a tab.
 tabbed-channel.d24eef8: Everyone in the channel will be able to view this file once it’s added as a tab.
 tabbed-channel.092f9a4: Everyone in this direct message will have access to what you add here.
 tabbed-channel.ffcfa07: Everyone in {channelName} can see them. Drag or add files, lists, and canvases to keep things organized.
 tabbed-channel.3d95fd5: Everyone in {channelName} will have access to what you add here.
-tabbed-channel.4e2e8dd: Explore more templates
 tabbed-channel.a434094: FAQ about {channelName}
+tabbed-channel.ad565d9: Feature
 tabbed-channel.53bfc3f: Feature workflow
 tabbed-channel.2c3cafa: File
 tabbed-channel.3e04874: File results
@@ -27187,7 +27320,6 @@ tabbed-channel.a711999: New folder
 tabbed-channel.17b2b83: New task
 tabbed-channel.d607caf: New workflow
 tabbed-channel.d044282: Newest
-tabbed-channel.364a0d5: No dashboards or surfaces have been shared in this channel yet.
 tabbed-channel.3ead2a2: No files or links found for this channel
 tabbed-channel.c023ca6: No folders available
 tabbed-channel.7297326: No huddles
@@ -27196,7 +27328,6 @@ tabbed-channel.27a7843: No media results for "{query}" in this channel
 tabbed-channel.b993b0c: No results
 tabbed-channel.b398045: No results for "{query}" in this channel.
 tabbed-channel.1562a21: No tasks yet
-tabbed-channel.89a950f: No workflows yet
 tabbed-channel.e892255: Nothing here yet
 tabbed-channel.9ce3bd4: OK
 tabbed-channel.c47bb88: Oldest
@@ -27204,8 +27335,6 @@ tabbed-channel.b8b6ee1: Only certain people can use this workflow
 tabbed-channel.71bf47a: Open in new tab
 tabbed-channel.a75732d: Open in new window
 tabbed-channel.03a322d: Open in split view
-tabbed-channel.1353f02: Organize files
-tabbed-channel.f2de6d0: Organize files in this channel
 tabbed-channel.dc9d458: Paid
 tabbed-channel.b1aa0ef: Pin messages your team likes to have on hand — helpful or humorous.
 tabbed-channel.76859a9: Pins
@@ -27274,10 +27403,7 @@ tabbed-channel.9e95584: This list can’t be shared in Slack Connect because of 
 tabbed-channel.bb12e8a: Threads
 tabbed-channel.78437fe: To add this file as a tab, you’ll need to connect to {appName}.
 tabbed-channel.82f4718: To add this file as a tab, you’ll need to request access to view it.
-tabbed-channel.21b6c6e: Track projects or gather feedback
-tabbed-channel.9c80ad7: Try a template
 tabbed-channel.042c862: Try again
-tabbed-channel.187d67d: Unable to add item to folder
 tabbed-channel.eb5aa0a: Unset as default for huddle notes?
 tabbed-channel.bcf09d4: Unsetting the huddle notes canvas will remove it as the default canvas for the current huddle. Are you sure you want to unset it now?
 tabbed-channel.621521f: Untitled
@@ -27298,18 +27424,13 @@ tabbed-channel.07eaded: When you share a surface here, anyone in {channel} can a
 tabbed-channel.d7a4841: Workflow
 tabbed-channel.825ce9e: Workflows
 tabbed-channel.795256e: Workflows & tasks
-tabbed-channel.0d7af6d: Write and organize content
 tabbed-channel.107ebe1: Write your own prompt
 tabbed-channel.f34d6d5: You don’t have permission to upload files to this channel.
 tabbed-channel.ac0cc10: Your admins have disabled file upload in this Slack Connect conversation.
 tabbed-channel.12706a4: Your admins turned off external sharing so only people from {currentTeam} will be able to open it.
 tabbed-channel.f73a684: {actionLabel} (opens in new window)
-tabbed-channel.0caed8e: {channelName} views
 tabbed-channel.75e6a6b: {count, plural, =1 {# item} other {# items}}
 tabbed-channel.b8baf35: {count, plural, =1 {#+ item} other {#+ items}}
-tabbed-channel.2f5b60f: {count} dashboards or surfaces available
-tabbed-channel.c7c59db: {folderName} already includes this link
-tabbed-channel.82a8858: {folderName} already includes {itemName}
 tabbed-channel.860187e: {recordLabel} details
 tabcomplete.37a0949: <strong>esc</strong> to dismiss
 tabcomplete.54ca21b: AI use is restricted in this channel
@@ -27889,14 +28010,9 @@ timeline_condensed.b6bd42e: In progress
 timeline_condensed.018514a: Timeline
 timeline_condensed.87fa9b7: View sources
 toast.bbfa773: Close
-today.aab633d:  Use the Meeting Prep skill.
 today.854783f: <strong>Missing out on something?</strong> Ask Slackbot to edit your daily briefing.
-today.2bb0a96: A new thread will be started
 today.7cc1d08: A peek at your day
-today.e4b9b2b: AI suggested
 today.a14a086: AI suggested to-dos are paused.
-today.c83b622: Access Today Tab
-today.8bf44e3: Action items tabs
 today.028ec04: Add Huddle
 today.d8de514: Add huddle to talk with your team right in Slack
 today.243c942: Add messages or write your own to-dos, and get the satisfaction of checking them off your list. Saved is now a separate spot to store things for reference.
@@ -27907,44 +28023,28 @@ today.9c3c6d3: Agenda menu
 today.64acf7e: Agents
 today.1145743: All day
 today.30695df: All done with action items.
-today.f36c63f: All-day meetings: {eventNames}
 today.d9a3685: Apps
 today.310efbc: Ask Slackbot
 today.b52b36b: Back
 today.be7e10d: Bad
 today.f03b60f: Beta
-today.37c5571: Bringing it all together…
 today.adab509: Calendar
 today.3b97c0a: Calendar access request failed. Try again.
 today.f0f556a: Calendar event
-today.3346f19: Calendar events
 today.77dfd21: Cancel
 today.a3f80b8: Canvas
-today.92132e5: Card actions
 today.a3eea0c: Caught up on important unreads.
-today.ba32e7e: Change your preferences
 today.18e03e2: Channels
-today.46b9e28: Clear focus area
-today.a5f8346: Clear read messages
 today.3747707: Clear to-do
 today.bbfa773: Close
-today.0d2f6ca: Connect Google Mail
-today.4d0a47d: Connect Microsoft Teams
 today.5bd3ff1: Connect Outlook
-today.1658096: Connect email and chat apps
-today.14cad96: Connect email provider
-today.71e0282: Connect your email to get daily highlights of what matters most — right here in Slack.
 today.165cef1: Conversation highlights keep you in the loop
 today.8dc7b2b: Daily briefing
 today.dc3decb: Details
 today.e7596a0: Direct messages
 today.e9b450d: Done
-today.89fda33: Don’t forget to drink water
 today.d9ca16c: Don’t want to see Today? Turn it off in <a>preferences</a>.
-today.b3cdf8e: Don’t want to see Today? {settings}.
-today.c0447f3: Edit Today Daily Briefing
 today.84add5b: Email
-today.e55307a: Email or chat highlight
 today.7f2f6a1: Error
 today.c250d77: Event Details
 today.6cc7b0b: Event guest
@@ -27953,30 +28053,11 @@ today.3c96bca: Explore Today
 today.99dbd88: Feedback, friction, we’re here for it all!
 today.2c3cafa: File
 today.953e9de: Find more action items
-today.4a3d415: First tab in navigation bar
-today.dc902e0: Focus areas
-today.3f787ed: Focus areas cleared for the day
-today.13558c7: Focus areas cleared for the day :sunflower:
 today.615e870: Follow up with Slackbot on suggested focus areas
-today.4f888f2: Follow up with Slackbot on these focus areas to help you get your day started.
-today.1043f28: Follow up with Slackbot on these focus areas to help you prep for tomorrow.
-today.32c55a0: Generate Meeting Insights
-today.5feb49d: Generate My Today
-today.f812189: Generate New Focus Areas
-today.05d962c: Generate key takeaways, decisions, and action items from your meeting.
-today.560b38e: Generate tomorrow’s focus areas
 today.65aaf18: Generated on {date} · {time}
-today.6fae76c: Generated today · {time}
-today.1817f17: Generated yesterday · {time}
-today.dd4f8f2: Generating tomorrow’s focus areas
-today.c27fde5: Get Access to Today
-today.ea591b3: Get ahead of tomorrow
 today.a30a142: Get started with Slackbot
-today.305c154: Getting ready to turn meeting stress into meeting success!
-today.4572330: Getting your meeting intel ready…
 today.f16d095: Give Feedback
 today.086158f: Give feedback
-today.f5efeda: Give it a moment and try again.
 today.195fa87: Give me my daily briefing
 today.d0c5eb6: Going
 today.61dedcf: Good
@@ -27987,90 +28068,58 @@ today.c8a4874: Got It
 today.5b8027f: Got it
 today.75b8883: Guests ({numGuests})
 today.abc0ea9: Happening now
-today.5486ee0: Have a wonderful evening
-today.2229236: Having trouble? 
 today.68edd11: Head back to Home
-today.74fcaa1: Hello, {firstName}
 today.3534844: Hello, {firstName}!
-today.1078350: Help me with this item from my daily briefing:
-today.af5c825: Hidden sections
-today.5ee6a11: Hide Page
-today.9c050e1: Hide for Now
 today.8fab06d: Hide past events
-today.642f796: Hide section
 today.1f9c9c4: Highlights
-today.fe69034: Highlights tabs
 today.b3a2913: In {hours}h
 today.ee6dbb8: In {minutes}m
-today.d41b3b0: Initializing Slackbot task
 today.ed58f29: Instructions
-today.a6ec314: It’s a good day for getting things done
 today.e0d7314: Join
 today.ecb6b1b: Join Huddle
 today.6f3b15f: Join Meeting
 today.9c06151: Just you in the huddle
-today.69132e8: Keep it simple, pleasant, and productive
 today.6d0f9ec: Keep track of your to-dos
 today.25b48ac: Last refreshed {timeAgo}
 today.56e2f5d: Later
-today.463ecd6: Later items
-today.aa2540d: Later items pagination
-today.53ee1be: Later.
+today.526cb74: Less
 today.ad4045a: Let your workspace owner know you’d like to use Today in Slack - only they can activate the features.
 today.a1fffaa: List
 today.8709df2: List item
 today.6bd479d: List item saved for later
-today.d4249f0: Load Older Items
 today.2678479: Loading message…
 today.30b528b: Look for it in the More menu.
-today.55e96d2: Manage highlight sources
 today.ab23fbe: Mark All as Read
-today.131099d: Mark All as Unread
 today.c1ee860: Mark as read
 today.5eeffe7: Mark as unread
 today.0c01849: Mark complete
-today.91b11cf: May your day be pleasant and productive
 today.56dd8d0: Maybe
 today.0dc60af: Meeting Notes
-today.f1fc46f: Meetings for today
-today.09ce34a: Meetings for tomorrow
 today.68f4145: Message
 today.b03aafe: Message marked as read.
 today.182348c: Messages and tasks that need your attention.
 today.a1e34f9: More actions
 today.473710d: More details
 today.86c0a35: More options
-today.6ff2ef3: Move section down
-today.0ac7949: Move section up
 today.9841c42: NOW
 today.709a232: Name
-today.332635e: Navigation preferences
 today.bc98198: Next
 today.a8e499b: Next meeting
 today.6f3e6eb: No Thanks
-today.5403d1e: No action items
-today.ca6656b: No highlights
-today.e2ed6a8: No items from the past four days
 today.f759728: No more meetings today
 today.d251650: No response
 today.658e79f: No results found
 today.da2dced: No to-dos at the moment.
 today.c4835c4: Not going
 today.00d18f9: Note: You will not receive a reply. If you need help, please contact our <contact>Support team</contact> or visit our <helpCenter>Help Center</helpCenter>.
-today.9db3afe: Nothing saved for later
 today.e3b8204: Now
 today.b61777d: One quick and easy reference point for your daily to-dos, calendars, summaries of important unreads.
 today.ac64a95: Open in calendar
 today.a75732d: Open in new window
-today.34a80e0: Opens in a new tab
 today.debd172: Organizer
-today.1616798: Past event - {details}
-today.8e87660: Paused sections
 today.7750f15: Please wait before refreshing again
-today.4f89411: Prep for Meeting
 today.5ecde2f: Prep for tomorrow
 today.ec3d9e2: Prep with Slackbot
-today.39f960a: Preparing for agenda greatness :trophy:
 today.886cbff: Priority
 today.9db108b: Privacy Policy
 today.46a252f: RSVP: Maybe
@@ -28078,12 +28127,8 @@ today.1ae63d9: RSVP: No
 today.29eb766: RSVP: No response
 today.720575b: RSVP: Yes
 today.852b438: Read
-today.88757d6: Ready to jump start Today?
 today.56e3bad: Refresh
 today.80983da: Refresh Today
-today.aa48fb1: Refresh highlights
-today.e0ff279: Refreshed less than 30 seconds ago. Wait a moment to refresh again.
-today.fb661a5: Refreshing unread messages…
 today.a2a8a8e: Remind Me Later
 today.25df3f7: Remind me
 today.b87a192: Reminder
@@ -28092,130 +28137,66 @@ today.23a9769: Remove from list
 today.3be626d: Remove to-do
 today.278c3e3: Request Access to Today
 today.4286b31: Request Today Access
-today.43dc47b: Request submitted
-today.a56d5f6: Rummaging through threads…
 today.13c4759: Salesforce task
-today.8adbc14: Save messages, files, and more to come back to them later.
 today.36a33cb: Saved is for everything else
 today.273825b: Saved item
-today.fdd28a2: Section location
-today.31313a4: See {count} more
 today.8fec252: Send to Slackbot
 today.3c4f764: Share your feedback for Today
-today.b6cd5b0: Show Today when you first open Slack
 today.4c852b2: Show less
 today.fb18328: Show past events
-today.16cdf67: Showing items added to Later in your last 4 days or with a reminder.
-today.e354bb9: Showing to-dos from your last 4 days or messages with a reminder.
 today.1e85c1b: Skimming and scanning…
 today.430b38b: Slack
 today.e21da9e: Slack Connect
 today.5bd10f2: Slackbot can help you prep for meetings, too.
 today.31881a0: Slackbot is AI and can make mistakes.
 today.0bf3639: Slackbot skill
-today.5823a63: Slackbot will notify you once your request has been reviewed.
 today.8d886c0: Something went wrong
-today.509425e: Something wonderful is brewing… :coffee:
 today.e61561a: Starred
 today.952f375: Start
 today.87588fb: Start Huddle
 today.db14bf2: Starting {timeAgo}
 today.e835f68: Stay in the loop on important conversations.
-today.45d83d4: Stretch those shoulders and refocus.
 today.2dacf65: Submit
-today.7ae863f: Suggested to-dos
 today.01d94f4: Summaries of your most important unreads.
-today.7fd4415: Summarize my meeting "{meetingTitle}" on {meetingDate} at {meetingTime}.
-today.f5186af: Summarize my meeting "{meetingTitle}".
 today.588c583: Summarize this meeting
-today.d9d623d: Take a breath
-today.f9ebbdc: Take a nice, deep breath.
 today.cf8573b: Tell us how we can improve…
 today.23e7c72: The best memories are sometimes created in the calmest moments
-today.26c5152: The most recent reminders and messages you’ve tagged as a to-do will appear here. The rest you can find in {laterLink}
-today.d3d7b0d: There aren’t enough recent messages to generate focus areas right now. Check back later.
-today.054e6af: This feature is a service that is subject to the Beta Services Terms at {link1} and applicable terms in the {link2}. Use of this beta service is at the Customer’s sole discretion.
 today.d19ceca: Tip
 today.6ce08d6: To-dos
 today.acae6f6: To-dos is the new home for tasks
-today.14ff63b: To-dos pagination
-today.a7c1293: To-dos.
 today.24345a1: Today
-today.b592958: Today is an AI-powered landing page to help you get situated, whether at the start of your day or when you need to refocus.
-today.92fa389: Today is the place to get situated, whether at the start of your day or when you need to refocus.
 today.f9dcbaa: Today view settings
-today.0f9ef81: Today, {count} meeting{count, plural, one {} other {s}}
 today.1948bf2: Tomorrow
-today.5e51077: Tomorrow’s calendar events
 today.cef2fe0: Try Again
 today.042c862: Try again
 today.891333e: Try out a new tab that helps you get oriented and make sure nothing gets overlooked. Features include:
 today.39fc721: Undo
-today.43d8caf: Unpause
 today.a265a75: Unpause AI suggested to-dos
-today.e08a9b8: Unpause Today
-today.7e2f891: Unpause all
-today.49dd672: Unpause focus items
-today.0ba050e: Unpause highlights
-today.0c128d3: Unread items
 today.e6ba0dd: Unreads
-today.f4f014e: Unselect to show
 today.ef8d264: Untitled event
 today.1174433: Untitled meeting
 today.dd81119: Use saved to squirrel away non-urgent items for reference, so your to-do list stays tidy.
-today.c5831fe: Used skill {skillName}
 today.944b88d: VIP
-today.d6d70f4: View Meeting Insights
-today.c6c2199: View Prep
-today.c25085e: View all in Later
-today.6b875fd: View all in To-dos
 today.2669ceb: View reminders and save your own.
 today.39eb5cd: View thread
 today.bca7166: View your calendar events
 today.97c252e: View your other activity
-today.745a2de: We paused Today while you were away, but we’re ready to power back up when you are.
-today.88c7e1a: We paused automatic AI features while you were away.
-today.5de9b8a: Welcome, {firstName}
-today.e9cc6c9: We’re connecting to your calendar. It’ll take a few moments to set things up.
-today.fd91a58: What to focus on today
 today.95dea2f: What’s on your to-do list?
 today.14c0186: Write a new one
-today.b55bdc1: Write a new to-do
 today.da24830: Yesterday
-today.14432ba: Yesterday, {count} meeting{count, plural, one {} other {s}}
-today.9a27ad8: Yesterday’s calendar events
 today.bd6f51f: You and {otherMemberName} are in the huddle
-today.91c6ec9: You have {count, plural, =0 {no agenda items} =1 {# agenda item} other {# agenda items}} left for the day.
 today.b635ba3: You haven’t interacted with them in 14+ days, so we stopped auto-generating them. {unpauseLink}
-today.775b0be: You haven’t used this in 14+ days, so we paused auto-generated AI summaries. {unpauseLink}
-today.b85ded0: You haven’t used this in 14+ days, so we paused auto-generated AI summaries. {unpauseLink} or {hideLink}
-today.78a6434: You might have older saved items.
-today.69f02df: You might have {count} older To-Do{count, plural, one {} other {s}}.
-today.a019661: Your Day
-today.701a1f0: Your agenda is getting its prep game on… :muscle:
 today.4515b6c: Your day
 today.18a5bbb: Your day at a glance
-today.4a776a1: Your email highlights will appear here.
-today.0774e53: Your inbox, summarized
-today.dc07407: You’ll get newly generated ones bright and early tomorrow.
 today.0756b8c: You’ll still be notified in Activity at your requested time.
-today.94d6d19: You’re having a light day today
-today.2cf1751: You’ve hit the max refreshes for the hour
 today.2ffaaa7: You’ve hit the max refreshes for the hour. Try again later.
 today.27e90df: at
-today.2fa09af: hide section
 today.39de297: less than 2 min ago
 today.db3d405: on
 today.371dd62: {accepted} Yes, {declined} No, {maybe} Maybe
-today.292d76d: {calendarEmoji} Get a head start on tomorrow. {generateLink}
 today.e553892: {count, plural, =1 {# other} other {# others}}
 today.5b5e90c: {count, plural, one {# person invited} other {# people invited}}
-today.14a3463: {count} meeting{count, plural, one {} other {s}}
-today.81bce6d: {count} replies
-today.4eee023: {count} reply
 today.bc67a44: {count} selected
-today.c9394f5: {count} {count, plural, =1 {message} other {messages}} cleared
-today.e86bfa8: {displayed}, and {remaining} more
 today.7cd0ac6: {emoji} Action items you might have missed
 today.00a8132: {emoji} Agenda
 today.52f27c3: {emoji} Recent highlights
@@ -28226,14 +28207,7 @@ today.d8f2daa: {otherMemberName} and {numMembersMinusOne, plural, =1 {# other is
 today.c39c537: {otherMemberName} and {numMembersMinusOne} others are invited
 today.fb0e2e9: {otherMemberName} is in the huddle
 today.c83d21b: {otherMemberName} is invited
-today.4a158c7: {readCount} of {totalCount} marked read
-today.5f6bcc7: {readCount} of {totalCount} {totalCount, plural, =1 {message} other {messages}} marked as read
 today.9dabc64: {stepNumber} of {totalStepCount}
-today.8ae2d08: {title}, {provider}
-today.8f92ea7: {totalCount} marked read
-today.8a57e5d: {totalCount} marked unread
-today.2639394: {totalCount} {totalCount, plural, =1 {message} other {messages}} marked as read
-today.fe106c3: {totalCount} {totalCount, plural, =1 {message} other {messages}} unread
 todoapprovals.7b2c7f1: Approve
 todoapprovals.b1dd818: Approve { accessibilityLabel }
 todoapprovals.41b81eb: Approved
@@ -28291,7 +28265,6 @@ tractor_channel_simplification.92cf78f: Add content, invite your team, and conne
 tractor_channel_simplification.b3adfb1: Add from Google Contacts
 tractor_channel_simplification.de2f06e: Bring in the right people
 tractor_channel_simplification.3e04902: Continue your setup
-tractor_channel_simplification.45455fa: Couldn’t continue setup. Please try again.
 tractor_channel_simplification.70afe9e: Dismiss
 tractor_channel_simplification.50e2fdc: Email addresses
 tractor_channel_simplification.b74bdee: Finish
@@ -28303,7 +28276,6 @@ tractor_channel_simplification.c0d25e5: Name this channel
 tractor_channel_simplification.bc98198: Next
 tractor_channel_simplification.42fed29: Review your overview
 tractor_channel_simplification.21d7bda: Send a message to get things going
-tractor_channel_simplification.768555a: Setting up your channel…
 tractor_channel_simplification.3da4745: Skip
 tractor_channel_simplification.b3f610e: Step {currentStep} of {totalSteps}
 tractor_channel_simplification.a509e0b: The people and resources you just added to this channel are right here in a canvas, ready to reference anytime.
@@ -28380,6 +28352,7 @@ trial_expiration_modals.9384db3: Canvases and lists
 trial_expiration_modals.ea96354: Compare Plans
 trial_expiration_modals.4437087: Compare Pro and Business+ Plans
 trial_expiration_modals.a4c41c6: Compare plans
+trial_expiration_modals.a0ccebf: Connect tools to Slack and build no-code automations
 trial_expiration_modals.7d7b835: Custom user groups
 trial_expiration_modals.b368972: Even though your trial has ended, here’s an exclusive offer to sweeten the deal: Take {discountOfferPercent}% off your first {discountDuration, plural, =1 {month} other {# months}} when you upgrade by {discountOfferExpirationDate}. Don’t miss out!
 trial_expiration_modals.08e6324: Get Pro for {discountPercent}% off
@@ -28398,15 +28371,23 @@ trial_expiration_modals.36ef7d2: Limited offer
 trial_expiration_modals.2ff93c6: Limited time offer: Get {discountOfferPercent}% off
 trial_expiration_modals.1235836: Limited time offer: Get {discountOfferPercent}% off Slack Business+
 trial_expiration_modals.9ed5229: Limited time offer: Get {discountOfferPercent}% off Slack Pro
+trial_expiration_modals.2877ba0: Make collaborating with outside partners and clients as fast and simple as working with in-house teams.
 trial_expiration_modals.bc1a262: Make every integration seamless
 trial_expiration_modals.55150af: More app integrations
+trial_expiration_modals.bf0a789: More apps and unlimited workflows
+trial_expiration_modals.d8abd16: More connected apps
 trial_expiration_modals.59b4fda: Offer ends in {daysRemaining, plural, =1 {# day} other {# days}}
 trial_expiration_modals.fedfb03: Offer valid for {daysRemaining, plural, =1 {# day} other {# days}}
 trial_expiration_modals.488c888: Pick up right where you left off
+trial_expiration_modals.b658716: Premium productivity tools and templates
 trial_expiration_modals.513f2b0: Reconnect external channels
+trial_expiration_modals.1a8374b: Schedule meetings, file tickets, track tasks, and more, by bringing tools your team already uses into Slack.
 trial_expiration_modals.6b80dcd: Search and view all of your team’s public messages and files, which are stored indefinitely on a paid plan.
 trial_expiration_modals.c510d6c: See more
+trial_expiration_modals.fe6db45: Share and track work in Slack
+trial_expiration_modals.46c05e3: Share, track and manage work with canvases, lists, workflows and more.
 trial_expiration_modals.c73934a: Slack Connect channels
+trial_expiration_modals.22a9ee1: Talk things out live with audio and video huddles. Share your screen, annotate and enable live captions.
 trial_expiration_modals.df3b6ff: Unlimited message and file history
 trial_expiration_modals.f0b81df: Unlimited message history
 trial_expiration_modals.935af2c: Upgrade Now
@@ -28415,9 +28396,11 @@ trial_expiration_modals.ca71da9: Upgrade now to keep working with {externalOrgNa
 trial_expiration_modals.24de936: Upgrade to Pro
 trial_expiration_modals.05776c3: Upgrade to Reconnect
 trial_expiration_modals.d367aeb: Upgrade to keep your team’s momentum
+trial_expiration_modals.9630412: Voice and video conversations with your team
 trial_expiration_modals.7d52fec: With unlimited message history and AI channel summaries.
 trial_expiration_modals.94fbe99: Work with external partners
 trial_expiration_modals.3a4c24b: Work with people at other organizations
+trial_expiration_modals.213e16e: Work with people from other organizations
 trial_expiration_modals.d0304e7: Your free trial has ended
 trial_expiration_modals.bfa9ccd: Your team is back on the free version of Slack. You can upgrade anytime to access paid features like unlimited message history with AI summaries, Slack Connect channels, unlimited apps and workflows, group huddles with AI, and more.
 trial_expiration_modals.dcd3320: Your trial has ended
@@ -28472,6 +28455,7 @@ trials.9cf188d: Collapse
 trials.ea96354: Compare Plans
 trials.b615390: Compare Plans to See All Features
 trials.4437087: Compare Pro and Business+ Plans
+trials.af2c90f: Comparison of free vs. paid Slack Video for users on free teams
 trials.a126124: Connect with external partners
 trials.1e2c90e: Connect your tools
 trials.2e02623: Continue
@@ -28480,18 +28464,24 @@ trials.5dd081d: Continue with Pro?
 trials.cf3334e: Create channels and direct message with external people.
 trials.70afe9e: Dismiss
 trials.11c2bd2: Dismiss trial countdown
+trials.9398938: Do even more with Slack Pro
 trials.2710146: Do more with Slack Pro
 trials.ae95fd0: During your trial you can use huddles with up to 50 people. <a>Learn more</a>
 trials.b6298ca: Everything in Pro, plus…
 trials.9869e50: Expand
+trials.8cf8623: Explore All Pro Features
 trials.3c40741: Explore Slack Pro
 trials.44e5c34: Explore Your Plan
+trials.cd03d41: Explore all the premium features of our most popular plan, Slack Pro, through {expirationDate}.
 trials.0ecece2: Explore all the premium features of our most popular plan, Slack Pro, through {trialExpirationDate}.
 trials.08ad813: Explore the premium features of our most popular plan for free with a {featureTrialLength} day trial. After that, you’ll be charged <discountedPrice>{formattedPrice}</discountedPrice> <fullPrice>{formattedFullPrice}</fullPrice> {perPersonPerMonth}.
 trials.cb07b6d: Explore the premium features of our most popular plan for free with a {featureTrialLength} day trial. After that, you’ll be charged {formattedPrice} {perPersonPerMonth}.
+trials.75e0687: Explore the premium features of our most popular plan with a free {trialDuration}-day trial. No credit card required.
 trials.b7d2491: Explore your trial
 trials.385e21e: External group conversations
+trials.caef27b: Fetching Trial Status
 trials.84aff68: Find Out More
+trials.adb082f: Get access to the premium features of our most popular plan.
 trials.8107773: Get the premium features of our most popular plan for {formattedPrice} {perPersonPerMonth}
 trials.891d445: Get unlimited apps so your team never misses a beat.
 trials.581dfd5: Get up to speed at lightning speed
@@ -28529,6 +28519,7 @@ trials.6c155f6: Show all trial tasks
 trials.7884d02: Show fewer trial tasks
 trials.a018d39: Slackbot (personal AI companion)
 trials.22c637a: Start Free Trial
+trials.965e551: Start Pro Trial
 trials.3ac55f7: Start your to-do list
 trials.bbe0a50: Ta-da! Your team’s on a free trial
 trials.0164e8a: This feature is unlimited with a free trial, {trialLength}-day trial
@@ -28565,10 +28556,13 @@ trials.403110b: {daysRemaining, plural, =0 {Ends today} =1 {Ends in # day} other
 trials.913f5ce: {daysRemaining, plural, =0 {Your trial ends today} =1 {Your trial ends in # day} other {Your trial ends in # days}}
 trials.675005c: {daysRemaining, plural, =1 {# day} other {# days}} left
 trials.ddb5bbd: {taskTitle}, done
+trials.f62c354: {teamName} is on a free trial :tada:
 trials.e29072a: {teamName} is on a free trial 🎉
 trials_highlight_paid_features.c86e8cd: <strong>Huddles with more than two people are a paid feature,</strong> available with your free trial through {trialExpirationDate}.
 trials_highlight_paid_features.f3a94e8: <strong>It’s the last day</strong> of your Pro trial. Once your trial ends, {appCount, plural, =0 {unlimited apps} =1 {<strong># app</strong>} other {<strong># apps</strong>}} and access to AI apps will be removed.
 trials_highlight_paid_features.b377410: <strong>It’s the last day</strong> of your trial. Once your trial ends, {appCount, plural, =0 {unlimited apps} =1 {<strong># app</strong>} other {<strong># apps</strong>}} and access to AI apps will be removed.
+trials_highlight_paid_features.3b25068: <strong>On your Pro trial, you can view messages and files from the past year</strong><br></br>Messages and files are permanently deleted after one year while on the free version of Slack. Get unlimited message and file storage by upgrading to Pro. <b><learnMoreLink>Learn more</learnMoreLink></b>
+trials_highlight_paid_features.6e6e0c3: <strong>On your trial, you can view messages and files from the past year</strong><br></br>Messages and files are permanently deleted after one year while on the free version of Slack. Get unlimited message and file storage by upgrading your plan. <b><learnMoreLink>Learn more</learnMoreLink></b>
 trials_highlight_paid_features.853106d: <strong>Want to host larger meetings?</strong> With Slack Pro, you can invite the whole team to huddle, plus AI can take notes.
 trials_highlight_paid_features.e77d20b: <strong>{appsCount} of {maxAppsCount} apps used.</strong> Unlock unlimited apps when you upgrade to a paid plan. <upgradeLink>{buttonText}</upgradeLink>
 trials_highlight_paid_features.745316d: <strong>{daysRemaining, plural, =0 {It’s the last day} =1 {It’s the last day} other {# days left}}</strong> of your Business+ trial. Once your trial ends, huddles will be limited to two participants, and AI notes will no longer be available.
@@ -28579,10 +28573,14 @@ trials_highlight_paid_features.1ae8568: <strong>{daysRemaining, plural, =1 {# da
 trials_highlight_paid_features.65f9bb8: <strong>{daysRemaining, plural, =1 {# day} other {# days}} left</strong> of your Pro trial. Once your trial ends, you’ll no longer be able to create and publish workflows. <upgradeLink>Upgrade now</upgradeLink>
 trials_highlight_paid_features.7cd47f5: <strong>{numDays, plural, =1 {# day} other {# days}} left</strong> of your Pro trial. Once your trial ends, {appCount, plural, =0 {unlimited apps} =1 {<strong># app</strong>} other {<strong># apps</strong>}} and access to AI apps will be removed.
 trials_highlight_paid_features.3622a87: <strong>{numDays, plural, =1 {# day} other {# days}} left</strong> of your trial. Once your trial ends, {appCount, plural, =0 {unlimited apps} =1 {<strong># app</strong>} other {<strong># apps</strong>}} and access to AI apps will be removed.
+trials_highlight_paid_features.66dd88a: <strong>{teamName} is on a free trial</strong>, with access to all Slack Pro features through {trialExpirationDate}.
 trials_highlight_paid_features.02e0ad9: AI summaries is a paid feature, available with your free trial through <strong>{trialExpirationDate}</strong>.
 trials_highlight_paid_features.1406108: Adding unlimited apps, including AI apps, is a paid feature available with your free trial through <strong>{trialExpirationDate}</strong>.
+trials_highlight_paid_features.1fa8109: As part of your free trial, you can now access all of your message and file history. <learnMoreLink>Learn more</learnMoreLink>
+trials_highlight_paid_features.167092d: As part of your free trial, you can now search all of your messages and files, no matter how long ago they were shared. <learnMoreLink>Learn more</learnMoreLink>
 trials_highlight_paid_features.bbfa773: Close
 trials_highlight_paid_features.ea96354: Compare Plans
+trials_highlight_paid_features.bab2d26: Create Canvas
 trials_highlight_paid_features.70afe9e: Dismiss
 trials_highlight_paid_features.42421ff: Every message, from the very beginning
 trials_highlight_paid_features.8365e6a: Explain my upgrade options
@@ -28641,6 +28639,7 @@ trials_highlight_paid_features.8aa09ea: Want to summarize the messages you misse
 trials_highlight_paid_features.0342a8b: With Business+, everyone can get daily AI summaries of any conversation they’d like.
 trials_highlight_paid_features.3d52a7f: With Business+, everyone can get daily AI summaries of any conversation they’d like. Try it with a {trialDurationInDays} day trial.
 trials_highlight_paid_features.520ab7c: With Slack’s Pro plan, you can use AI to summarize all the unread messages in this channel.
+trials_highlight_paid_features.dd3d4c1: With canvases, you can:
 trials_highlight_paid_features.cf0add4: You can see all of this conversation’s history
 trials_highlight_paid_features.5a510db: You can see all of {channelName}’s history
 trials_highlight_paid_features.23d62f7: Your team has reached the limit of {maxAppsCount} apps. <upgradeLink>{buttonText}</upgradeLink>
@@ -28680,22 +28679,15 @@ unfurl_skeletons.8ee3790: {title}, {url}, loading link preview for {domain}
 unfurled_joiners.b98795a: View profile
 unified-file-picker.4d04eec: Account connected
 unified-file-picker.a603825: Add Workspace
-unified-file-picker.5be237f: Add Workspace (opens in new window)
-unified-file-picker.f47db3a: Add {provider_name} to this workspace
 unified-file-picker.578e4b2: Additional access needed
-unified-file-picker.9add0d0: Ask an admin to install {provider_name} in <strong>{workspace_name}</strong> before you add this file as a tab.
-unified-file-picker.3ac49e2: Ask an admin to install {provider_name} in this workspace before you add this file as a tab.
 unified-file-picker.77dfd21: Cancel
-unified-file-picker.e6a1ed9: Check Again
-unified-file-picker.c1b05ec: Check {provider_name}
 unified-file-picker.b65463c: Connect
 unified-file-picker.73197b9: Connect (opens in new window)
-unified-file-picker.5e9523b: Install {provider_name}
-unified-file-picker.a4fca0f: Install {provider_name} in <strong>{workspace_name}</strong> before you add this file as a tab.
-unified-file-picker.e48c661: Install {provider_name} in this workspace before you add this file as a tab.
 unified-file-picker.9ce3bd4: OK
-unified-file-picker.ba447fe: We couldn’t check whether this workspace is ready. Try again.
-unified-file-picker.b56e78c: {provider_name} needs to be installed
+unified-file-picker.19a5b7f: To add this file as a tab, you’ll need to connect to {provider_name} again to enable file previews.
+unified-file-picker.a09a600: To add this file to a folder, you’ll need to connect to {provider_name} again.
+unified-file-picker.38d0e27: To add this file, you’ll need to connect to {provider_name} again.
+unified-file-picker.d141e78: {provider_name} has been successfully connected.
 unified_directory_view.18e03e2: Channels
 unified_directory_view.1029544: Directories
 unified_directory_view.8d10c69: External
@@ -28705,6 +28697,9 @@ unified_directory_view.b37554f: People
 unified_directory_view.2b51ffe: Unified Directory Tabs
 unified_directory_view.3056b10: User Groups
 unread.a863c67: Loading messages…
+unread.36e72fb: Marked all unread messages and notifications as read.
+unread.31953db: Marked {numChannels, plural, =1 {# channel} other {# channels}} as read.
+unread.804a1c7: Marked {numChannels, plural, =1 {# conversation} other {# conversations}} as read.
 unread.c636c58: Still loading… sorry for the long wait!
 unread.39fc721: Undo
 upgrades_kit.70afe9e: Dismiss
@@ -29511,6 +29506,14 @@ workflow-permissions.2d55045: You must select users, channels, or workspaces
 workflow_access.61cc55a: Add
 workflow_access.1c83180: Add workflow to channel
 workflow_access.77dfd21: Cancel
+workflow_access.c1dc7f5: Channel navigation bar showing tabs for Messages, Canvas, and Workflows in Slack, with the Workflows tab selected.
+workflow_access.d360858: Channel select
+workflow_access.fdbc741: Feature this workflow in channel
+workflow_access.797579a: Select channel
+workflow_access.9bc794a: The workflow could not be added to this channel
+workflow_access.42a7265: This adds it as a button to the message composer
+workflow_access.c578400: This will add the workflow to the channel’s workflows tab
+workflow_access.165ef62: {workflowName} was added to this channel
 workflow_builder.4f41336:  and 
 workflow_builder.0e37539: "Only visible to you" Message
 workflow_builder.127f729: "{segmentTitle}" step added
@@ -29735,7 +29738,6 @@ workflow_builder.2b226c7: Ascending
 workflow_builder.184038c: Ask Slackbot to explain this error
 workflow_builder.3caa0e4: Asking Agentforce
 workflow_builder.70eed31: Attached to a single channel.
-workflow_builder.ffbf215: Automate smarter with conditional branching
 workflow_builder.7c87cf8: Available upon renewal
 workflow_builder.853a8ec: Awaiting user action
 workflow_builder.28d6304: BETA
@@ -29754,7 +29756,6 @@ workflow_builder.d5e65be: Branch {branchIndex}
 workflow_builder.2b3e37b: Branch {index}.
 workflow_builder.4a24f8b: Branching workflow
 workflow_builder.11fc7f4: Browse and search for starting actions from Slack and popular connectors with the tools you use every day.
-workflow_builder.c9b21fd: Build adaptable workflows that guide teammates and automate decisions-no code needed.
 workflow_builder.f20b352: Build your own
 workflow_builder.db07f48: Builder user ID:
 workflow_builder.be0982f: Business operations
@@ -29852,7 +29853,6 @@ workflow_builder.1f5a1ab: Complete
 workflow_builder.1798b3b: Completed
 workflow_builder.dd3396d: Computering in the dataspace…
 workflow_builder.5a0e8b4: Condition {index}
-workflow_builder.716982d: Conditionals Education Video
 workflow_builder.5506eb6: Conditions
 workflow_builder.4c8d3dc: Conditions couldn’t be loaded. Try again in a bit.
 workflow_builder.792c81a: Configure
@@ -30225,7 +30225,6 @@ workflow_builder.7858db9: Last activity date
 workflow_builder.155cad8: Last failure · {timeAgo}
 workflow_builder.378cbbf: Learn More
 workflow_builder.ffaa8b6: Learn about managing workflows
-workflow_builder.824d76b: Learn more
 workflow_builder.ba0f7f5: Let people know what your workflow is about. <a>Who can see this?</a>
 workflow_builder.a6d1a1e: Let people using the workflow fill out a form to update the step’s information.
 workflow_builder.24d948e: Limit
@@ -31010,7 +31009,6 @@ workflow_builder.047708b: Triggers
 workflow_builder.b9a57ea: Triggers once per message
 workflow_builder.88b33e4: True
 workflow_builder.cef2fe0: Try Again
-workflow_builder.c54a95c: Try It Now
 workflow_builder.913943b: Try a Different Image
 workflow_builder.54b65b5: Try publishing your workflow again. If the problem persists contact your admin for assistance.
 workflow_builder.f81dfb5: Try with Slack lists, or search for a step from an external app.
@@ -31461,15 +31459,36 @@ workflow_details.a5a8719: Workflow details
 workflow_details.c7e0c3f: Workflow not found
 workflow_details.c0e5f67: You don’t have permissions to view workflow details.
 workflow_picker.61cc55a: Add
+workflow_picker.9cd1619: Add automation as member
+workflow_picker.536f339: Add workflow
+workflow_picker.4d02cad: Attach a workflow
 workflow_picker.82542d6: Automations
+workflow_picker.2635c29: Browse Templates
 workflow_picker.77dfd21: Cancel
+workflow_picker.5e28c4c: Create From Scratch
 workflow_picker.075b00c: Create a Workflow
+workflow_picker.6427f7f: Create an Automation
+workflow_picker.ad565d9: Feature
 workflow_picker.53bfc3f: Feature workflow
+workflow_picker.a9e8cd6: Illustration of workflow processes represented by interconnected colored blocks (green, blue, red, and yellow) with curved arrows indicating directional relationships or dependencies.
 workflow_picker.95802da: Insert
+workflow_picker.e858ca7: Learn more about automations
+workflow_picker.cf179b6: Learn more about workflows
+workflow_picker.56cac2c: The automation couldn’t be added to this channel
+workflow_picker.af0eb29: The automation will join this channel and stay a member for future runs.
+workflow_picker.4283ff0: There are no eligible automations to choose from
+workflow_picker.d215250: There are no eligible automations to choose from, try creating one with a template
+workflow_picker.0af7c8b: There are no eligible workflows to choose from
+workflow_picker.5cd858c: There are no eligible workflows to choose from, try creating one with a template
+workflow_picker.5857241: Workflow Templates
 workflow_picker.825ce9e: Workflows
+workflow_picker.0438dac: workflow-{itemId}
+workflow_picker_filter.64847c2: Search by automation name or keyword
+workflow_picker_filter.c0658be: Search by workflow name or keyword
 workflow_preview.b52b36b: Back
 workflow_preview.f1fbb2b: Preview
 workflow_template_preview.b52b36b: Back
+workflow_template_preview.cf179b6: Learn more about workflows
 workflow_template_preview.887f895: This is just a preview
 workflow_templates_in_canvas.43c3d1c: Add a workflow
 workflow_templates_in_canvas.18e03e2: Channels
@@ -31743,6 +31762,7 @@ workspace_apps_manage.e3d92ad: No matches found.
 workspace_apps_manage.41c06c1: No one
 workspace_apps_manage.aaa612a: No one has signed in to this agent yet. Add it now?
 workspace_apps_manage.3199b82: None (public)
+workspace_apps_manage.93039e6: Not set
 workspace_apps_manage.36f4ee5: Not set yet. Say where the reply is under Advanced.
 workspace_apps_manage.ca6e642: Not the reply? Choose another part of the response
 workspace_apps_manage.3f54c59: Nothing asked Slack to sign in, so it sends messages without a key.
@@ -31820,7 +31840,6 @@ workspace_apps_manage.c23540e: Scopes
 workspace_apps_manage.3c7ef22: Scopes to request during authorization.
 workspace_apps_manage.a6d0590: Scopes to request during authorization. Separate them with spaces.
 workspace_apps_manage.081f97d: Security & compliance
-workspace_apps_manage.31313a4: See {count} more
 workspace_apps_manage.9bc2575: Send
 workspace_apps_manage.79ce7d3: Send a Follow-Up
 workspace_apps_manage.76ae85c: Send a follow-up to check that the agent keeps the conversation
