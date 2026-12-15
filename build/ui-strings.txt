@@ -105,7 +105,7 @@
 ,onClick:x?w:void 0,onKeyDown:x?S:void 0,role:x?
 ,stateArg:null,context:new Context(a?
 ,teamId:n??void 0,responseType:s?.responseType??
-,threadTs:a||void 0,tsLink:i?
+,threadTs:a||void 0,tsLink:s?
 . Are you sure it was registered?
 . Skipping it!
 . To send only the new message, remove it from the request under Advanced.
@@ -120,10 +120,10 @@
 1 or more enterprise search apps need setup. Select Configure to finish.
 2. Paste the response below, or paste your exported memory file.
 30 seconds left. Dictation will auto-submit.
-:(D?(0,x.SR)(t,F):void 0)??
-:(R?(0,S.SR)(t,!1):void 0)??
+:(F?(0,x.SR)(t,O):void 0)??
+:(L?(0,S.SR)(t,!1):void 0)??
 :(U?(0,w.SR)(i,B):void 0)??
-:(ad?(0,eB.SR)(ek,ao):void 0)??
+:(ad?(0,eD.SR)(ek,ao):void 0)??
 :S??(t?w:void 0)??
 :_ instanceof RegExp?
 :a.buttonDataQa??void 0,onClick:a.buttonOnClick??this.onCloseButtonClicked,type:a.buttonType??
@@ -137,12 +137,12 @@
 :void 0,credentialless:l?
 :void 0,credentialless:m?
 :void 0,overlayClassName:e?
-:void 0,role:Y?
+:void 0,role:X?
 :void 0,skipDoneDialog:!0,buttonClassName:t?
 :void 0:e.header?
 :void 0:isHuddlesBackgroundWorkerSupported()?
 ?a:void 0)?
-?t.header:void 0)??e?.header??e9,keyPrefix:t?.prefix??e?.prefix??
+?t.header:void 0)??e?.header??e5,keyPrefix:t?.prefix??e?.prefix??
 ?void 0:v.observedStatus)??f??v?.observedStatus??(v?.summaryDone?
 A DM with someone
 A December 2000 announcement, an October 2001 organizational memo, email signatures, and customer and organizational threads.
@@ -464,6 +464,7 @@ Add Lead to Salesforce
 Add Leads
 Add MCP Server
 Add Meeting to Channel
+Add More Emails
 Add New Group
 Add Object
 Add People
@@ -694,7 +695,6 @@ Add message
 Add messages or write your own to-dos, and get the satisfaction of checking them off your list. Saved is now a separate spot to store things for reference.
 Add metric
 Add missing details
-Add more emails
 Add more leads and opportunities
 Add name pronunciation
 Add new agents and apps to the existing channel
@@ -1237,7 +1237,6 @@ App Contents
 App Details
 App Homepage
 App ID not available
-App Icon Window
 App Memory Delta (MB):
 App Notification
 App Peak Memory (MB):
@@ -1449,6 +1448,7 @@ Ask in thread
 Ask teammates to review a code task pull request, as the person
 Ask the Writing coach skill to polish my draft into a clear, on-voice version and summarize what changed.
 Ask whether the current user could give themselves edit access to a skill
+Ask why the user left the agentic IA in the IA4 client footer of this workspace ID (set by Switch back to IA4)
 Ask your admin to enable 
 Ask, search, or code
 Asked Singer
@@ -5480,7 +5480,6 @@ Fetches and upserts missing channels from the API
 Fetches and upserts missing teams from the API
 Fetches and upserts mpims by query
 Fetches and upserts team channels from conversations.list
-Fetches auth for workflow
 Fetches chunks of channel history for the add to mpdm history preview
 Fetches chunks of channel history for the given message IDs
 Fetches data for existing workflow, hydrates form data and opens notification builder
@@ -8305,6 +8304,7 @@ Mark as incomplete
 Mark as read
 Mark as read (esc)
 Mark as unread
+Mark as verified
 Mark channel as important
 Mark channel digest as read. Also marks daily digest if all channel digests are read
 Mark complete
@@ -11454,6 +11454,7 @@ Remove transcript
 Remove transcript preview?
 Remove unread VIP thread for channel
 Remove variable
+Remove verification
 Remove video clip
 Remove workflow from featured?
 Remove workflow from this canvas?
@@ -11483,6 +11484,7 @@ Removes the member from the presence subscription or decrements the associated c
 Removes the placeholder tab of a canvas the server rejected
 Removes the stored signature for a specific Slack Connect invite
 Removes the user and removes them from any paginated list
+Removes the verified badge from this skill set.
 Removes view from the specified viewSet
 Removes view from the specified viewSet in a child window
 Removes view from the specified viewSet in the main window
@@ -13166,6 +13168,7 @@ Showing the first 1000 characters. Copy the query to get all of it.
 Showing updates from past 30 days
 Shown Fields
 Shows a Slackbot-in-channels educational nudge under a channel message, if the user is eligible
+Shows a verified badge on this skill set.
 Shows as the sender of each lead message, and in Workflow Builder.
 Shows the flexpane profile for humans or messages for bots
 Shutdown already in progress, ignoring disconnect request
@@ -13293,6 +13296,7 @@ Skill set added
 Skill set deleted
 Skill set is already in your Slackbot library.
 Skill set items
+Skill set marked as verified
 Skill set title
 Skill sets
 Skill sources
@@ -14554,7 +14558,6 @@ The received response has neither a result nor an error property.
 The record could not be updated. Try again later.
 The record doesn
 The request sends the earlier messages with 
-The request was aborted.
 The resources in this channel are AI generated and visible to everyone who joins the channel. Feel free to personalize it to your team.
 The same day
 The scheduled time must be in the future.
@@ -14667,6 +14670,7 @@ There was a problem unresolving this conversation. Give it another try.
 There was a problem updating Slackbot for this channel. Give it another try.
 There was a problem updating automated messages. Give it another try in a few minutes.
 There was a problem updating this step. Give it another try.
+There was a problem updating verification. Give it another try in a few minutes.
 There was a problem updating who can see the queries. Give it another try.
 There was an error checking access to this object. Some fields may not be available.
 There was an error connecting your account. Try again.
@@ -15014,6 +15018,7 @@ This workflow uses a private channel in its trigger. Ask an admin to allow priva
 This workflow uses steps from other apps that require sign in to run.
 This workflow will start on a set date and time. Also, you can set this workflow to repeat automatically
 This workspace has denied this agent.
+This workspace has denied this agent. Approving adds it to this workspace anyway.
 This workspace is not meant to support building apps or regular conversation. Work may not be saved.
 This workspace only allows apps from the Slack Marketplace, so an admin has to add this agent.
 Thomas Boettcher
@@ -15455,6 +15460,7 @@ Trying to fetch a module that does not exist
 Trying to fix table layout for local history 
 Trying to nudge playhead over buffer-hole
 Trying to save an Error which is not a RecognitionException
+Trying to wrap non-literal object
 Tuck away
 Tuck into the task notification
 Tucson Electric
@@ -16195,9 +16201,11 @@ Vector 7 (Stroke)
 Vector 8
 Vector 9
 Verification account has no email
+Verification removed from skill set
 Verified by Slack
 Verified by your admin
 Verified skill
+Verified skill set
 Verify Email
 Verify a change to your primary email.
 Verify domain email
@@ -16884,7 +16892,6 @@ Workspace settings
 Workspace successfully created
 Workspace where this channel will live:
 WorkspaceDirectory: Error in FetchWorkspaces -
-WorkspaceStateFactory not initialized
 Workspaces are where teams can work together across multiple channels.
 Workspaces shown in your sidebar
 Workspaces tabs hidden
@@ -17326,7 +17333,7 @@ in a?a.layouts?.compact?.title?.text:void 0)??
 in e&&e.disallowedFiles?
 in e&&l2.has(e.type??
 in e.insert?
-in e?!!(r&&((0,K.A)(e.url)||(0,b.VH)(e?.url??
+in e?!!(r&&((0,G.A)(e.url)||(0,b.VH)(e?.url??
 in p&&p.is_shared?
 in t?t.msg??
 in t?t.skill_ref:t.skillRef,fallbackLabel:t.fallback?.text??
