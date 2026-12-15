@@ -3257,6 +3257,8 @@ attachments.07e4789: {count, plural, =1 {image} other {# images}}
 attachments.0d1cded: {count, plural, =1 {video} other {# videos}}
 attachments.d732540: {remainingAttachments, plural, =1 {# attachment} other {# attachments}}
 attachments.2eb301d: {skillName} Slackbot skill
+attachments.12be5b5: {threadName} · Thread in Direct Message
+attachments.25113e5: {threadName} · Thread in {channelName}
 audio_player.23dd82d: Buffering
 audio_player.7f2f6a1: Error
 audio_player.5d12bd5: Play
@@ -5627,7 +5629,6 @@ channel_sidebar.9f237f0: Each boost adds to a conversation’s score when its si
 channel_sidebar.4a66d14: Everything
 channel_sidebar.b31a999: Everything else
 channel_sidebar.d5c5f1d: Everything else that’s unread
-channel_sidebar.1414032: External Connections
 channel_sidebar.dd85482: Failed to send message
 channel_sidebar.05821d7: Failed to update your pinned conversations.
 channel_sidebar.ae31ad5: Featured
@@ -5784,7 +5785,6 @@ channel_sidebar.886cbff: Priority
 channel_sidebar.dcfabac: Private channel
 channel_sidebar.80b1a07: Ready to get organized?
 channel_sidebar.76eec76: Recent
-channel_sidebar.f9957cc: Recent apps
 channel_sidebar.95c6a85: Recent files
 channel_sidebar.4da0da0: Recently visited
 channel_sidebar.8438010: Recents
@@ -5835,7 +5835,6 @@ channel_sidebar.695efce: Sessions you’ve read that were active in the last day
 channel_sidebar.1410691: Set up your channel and bring the right collaborators together
 channel_sidebar.09ca55c: Share
 channel_sidebar.a9d3b7b: Share {userGroupName}
-channel_sidebar.a757aeb: Shared Channels
 channel_sidebar.d97d1ee: Show
 channel_sidebar.d5fa83b: Show Pinned
 channel_sidebar.dad918c: Show Threads section
@@ -5869,6 +5868,7 @@ channel_sidebar.9c96af1: Star conversation
 channel_sidebar.7da90c4: Star conversation with {memberName}
 channel_sidebar.e61561a: Starred
 channel_sidebar.e0a80c8: Start a direct message
+channel_sidebar.40d40e0: Suggested: pin {agentName}
 channel_sidebar.7da602c: Switch mode
 channel_sidebar.03f749c: Teammates who aren’t on Slack yet will get your messages by email
 channel_sidebar.77dce0c: The Moonlet model’s name. Scores load when you press Enter or leave the field.
@@ -8153,6 +8153,12 @@ deeplink_creator_onboarding.518858f: This channel is for everything {channelName
 deeplink_creator_onboarding.c48a1ab: Track and triage bugs
 deeplink_creator_onboarding.9a94131: Track sales deals
 deeplink_creator_onboarding.0db9d80: 👋 Welcome to the {channelName}
+depreactions_banners.fe40da6: This version of the app won’t be supported starting {date}. Ask your admins for help getting up to date. <HelpLink>Learn more</HelpLink>
+depreactions_banners.d4cfda8: This version of the app won’t be supported starting {date}. To continue using Slack, update to the latest version. <HelpLink>Update now</HelpLink>
+depreactions_banners.1c129e0: To keep your data safe and secure, we recommend updating your OS to meet <HelpLink>Slack’s system requirements</HelpLink> by {date}.
+depreactions_banners.d08fb57: To keep your data safe and secure, we recommend updating your OS to meet <HelpLink>Slack’s system requirements</HelpLink> by {date}. Contact your admins for more details.
+depreactions_banners.f70ec00: Your app and operating system versions won’t be supported starting {date}. Ask your admins for help getting up to date. <HelpLink>Learn more</HelpLink>
+depreactions_banners.1413d89: Your app and operating system versions won’t be supported starting {date}. Update them to continue using Slack without interruption. <HelpLink>Learn more</HelpLink>
 depreactions_modals.1e27c65: Get the Slack App
 depreactions_modals.378cbbf: Learn More
 depreactions_modals.490df2e: Skip for Now
@@ -11293,6 +11299,7 @@ huddles.02ebb90: Can’t access microphone
 huddles.62240de: Can’t be invited to channel
 huddles.e2b9fe7: Can’t join the huddle
 huddles.1201f5b: Captions
+huddles.aeea6ef: Captions have been turned on.
 huddles.131cf57: Catch me up
 huddles.f4efb6e: Catch me up for the last {hours, plural, =1 {# hour} other {# hours}} {minutes, plural, =1 {# minute} other {# minutes}}
 huddles.4a5523e: Catch me up for the last {hours, plural, =1 {hour} other {# hours}}
@@ -18422,9 +18429,6 @@ quip_collab.80195e6: Add Text Below
 quip_collab.d35c8fa: Add a Divider
 quip_collab.c220715: Add a Link
 quip_collab.7e3faa8: Add a Profile
-quip_collab.71b5a18: Add a bulleted list
-quip_collab.98c5b53: Add a checklist
-quip_collab.4ed36ca: Add a numbered list
 quip_collab.7087c44: Add a page break
 quip_collab.b77e443: Add a single space between lines
 quip_collab.5f1b1a8: Add an Image
@@ -18456,7 +18460,6 @@ quip_collab.25836c4: Blue5
 quip_collab.ed830f2: Blue60
 quip_collab.5f19299: Blue70
 quip_collab.19e0743: Bold
-quip_collab.ce3a6ef: Bulleted List
 quip_collab.6faa896: Bulleted list style
 quip_collab.77edb1c: Calendar icon
 quip_collab.f1647ad: Callout
@@ -18661,8 +18664,6 @@ quip_collab.932eeb1: Monday
 quip_collab.e36f592: More Options
 quip_collab.14373e5: Move a list item down
 quip_collab.67ae66a: Move a list item up
-quip_collab.12d333c: Moved image down:
-quip_collab.778cae3: Moved image up:
 quip_collab.6403f2b: New
 quip_collab.252f486: New Style
 quip_collab.103101b: Next Result
@@ -18672,7 +18673,6 @@ quip_collab.8d942cd: No secondary action available for this content
 quip_collab.fc276bd: Nonmember user link
 quip_collab.bb9bfef: Nov
 quip_collab.3c5bf77: November
-quip_collab.dd9dc34: Numbered List
 quip_collab.ed09a58: Numbered list style
 quip_collab.9ce3bd4: OK
 quip_collab.51327ae: Oct
@@ -18876,7 +18876,6 @@ quip_collab.e49c038: {count} instances skipped.
 quip_collab.09f133b: {count} instances within cards skipped.
 quip_collab.fd71679: {count} instances within locked content skipped.
 quip_collab.4e01f33: {count} instances within mentions skipped.
-quip_collab.1bae39f: {distance} percent from top.
 quip_collab.cca1c74: {font_color} font color
 quip_collab.4c3e465: {replaced} of {total} instances replaced
 quip_collab.d94d3e1: {section_style} Section Menu
@@ -22597,6 +22596,7 @@ singer.6259b62: Motion & feedback
 singer.76cdb95: Move
 singer.93217db: Move Singer onto a window, then choose Attach to ask about it.
 singer.84d1b0a: Move Slackbot onto a window, then choose Attach to ask about it.
+singer.154d690: Move back to top
 singer.1097d8d: Move to next display
 singer.5a78c9d: Move to task stack
 singer.c0a3ef6: Move to…
@@ -22623,7 +22623,6 @@ singer.10d95f6: New activity lands here when it arrives.
 singer.0eb6323: New activity will show up here.
 singer.1ed2e7b: New message
 singer.6d86712: New messages
-singer.5db7c74: New messages shown here. You choose what to mark as read.
 singer.17b2b83: New task
 singer.bc98198: Next
 singer.38f859d: Next day
@@ -22640,7 +22639,6 @@ singer.41f901c: No code tasks yet
 singer.fcddb96: No coding agent is available in this workspace. Your task is saved in the input.
 singer.bba47e1: No conversations match. Try a different name or phrase.
 singer.896f7cf: No conversations or files found.
-singer.58018b6: No matching activity in the items loaded so far.
 singer.0217856: No meetings
 singer.396cc16: No meetings today
 singer.8a5f985: No message preview available
@@ -22648,7 +22646,6 @@ singer.c04921f: No messages yet
 singer.f759728: No more meetings today
 singer.3a5aa5b: No preview available
 singer.9f4192f: No speech detected. Try speaking again.
-singer.7913327: No unread activity in the items loaded so far.
 singer.eb6771e: No unread conversations in this view.
 singer.75b1887: No windows to attach
 singer.b1e5359: Not Now
@@ -22763,6 +22760,7 @@ singer.9c91841: Pin
 singer.9caf7c4: Pin answers to your desktop
 singer.e92d569: Pin to desktop
 singer.f931216: Pinned
+singer.5d12bd5: Play
 singer.1d44b58: Play animation
 singer.77e8c71: Pop up new activity
 singer.7858ac3: Post
@@ -23262,7 +23260,6 @@ singer.cb8caea: You look nice today
 singer.21a293b: Your Slack assistant, right on your desktop. Let’s take it for a spin.
 singer.ab7c906: Your Slackbot shortcut opens the message box with the cursor in it. Turn off to bring Singer up without taking focus.
 singer.35a1c83: Your VIPs in Slack will appear here.
-singer.280a2f5: Your activity will appear here.
 singer.d538fdd: Your answer is ready.
 singer.f9bc20f: Your answer wasn’t sent.
 singer.c7a8ead: Your calendar couldn’t load.
