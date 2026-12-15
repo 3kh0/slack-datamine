@@ -3061,6 +3061,7 @@ assistant.2d92bec: The call was disconnected.
 assistant.1bbe6e8: The day loads, one unread message at a time.
 assistant.c1bf030: The interesting threads are always here when you want them.
 assistant.ea252ca: The late shift has its own kind of magic.
+assistant.459ece5: The memory you opened is no longer saved.
 assistant.30c174d: The message format is invalid. Please try again.
 assistant.253c6f8: The selected channel could not be found.
 assistant.9d54d5a: The text version of your conversation with Slackbot will appear here.
@@ -3821,7 +3822,6 @@ browsers.ab0a9ba: {totalCount} {totalCount, plural, =1 {member} other {members}}
 browsers.32d3bde: {totalCount} {totalCount, plural, =1 {result} other {results}}
 button-element.94c2ac3: Following our meeting, let’s continue the conversation and coordinate next steps in Slack.
 button-element.43a1c62: Joined
-button-element.9418d88: Looking up who can be added to channels
 button-element.0069bd0: Looking up who can be invited
 button-element.cc1316d: Save Draft
 button-element.dbe1fd3: ✔ Copied
@@ -5243,7 +5243,6 @@ channel_invite.61cc55a: Add
 channel_invite.c9414f7: Add a note (optional)
 channel_invite.39104cd: Add new agents and apps to the existing channel
 channel_invite.cd02c6c: Add new members to the existing channel
-channel_invite.3e844cb: Add to Channels
 channel_invite.e9efe2a: Add to channel
 channel_invite.0d4fc81: Add to workspace
 channel_invite.a951c74: Add to {channelName}
@@ -5255,7 +5254,6 @@ channel_invite.185cb52: An external organization
 channel_invite.db37d7b: Anyone you add will be able to see all of the channel’s contents
 channel_invite.b52b36b: Back
 channel_invite.77dfd21: Cancel
-channel_invite.18e03e2: Channels
 channel_invite.bbfa773: Close
 channel_invite.2e02623: Continue
 channel_invite.b2feca2: Create a new channel
@@ -5278,7 +5276,6 @@ channel_invite.821c132: New members will be able to see all of <b>{channelName}<
 channel_invite.46e0971: New members will be able to see all of <strong>{channelName}</strong>’s history, including any files that have been shared in the channel
 channel_invite.bc98198: Next
 channel_invite.f1e4c11: No agents or apps found matching {query}
-channel_invite.b4fdc42: No channels found
 channel_invite.10edcb1: No matches found - Try using their email instead
 channel_invite.95debae: No one found matching {query}
 channel_invite.b1e5359: Not Now
@@ -5292,7 +5289,6 @@ channel_invite.b37554f: People
 channel_invite.12b73dd: Reason for denial
 channel_invite.efc007a: Save
 channel_invite.28abc03: Search by name
-channel_invite.9c7483f: Search channels
 channel_invite.c462b3b: See Upgrade Options
 channel_invite.0e2b8f4: Select a channel
 channel_invite.aec8a73: Select a workspace
@@ -5304,7 +5300,6 @@ channel_invite.fcc097c: Show email preview
 channel_invite.4c852b2: Show less
 channel_invite.490df2e: Skip for Now
 channel_invite.db9943c: Slack will archive the existing channel and automatically invite all of its members to a new channel.
-channel_invite.c6ad0ab: Some of them couldn’t be added to every channel you picked.
 channel_invite.9a3ea05: Something went wrong. Please try again.
 channel_invite.7782344: Sorry, but URLs are not allowed in the custom message. Please remove it and try again.
 channel_invite.da266cf: Start a trial to invite people with Slack Connect
@@ -5312,13 +5307,10 @@ channel_invite.861edba: Suggestions
 channel_invite.c273c43: Ta-da! Your trial’s started
 channel_invite.2a6fe80: This app isn’t available in this channel. Contact your workspace admin to update channel access.
 channel_invite.52cea31: To: 
-channel_invite.59488e7: We couldn’t add them to the selected channels. Try again.
 channel_invite.5b66092: You are not allowed to add other members to channels.
 channel_invite.13ae7c8: You don’t have permission to add external people to this channel.
 channel_invite.3b1633b: You don’t have permission to add this app to the channel. Contact your workspace admin for access.
 channel_invite.6ee8635: You don’t have permission to use this app. Contact your workspace admin for access.
-channel_invite.90dd9d3: {count, plural, =0 {Add to Channel} one {Add to # Channel} other {Add to # Channels}}
-channel_invite.2f9a86c: {count, plural, =1 {# person} other {# people}}
 channel_invite.c3a28d7: {count, plural, =1 {Add as Channel Visitor} other {Add as Channel Visitors}}
 channel_invite.e773702: {email} can’t be invited to this channel right now.
 channel_invite.d097453: {name} cannot be added to any new channels.
@@ -13652,7 +13644,6 @@ lists.018514a: Timeline
 lists.74d3a29: To edit and create lists, upgrade to a paid plan.
 lists.1630784: To ensure you don’t lose any data, you can create a new field instead.
 lists.8f4977b: To make changes, ask the owner for edit access.
-lists.f19c96e: To view this message, CMD+O to open the item
 lists.24345a1: Today
 lists.85cd236: Tomato
 lists.1948bf2: Tomorrow
@@ -14600,6 +14591,7 @@ message.2fce269: See original
 message.6dcd151: Send Message
 message.6e74862: Send reply to this channel
 message.9205419: Send reply to this conversation
+message.c29bd14: Sent on {senderName}’s behalf with {appName}
 message.057b83a: Share Message
 message.b90f51d: Share canvas…
 message.ce629e9: Share comment…
@@ -29469,6 +29461,7 @@ workflow_builder.91032ad: 20
 workflow_builder.e1822db: 50
 workflow_builder.450ddec: 75
 workflow_builder.5100a8a: 9+
+workflow_builder.45029cf: ;let u8=new WeakMap,u5=new WeakSet,u9=new WeakMap,u7=new Map;function holdPeek(e){u7.set(e,(u7.get(e)??0)+1)}function releasePeek(e){if(!e)return;let t=(u7.get(e)??0)-1;t>0?u7.set(e,t):(u7.delete(e),e.released?.())}function closePeekChain(e){let t=e;for(;t;){t.close();let e=u9.get(t);u9.delete(t),t=e}}function singer_entity_trigger_elementOf(e){return e?1===e.nodeType?e:e.parentElement:null}function watchTyping(e){!e||u5.has(e)||(u5.add(e),e.addEventListener(
 workflow_builder.5228b08: <b>Be sure to keep your request URL secure</b>, as anyone with the link will have the ability to trigger your workflow.
 workflow_builder.81758f3: <b>Goal:</b> <i>Briefly explain what this workflow achieves</i>
 workflow_builder.28c45f1: <b>Heads up:</b> For privacy reasons, keywords that are @ mentions of users won’t start this workflow.
