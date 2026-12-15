@@ -3587,6 +3587,7 @@ block_kit.971c419: file
 block_kit.4f0aa52: link
 block_kit.6f9b9af: message
 block_kit.dc7e8b6: missing image
+block_kit.1f5eb20: private file
 block_kit.b1ab0a5: private message
 block_kit.9f029f3: private {fileType}
 block_kit.c3ee137: table
@@ -5899,6 +5900,7 @@ channel_sidebar.6db181e: vPRjs4
 channel_sidebar.8af56de: you
 channel_sidebar.879b0c2: {agentName} needs input
 channel_sidebar.f430633: {appName}, opens in app marketplace
+channel_sidebar.6db181e: {authorName}: {preview}
 channel_sidebar.c2c005b: {badgeCount} unread {badgeCount, plural, =1 {invite} other {invites}}
 channel_sidebar.3df1ef7: {channelName}, {count, plural, =1 {# mention} other {# mentions}}
 channel_sidebar.2d891d6: {channel}, failed to send message
@@ -5915,7 +5917,6 @@ channel_sidebar.9c2f5b0: {count} most recent (Default)
 channel_sidebar.6ae72e0: {count} {count, plural, =1 {unread highlight} other {unread highlights}}
 channel_sidebar.8b35716: {hours, plural, =1 {# hour} other {# hours}}
 channel_sidebar.82badf9: {maxPicks} of {maxPicks} selected. Uncheck a conversation to pick a different one.
-channel_sidebar.d89cba8: {memberCount, plural, =1 {# person is a member.} other {# people are members.}}
 channel_sidebar.09a22c2: {minutes} min
 channel_sidebar.26d4d69: {name} (you)
 channel_sidebar.5934935: {name}, Slack Connect invitation
@@ -11473,6 +11474,7 @@ huddles.6f3b15f: Join Meeting
 huddles.a26617c: Join Meeting (opens in new tab)
 huddles.aa3a4dd: Join Now
 huddles.06d0755: Join Teams
+huddles.3a14421: Join Without Microphone
 huddles.98768a8: Join Zoom
 huddles.ecf76d2: Join a huddle in {displayName}?
 huddles.2e0db25: Join huddle
@@ -11483,7 +11485,6 @@ huddles.4bba5c1: Join huddle with {senderName}
 huddles.186866d: Join when ready.
 huddles.810c18e: Join when you’re ready!
 huddles.32439b4: Join whenever you’re ready
-huddles.d3eea13: Join without microphone
 huddles.43a1c62: Joined
 huddles.0839e85: Joining a huddle?
 huddles.6eb7417: Joining from outside your organization
@@ -19609,7 +19610,6 @@ search.5a0d910: , Remove from recently viewed
 search.44c897a: , Remove from {collection}
 search.a7d298f: , opens in a new tab
 search.6218311: 3 characters required
-search.c4ec95f: ;e((0,eP.q)({name:a,element:(0,s.jsx)(eT,{file:r,summary:n,modalName:a})}))});function StockChartShare({symbol:e,history:t,range:r}){let i=(0,a.wA)(),o=(0,l.d4)(g.f),c=(0,l.d4)(e=>(0,Z.et)((0,K.cA)(e))),d=(0,n.useRef)(null),[h,u]=(0,n.useState)(!1),[y,m]=(0,n.useState)(!1),p=(0,n.useCallback)(async()=>{let s=d.current,n=getStockHistoryView(t,r);if(!o||h||!s||!n)return;let a=void 0!==n.latest.date_closed,l=formatHistoryPoint(n.first,c),y=formatHistoryPoint(n.latest,c);u(!0),m(!1);let p=o?eE.t("{symbol} · Daily closing prices (USD)",{symbol:e}):"",f=a&&o?eE.t("{symbol} · Hourly closing prices (USD)",{symbol:e}):p,k=o?eE.t("{start} – {end}",{start:l,end:y}):"",g=o?eE.t("Closing price: {price} on {day}",{price:stock_chart_share_price(n.latest.close_cents),day:y}):"",x=o?eE.t("Historical snapshot · Adjusted for splits · Does not update"):"",S=a&&o?eE.t("Includes extended hours · Adjusted for splits · Does not update"):x,v={symbol:e,start:l,end:y,first:stock_chart_share_price(n.first.close_cents),last:stock_chart_share_price(n.latest.close_cents),low:stock_chart_share_price(n.low),high:stock_chart_share_price(n.high)},b=o?eE.t("{symbol} historical chart: {start} to {end}. Daily closes from {first} to {last}; low {low}, high {high}. USD, adjusted for splits. This snapshot does not update.",v):"",w=a&&o?eE.t("{symbol} historical chart: {start} to {end}. Hourly closes from {first} to {last}; low {low}, high {high}. Includes extended hours. USD, adjusted for splits. This snapshot does not update.",v):b;try{let a=s.ownerDocument.defaultView?.getComputedStyle(s);if(!a)throw Error("Chart styles unavailable");let o=await renderStockChartImage({doc:s.ownerDocument,history:t,range:r,labels:{title:f,period:k,close:g,notice:S,high:stock_chart_share_price(n.high),low:stock_chart_share_price(n.low)},colors:{background:resolveColor(a,(0,ea.Sh)("color.base.pry")),text:resolveColor(a,(0,ea.Sh)("color.content.pry")),secondary:resolveColor(a,(0,ea.Sh)("color.content.sec")),line:resolveColor(a,(0,ea.Sh)("color.content.hgl.1"))}});if(!d.current)return;let l=new File([o],
 search.7ff2a8e: <b>Connected!</b> Results from connected apps will now start appearing in search. Manage or connect more apps here, anytime.
 search.136972b: <b>Now searching with Slackbot</b> — ask a full question in your own words
 search.25279b7: <b>Now searching with Slackbot</b> — great for natural language searches like this one
@@ -20623,6 +20623,7 @@ setup_page.ebe5599: Add coworker by email
 setup_page.d919c44: Add team logo
 setup_page.4ef5cec: Add teammate by email
 setup_page.e23fd7d: Add teammates
+setup_page.bc64fc5: Add your name and a photo so your team knows it’s you.
 setup_page.c1f689c: Add {email}
 setup_page.ae9a92b: Adding your name and profile photo can encourage your teammates to join in the conversation.
 setup_page.1f82b15: Adding your name and profile photo helps recognize and connect with you more easily.
@@ -25244,7 +25245,6 @@ slackbot-home.8dc7b2b: Daily briefing
 slackbot-home.060597f: Describe how you want your sidebar to look
 slackbot-home.70afe9e: Dismiss
 slackbot-home.7d38d45: Dismiss connector suggestions
-slackbot-home.efcfea4: Dismiss todo list
 slackbot-home.09bf3cb: Draft a meeting invite
 slackbot-home.d7d6d9c: Draft a reply
 slackbot-home.03bedbf: Draft emails in your own voice
@@ -25263,7 +25263,6 @@ slackbot-home.804eb5a: Good morning, {firstName}!
 slackbot-home.c8a4874: Got It
 slackbot-home.90a7c45: Help me draft a meeting invite
 slackbot-home.4cf1aa1: Help me organize my sidebar
-slackbot-home.e5ac7be: Help me prep for my meeting: 
 slackbot-home.80b8025: Help me prep for my meetings tomorrow
 slackbot-home.31c822e: Help me set up an automation
 slackbot-home.b90b3ae: Help me write a follow-up for my last meeting
@@ -25281,14 +25280,12 @@ slackbot-home.1c254a4: Learn how you can use Slackbot to work faster with Salesf
 slackbot-home.5222cc7: Learn how your team uses Slack
 slackbot-home.8544be2: Learn how {teamName} uses Slack
 slackbot-home.b68899f: Loading calendar
-slackbot-home.c267eaa: Look up any recent discussions between me and the participants to provide context.
 slackbot-home.6792019: Looking at {label}
 slackbot-home.15ed0bb: Meeting prep
 slackbot-home.3c48649: More room to work
 slackbot-home.0217856: No meetings
 slackbot-home.396cc16: No meetings today
 slackbot-home.877e551: Not using your view as context. Turn back on anytime.
-slackbot-home.cf9c871: Opening skills library
 slackbot-home.e65ed66: Past conversations, tasks, and skills. Open the sidebar anytime.
 slackbot-home.20984a5: Popular first moves for teams like mine
 slackbot-home.5ecde2f: Prep for tomorrow
@@ -25312,7 +25309,6 @@ slackbot-home.8c54963: Slackbot moved inside the More tab
 slackbot-home.f421414: Slackbot will no longer use your view as context
 slackbot-home.8d712d0: Slackbot will use your view as context again
 slackbot-home.8d886c0: Something went wrong
-slackbot-home.78b93c5: Starting conversation with Slackbot
 slackbot-home.63f1fea: Status: ready when you are!
 slackbot-home.a7137fd: Stop focusing on your sidebar
 slackbot-home.84bcfb3: Stop using this as context
@@ -25328,7 +25324,6 @@ slackbot-home.acbac41: Stop using your {label} messages as context
 slackbot-home.52357fa: Stop using {label} as context
 slackbot-home.7f45722: Summarize this canvas
 slackbot-home.a0495bd: Tidy up your sidebar
-slackbot-home.c184594: Todo list dismissed
 slackbot-home.cef2fe0: Try Again
 slackbot-home.59c0ae0: Turn visual context back on
 slackbot-home.ef8d264: Untitled event
@@ -25342,7 +25337,6 @@ slackbot-home.dce6cd8: You can view your chat history with Slackbot anytime.
 slackbot-home.ad4e269: You have {unreadCount, plural, =1 {# unread} other {# unreads}} today
 slackbot-home.ad043f3: Your AI teammate has a new home
 slackbot-home.ec5a54d: Your Slackbot history lives here
-slackbot-home.c8dc8de: Your Slackbot todo list
 slackbot-home.2ea4229: Your day, summarized in seconds
 slackbot-home.246ea29: Your favorite coworker is ready!
 slackbot-home.8b4ca3d: Your sidebar is tucked away while you work side by side. Bring it back anytime with this button.
@@ -25500,7 +25494,6 @@ slackbot_nux_carousel.b0d2ef9: Step {step} of {total}
 slackbot_nux_carousel.994273a: Thanks — I’ll factor that in
 slackbot_nux_carousel.cef2fe0: Try Again
 slackbot_nux_carousel.7b0d81e: Yep
-slackbot_nux_carousel.c8dc8de: Your Slackbot todo list
 slackbot_nux_carousel.490528f: there
 slackbotpagesidebarlink.2b166e1: Meet Slackbot
 slackforce.d35fd9d: (no content)
@@ -25698,7 +25691,6 @@ slackforce.3f4bfac: Couldn’t reopen task. Try again.
 slackforce.dabdf3b: Create a channel for one of my records and link it to the record. Ask me which record.
 slackforce.21648bb: Create a channel for {record} and link it to the record.
 slackforce.57fefb4: Create a {slackSurface} of my current pipeline
-slackforce.52e4ada: Create a {slackSurface} with the latest updates from this past week
 slackforce.16d4ff2: Create accounts for current and future customers so your team can collaborate on sales, service and more.
 slackforce.21eebd0: Create records based on conversations found in Slack or any connected calendars and inboxes.
 slackforce.ff2eb17: Create records based on messages found in Slack or any connected calendars and inboxes.
@@ -26743,50 +26735,85 @@ sponsored_connections.bf66ddd: Slack Connect is a paid feature — but this one 
 ssb-in-product-survey.b52b36b: Back
 ssb-in-product-survey.bc98198: Next
 stashed_messages.dfb0376: Stashed message restored
+stock_ticker_snapshots.dba20f1: 1D
+stock_ticker_snapshots.2c5bef1: 1M
+stock_ticker_snapshots.28234cf: 1Y
+stock_ticker_snapshots.6dce163: 3M
 stock_ticker_snapshots.f21c381: 52-week high
 stock_ticker_snapshots.8ef5bf0: 52-week low
+stock_ticker_snapshots.d7ca85c: 5D
 stock_ticker_snapshots.4ae6368: <identity>{name} ({symbol})</identity> · {exchange} · USD\n<price>{price}</price> · <movement>{amount} ({percent}) from previous close</movement>\nQuote from {date}\nPrices may be delayed.
 stock_ticker_snapshots.23c9aa1: Add a message, if you’d like.
+stock_ticker_snapshots.06acb90: Checks the quote and open details. Cached data may be returned.
 stock_ticker_snapshots.5112632: Choose a conversation where you can share files.
+stock_ticker_snapshots.2081969: Closing price: {price}
+stock_ticker_snapshots.69939d4: Copy snapshot for {symbol}
+stock_ticker_snapshots.e9385a3: Couldn’t copy snapshot. Try again.
+stock_ticker_snapshots.0dd4bc3: Couldn’t prepare the chart. Try again.
 stock_ticker_snapshots.c9f0b36: Couldn’t share this chart. Try again.
 stock_ticker_snapshots.a0b43e0: Current quote
 stock_ticker_snapshots.032947e: Current quote {price}; 52-week low {low}; 52-week high {high}.
+stock_ticker_snapshots.e5933d7: Daily prices · Adjusted for splits · No live updates
 stock_ticker_snapshots.5a9fa2e: Drag between dates, select two dates, or use Shift + arrow keys to compare.
+stock_ticker_snapshots.8c86cc3: Five-minute close: {price} at {time}
+stock_ticker_snapshots.174aadf: Five-minute closes · 9:30 AM–4 PM ET · Adjusted for splits
+stock_ticker_snapshots.bb8d3ca: Five-minute closes · At least 15 minutes delayed · Adjusted for splits
 stock_ticker_snapshots.e365e26: History through {day} · Closing price: {price}
+stock_ticker_snapshots.8c3374e: Hourly closes · Includes extended hours · Adjusted for splits · No live updates
+stock_ticker_snapshots.b945e2c: Hourly prices aren’t available right now. Showing daily closes.
 stock_ticker_snapshots.27ac2e5: Key Metrics
 stock_ticker_snapshots.d5c8429: Key metrics aren’t available right now.
 stock_ticker_snapshots.619a5a9: Key metrics for {symbol} aren’t available right now.
 stock_ticker_snapshots.e570ac0: Key metrics for {symbol} loaded.
+stock_ticker_snapshots.62e011c: Latest available session · {day}
+stock_ticker_snapshots.e988b37: Loading hourly prices…
 stock_ticker_snapshots.f2def2e: Loading key metrics…
+stock_ticker_snapshots.3daffbf: Loading price history…
 stock_ticker_snapshots.418958c: Loading quote…
 stock_ticker_snapshots.c8836c3: Loading stock details…
 stock_ticker_snapshots.bbba2ab: Loading stock quote
 stock_ticker_snapshots.e3e95dc: Manual refresh may return cached data.
 stock_ticker_snapshots.de0e3f4: May be delayed
 stock_ticker_snapshots.e0def02: Message (optional)
+stock_ticker_snapshots.aa21d9b: No quotes for today yet.
+stock_ticker_snapshots.1827870: Not enough daily prices for this range.
 stock_ticker_snapshots.cb5b802: Open Details
+stock_ticker_snapshots.dbeec2e: Price History
+stock_ticker_snapshots.97f908f: Price history for {symbol} isn’t available.
+stock_ticker_snapshots.680aa7c: Price history for {symbol} loaded.
+stock_ticker_snapshots.45cf152: Price history isn’t available right now.
+stock_ticker_snapshots.5d857bf: Price history range for {symbol}
 stock_ticker_snapshots.4b059c0: Prices may be delayed or unchanged after market close. No automatic refresh.
 stock_ticker_snapshots.c02eecc: Quote unavailable
+stock_ticker_snapshots.37921e9: Quote: {price} at {day}
+stock_ticker_snapshots.a29737f: Quote: {price} at {time}. Waiting for another quote…
+stock_ticker_snapshots.306526d: Quotes collected while Stock details is open · May be delayed
+stock_ticker_snapshots.a2b0094: Refresh snapshot for {symbol}
+stock_ticker_snapshots.67bd5ad: Search Slack for {cashtag}
 stock_ticker_snapshots.c761160: Select a date or press Esc to clear the range.
 stock_ticker_snapshots.770689c: Select another date to compare, or select the same date to clear.
 stock_ticker_snapshots.09ca55c: Share
+stock_ticker_snapshots.cd0ff00: Share Chart
 stock_ticker_snapshots.b9071ee: Share stock chart
 stock_ticker_snapshots.a260b33: Share to
 stock_ticker_snapshots.3e3f9ac: Sharing chart
 stock_ticker_snapshots.017ad72: Slack checks for a new quote about every 30 seconds while this panel is visible. Prices may be delayed or unchanged after market close.
+stock_ticker_snapshots.5f74074: Snapshot checked
+stock_ticker_snapshots.58eccaf: Snapshot copied
+stock_ticker_snapshots.85f17a5: Some data couldn’t be refreshed. Previous values are still shown.
 stock_ticker_snapshots.9262436: Stock actions for {symbol}
 stock_ticker_snapshots.cdfafc3: Stock details
 stock_ticker_snapshots.64373d2: Stock details aren’t available right now.
 stock_ticker_snapshots.1525e67: The quote is still unavailable. Try again in a few seconds.
 stock_ticker_snapshots.1f68827: This sends a dated image. It won’t update when prices change.
-stock_ticker_snapshots.0a130e8: Trading hour for {symbol}
+stock_ticker_snapshots.0b1c4c5: Today · {day}
 stock_ticker_snapshots.cef2fe0: Try Again
 stock_ticker_snapshots.101c6b8: Try again in a few seconds.
 stock_ticker_snapshots.2c9c1f7: Unavailable
+stock_ticker_snapshots.9c97fac: You can refresh once a minute.
 stock_ticker_snapshots.86c1e5e: {cashtag} stock details
 stock_ticker_snapshots.019c5b0: {exchange} · {symbol} · USD
 stock_ticker_snapshots.5ddfd1b: {low} – {high}
-stock_ticker_snapshots.eaa5183: {symbol} hourly closing prices: {firstPrice} on {firstDay} to {lastPrice} on {lastDay}. Low {low}; high {high}. Adjusted for splits.
 stories_av.0a9b013: (Optional) Check your <a>system preferences</a> to make sure Slack has permission to access your camera, and try again.
 stories_av.5b4cfa0: (Optional) Check your <a>system settings</a> to make sure Slack has permission to access your camera, and try again.
 stories_av.2bf43af: (Optional) Check your browser settings to make sure Slack has permission to access your camera, and try again.
@@ -27780,7 +27807,6 @@ thinking_steps.e40b3d8: {title}
 thread-share.45cbe55: Thread in direct message
 thread-share.4aabda3: {replyCount, plural, one {# reply} other {# replies}}
 threads.7b918bf: 1 draft
-threads.c4ec95f: ;e((0,eP.q)({name:a,element:(0,s.jsx)(eT,{file:r,summary:n,modalName:a})}))});function StockChartShare({symbol:e,history:t,range:r}){let i=(0,a.wA)(),o=(0,l.d4)(g.f),c=(0,l.d4)(e=>(0,Z.et)((0,K.cA)(e))),d=(0,n.useRef)(null),[h,u]=(0,n.useState)(!1),[y,m]=(0,n.useState)(!1),p=(0,n.useCallback)(async()=>{let s=d.current,n=getStockHistoryView(t,r);if(!o||h||!s||!n)return;let a=void 0!==n.latest.date_closed,l=formatHistoryPoint(n.first,c),y=formatHistoryPoint(n.latest,c);u(!0),m(!1);let p=o?eE.t("{symbol} · Daily closing prices (USD)",{symbol:e}):"",f=a&&o?eE.t("{symbol} · Hourly closing prices (USD)",{symbol:e}):p,k=o?eE.t("{start} – {end}",{start:l,end:y}):"",g=o?eE.t("Closing price: {price} on {day}",{price:stock_chart_share_price(n.latest.close_cents),day:y}):"",x=o?eE.t("Historical snapshot · Adjusted for splits · Does not update"):"",S=a&&o?eE.t("Includes extended hours · Adjusted for splits · Does not update"):x,v={symbol:e,start:l,end:y,first:stock_chart_share_price(n.first.close_cents),last:stock_chart_share_price(n.latest.close_cents),low:stock_chart_share_price(n.low),high:stock_chart_share_price(n.high)},b=o?eE.t("{symbol} historical chart: {start} to {end}. Daily closes from {first} to {last}; low {low}, high {high}. USD, adjusted for splits. This snapshot does not update.",v):"",w=a&&o?eE.t("{symbol} historical chart: {start} to {end}. Hourly closes from {first} to {last}; low {low}, high {high}. Includes extended hours. USD, adjusted for splits. This snapshot does not update.",v):b;try{let a=s.ownerDocument.defaultView?.getComputedStyle(s);if(!a)throw Error("Chart styles unavailable");let o=await renderStockChartImage({doc:s.ownerDocument,history:t,range:r,labels:{title:f,period:k,close:g,notice:S,high:stock_chart_share_price(n.high),low:stock_chart_share_price(n.low)},colors:{background:resolveColor(a,(0,ea.Sh)("color.base.pry")),text:resolveColor(a,(0,ea.Sh)("color.content.pry")),secondary:resolveColor(a,(0,ea.Sh)("color.content.sec")),line:resolveColor(a,(0,ea.Sh)("color.content.hgl.1"))}});if(!d.current)return;let l=new File([o],
 threads.7a21c21: A channel with this name already exists. Please choose a different name.
 threads.028f04b: Admin controls
 threads.6a72085: All
@@ -27815,7 +27841,6 @@ threads.f79e1b5: Direct message with {count} others
 threads.281f84a: Edit thread name
 threads.70c9082: File sharing is turned off in external huddles.
 threads.2167778: Find in thread
-threads.4fc1e5b: Go online to get the latest threads.
 threads.6c56258: Go online to load more threads.
 threads.1f273e8: Has new replies
 threads.34d8b60: Hide
@@ -27839,6 +27864,7 @@ threads.433e72b: Loading replies…
 threads.06dd1ba: Loading threads…
 threads.c566964: Loading thread…
 threads.d8465ec: Locked thread
+threads.3e7183c: Make this thread easier to find later. This will be visible to all participants.
 threads.0a3ee60: Make threads easier to find. This will be visible to all participants.
 threads.5339af6: Members will be able to reply and react
 threads.ebdc3ae: Message Slackbot
@@ -27865,6 +27891,7 @@ threads.c79f3fa: Pause the thread to lock it and prevent additional replies and 
 threads.cd28a17: Reactivate
 threads.f9d1cc8: Reactivate thread
 threads.601dcc1: Read only
+threads.1ebf849: Rename thread
 threads.eb0bd01: Replies have been turned off for this thread by your admins.
 threads.5ad9f41: Reply will be sent to <strong>thread</strong>
 threads.defdba4: Reply…
@@ -28029,7 +28056,6 @@ today.75b8883: Guests ({numGuests})
 today.abc0ea9: Happening now
 today.68edd11: Head back to Home
 today.3534844: Hello, {firstName}!
-today.e5ac7be: Help me prep for my meeting: 
 today.8fab06d: Hide past events
 today.1f9c9c4: Highlights
 today.b3a2913: In {hours}h
@@ -28049,7 +28075,6 @@ today.8709df2: List item
 today.6bd479d: List item saved for later
 today.2678479: Loading message…
 today.30b528b: Look for it in the More menu.
-today.c267eaa: Look up any recent discussions between me and the participants to provide context.
 today.ab23fbe: Mark All as Read
 today.c1ee860: Mark as read
 today.5eeffe7: Mark as unread
