@@ -5501,17 +5501,17 @@ channel_preview.b762a7c: Request to Join
 channel_preview.4244e82: Something went wrong. Try again.
 channel_preview.80dc639: This channel can’t be previewed.
 channel_preview.792c4d6: This channel is invite-only, but you can still ask the channel manager for access. You’ll be notified once they review your request.
-channel_preview.1f55c90: Too many requests
-channel_preview.e00e4f1: Too many requests. You can try to request again tomorrow.
 channel_preview.7e13bd1: Topic
 channel_preview.cef2fe0: Try Again
 channel_preview.3fd3c09: Want to join #{channelName}
 channel_preview.fbc445c: You can try loading the channel preview again.
-channel_preview.9fc828b: You can try to request again tomorrow.
 channel_preview.30cc2e8: You don’t have access to this channel
 channel_preview.061ee66: Your request is pending
 channel_preview.cf0e3a2: Your request to join #{channelName} is pending
 channel_preview.4c96c39: You’ll get a notification when you’re added to {channelName}. Until then, its messages stay hidden.
+channel_preview.0cab545: You’ve hit the daily limit
+channel_preview.d71a150: You’ve hit the daily limit. You’ve reached the maximum number of requests today, but you can try again later.
+channel_preview.b095ab0: You’ve reached the maximum number of requests today, but you can try again later.
 channel_preview.18bcd88: {channelName} channel information
 channel_preview.f62ca1d: {count, plural, one {# member} other {# members}}
 channel_share.e9b450d: Done
@@ -14395,7 +14395,6 @@ menu.10dad62: Unstar channel
 menu.7c11f7e: Unstar conversation
 menu.419b007: View agent profile
 menu.02fc0cf: View agents & apps
-menu.acdf387: View app details
 menu.fa4fe5f: View channel details
 menu.da9ea9a: View channel insights
 menu.2c07fc7: View conversation details
@@ -14404,7 +14403,6 @@ menu.80b8479: View in Slack Marketplace
 menu.4d66568: View members
 menu.225220d: View paused workflows
 menu.b98795a: View profile
-menu.7f25898: View {quipLabel} details
 menu.d7a4841: Workflow
 menu.9dda926: Workflow options ready
 menu.ee43020: Workflows with Salesforce data
@@ -14977,7 +14975,7 @@ message_attachment_mcp_ui.da48acc: If you encounter inappropriate content or beh
 message_attachment_mcp_ui.2c48d7b: Jump after content
 message_attachment_mcp_ui.9abe3ce: Jump before content
 message_attachment_mcp_ui.40de3c4: Manage Connectors
-message_attachment_mcp_ui.d2de1a2: Open link
+message_attachment_mcp_ui.b3bd507: Open Link
 message_attachment_mcp_ui.6c55838: Open this link in your browser?
 message_attachment_mcp_ui.0ff0210: Report this app
 message_attachment_mcp_ui.5b65a08: Report this app (opens in new window)
@@ -20429,7 +20427,6 @@ search.56b71e8: Videos
 search.69bd4ef: View
 search.a52fc2a: View all results
 search.36d9162: View all {totalCountStr} results
-search.acdf387: View app details
 search.21cffcf: View as dense
 search.12e66ad: View as detailed
 search.22829a6: View full search
@@ -21980,7 +21977,6 @@ singer.4bba5a7: 15 minutes before
 singer.2046e49: 2 hours
 singer.31bbe88: 30 minutes
 singer.c777f20: 5 minutes before
-singer.15da568: :s.type,interactive:!1,children:(0,i.jsx)(ListSeparator,{})},n);if(
 singer.e994d95: <name>Ask Slackbot</name> <typed>“{query}”</typed>
 singer.9db046b: A draft for {name}
 singer.085724b: A duck
@@ -24478,6 +24474,8 @@ slack_scribe.9a3ea05: Something went wrong. Please try again.
 slack_seasonal_delight.bb54a9e: #a-channel, @somebody, or somebody@example.com
 slack_seasonal_delight.fa1245e: :grinning: So glad you’re back.\n\nCelebrate how far you and your team have come — from the big wins to the small triumphs (like remembering to unmute yourself in meetings).
 slack_seasonal_delight.e9b4e44: @somebody or #a-channel
+slack_seasonal_delight.8b24bf1: A New Year card has arrived for you!
+slack_seasonal_delight.b251ea7: A New Year greeting card is waiting for you.
 slack_seasonal_delight.8f0e529: A New Year’s card has arrived for you!
 slack_seasonal_delight.e76941c: A New Year’s greeting card is waiting for you.
 slack_seasonal_delight.e3320c2: Add a message
@@ -24501,9 +24499,11 @@ slack_seasonal_delight.3065c72: Get in the spirit with a silly status
 slack_seasonal_delight.e3566dd: Greeting card image
 slack_seasonal_delight.3bd0b1d: Greeting card video
 slack_seasonal_delight.9ac72ae: Happy New Year
+slack_seasonal_delight.5d074ff: Happy New Year! You’ve received a New Year card.
 slack_seasonal_delight.1833341: Happy New Year! You’ve received a New Year’s card.
 slack_seasonal_delight.342a0fd: Happy New Year,\n{firstName}
 slack_seasonal_delight.2f18257: Happy New Year, {lastName}-sama
+slack_seasonal_delight.a03806d: Here’s to a great year ahead! A New Year card has arrived.
 slack_seasonal_delight.8965f4d: Here’s to a great year ahead! A New Year’s card has arrived.
 slack_seasonal_delight.277398e: Illustration of Slackbot in a winter hat, winking beside a snowy red postbox inside a snow globe
 slack_seasonal_delight.39f9d64: Illustration of Slackbot smiling inside a green New Year wreath topped with plum blossoms
@@ -24517,6 +24517,8 @@ slack_seasonal_delight.e760f93: January 1, 2027 at 09:00
 slack_seasonal_delight.889989e: January 1, 2027 at 9:00 AM
 slack_seasonal_delight.7b0e81c: Japan time
 slack_seasonal_delight.68f4145: Message
+slack_seasonal_delight.fa71a63: New Year card designs
+slack_seasonal_delight.207428d: New Year cards can’t be scheduled in this workspace, so this card can’t be sent.
 slack_seasonal_delight.77c2303: New Year emoji are here!
 slack_seasonal_delight.f42f9c7: New Year greeting card
 slack_seasonal_delight.42a18f8: New Year’s card designs
@@ -24537,6 +24539,7 @@ slack_seasonal_delight.773d018: Send a New Year’s greeting
 slack_seasonal_delight.39d1217: Send a teammate a digital nengajo like this one and share your best wishes for the year ahead.
 slack_seasonal_delight.9fbb94b: Slackbot
 slack_seasonal_delight.8e8627c: Slackbot’s Costume Emporium
+slack_seasonal_delight.e8a797a: Special delivery! Your New Year card is here.
 slack_seasonal_delight.cd57848: Special delivery! Your New Year’s card is here.
 slack_seasonal_delight.b6e0206: Starting your costume suggestion…
 slack_seasonal_delight.0c80517: Thank you for all your hard work this year
@@ -25480,7 +25483,7 @@ slackbot_nux_carousel.ade5a4d: Skip Slackbot onboarding
 slackbot_nux_carousel.e15779c: Slackbot onboarding
 slackbot_nux_carousel.b0d2ef9: Step {step} of {total}
 slackbot_nux_carousel.994273a: Thanks — I’ll factor that in
-slackbot_nux_carousel.042c862: Try again
+slackbot_nux_carousel.cef2fe0: Try Again
 slackbot_nux_carousel.7b0d81e: Yep
 slackbot_nux_carousel.c8dc8de: Your Slackbot todo list
 slackbot_nux_carousel.490528f: there
@@ -28208,12 +28211,10 @@ todos.8ced036: Sort assigned items
 todos.24345a1: Today
 todos.1948bf2: Tomorrow
 todos.3deb745: Type
-todos.a7746fe: Ungrouped
 todos.8954a5c: Untitled item
 todos.523baab: Upcoming
 todos.7352d96: When people assign tasks to you, you’ll track them here
 todos.e800137: You may want to try adjusting your filters.
-todos.870984d: {date} at {time}
 toggle_floating_sidebars.a290685: Hide sidebars
 toggle_floating_sidebars.39bc84d: Show sidebars
 tractor_channel_simplification.50597b5: Add Channel Description
@@ -28601,10 +28602,8 @@ trials_highlight_paid_features.0342a8b: With Business+, everyone can get daily A
 trials_highlight_paid_features.3d52a7f: With Business+, everyone can get daily AI summaries of any conversation they’d like. Try it with a {trialDurationInDays} day trial.
 trials_highlight_paid_features.520ab7c: With Slack’s Pro plan, you can use AI to summarize all the unread messages in this channel.
 trials_highlight_paid_features.dd3d4c1: With canvases, you can:
-trials_highlight_paid_features.cf0add4: You can see all of this conversation’s history
 trials_highlight_paid_features.5a510db: You can see all of {channelName}’s history
 trials_highlight_paid_features.23d62f7: Your team has reached the limit of {maxAppsCount} apps. <upgradeLink>{buttonText}</upgradeLink>
-trials_highlight_paid_features.259f611: Your team’s {planName} trial allows you to read and search messages from before you joined.
 trials_highlight_paid_features.2f49c47: You’ll soon lose access to group huddles and AI notes
 trials_highlight_paid_features.1c358b8: You’re on the free version of Slack, so only one other person can join you in a huddle. <a>Learn more</a>
 trials_highlight_paid_features.41d9b1a: {appCount, plural, =0 {Unlimited apps are} =1 {# app is} other {# apps are}} locking soon
