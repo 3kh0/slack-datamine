@@ -1715,6 +1715,7 @@ ai_apps.6b21fb7: About
 ai_apps.bbd3e6e: About {appName}
 ai_apps.51b5c8d: Active in {count, plural, one {# channel or DM} other {# channels and DMs}}
 ai_apps.61cc55a: Add
+ai_apps.70e99c7: Add Agents
 ai_apps.2fd97f5: Add agent
 ai_apps.1f7f16d: Add an Agent
 ai_apps.5ce2e6f: Agent
@@ -1807,6 +1808,7 @@ ai_apps.bb1f603: Open {appName}
 ai_apps.1718e55: Open {name} agent
 ai_apps.5a281e6: Opening a sandbox signs you in with your confirmed email.
 ai_apps.3ae9cb0: Pin {name} to top bar
+ai_apps.28efb42: Pinned by admin
 ai_apps.86b41d6: Pinned by you
 ai_apps.9bef397: Pinned by your admin
 ai_apps.6fe36ed: Popular agents
@@ -1839,6 +1841,7 @@ ai_apps.ea86ba7: There aren’t any sidekicks matching your search criteria.
 ai_apps.196ce5f: There was a problem loading agents. Please try again.
 ai_apps.06245fe: This app hasn’t shared a privacy policy link. Contact the developer directly for more information.
 ai_apps.2b76d52: This tool uses generative AI, which can produce inaccurate or harmful responses. Review for accuracy and safety before using.
+ai_apps.35c58ac: Toggle all agents
 ai_apps.ad5058d: Too many sandboxes are being set up right now. Try again later.
 ai_apps.2c37bbe: Try these prompts:
 ai_apps.c21b577: Unpin {name}
@@ -1866,6 +1869,7 @@ ai_apps.2f2bbaa: {isConnecting, select, true {Connecting…} other {Connect}}
 ai_apps.a2629ba: {name}, pinned
 ai_apps.0c8333b: {sandboxName} and everything in it will be deleted. This can’t be undone.
 ai_apps.cc1489e: {used} of {max} used
+ai_apps.60a9601: {visible} of {total} Agents
 ai_workspace_setup.e450199:  Welcome to #{name}
 ai_workspace_setup.2e8bbf3: Advanced settings
 ai_workspace_setup.77dfd21: Cancel
@@ -2238,9 +2242,6 @@ app_details.96cb78d: ‘{appName}’ will be able to view
 app_dialog.b16c7ac: (optional)
 app_dialog.2dacf65: Submit
 app_dialog.ab90d9d: This field is required.
-app_dialog.26dc55d: We had some trouble connecting. <a>Try again?</a>
-app_dialog.38ffdb9: You can't enter more than {maxLength, plural, =1 {# character} other {# characters}}.
-app_dialog.d800655: You must enter at least {minLength, plural, =1 {# character} other {# characters}}.
 app_home.f0ee13e: Access restricted
 app_home.50b5f3f: In the meantime, learn more about {app} and what it can do by visiting the About tab.
 app_home.378cbbf: Learn More
@@ -2418,7 +2419,6 @@ app_view.77dfd21: Cancel
 app_view.bbfa773: Close
 app_view.2e02623: Continue
 app_view.9ce3bd4: OK
-app_views.26dc55d: We had some trouble connecting. <a>Try again?</a>
 app_views.e5b8f14: We had some trouble connecting. Please try again.
 apps_browser.61cc55a: Add
 apps_browser.3ce6301: Add agents and apps to {channelName}
@@ -6181,7 +6181,6 @@ classic_nav.c47ae15: Help
 classic_nav.c05ea34: Help, with {unreads, plural, =1 {# unread} other {# unreads}}
 classic_nav.eff152e: Hide workspace switcher
 classic_nav.90ccd64: History
-classic_nav.615e0f7: History Navigation
 classic_nav.8c99a8e: How does this impact your current use of Slack or how could it potentially improve your use of Slack in the future?
 classic_nav.2e29f8d: How would you describe the search results you’re seeing?
 classic_nav.a0767c2: Huddle
@@ -6226,7 +6225,6 @@ classic_nav.5200ffa: See upgrade options
 classic_nav.08d7aa3: Select an option
 classic_nav.02d1eda: Set yourself as <strong>{presenceLabel}</strong>
 classic_nav.bef780e: Share your feedback on Search
-classic_nav.82f7a72: Show Workspace Switcher
 classic_nav.1c69e35: Show history
 classic_nav.b318b8b: Show workspace switcher
 classic_nav.ada2e9e: Sign in
@@ -8663,7 +8661,6 @@ emoji_keywords.501e85c: );e((0,l.BV)(t())[a]?(0,s.p6)({appId:a,isInteractable:n.
 emoji_keywords.356a192: 1
 emoji_keywords.b1d5781: 10
 emoji_keywords.310b86e: 100
-emoji_keywords.ac3478d: 5
 emoji_keywords.9113c6c: Georgia
 emoji_keywords.35ab1c3: Monaco
 emoji_keywords.35f0051: Montserrat
@@ -10431,19 +10428,11 @@ form_inputs.61cc55a: Add
 form_inputs.77dfd21: Cancel
 form_inputs.381c4bf: Clear Filters
 form_inputs.d7decf1: Filter
-form_inputs.cea50fc: Loading complete. {count, plural, =1 {# invalid entry} other {# invalid entries}}.
-form_inputs.cc9f12f: Loading complete. {count, plural, =1 {# unknown entry} other {# unknown entries}}.
-form_inputs.7c7462a: Loading complete. {unknownCount, plural, =1 {# unknown entry} other {# unknown entries}}, {invalidCount, plural, =1 {# invalid entry} other {# invalid entries}}.
 form_inputs.7c72728: No items selected
-form_inputs.8a84021: Press Enter to resolve
 form_inputs.e963907: Remove
 form_inputs.0c132b4: Still loading {count, plural, =1 {# more entry} other {# more entries}}
-form_inputs.fb03349: Still loading, {processedCount} of {totalCount, plural, =1 {# entry} other {# entries}} processed
 form_inputs.3dfe35e: {count, plural, =1 {# character} other {# characters}} remaining
 form_inputs.8281e22: {legendText} <r1>(optional)</r1>
-form_inputs.72ef74c: {tokenLabel} added. All entries resolved
-form_inputs.571a455: {tokenLabel} added. No unknown entries left
-form_inputs.da07c66: {tokenLabel} added. {count, plural, =1 {# unknown entry left} other {# unknown entries left}}
 free_to_plus_trials.b7d2491: Explore your trial
 free_to_plus_trials.d3292d0: Free for {trialLength} days
 free_to_plus_trials.04e7217: See what you can do
@@ -11333,6 +11322,7 @@ huddles.b1a5954: High
 huddles.70f8bb9: Home
 huddles.0234bb6: Host a team brainstorm from anywhere
 huddles.7d52c67: How is your huddle?
+huddles.bd88489: How often
 huddles.1f29fd6: How was the audio and video?
 huddles.a0767c2: Huddle
 huddles.9bdf032: Huddle AI Notes
@@ -11946,6 +11936,7 @@ huddles.5bd0cee: talk with a teammate, or <a>start a free trial</a> to meet with
 huddles.2406541: talk with a teammate, or <a>upgrade</a> to meet with the whole team.
 huddles.e72328e: the meeting notes
 huddles.03ae5c0: this conversation
+huddles.4374aae: to
 huddles.ff03f70: unknown-channel
 huddles.8af56de: you
 huddles.cab0a89: { visibleNamesString } and{ truncatedCount, plural, =1 { # other } other { # others }}
@@ -12744,7 +12735,6 @@ latest_message_preview.905cb32: You
 launch_market_segmentation_modal.356a192: 1
 launch_market_segmentation_modal.fee1558: 1-10
 launch_market_segmentation_modal.dcbd040: 11-49
-launch_market_segmentation_modal.ac3478d: 5
 launch_market_segmentation_modal.878cbf3: 50-499
 launch_market_segmentation_modal.daf5121: 500+
 launch_market_segmentation_modal.242fd79: <lead>To get you started…</lead><headline>Enjoy a free 30-day premium trial</headline>
@@ -17085,6 +17075,7 @@ platform-admin.789c821: Everyone with app access, except {usergroupCount, plural
 platform-admin.18001c5: Failed to save app access settings
 platform-admin.0940563: Filter by channel name
 platform-admin.e2722c7: Get unlimited apps, including AI assistants
+platform-admin.4fa0338: If you don’t unpublish the workflow it will continue to run but it won’t appear in the workflows tab. Unpublishing will stop the workflow from running until you publish it again in workflow builder.
 platform-admin.6878f62: Learn how to get started connecting your IDP to Slack
 platform-admin.be5f086: Load More Channels
 platform-admin.61afdda: Loading channels
@@ -17104,6 +17095,8 @@ platform-admin.d3d93f1: No one can use the app.
 platform-admin.9bd7a98: Not seeing your workflows? Workflows are a paid feature, so all workflows have been unpublished. Upgrade to a paid plan to publish an unlimited number of workflows. <a>Upgrade Now</a>
 platform-admin.a7d83b8: Only specific channels
 platform-admin.031691a: Only specific people or groups
+platform-admin.ffb4cbc: Remove & Unpublish
+platform-admin.75c6b02: Remove Only
 platform-admin.aa2a08d: Restricted
 platform-admin.efc007a: Save
 platform-admin.943a4ee: Save anyway
@@ -17134,6 +17127,7 @@ platform-admin.abad5d1: Who can use {appName}?
 platform-admin.679a33a: With Slack Pro, you can install unlimited apps, including AI assistants. {bannerCta}
 platform-admin.f837044: With Slack’s Pro plan, you can effortlessly embed conversations with AI assistants.
 platform-admin.205b456: Workspaces
+platform-admin.4dc3277: Would you also like to unpublish?
 platform-admin.cec647d: You don’t have access to this page.
 platform-admin.2266fe4: You’re all caught up
 platform-admin.ba76df8: You’ve reached your limit of 10 installed apps. With Slack Pro, you can install unlimited apps including AI assistants. {bannerCta}
@@ -17155,7 +17149,9 @@ platform-admin.dc48661: {status, select, approved {{decider, select, you {Approv
 platform-admin.58f233d: {text}, opens in new window
 platform-admin.0edc8b1: {unresolvedCount, plural, =1 {# previously-configured channel couldn’t be loaded and will be removed if you save.} other {# previously-configured channels couldn’t be loaded and will be removed if you save.}}
 platform-admin.4b9addc: {usergroupCount, plural, =1 {# group} other {# groups}} and {userCount, plural, =1 {# person} other {# people}}
+platform-admin.1acd3e9: {workflowName} will be removed from all workspaces in your organization, and people won’t be able to use it anymore.
 platform-admin.2864df0: {workflow} has been removed from bookmarks
+platform-admin.50f51ff: {workflow} has been unpublished
 platform_ai.b7d1ca2: AI in Slack is still learning and might not always hit the mark <LearnMoreLink>Learn more</LearnMoreLink>
 platform_ai.6d73be4: About building workflows with AI
 platform_ai.a5bbeb0: Ask for meeting items and update a canvas
@@ -17460,6 +17456,7 @@ prefs.0050de5: You’ve reached the maximum number of workspaces that can be sho
 prefs.9b3cbed: Zoom
 prefs.c7ba743: handy keyboard shortcuts
 prefs.a20bf93: mobile device notifications
+prefs.4374aae: to
 prefs.eefa363: {font} (Default)
 prefs.063ebf7: {font} (System)
 prefs.18f628e: {name}
@@ -18211,9 +18208,6 @@ quip_collab.80195e6: Add Text Below
 quip_collab.d35c8fa: Add a Divider
 quip_collab.c220715: Add a Link
 quip_collab.7e3faa8: Add a Profile
-quip_collab.71b5a18: Add a bulleted list
-quip_collab.98c5b53: Add a checklist
-quip_collab.4ed36ca: Add a numbered list
 quip_collab.7087c44: Add a page break
 quip_collab.b77e443: Add a single space between lines
 quip_collab.5f1b1a8: Add an Image
@@ -18222,7 +18216,6 @@ quip_collab.cf05eca: Add reaction
 quip_collab.e30eff9: Alt
 quip_collab.13eb288: Anchor Link Not Copied
 quip_collab.3dcc5ef: Another User
-quip_collab.abde7a7: App icon
 quip_collab.b5fdccd: Applied {style_name}
 quip_collab.befde54: Apr
 quip_collab.a039390: April
@@ -18246,7 +18239,6 @@ quip_collab.25836c4: Blue5
 quip_collab.ed830f2: Blue60
 quip_collab.5f19299: Blue70
 quip_collab.19e0743: Bold
-quip_collab.ce3a6ef: Bulleted List
 quip_collab.6faa896: Bulleted list style
 quip_collab.77edb1c: Calendar icon
 quip_collab.f1647ad: Callout
@@ -18255,7 +18247,6 @@ quip_collab.2cc16b0: Callouts cannot contain collapsed sections.
 quip_collab.8a80d45: Callouts cannot contain columns or other callouts.
 quip_collab.77dfd21: Cancel
 quip_collab.1708dfd: Canvas icon
-quip_collab.28f526c: Canvas not found
 quip_collab.443c9a4: Canvas preview
 quip_collab.6862eea: Captioned image container
 quip_collab.4d4ce73: Card
@@ -18426,7 +18417,6 @@ quip_collab.442dd36: Links cannot span multiple sections.
 quip_collab.a1fffaa: List
 quip_collab.b8a965c: List icon
 quip_collab.8cad8be: List link
-quip_collab.e18715f: List not found
 quip_collab.227f6ae: List record icon
 quip_collab.8328e23: List record link
 quip_collab.4156128: Loading search results
@@ -18438,7 +18428,6 @@ quip_collab.b5148a6: Magenta40
 quip_collab.98d9de2: Magenta5
 quip_collab.f2008a7: Magenta60
 quip_collab.6384162: Magenta70
-quip_collab.d4c2398: Magic Wand Icon
 quip_collab.c4ba082: Mar
 quip_collab.433632e: March
 quip_collab.23e67fc: Markdown
@@ -18453,8 +18442,6 @@ quip_collab.932eeb1: Monday
 quip_collab.e36f592: More Options
 quip_collab.14373e5: Move a list item down
 quip_collab.67ae66a: Move a list item up
-quip_collab.12d333c: Moved image down:
-quip_collab.778cae3: Moved image up:
 quip_collab.6403f2b: New
 quip_collab.252f486: New Style
 quip_collab.103101b: Next Result
@@ -18464,7 +18451,6 @@ quip_collab.8d942cd: No secondary action available for this content
 quip_collab.fc276bd: Nonmember user link
 quip_collab.bb9bfef: Nov
 quip_collab.3c5bf77: November
-quip_collab.dd9dc34: Numbered List
 quip_collab.ed09a58: Numbered list style
 quip_collab.9ce3bd4: OK
 quip_collab.51327ae: Oct
@@ -18667,7 +18653,6 @@ quip_collab.e49c038: {count} instances skipped.
 quip_collab.09f133b: {count} instances within cards skipped.
 quip_collab.fd71679: {count} instances within locked content skipped.
 quip_collab.4e01f33: {count} instances within mentions skipped.
-quip_collab.1bae39f: {distance} percent from top.
 quip_collab.cca1c74: {font_color} font color
 quip_collab.4c3e465: {replaced} of {total} instances replaced
 quip_collab.d94d3e1: {section_style} Section Menu
@@ -20346,6 +20331,7 @@ search.88fc77e: multiple
 search.db3d405: on
 search.ab3ccc8: people
 search.c91e11a: threads
+search.4374aae: to
 search.2dd2bed: today
 search.50d8b4a: unknown
 search.6d8cf9b: view full search
@@ -21286,17 +21272,11 @@ shared_channels.690a451: <strong>{numExternalMembers} external {totalExtMembers,
 shared_channels.86ed774: <strong>{numExternalMembers} external {totalExtMembers, plural, =1 {person} other {people}}</strong> {totalExtMembers, plural, =1 {is} other {are}} from {teamName}{showTrailingPeriod}
 shared_channels.239e887: <strong>{teamName}</strong> can view this channel, connected through your free trial through <strong>{trialEndDate}</strong>{showTrailingPeriod}
 shared_channels.5751171: <strong>{teamName}</strong> can view this channel{showTrailingPeriod}
-shared_channels.b783be0: Ask in DM
-shared_channels.45d82c9: Ask your workspace owner to enable AI search
 shared_channels.77dfd21: Cancel
-shared_channels.4058649: Change Settings
 shared_channels.672d82d: Copy Link
 shared_channels.ad70238: Don’t show again
 shared_channels.2ee30cf: Edit Message
-shared_channels.45d2649: Enable AI search for your workspace <link>Manage access</link>
-shared_channels.17b5a7b: Got it. We won’t ask again.
 shared_channels.c2e9847: Link copied
-shared_channels.7c36f14: Manage Shared Channels
 shared_channels.72bb708: Manage Slack Connect Invitations
 shared_channels.50160ef: Remove Organization
 shared_channels.9c20c86: Remove your organization
@@ -21306,7 +21286,6 @@ shared_channels.9bc2575: Send
 shared_channels.2d19925: Send a Message
 shared_channels.2f05bc5: Send later
 shared_channels.dae3301: Send now
-shared_channels.f14ec8f: Share a File
 shared_channels.56c43f3: To rejoin this channel in the future, you’ll need to be added by {ownerTeam} again
 shared_channels.29536b1: Upgrade before your trial ends on {formattedTrialEndDate} to stay connected
 shared_channels.907b3be: View Details
@@ -21681,6 +21660,7 @@ sidekicks.9e7621a: Add a prompt to test your sidekick.
 sidekicks.44da555: Add instructions to test your agent
 sidekicks.a397ce6: Add instructions to test your sidekick
 sidekicks.5ce2e6f: Agent
+sidekicks.c33399d: Agent test channel
 sidekicks.e26c4f0: Agent type
 sidekicks.6a72085: All
 sidekicks.2145086: All custom agents
@@ -21712,6 +21692,7 @@ sidekicks.f565a91: For example: Answer questions about our on-call rotation from
 sidekicks.ed58f29: Instructions
 sidekicks.dec1fcc: Knowledge
 sidekicks.5168708: Memories
+sidekicks.d289a00: Mention {agentName} to test it here. You can <edit>edit it</edit> anytime, and <ship>ship it to #{channelName}</ship> when it’s ready.
 sidekicks.0e36f81: Message agent…
 sidekicks.455b863: Message sidekick…
 sidekicks.709a232: Name
@@ -27710,6 +27691,7 @@ thread-share.45cbe55: Thread in direct message
 thread-share.4aabda3: {replyCount, plural, one {# reply} other {# replies}}
 threads.7b918bf: 1 draft
 threads.7a21c21: A channel with this name already exists. Please choose a different name.
+threads.8378a49: A reply in this thread is still being written. Try again once it’s done.
 threads.028f04b: Admin controls
 threads.6a72085: All
 threads.598f0ee: All Threads
@@ -27718,6 +27700,7 @@ threads.9d137c9: Allow replies for this thread
 threads.931020f: Also send as direct message
 threads.1b8994e: Also send to <span></span>
 threads.feed603: Also send to the group
+threads.97ad7de: Another move from this channel is still in progress. Try again in a bit.
 threads.d495cee: Ask Slackbot a follow-up question
 threads.dbe6908: Ask Slackbot anything — even about Today
 threads.fffbce7: Ask anything
@@ -27770,6 +27753,7 @@ threads.3e7183c: Make this thread easier to find later. This will be visible to 
 threads.0a3ee60: Make threads easier to find. This will be visible to all participants.
 threads.5339af6: Members will be able to reply and react
 threads.ebdc3ae: Message Slackbot
+threads.3ddb59e: Messages can’t be moved out of an archived channel.
 threads.8d53e1f: Messages, replies, and reactions will be removed
 threads.2e02f21: Move this message
 threads.e92dfd2: Move this thread
@@ -27783,6 +27767,7 @@ threads.b993b0c: No results
 threads.34c95d1: No unread messages
 threads.c4ec95f: Older result
 threads.2f7d13c: Only selected team members can post in this thread.
+threads.5539578: Only the person who sent this message or a channel manager can move it.
 threads.68eedc7: Open in channel
 threads.825450c: Organize my sidebar — I’m in {count} channels
 threads.781961b: Pause
@@ -27822,7 +27807,11 @@ threads.3c29e4f: There’s a policy that doesn’t allow you to message {memberN
 threads.be4fecf: These organizations are no longer connected.
 threads.4ef1114: This channel is no longer shared with your organization.
 threads.541cf3b: This conversation is for notifications only.
+threads.f5830ee: This message can’t be moved to a new channel.
+threads.34cf033: This message is still being written. Try again once it’s done.
+threads.570ba6c: This message mentions @channel, @here or @everyone.
 threads.a08a02d: This message will be moved to the new channel.
+threads.2526f60: This thread can’t be moved to a new channel.
 threads.7863f75: Thread
 threads.a36dbc7: Thread moderation
 threads.a28c060: Thread name
@@ -27832,6 +27821,7 @@ threads.bb12e8a: Threads
 threads.00f4104: Threads you’re involved in will be collected right here.
 threads.c4ceb0b: Threads, {totalUnreadReplies, plural, =0 {no new replies} =1 {# new reply} other {# new replies}}
 threads.1592c7a: Today at {time}
+threads.acf1311: Too many people are following this thread to move it to a new channel.
 threads.cef2fe0: Try Again
 threads.17a3484: Turn Off
 threads.a5aa418: Turn On
@@ -27862,6 +27852,7 @@ threads.b6a61f6: replied to a thread
 threads.2629738: replied to section
 threads.8af56de: you
 threads.f2ef5af: {count, plural, =1 {# comment} other {# comments}}
+threads.b0442f3: {count, plural, =1 {# person will be added to the new channel.} other {# people will be added to the new channel.}}
 threads.45d5eeb: {count, plural, =1 {# reply} other {# replies}}
 threads.7e20641: {current} of {total}
 threads.e5ab72f: {draftScheduledDate} at {draftScheduledTime}
@@ -29692,7 +29683,6 @@ workflow_builder.479b61f: Any file type
 workflow_builder.55201ac: Any status
 workflow_builder.8b89522: Anything else you want to add?
 workflow_builder.31c83eb: App ID:
-workflow_builder.abde7a7: App icon
 workflow_builder.7bc477c: Apply conditional filtering so that you’re left with objects that meet your criteria.
 workflow_builder.91db069: Approval requested
 workflow_builder.7b2c7f1: Approve
