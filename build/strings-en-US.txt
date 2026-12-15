@@ -2045,6 +2045,7 @@ app_action_picker.a8bbfcc: Opening {connector_name} in a new window
 app_action_picker.67786fd: Opening {connector_name} settings
 app_action_picker.ffd32b1: Rename this channel
 app_action_picker.bbe877a: Request an MCP server
+app_action_picker.633b813: Set yourself a reminder
 app_action_picker.430b38b: Slack
 app_action_picker.d9a37db: Start huddle
 app_action_picker.ef98f1f: Start or join huddle
@@ -2495,8 +2496,6 @@ assistant.eccacc4:  information
 assistant.62cb8c0:  using the Meeting Prep Skill
 assistant.13ab187:  using the Salesforce Research Skill
 assistant.966723b: 's information
-assistant.86974c0: 1. Copy the prompt below and paste it into your other AI assistant to export your memories.
-assistant.596afe8: 2. Paste the response below, or paste your exported memory file.
 assistant.8cf1e1c: <b>Choose a voice style</b>
 assistant.3bc3855: <b>Your microphone is muted by your system settings</b>. Go to your <a>system settings</a> to unmute your microphone.
 assistant.3068e72: <div>You’ve unlocked the CRM experience.</div><div>I’m here to support your contact management, research, and meeting prep.</div>
@@ -2518,9 +2517,11 @@ assistant.9c9490d: AI notes were returned quickly
 assistant.81a08d0: AI permissions
 assistant.dba7d2b: AI thread summary: {summaryTitle}
 assistant.8804ce6: AI-generated answers may be inaccurate.
+assistant.5c4698b: About you
 assistant.03dddf5: Accurate information
 assistant.834f111: Action items were helpful and assigned correctly
 assistant.b894544: Action items were missing or not assigned correctly
+assistant.b8ab8b6: Active in
 assistant.61cc55a: Add
 assistant.cdc2e4b: Add an associated account
 assistant.8537a10: Add channels or DMs
@@ -2541,6 +2542,7 @@ assistant.098042d: Always good to see the human half of this arrangement.
 assistant.bfc19c2: An AI file summary will be ready here soon…
 assistant.2aead7f: An admin has turned off Slackbot memory, so Slackbot isn’t saving new details about you from your Slack activity.
 assistant.ba42bbb: An admin has turned off Slackbot memory, so Slackbot isn’t saving new details about you from your Slack activity. This setting still applies to your projects’ memory and to sorting your conversations into projects.
+assistant.b5c48db: An admin has turned off Slackbot memory, so your text couldn’t be saved.
 assistant.30891c3: Another conversation is still moving to a channel. Wait a moment, then try again.
 assistant.d5eeea0: Answer sharing has been disabled by your organization.
 assistant.84fb69f: Anytime your recap channels have new messages, refresh to get the latest.
@@ -2572,7 +2574,6 @@ assistant.e0ad844: Can you check my calendar?
 assistant.3cbea5f: Can you create documents for me?
 assistant.032ecd6: Can you set reminders?
 assistant.aeeec4a: Can you summarize conversations?
-assistant.99aebdc: Can you tell me what you remember about me? Include my instructions, preferences, personal details, projects, and any other facts you’ve saved. Preserve my words verbatim where possible, especially for instructions and preferences. Output each memory as a separate line — one fact per line, no bullets, no numbering, no headers.
 assistant.77dfd21: Cancel
 assistant.fda8429: Cancel recording
 assistant.a1bf92e: Cancelled
@@ -2594,6 +2595,7 @@ assistant.ad9c808: Citations were missing or linked to irrelevant messages
 assistant.0a6cd6e: Citations were missing or linked to irrelevant sources
 assistant.da7a80c: Clear wording
 assistant.bbfa773: Close
+assistant.8e01938: Close collaborators
 assistant.9b6e9be: Close summary of channel
 assistant.c0d48b2: Close summary of thread
 assistant.beac54a: Collaborate on this canvas
@@ -2601,7 +2603,6 @@ assistant.d1b4eec: Collaborate on this dashboard
 assistant.51ffc41: Collaborate on this list
 assistant.3882d3e: Collaborate on this page
 assistant.552e1e1: Collaborate on this surface
-assistant.aabea4c: Collapse topic
 assistant.a195a03: Confusing wording
 assistant.c1f3b71: Connecting
 assistant.fd3e796: Connecting…
@@ -2618,6 +2619,7 @@ assistant.7b7e9ac: Couldn’t load your memories
 assistant.51f7a72: Couldn’t remove that memory. Please try again.
 assistant.596b7ba: Couldn’t save changes. Please try again.
 assistant.c141a6b: Couldn’t save that memory. Please try again.
+assistant.5bc1868: Couldn’t save your summary. Please try again.
 assistant.9df2f6c: Couldn’t summarize channel
 assistant.b2618ed: Couldn’t summarize last 7 days
 assistant.8cf05ec: Couldn’t summarize these replies
@@ -2635,6 +2637,7 @@ assistant.f0b472d: Create a task list for this week.
 assistant.f665b7e: Create a weekly reflection document.
 assistant.f49fe1a: Create an agenda, talking points, and get context on who’s going to a meeting.
 assistant.09223da: Created {createdDateText}
+assistant.d2f004a: Current workstreams
 assistant.6774c69: Custom channel summary date range picker
 assistant.3e73b3f: Custom date range
 assistant.681d4a3: Declutter your sidebar
@@ -2662,7 +2665,6 @@ assistant.d4bf577: Don’t Mute
 assistant.cba7d5d: Easily create meeting prep, project briefs, skills, and more.
 assistant.5301648: Edit
 assistant.e9af454: Edit Channels
-assistant.baf0d86: Edit preference
 assistant.d8560c4: Edit topic
 assistant.0b8a210: Edit “{section}”
 assistant.d9b6d60: Enable mic in browser address bar
@@ -2673,7 +2675,6 @@ assistant.f33a2b3: Enter Voice Mode
 assistant.b7e86f2: Error occurred, changes to recap not saved
 assistant.38572e5: Exit Setup
 assistant.9869e50: Expand
-assistant.a27c3d1: Expand topic
 assistant.da6a0bc: Explain this file to me: 
 assistant.b329003: Extra, extra!
 assistant.8db6a2f: Fast
@@ -2734,7 +2735,6 @@ assistant.f8c2483: Hide details
 assistant.90ccd64: History
 assistant.11cfd24: Hot off the presses
 assistant.d6fbc9d: Import
-assistant.be88b3f: Import Memories
 assistant.6762e51: Import memory from other AI tools
 assistant.680ef81: Imported {importedCount} memories
 assistant.6627b91: Imported {importedCount} memories. {skippedCount} skipped — memory limit reached.
@@ -2772,6 +2772,8 @@ assistant.74a796c: Leave channel
 assistant.3a4f3b7: Left {channelName}
 assistant.9d81860: Less detail
 assistant.8a0f0ad: Let Slack AI send daily recaps of channels you can’t always make time for, and mute them in your sidebar for better focus.
+assistant.8a01946: Let Slackbot Write It
+assistant.193a69d: Let Slackbot write “{section}”?
 assistant.8c35c92: Let me know how I can help with this list.
 assistant.6953ce0: Let’s dive in
 assistant.a8e97c7: Level of detail was helpful
@@ -2874,7 +2876,6 @@ assistant.e9ff581: Opened your conversation with Slackbot
 assistant.81b3a55: Or just ask me anything else!
 assistant.5eae06d: Out of date
 assistant.0efc2e6: Overview
-assistant.92ad62c: Paste memories here…
 assistant.b37554f: People
 assistant.acad07a: Perfect moment for a quick win — or a long rabbit hole.
 assistant.8c41ae8: Person
@@ -2916,7 +2917,6 @@ assistant.e963907: Remove
 assistant.c3252b4: Remove file summary preview?
 assistant.94491c1: Remove from recap
 assistant.936d65f: Remove preview
-assistant.d1fda2e: Remove this memory?
 assistant.d3f4cb8: Rename
 assistant.2880b49: Rename "{title}"
 assistant.6e315d5: Rename conversation: {title}
@@ -2929,6 +2929,7 @@ assistant.3cbbee0: Research {recordName} using the Salesforce Research Skill
 assistant.0adb384: Review Salesforce data and Slack conversations and summarize this approval request.
 assistant.85f8321: Right level of detail
 assistant.ad620c5: Rise, shine, and scroll — in whatever order works for you.
+assistant.a6a9ff5: Role and team
 assistant.f21d4c8: Rows and columns — let’s go!
 assistant.478e535: Rummaging in channels…
 assistant.5f4b3e9: Salesforce
@@ -2963,9 +2964,11 @@ assistant.9042653: Slack is committed to security and privacy
 assistant.f006879: Slack picked a few channels to summarize for you. To start getting the real deal once a day, choose which ones you want to stay in the loop on — you know your channels best.
 assistant.4dad561: Slack picked channels to summarize daily that you like to keep tabs on, but aren’t active in. To finish turning on recaps, review what’s included — you know your channels best.
 assistant.9fbb94b: Slackbot
+assistant.6e9774c: Slackbot can’t save that text.
 assistant.0fe6b37: Slackbot ended voice mode
 assistant.df95455: Slackbot is listening
 assistant.ce56418: Slackbot is speaking
+assistant.98da6cb: Slackbot keeps this short summary of you up to date from your memory. Edit a section to put it in your own words.
 assistant.88ac2d5: Slackbot needs you to connect an account to continue
 assistant.e88e0b7: Slackbot needs your okay
 assistant.5b870dc: Slackbot needs your okay to continue
@@ -2975,6 +2978,7 @@ assistant.bed6b33: Slackbot set these aside because they haven’t come up latel
 assistant.94c7ace: Slackbot uses AI and can make mistakes.
 assistant.4fd1bef: Slackbot will automatically save relevant details from your Slack activity and update your saved memory every two weeks.
 assistant.73446df: Slackbot will automatically save relevant details from your Slack activity and update your saved memory every week.
+assistant.b7cc33f: Slackbot will write this section
 assistant.5e8d834: Slackbot’s AI abilities are turned on
 assistant.d0fcbea: Slackbot’s voice
 assistant.f23a7a8: Slackbot’s voice couldn’t be played.
@@ -2990,6 +2994,7 @@ assistant.9a3ea05: Something went wrong. Please try again.
 assistant.adc4e96: Sort
 assistant.d952db5: Sort by {sortLabel}
 assistant.89ab448: Source no longer available
+assistant.2eb56be: Sources
 assistant.cfa1db7: Speaking speed
 assistant.d9ffd98: Speaking speed: Fast
 assistant.7691a33: Speaking speed: Normal
@@ -3044,6 +3049,7 @@ assistant.12b71c3: Summary
 assistant.fec7d4d: Summary not available
 assistant.cedb562: Summary ready
 assistant.5a822cf: Summary took too long
+assistant.686661f: Summary updated
 assistant.5621678: Summary was returned quickly
 assistant.3e44c92: Switch
 assistant.385e12f: Switch to {workspace}?
@@ -3058,6 +3064,7 @@ assistant.61aa904: Tell Slack AI what to recap
 assistant.8b0c382: That confirmation is waiting in your Slackbot DM.
 assistant.502a01e: That content can’t be saved. Please edit it and try again.
 assistant.c1696bf: That one was handled in your Slackbot DM.
+assistant.f018631: That’s too long for one section. Shorten it and try again.
 assistant.9c2dd9b: The AI summary will no longer appear below the file in this conversation.
 assistant.d922fcb: The call couldn’t connect.
 assistant.a293842: The call reached its time limit.
@@ -3065,7 +3072,6 @@ assistant.2d92bec: The call was disconnected.
 assistant.1bbe6e8: The day loads, one unread message at a time.
 assistant.c1bf030: The interesting threads are always here when you want them.
 assistant.ea252ca: The late shift has its own kind of magic.
-assistant.459ece5: The memory you opened is no longer saved.
 assistant.30c174d: The message format is invalid. Please try again.
 assistant.253c6f8: The selected channel could not be found.
 assistant.9d54d5a: The text version of your conversation with Slackbot will appear here.
@@ -3074,7 +3080,6 @@ assistant.160f880: This answer content is no longer valid. Try generating a new 
 assistant.0ea79de: This answer is no longer available to share.
 assistant.993da52: This feature is not available for your account.
 assistant.29f5b59: This hour has its own kind of focus.
-assistant.d601a49: This memory will be removed from Slackbot:
 assistant.18a682f: This tool uses AI to generate workflows and may not always get it right. Let us know how it went.
 assistant.8da23ac: This type of answer cannot be shared.
 assistant.9441bce: Thread in direct message with {count} others
@@ -3087,6 +3092,7 @@ assistant.d1f5e1f: To learn more about how data is used and opt outs please read
 assistant.540bc86: Too many requests. Please try again in a moment.
 assistant.da4e18e: Too much detail
 assistant.c55efd5: Took too long to receive AI notes
+assistant.5c57c7d: Tools and sources
 assistant.1e7571c: Transcribing…
 assistant.5bcd602: Transcript
 assistant.9e8a484: Transcript was accurate
@@ -3174,7 +3180,9 @@ assistant.f09a8cc: Your microphone is unavailable. Try closing other apps that m
 assistant.ce7f225: Your recap preview is about to end. It can keep you informed with daily channel recaps, and save you some reading time.
 assistant.1de4325: Your speed read awaits
 assistant.5e711df: Your suggested channels will no longer be automatically summarized. You can start receiving recaps again anytime.
+assistant.476d1b3: Your summary changed while you were editing. Check it and try again.
 assistant.c3f4a80: Your team now has access to these features:
+assistant.10dcd8e: Your text is removed, and Slackbot writes this section again the next time it updates your memory.
 assistant.6437014: Yours are just the eyes this canvas needs.
 assistant.d2b22c4: You’ll no longer receive recaps. To hide it from your sidebar, visit <link>preferences.</link>
 assistant.2266fe4: You’re all caught up
@@ -3196,6 +3204,7 @@ assistant.0e00092: {actionItems, plural, =1 {# action item for you} other {# act
 assistant.3e84ff6: {channelName} muted
 assistant.a2ce024: {channelName} unmuted
 assistant.eb0d11e: {channelName}, {isChannelSelected, select, selected {selected} other {not selected}}, {isChannelMuted, select, muted {muted} other {not muted}}
+assistant.8edf62c: {count, plural, =1 {# source} other {# sources}}
 assistant.6838bdd: {count, plural, =1 {This is unavailable because the messages Slackbot saved it from are no longer available. Slackbot doesn’t use it, and you can only remove it.} other {These are unavailable because the messages Slackbot saved them from are no longer available. Slackbot doesn’t use them, and you can only remove them.}}
 assistant.452db9d: {count, plural, one {Moving your conversation, but # person couldn’t be added.} other {Moving your conversation, but # people couldn’t be added.}}
 assistant.7e20641: {current} of {total}
@@ -4454,6 +4463,7 @@ channel_details.bbd5d41: Couldn’t disconnect {name}. Try again.
 channel_details.3dca9ac: Couldn’t ignore requests. Try again.
 channel_details.2970307: Couldn’t ignore. Try again.
 channel_details.b6c3959: Couldn’t load agents.
+channel_details.ccf4872: Couldn’t reload tools. Try again.
 channel_details.ba4f541: Couldn’t remove {agentName} from this conversation.
 channel_details.faebacf: Couldn’t remove {agentName}. Try again.
 channel_details.55c8426: Couldn’t update sharing settings. Please change permissions manually in Google Docs.
@@ -4476,6 +4486,7 @@ channel_details.5f83735: Details for channel {channelName}
 channel_details.b61dc7a: Details for conversation with {memberOrAppName}
 channel_details.b1996c9: Details for conversation with {mpdmNames}
 channel_details.41aeee1: Details for {quipLabel} {name}
+channel_details.8cf787b: Disable {name}
 channel_details.f4f4473: Disabled
 channel_details.ed28e06: Disconnect
 channel_details.18b2a46: Disconnect from Salesforce record
@@ -4631,6 +4642,7 @@ channel_details.d4fb311: Let workflows take tasks off your plate
 channel_details.ceeaa74: Limited
 channel_details.bc06c94: Limited access group
 channel_details.8f26c65: Loading
+channel_details.3534999: Loading tools
 channel_details.33ce417: Loading…
 channel_details.f14c935: MCP Integration
 channel_details.ccc2565: Make Channel Manager
@@ -4829,6 +4841,7 @@ channel_details.d2c0905: Selected workspaces
 channel_details.b135296: Send emails to this channel
 channel_details.5c220f8: Send emails to this conversation
 channel_details.c52c0c7: Set Up
+channel_details.633b813: Set yourself a reminder
 channel_details.c7f73bb: Settings
 channel_details.99622de: Share <span>{channelName}</span> with all <span>{totalEnterpriseTeams}</span> workspaces in <strong>{orgName}</strong>.
 channel_details.769172d: Share <span>{channelName}</span> with members of {teamNames}.
@@ -5081,11 +5094,13 @@ channel_details.4dacc1b: {memberCount, plural, =1 {# member in this conversation
 channel_details.9a4f69e: {memberCount, plural, =1 {# person in this channel} other {# people in this channel}}
 channel_details.3bec7ee: {memberCount, plural, =1 {# person in this conversation} other {# people in this conversation}}
 channel_details.9c7fea7: {memberLabel}, channel visitor
+channel_details.c347c0b: {name} account
 channel_details.f30f3ae: {name}’s tools will no longer be available to Slackbot. You can reconnect anytime.
 channel_details.ed12d25: {orgName} has some rules for working with people outside the organization. <link>Read the guidelines</link>
 channel_details.7b2c48e: {server_name} icon
 channel_details.6d51960: {skillName} removed
 channel_details.d331f2d: {teamName} is no longer sharing this channel
+channel_details.797dfd0: {time} local time
 channel_details.7027de7: {toolCount} other {toolCount, plural, one {tool} other {tools}}
 channel_details.30d14e2: {toolCount} read-only {toolCount, plural, one {tool} other {tools}}
 channel_details.e5214cd: {toolCount} write {toolCount, plural, one {tool} other {tools}}
@@ -5094,14 +5109,13 @@ channel_details.0258f42: {workspaceCount} workspaces
 channel_details_apps_tab.d3a0a22: Add a custom MCP server
 channel_details_apps_tab.c64cae2: Add an MCP server
 channel_details_apps_tab.f4f77d2: Add custom integration
-channel_details_apps_tab.5069b0e: Add new apps to Slackbot
+channel_details_apps_tab.98f6af6: Admin approved, ready to connect
 channel_details_apps_tab.b071ba3: App installed
 channel_details_apps_tab.d9a3685: Apps
 channel_details_apps_tab.5e2d4a5: Apps you connect in Slackbot show up here.
 channel_details_apps_tab.c0774ce: Browse apps
 channel_details_apps_tab.563862b: Check your connection and try again.
 channel_details_apps_tab.b65463c: Connect
-channel_details_apps_tab.436cd1e: Connect an MCP server you built to Slackbot.
 channel_details_apps_tab.cf0ecf9: Connect apps to Slackbot
 channel_details_apps_tab.585c533: Connect {appName}
 channel_details_apps_tab.4fd4631: Enterprise Search
@@ -5120,6 +5134,7 @@ channel_details_apps_tab.bbe877a: Request an MCP server
 channel_details_apps_tab.7240901: Request submitted for admin approval
 channel_details_apps_tab.ca3ce8f: Search apps
 channel_details_apps_tab.c7f73bb: Settings
+channel_details_apps_tab.db6d857: Settings for {appName}
 channel_details_apps_tab.8d886c0: Something went wrong
 channel_details_apps_tab.0ba628a: Try a different search term.
 channel_details_apps_tab.96bfef7: Your app was installed.
@@ -5876,7 +5891,6 @@ channel_sidebar.6d3a200: has a draft message
 channel_sidebar.b21e6ea: has unread messages
 channel_sidebar.fd18d0a: has unreads
 channel_sidebar.4dc31fe: has unsent messages
-channel_sidebar.468aa1c: huddle in session
 channel_sidebar.e4b074a: muted
 channel_sidebar.943992d: private channel
 channel_sidebar.4762ca5: recap channel
@@ -14969,7 +14983,6 @@ message_pane_foreword.a2bb4ae: Add your whole team
 message_pane_foreword.6e6ddae: Avatars of various people
 message_pane_foreword.164ccfa: Bring your work into Slack
 message_pane_foreword.cf338b6: Browse channel templates
-message_pane_foreword.bd4f6b0: Channels in Slack keep work focused around a specific topic. You can keep all your information related projects attached to the channel so everyone can access.
 message_pane_foreword.2c613b1: Chat with external partners
 message_pane_foreword.31532de: Connect your AI tools
 message_pane_foreword.579f85f: Connect your apps
@@ -15014,7 +15027,6 @@ message_pane_foreword.2d698f0: Track your sales
 message_pane_foreword.8469938: Try It
 message_pane_foreword.69c1a7b: Turn Visual Context Back On
 message_pane_foreword.685ed0a: View Profile
-message_pane_foreword.601682d: Welcome to your first channel {name}!
 message_pane_foreword.72353c8: Welcome your team
 message_pane_foreword.3fd30db: What’s on your mind?
 message_pane_foreword.c8722b5: {agent} uses AI and can make mistakes.
@@ -19191,6 +19203,7 @@ rimeto_atlas_user.519255a: Organization
 rimeto_atlas_user.1798abc: Photo for people outside your organization
 rimeto_atlas_user.ff4fc02: Profile
 rimeto_atlas_user.f85a379: Profile photo for {memberName}
+rimeto_atlas_user.797dfd0: {time} local time
 rimeto_user_profile.bec5963: <strong>{dmMemberName}</strong> is currently <strong>out of office until {oooReturnDate}</strong>. They may not respond until they return. <Link>See more</Link>
 rimeto_user_profile.4c85e02: <strong>{dmMemberName}</strong> is currently <strong>out of office</strong>. They may not respond until they return. <Link>See more</Link>
 rimeto_user_profile.fb2ac5c: Add the names of people you work with. When you add a related teammate to your profile, your relationship may also appear on their profile.
@@ -21961,7 +21974,6 @@ singer.4bba5a7: 15 minutes before
 singer.2046e49: 2 hours
 singer.31bbe88: 30 minutes
 singer.c777f20: 5 minutes before
-singer.15da568: :s.type,interactive:!1,children:(0,i.jsx)(ListSeparator,{})},n);if(
 singer.e994d95: <name>Ask Slackbot</name> <typed>“{query}”</typed>
 singer.9db046b: A draft for {name}
 singer.085724b: A duck
@@ -22367,6 +22379,7 @@ singer.6b96c81: Follow up on activity from {name}
 singer.b2337a8: Follow up with Slackbot
 singer.f52bed1: Follows your Slack notification settings.
 singer.807979c: Forget Sign-ins
+singer.e8dd87e: Forget all browser sign-ins?
 singer.d18bc81: Forget browser sign-ins
 singer.bb1a479: Forget…
 singer.ba4e722: Forward
@@ -22473,6 +22486,7 @@ singer.fcbba3a: Keep Recording
 singer.12a4498: Keep Slackbot or Speck selected after you send.
 singer.77ccc1b: Keep recording
 singer.f4c7228: Keep your agent selected after you send.
+singer.a18412c: Keeps Slackbot’s browser signed in between tasks using cookies and site data. Sites can still sign you out.
 singer.44eeee6: Keys go to the website · Shift+Esc returns to Singer
 singer.16761fc: Kindness always comes around
 singer.738fd1d: Large
@@ -22537,7 +22551,6 @@ singer.ce771bb: Marked as read.
 singer.4321629: Marked done
 singer.001c341: Marking as read…
 singer.ccd2d4f: Marks these conversations and threads through the updates in this catch-up, including older unread messages. Newer messages stay unread.
-singer.23e1a0a: Match your Mac’s trackpad setting so swipes follow your fingers.
 singer.d404968: Medium
 singer.8bcf1a7: Meet the buttons below.
 singer.f806b83: Meet the buttons up top.
@@ -22726,7 +22739,6 @@ singer.232f7ea: Open {title}
 singer.19d51ef: Opens the meeting thread
 singer.000d3ec: Or a table, a board or a tracker. Just name it.
 singer.6e6a6f2: Other
-singer.708374d: Outfit
 singer.07217c7: Overdue
 singer.d613d88: PDF
 singer.fdea8ac: PR #{number}
@@ -22874,6 +22886,7 @@ singer.efc007a: Save
 singer.fa2984b: Save Changes
 singer.d882158: Save for later
 singer.0cd9450: Saved for later
+singer.0e37e84: Saved sign-ins aren’t used while this is off. Use Forget to delete them.
 singer.7f3e3b7: Saved · edited by you just now
 singer.2d6407d: Saving audio.
 singer.11b99ed: Saving the recording
@@ -22977,6 +22990,7 @@ singer.c312696: Slack still sends its own notifications.
 singer.90fea95: Slack, new activity
 singer.9fbb94b: Slackbot
 singer.0850196: Slackbot Mini is recording this meeting
+singer.e018284: Slackbot asks before opening pages, clicking, typing, or pressing keys. Sign-ins and questions always pause.
 singer.aff9355: Slackbot blinks, looks around, and animates cards.
 singer.fb571fd: Slackbot can’t check the meeting window
 singer.9978034: Slackbot can’t confirm the recording
@@ -23155,7 +23169,6 @@ singer.24345a1: Today
 singer.1948bf2: Tomorrow
 singer.7e13bd1: Topic
 singer.b25928c: Total
-singer.624dea0: Trackpad
 singer.1e7571c: Transcribing…
 singer.faffc0f: Transcript is ready.
 singer.6f0bd6a: Transcript saved
@@ -23290,6 +23303,7 @@ singer.85da834: Your recording has stopped. Slack is transcribing the audio and 
 singer.60b3ab6: Your sign-in was saved for future tasks.
 singer.541f836: Your skills
 singer.e239c82: Your tasks
+singer.0d8c0b8: Your tasks will appear here.
 singer.181b32c: Your transcript is saved
 singer.db0ee78: You’ll ask Slackbot
 singer.cb00c9e: You’ll see a capsule whenever Slackbot is listening, even when Singer is folded.
@@ -23347,7 +23361,6 @@ singer.fdc6966: {count} new
 singer.98a8d2b: {head} → {base}
 singer.a7ea830: {hours}h {minutes}m
 singer.ae7ba37: {label}. {prompt}
-singer.671ee27: {minutes, plural, one {# minute} other {# minutes}}
 singer.09a22c2: {minutes} min
 singer.b1603e9: {minutes}m
 singer.f776ba3: {name}, {when}: {text}
@@ -23356,6 +23369,7 @@ singer.a22da57: {status} until {date}
 singer.08e906b: {task} shipped.
 singer.8a6ac33: {task}, {state}.
 singer.8d3026c: {timeRange} · {provider}
+singer.797dfd0: {time} local time
 singer.19b6d8b: {time} · {count, plural, =0 {nothing open} one {# open} other {# open}} · worst {severity}
 singer.a53e9bb: {time}, {count, plural, =0 {nothing open} one {# open} other {# open}}
 singer.e162890: {time}, {count, plural, =0 {nothing open} one {# open} other {# open}}, worst {severity}
@@ -24287,7 +24301,6 @@ slack_first_crm.af74f7c: Copy
 slack_first_crm.8d60834: Copy forwarding email
 slack_first_crm.d6b45b1: Couldn’t verify email
 slack_first_crm.0e738ec: Create Webhook
-slack_first_crm.ccae248: Create a sales enablement hub
 slack_first_crm.cfc0611: Create new key
 slack_first_crm.f6678d8: Creating integration
 slack_first_crm.70afe9e: Dismiss
@@ -24370,7 +24383,6 @@ slack_first_crm.42921c4: Remove Integration
 slack_first_crm.f4e0360: Remove field
 slack_first_crm.93b0d47: Remove your email connection?
 slack_first_crm.b724bbb: Resend link
-slack_first_crm.dbca622: Sales template with deal tracking and client management features
 slack_first_crm.cbfc6e9: Salesforce field
 slack_first_crm.341f53d: Secret key
 slack_first_crm.fd6294a: Select a field
@@ -24411,7 +24423,6 @@ slack_first_crm.5bb1f3d: There was a problem updating permissions, please try ag
 slack_first_crm.0257eed: There was a problem verifying your email. Try connecting your inbox again.
 slack_first_crm.c972319: This channel already has a lead integration.
 slack_first_crm.bd82904: This channel already has an integration for {leads}.
-slack_first_crm.00e3d9a: This channel is for everything {channelName}. Hold meetings, share docs, and make decisions together with your team.
 slack_first_crm.f3bcef3: This email domain does not match your organization’s verified domain. Any emails sent by your team will be delivered by a substituted email address unless you verify the new domain.
 slack_first_crm.bee2ca7: This integration is no longer active. Contact an admin to remove it.
 slack_first_crm.d684fd6: This integration is no longer active. Remove it to set up a new one.
@@ -30173,6 +30184,7 @@ workflow_builder.8f26c65: Loading
 workflow_builder.e159202: Loading conditions
 workflow_builder.e8f33ff: Loading filter options
 workflow_builder.1fb7111: Loading servers
+workflow_builder.3534999: Loading tools
 workflow_builder.33ce417: Loading…
 workflow_builder.5d94aec: Local options use your timezone,
 workflow_builder.154d67c: Look up objects like people, channels, or custom records
