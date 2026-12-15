@@ -1860,8 +1860,6 @@ ai_apps.7eb0bdd: You’ve created the most agent sandboxes allowed this month.
 ai_apps.0608c40: agent
 ai_apps.3396883: {appName} is working with limited access. You can <update-access-link>update access</update-access-link> anytime.
 ai_apps.2f2bbaa: {isConnecting, select, true {Connecting…} other {Connect}}
-ai_apps.a814b2e: {name} pinned, moved to top
-ai_apps.6603724: {name} unpinned
 ai_apps.a2629ba: {name}, pinned
 ai_apps.0c8333b: {sandboxName} and everything in it will be deleted. This can’t be undone.
 ai_apps.cc1489e: {used} of {max} used
@@ -3194,7 +3192,6 @@ assistant.3e84ff6: {channelName} muted
 assistant.a2ce024: {channelName} unmuted
 assistant.eb0d11e: {channelName}, {isChannelSelected, select, selected {selected} other {not selected}}, {isChannelMuted, select, muted {muted} other {not muted}}
 assistant.6838bdd: {count, plural, =1 {This is unavailable because the messages Slackbot saved it from are no longer available. Slackbot doesn’t use it, and you can only remove it.} other {These are unavailable because the messages Slackbot saved them from are no longer available. Slackbot doesn’t use them, and you can only remove them.}}
-assistant.9e04b10: {count, plural, one {# result} other {# results}}
 assistant.452db9d: {count, plural, one {Moving your conversation, but # person couldn’t be added.} other {Moving your conversation, but # people couldn’t be added.}}
 assistant.7e20641: {current} of {total}
 assistant.7d59625: {dateRange} summary not available
@@ -3458,7 +3455,6 @@ block_kit.e9cc6d0: No results found.
 block_kit.96357c1: Only 1 table can be attached to each message. 
 block_kit.99119c2: Open full table
 block_kit.a75732d: Open in new window
-block_kit.1be67de: Page {page} of {totalPages}
 block_kit.9b653ce: Paste as text instead?
 block_kit.e8ae1b8: Paste or drag a file here, or
 block_kit.152536c: Pick an option
@@ -3555,7 +3551,6 @@ block_kit.9f029f3: private {fileType}
 block_kit.c3ee137: table
 block_kit.3094d0e: {caption}, table with {columnCount, plural, =1 {# column} other {# columns}} and {rowCount, plural, =1 {# row} other {# rows}}.
 block_kit.ee168fb: {chartType}: {title}
-block_kit.9e04b10: {count, plural, one {# result} other {# results}}
 block_kit.7e20641: {current} of {total}
 block_kit.92ac54c: {enter_icon} Press 'enter' to submit
 block_kit.e08f461: {fileCount, plural, =1 {# file uploaded.} other {# files uploaded.}}
@@ -11291,6 +11286,7 @@ huddles.15f4023: Be there soon
 huddles.900aa99: Blur
 huddles.d18ddc8: Brainstorm, make decisions or have a lightweight catch-up with whoever’s online.
 huddles.2161e4b: Bring huddle to front
+huddles.3764a6b: By continuing, you’re agreeing to <userTerms>Slack’s User Terms of Service</userTerms>. For more info, check out our <privacyPolicy>Privacy Policy</privacyPolicy> and <cookiePolicy>Cookie Policy</cookiePolicy>.
 huddles.86efc66: By request only
 huddles.db990aa: Calendar account
 huddles.f292719: Calendar event: {title}
@@ -11626,7 +11622,6 @@ huddles.bebbb31: Nothing scheduled yet. Want to meet with people at a later time
 huddles.6cb59d6: Notification timing
 huddles.060af2a: Notify me for all-day events
 huddles.f2e92f6: Now you can stay organized, plan ahead, and follow up after meetings from here in Slack.
-huddles.2b08798: Number of huddles
 huddles.9ce3bd4: OK
 huddles.e0049a6: On
 huddles.acd844a: On mobile
@@ -11711,6 +11706,7 @@ huddles.90c6831: Schedule External Huddle
 huddles.69ba334: Schedule for later
 huddles.2001be4: Scheduled huddle
 huddles.dbb2313: Screen share
+huddles.fb273bb: Screen sharing limit reached
 huddles.4a83c54: Screensharing didn’t work well
 huddles.c44c98a: Scroll to the top
 huddles.28abc03: Search by name
@@ -11734,9 +11730,9 @@ huddles.09ca55c: Share
 huddles.c4632d0: Share a URL to huddle
 huddles.6b177ec: Share a URL to huddle in {channelName}
 huddles.dcb9761: Share a huddle link with your clients, partners, teammates, and more. Anyone can join, no Slack account required. Your notes and files stay right where you work.
-huddles.a860de4: Share entire screen
 huddles.a02bc06: Share event
 huddles.351757d: Share files
+huddles.c5b8119: Share screen
 huddles.8065d96: Share system audio
 huddles.589d014: Share this event
 huddles.6c51990: Share this one-time link with anyone you’d like to meet with, including people outside your org.
@@ -11800,6 +11796,8 @@ huddles.29fddb6: Stop Sharing
 huddles.e5580a1: Stop drawing on your own screen
 huddles.ecb165c: Stop music
 huddles.efd52e4: Stop screen sharing
+huddles.0e45aee: Stop sharing
+huddles.9a4cc9a: Stop sharing system audio
 huddles.c746693: Stop sharing your screen
 huddles.be45ba6: Subway Music
 huddles.7fcd8d4: Suggested
@@ -11890,6 +11888,7 @@ huddles.af4d226: Turn off video
 huddles.425ba32: Turn on camera
 huddles.119142d: Turn on drawing
 huddles.27892ac: Turn on video
+huddles.cb92989: Two people can share their screens at the same time - maximum collaboration.
 huddles.115a2c8: Unable to connect to huddles
 huddles.5f7f50b: Unable to create external huddle link. Use your existing links to free up space for new ones.
 huddles.7043206: Unable to join huddle
@@ -11978,7 +11977,6 @@ huddles.dd8c311: Yes, Turn On Camera and Mic
 huddles.01523b1: Yes, members can start and join huddles
 huddles.da24830: Yesterday
 huddles.905cb32: You
-huddles.dbf774a: You and {name} are both free
 huddles.1b63ecc: You are connected to {calendarAppName} using the account for <strong>{connectedEmail}</strong>. To change accounts, use the settings page in the {calendarAppName} app.
 huddles.0a18fe9: You are here already
 huddles.683cd65: You are not a member of this channel and therefore cannot see any thread messages.
@@ -12151,7 +12149,6 @@ huddles.65d7ff6: {senderName} is inviting you to a huddle in this channel
 huddles.61b2fe5: {senderName} is inviting you to a huddle in {channelName}
 huddles.477a2b4: {senderName} is inviting you to a huddle with {mpdmMembers}
 huddles.a4894c5: {speakingMemberName} is talking
-huddles.98cf89d: {time} · {freeCount} of {checkedCount}
 huddles.8c1464d: {title} Connect to your Google Calendar or Outlook 365 account to see all your events in Slack.
 huddles.af1b19f: {title} Get notified about upcoming meetings, deadlines, and milestones.
 huddles.1f6c25f: {title} Keep everyone on the same page with team-wide event views and reminders.
@@ -26997,7 +26994,6 @@ stories_av.cf76551: Sending…
 stories_av.c7f73bb: Settings
 stories_av.7546789: Share Screen
 stories_av.2c80bbe: Share clip
-stories_av.a860de4: Share entire screen
 stories_av.cfc0f27: Share file…
 stories_av.68f8a2f: Share your screen (optional)
 stories_av.d525601: Show thread
@@ -27061,7 +27057,6 @@ stories_av.f334cf9: View transcript
 stories_av.5542ef1: Waiting to upload…
 stories_av.86eff0b: We weren’t able to generate a transcript for this clip at this time.
 stories_av.031d634: What is wrong?
-stories_av.41dfc0a: Window
 stories_av.8451f34: Your video is being processed and will be available to download soon.
 stories_av.8cf5e84: bottom left
 stories_av.6dd426e: bottom right
@@ -31530,7 +31525,6 @@ workflows.badd385: View details
 workflows.b77db0d: View details for {workflowTitle}
 workflows.93eb333: {workflowTitle} workflow
 workspace_apps_manage.c53994e: (Optional)
-workspace_apps_manage.a1fdf1d: (on behalf of a user)
 workspace_apps_manage.bf5b990: (opens in a new tab)
 workspace_apps_manage.9193e91: (opens in new tab)
 workspace_apps_manage.0078c20: <b>{appConfigurations,plural,=1{# existing configuration}other{# existing configurations}}</b> will remain until removed.
@@ -31543,6 +31537,7 @@ workspace_apps_manage.391d642: Access key
 workspace_apps_manage.1311035: Access token for testing
 workspace_apps_manage.6b9778f: Account identifier
 workspace_apps_manage.a4b695e: Acts on your behalf
+workspace_apps_manage.61cc55a: Add
 workspace_apps_manage.7328726: Add Agent
 workspace_apps_manage.9183fca: Add Anyway
 workspace_apps_manage.ff26862: Add a Prompt
@@ -31566,8 +31561,6 @@ workspace_apps_manage.6a72085: All
 workspace_apps_manage.844df14: All channels
 workspace_apps_manage.fb78187: All channels except specific channels
 workspace_apps_manage.712b571: All channels except {channels}
-workspace_apps_manage.79ac60c: Allow {scope}
-workspace_apps_manage.20ab15d: Allow {scope} on behalf of a user
 workspace_apps_manage.61cd52f: An OpenAPI document that opens without signing in.
 workspace_apps_manage.40e2db2: An admin already approved or declined this agent.
 workspace_apps_manage.b8c4eee: An admin approves agents in this workspace. This is how people see it in Slack once it’s approved.
@@ -31582,11 +31575,11 @@ workspace_apps_manage.7b2c7f1: Approve
 workspace_apps_manage.41d004f: Approve install for
 workspace_apps_manage.db3fa03: Approve this app for installation?
 workspace_apps_manage.fac6c6e: Approve {connectorName} for workflows
+workspace_apps_manage.ef9c6c4: Approving also adds a rule for these hosts to your automated app approval rules. You can turn it off anytime.
 workspace_apps_manage.d4259fc: Ask an admin of this workspace to add the agent for you.
 workspace_apps_manage.b2fb017: Auth scopes
 workspace_apps_manage.ee1acfa: Authentication
 workspace_apps_manage.6b8fec8: Authorization URL
-workspace_apps_manage.8f64847: Automatic update · {timeAgo}
 workspace_apps_manage.b52b36b: Back
 workspace_apps_manage.c71766d: Back to Agents
 workspace_apps_manage.dc9fe0f: Bring an agent you use to Slack by its URL. Slack works out how to talk to it, and you can try it before you add it.
@@ -31683,6 +31676,7 @@ workspace_apps_manage.8e424ae: Edit agent
 workspace_apps_manage.aa82268: Edit as JSON
 workspace_apps_manage.3dfae1c: Edit {name}
 workspace_apps_manage.4f39a56: Endpoint to fetch user identity after authentication.
+workspace_apps_manage.888adb2: Enter a domain or URL prefix.
 workspace_apps_manage.7fd8a6c: Enter a public https link to the docs.
 workspace_apps_manage.543c425: Enter a valid public URL, like https://agent.example.com/v1.
 workspace_apps_manage.6579c59: Enter an https URL.
@@ -31714,7 +31708,6 @@ workspace_apps_manage.5b83c32: Ex. https://provider.com/oauth/token
 workspace_apps_manage.9356f00: Ex. https://provider.com/userinfo
 workspace_apps_manage.4294832: Example prompts
 workspace_apps_manage.5a21d11: Fill in how Slack sends a message and reads the reply under Advanced, then try the agent.
-workspace_apps_manage.5bf64a2: Filter permissions
 workspace_apps_manage.df251b0: Find
 workspace_apps_manage.e428d5f: Find the agent
 workspace_apps_manage.b74bdee: Finish
@@ -31762,6 +31755,7 @@ workspace_apps_manage.b9855b6: Make It Only Mine
 workspace_apps_manage.f1a22ce: Make it only mine
 workspace_apps_manage.a8e3adb: Manage Permissions
 workspace_apps_manage.efb545d: Manual OAuth
+workspace_apps_manage.b1e470f: Many companies’ apps share this domain. Remove it, then add the URL prefix for one agent, such as https://my-agent.run.app/.
 workspace_apps_manage.a643505: Members will no longer be able to add or edit configurations.
 workspace_apps_manage.4b53f7a: Message {name}
 workspace_apps_manage.68c2cc7: Model
@@ -31802,7 +31796,6 @@ workspace_apps_manage.226f5b1: Only you can message or mention it. It signs in w
 workspace_apps_manage.e098580: Only you can message or mention it. It signs in with the username and password you entered.
 workspace_apps_manage.c41a16e: OpenAI-compatible API
 workspace_apps_manage.0c6c410: Optional
-workspace_apps_manage.8b639cc: Optional. Uncheck to leave it out
 workspace_apps_manage.c20e08c: Other permissions
 workspace_apps_manage.0830f6b: Outbound domains
 workspace_apps_manage.311c450: Parameter name
@@ -31833,6 +31826,7 @@ workspace_apps_manage.1007c4f: Redirect URL
 workspace_apps_manage.fdcc910: Redirect URL copied
 workspace_apps_manage.4b0b86f: Remembers
 workspace_apps_manage.e963907: Remove
+workspace_apps_manage.24c3924: Remove {host}
 workspace_apps_manage.1bc3656: Replace Client Secret
 workspace_apps_manage.8713850: Replace Key
 workspace_apps_manage.6d7f186: Replace Password
@@ -31882,7 +31876,6 @@ workspace_apps_manage.e8f57e7: Show client secret
 workspace_apps_manage.d0cfe98: Show key
 workspace_apps_manage.044b852: Show password
 workspace_apps_manage.9575876: Show token
-workspace_apps_manage.c907671: Showing {count, plural, =1 {# permission} other {# permissions}}
 workspace_apps_manage.87a47ee: Shown in the agent’s DM to help people get started. Up to 4.
 workspace_apps_manage.ada2e9e: Sign in
 workspace_apps_manage.4cd5be3: Sign-in
@@ -32038,9 +32031,11 @@ workspace_apps_manage.6f5d90a: This app can’t be approved because it’s restr
 workspace_apps_manage.d2e98ea: This app has MCP servers. To change who can use it, go to the Member Permissions tab on the app’s page.
 workspace_apps_manage.d68034b: This app is no longer available, so it can’t be denied. Go back and cancel the request instead.
 workspace_apps_manage.5c3638b: This connector is built by Slack, so it can only be denied for the whole organization. Nothing was denied. Ask an org admin to deny it.
+workspace_apps_manage.2faf7d2: This host is already on the list.
 workspace_apps_manage.fdb1712: This is how Slack talks to the agent now. Change what you need, then try it.
 workspace_apps_manage.154c007: This is how people see the agent in Slack. Changes apply as soon as you save.
 workspace_apps_manage.9a46607: This is how people see the agent in Slack. You can change it later.
+workspace_apps_manage.39140a5: This isn’t a domain or an https URL prefix. Remove it, then add it again.
 workspace_apps_manage.c2ade53: This looks like a Salesforce agent, but no connected Salesforce org hosts it.
 workspace_apps_manage.491a5a6: This request has already been handled.
 workspace_apps_manage.13d9d7e: This request was already handled, so nothing changed. Close this to see the latest decision.
@@ -32052,6 +32047,7 @@ workspace_apps_manage.dcad49c: To change how Slack signs in, remove the agent an
 workspace_apps_manage.6f02957: To check them now, paste an access token under Try the agent.
 workspace_apps_manage.979bb1a: Token URL
 workspace_apps_manage.047708b: Triggers
+workspace_apps_manage.f3ff189: Trusted agent hosts
 workspace_apps_manage.cef2fe0: Try Again
 workspace_apps_manage.34ac019: Try It First
 workspace_apps_manage.042c862: Try again
@@ -32091,6 +32087,7 @@ workspace_apps_manage.5499346: Workflow Builder steps & triggers
 workspace_apps_manage.205b456: Workspaces
 workspace_apps_manage.5212511: Write the Setup Yourself
 workspace_apps_manage.905cb32: You
+workspace_apps_manage.c2cbdb0: You can add up to {max} hosts.
 workspace_apps_manage.0e8328c: You can try this agent, but only an admin can add agents to this workspace.
 workspace_apps_manage.9399be0: You can’t add agents here
 workspace_apps_manage.ef4490f: You can’t add agents to this workspace.
@@ -32110,7 +32107,8 @@ workspace_apps_manage.535abd5: {appName} sees what each connected person can see
 workspace_apps_manage.f141697: {appName} sees what each connected person can see, not only where it’s added.
 workspace_apps_manage.f4fe031: {channels} · Not available in DMs
 workspace_apps_manage.3e2fe6a: {count, plural, =1 {# workspace} other {# workspaces}}
-workspace_apps_manage.ea07e7f: {filterName}, {count, plural, =1 {# permission} other {# permissions}}
+workspace_apps_manage.78efe8e: {host} added
+workspace_apps_manage.776bb4e: {host} removed
 workspace_apps_manage.6765d82: {name} replied: {reply}
 workspace_apps_manage.98acde6: {seconds, plural, =1 {# second} other {# seconds}}
 workspace_apps_manage.5129522: {shownText} and {remaining, plural, =1 {# other} other {# others}}
