@@ -5222,8 +5222,10 @@ channel_insights.45d5eeb: {count, plural, =1 {# reply} other {# replies}}
 channel_invite.0a72f7a: <strong>{invitingUser}</strong> will be notified that their request to invite <strong>{requestedInviteeEmail}</strong> has been denied. You can optionally add a reason for the denial below.
 channel_invite.61cc55a: Add
 channel_invite.c9414f7: Add a note (optional)
+channel_invite.9ef9e81: Add agents and apps
 channel_invite.39104cd: Add new agents and apps to the existing channel
 channel_invite.cd02c6c: Add new members to the existing channel
+channel_invite.b9c735e: Add people
 channel_invite.e9efe2a: Add to channel
 channel_invite.0d4fc81: Add to workspace
 channel_invite.a951c74: Add to {channelName}
@@ -6616,8 +6618,6 @@ code-channels-browser.14de9dc: Leave this blank and the agent will name the chan
 code-channels-browser.42c9975: Loading latest message…
 code-channels-browser.5c91419: Loading more code channels
 code-channels-browser.a1e34f9: More actions
-code-channels-browser.3690fe1: More actions for closed pull requests
-code-channels-browser.ad1a940: More actions for merged pull requests
 code-channels-browser.04549c7: More actions for {channelName}
 code-channels-browser.2ecb68b: More actions for {title}
 code-channels-browser.88ac2cf: Most recent
@@ -6709,8 +6709,6 @@ code-channels-browser.366b768: {count, plural, =1 {# agent session found} other 
 code-channels-browser.0d92cb0: {count, plural, =1 {# code channel found} other {# code channels found}}
 code-channels-browser.8e01e6c: {count, plural, =1 {# more code channel loaded} other {# more code channels loaded}}
 code-channels-browser.44fcfb6: {count, plural, =1 {A file couldn’t be shared in this channel and was left off your prompt.} other {# files couldn’t be shared in this channel and were left off your prompt.}}
-code-channels-browser.acda62b: {count, plural, =1 {PR closed} other {PRs closed}}
-code-channels-browser.386b83c: {count, plural, =1 {PR merged} other {PRs merged}}
 code-channels-browser.1af0652: {count, plural, =1 {Your file couldn’t be shared in this channel, so the agent wasn’t started.} other {Your files couldn’t be shared in this channel, so the agent wasn’t started.}}
 code-channels-browser.6eeabfd: {names} +{count} more
 code-channels-browser.be0f759: {workspace} (Agent unavailable)
@@ -6834,6 +6832,7 @@ code-tab.08ff359: Collapse all files
 code-tab.153d7a5: Comment
 code-tab.ff337dc: Comment deleted
 code-tab.b024afd: Comment updated
+code-tab.c07bfa8: Comments only
 code-tab.74536b5: Commits
 code-tab.5eb9d05: Commits to show
 code-tab.73ea9a9: Comparing {base} ← {head}
@@ -6850,15 +6849,12 @@ code-tab.e5452db: Connect your {provider} account on {host} to view pull request
 code-tab.0eef07a: Connect your {provider} account to view pull requests in this channel.
 code-tab.2a20c75: Conversation
 code-tab.25aaa3e: Conversation resolved
-code-tab.bfcb9e2: Conversation started by {author}
-code-tab.4f01b29: Conversation started by {author} on {location}
 code-tab.0783fd9: Conversation unresolved
 code-tab.07c59b4: Conversations
 code-tab.8c0451d: Copy GitHub link
 code-tab.2f84eea: Copy link
 code-tab.a310281: Couldn’t change this pull request’s status. Give it another try.
 code-tab.cfde2a9: Couldn’t load changes
-code-tab.8cf663d: Couldn’t load more comments.
 code-tab.0443378: Couldn’t load pull request
 code-tab.41cf5dd: Couldn’t load pull request details
 code-tab.70859e0: Couldn’t load the changes in these commits.
@@ -6889,10 +6885,8 @@ code-tab.f75f110: It’ll be closed on GitHub without merging. You can reopen it
 code-tab.b93dded: Jump to conversation
 code-tab.d338d08: Jump to file
 code-tab.972ad8d: Layout
-code-tab.fcf82cb: Load more comments
 code-tab.2470ebc: Loading commits…
 code-tab.41a5c16: Loading diff
-code-tab.04999e3: Loading more comments
 code-tab.1449486: Loading pull request
 code-tab.3a25ab1: Loading the commits’ changes
 code-tab.6a3b6a2: Merge conflicts
@@ -6916,6 +6910,7 @@ code-tab.29b0ccd: Open in {provider}
 code-tab.405caa1: Opened by: {author}
 code-tab.5a05d8b: Opened by: {author} · {time}
 code-tab.0c6c410: Optional
+code-tab.23b567b: Outdated
 code-tab.a0498dd: PR closed
 code-tab.2b00f83: PR merged
 code-tab.91ebb55: PR open
@@ -6957,7 +6952,6 @@ code-tab.592a3e0: There was a problem resolving this conversation. Give it anoth
 code-tab.a115c77: There was a problem saving this comment. Give it another try.
 code-tab.1fdb66d: There was a problem saving this description. Give it another try.
 code-tab.b78e420: There was a problem unresolving this conversation. Give it another try.
-code-tab.f9a6228: These commits can’t be shown apart from changes merged in from {base}.
 code-tab.cd287d8: These commits don’t change any files.
 code-tab.a2cd3f2: This also deletes the comment on GitHub. This can’t be undone.
 code-tab.c8e66c7: This comment no longer exists on GitHub.
@@ -6976,7 +6970,6 @@ code-tab.334d9a1: View Comments
 code-tab.c511e1c: View it on GitHub
 code-tab.23a6732: View message
 code-tab.0c77991: View on GitHub
-code-tab.c2403df: View them on GitHub
 code-tab.e9c4556: Warning
 code-tab.ad56995: We’re having trouble connecting to {provider} right now. Give it another try in a bit.
 code-tab.595d0d6: You don’t have access to {provider} in Slack.
@@ -6991,7 +6984,19 @@ code-tab.109d897: Your review is requested
 code-tab.a6062ed: Your review is requested. {link}
 code-tab.9f7c288: Your {provider} organization requires single sign-on. Sign in to the organization, then try again.
 code-tab.d6d6887: by {merger} · {time}
+code-tab.9ffc977: {actor} closed this {time}
+code-tab.a1ee94b: {actor} force-pushed the branch from {before} to {after} {time}
+code-tab.1c5fcab: {actor} marked this pull request as draft {time}
+code-tab.2ffe6e5: {actor} marked this pull request as ready for review {time}
+code-tab.aa2817f: {actor} merged commit {sha} {time}
+code-tab.ec388ed: {actor} removed the review request for {reviewer} {time}
+code-tab.86885b4: {actor} reopened this {time}
+code-tab.0678753: {actor} requested a review from {reviewer} {time}
+code-tab.13602c4: {author} approved these changes {time}
 code-tab.bf43146: {author} on {location}: {comment}
+code-tab.3306e33: {author} requested changes {time}
+code-tab.7d54f27: {author} reviewed {time}
+code-tab.2e0d4bb: {author}’s review from {time} was dismissed
 code-tab.db03f19: {count, plural, =1 {Review changes (1 pending comment)} other {Review changes (# pending comments)}}
 code-tab.5643f7d: {count, plural, one {# comment} other {# comments}}
 code-tab.c0ccea2: {count, plural, one {# commit} other {# commits}}
@@ -19480,6 +19485,7 @@ search.a733b80: Active
 search.81c0d91: Activity
 search.61cc55a: Add
 search.955c5a1: Add Files
+search.4881d01: Add file
 search.4e7afeb: Admin
 search.ee86451: Admin tools
 search.ed6b524: Admins
@@ -19626,7 +19632,6 @@ search.3ac4864: Create a channel
 search.79d9074: Create and find workflows and apps
 search.dc8650f: Create and share content
 search.5477033: Create new
-search.2d42591: Create new section
 search.43de2bc: Created By
 search.5d73cc3: Created by
 search.7d3bd16: Created by me
@@ -19887,6 +19892,7 @@ search.675d7dc: Multiple locations
 search.d6ba59b: Multiple titles
 search.24a3adc: Name hidden
 search.15447d6: Neither satisfied nor dissatisfied
+search.f269092: New file section
 search.bceeb45: New hire
 search.c195083: New surface
 search.79e5467: Newer result
@@ -25287,14 +25293,11 @@ slackbot_ai.95a88fc: Everyone in #{channelName} can use Slackbot.
 slackbot_ai.a725be7: Everyone in this conversation can use Slackbot.
 slackbot_ai.e64b733: Help me respond
 slackbot_ai.6e64625: Here’s what you need to know
-slackbot_ai.10aefe3: Improved Slackbot memory
-slackbot_ai.7b85d51: Memory :brain: - Personalize what Slackbot remembers about your unique work.
 slackbot_ai.91803e1: Mention @Slackbot whenever your team needs to do research, build a report or answer a question.
 slackbot_ai.e7c5c26: Old system notifications sent from Slackbot moved to your <r1>conversation with @Slack.</r1>
 slackbot_ai.16afa1f: Only the person who made this request can respond.
 slackbot_ai.058e19b: Only {name} can approve or decline this request.
 slackbot_ai.89e4827: Open Slackbot to help you respond to this thread
-slackbot_ai.f48d2c9: Personalize Slackbot Memory
 slackbot_ai.66300e0: Share to channel
 slackbot_ai.e04a3f6: Share to channel, {channel}
 slackbot_ai.ec9f630: Skill
