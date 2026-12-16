@@ -164,6 +164,7 @@ ai.alpha.summarize.feedback: additional_feedback, canvas_id, channel_digest_id, 
 ai.alpha.summarize.thread: channel, initiated_by, latest_ts, thread_ts, variant
 ai.alpha.surfaces.addCommentPin: anchor_path, anchor_x, anchor_y, card_id, card_title, cx, cy, file_id, max_attempts
 ai.alpha.surfaces.deleteVersion: file_id, version_id
+ai.alpha.surfaces.editText: base_version_id, file_id, new_text, old_text
 ai.alpha.surfaces.generateActionDraft: action, card_context, file_id
 ai.alpha.surfaces.getContent: file_id, version_id
 ai.alpha.surfaces.getData: file_id, source
@@ -662,7 +663,7 @@ promo.campaigns.eligibilityInfo: campaign_sub_type, campaign_type, context
 promo.campaigns.optOut: campaign_type
 promo.campaigns.redeem: campaign_sub_type, campaign_type, context
 quip.cloneCanvas: file_id, keep_original_title, target_file_created, target_file_id, title
-quip.getCanvasBulkSectionIdsData: comment_thread_id, file_id, include_dependent_sections, section_ids
+quip.getCanvasBulkSectionIdsData: file_id, include_dependent_sections, section_ids
 quip.getMentions: channel_ids
 quip.history.getVersions: file_id, limit, newest_created_usec, oldest_created_usec
 quip.history.restoreVersion: file_id, sequence, version_id
