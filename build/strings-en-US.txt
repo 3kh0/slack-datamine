@@ -6196,6 +6196,7 @@ classic_nav.c47ae15: Help
 classic_nav.c05ea34: Help, with {unreads, plural, =1 {# unread} other {# unreads}}
 classic_nav.eff152e: Hide workspace switcher
 classic_nav.90ccd64: History
+classic_nav.615e0f7: History Navigation
 classic_nav.8c99a8e: How does this impact your current use of Slack or how could it potentially improve your use of Slack in the future?
 classic_nav.2e29f8d: How would you describe the search results you’re seeing?
 classic_nav.a0767c2: Huddle
@@ -14145,6 +14146,7 @@ menu.c0774ce: Browse apps
 menu.2190a3b: Browse channels
 menu.124c499: Browse external connections
 menu.524932e: Browse files
+menu.7bd6043: Canvas details
 menu.c1ecc60: Change to a private channel
 menu.c24b99e: Channel details
 menu.164ed0a: Channel options
@@ -14152,6 +14154,7 @@ menu.bbfa773: Close
 menu.8962525: Close conversation
 menu.2dad455: Close conversation: {title}
 menu.af5d69d: Combine all channels
+menu.78b2866: Conversation details
 menu.db62f1e: Conversation options
 menu.af74f7c: Copy
 menu.dc6bf85: Copy channel email address
@@ -14241,6 +14244,10 @@ menu.753a22b: Notifications
 menu.a97e173: Notify you about…
 menu.abac53b: Only badge the channel when someone @mentions you
 menu.6cd2cfc: Only get notified if someone @mentions you personally
+menu.2b2df31: Open app details
+menu.fc8e543: Open canvas details
+menu.489fd24: Open channel details
+menu.61ec70d: Open conversation details
 menu.5a99577: Open in Slackbot
 menu.e23fa2c: Open in floating window
 menu.c103886: Open in home
@@ -14302,6 +14309,7 @@ menu.1796692: Unreads and recents
 menu.59cdce6: Unreads only
 menu.10dad62: Unstar channel
 menu.7c11f7e: Unstar conversation
+menu.acdf387: View app details
 menu.fa4fe5f: View channel details
 menu.2c07fc7: View conversation details
 menu.dac6cd8: View full profile
@@ -14309,6 +14317,7 @@ menu.80b8479: View in Slack Marketplace
 menu.4d66568: View members
 menu.225220d: View paused workflows
 menu.b98795a: View profile
+menu.7f25898: View {quipLabel} details
 menu.d7a4841: Workflow
 menu.9dda926: Workflow options ready
 menu.7cbc1b0: ⌘ Click
@@ -20378,6 +20387,7 @@ search.56b71e8: Videos
 search.69bd4ef: View
 search.a52fc2a: View all results
 search.36d9162: View all {totalCountStr} results
+search.acdf387: View app details
 search.21cffcf: View as dense
 search.12e66ad: View as detailed
 search.22829a6: View full search
@@ -21405,11 +21415,17 @@ shared_channels.690a451: <strong>{numExternalMembers} external {totalExtMembers,
 shared_channels.86ed774: <strong>{numExternalMembers} external {totalExtMembers, plural, =1 {person} other {people}}</strong> {totalExtMembers, plural, =1 {is} other {are}} from {teamName}{showTrailingPeriod}
 shared_channels.239e887: <strong>{teamName}</strong> can view this channel, connected through your free trial through <strong>{trialEndDate}</strong>{showTrailingPeriod}
 shared_channels.5751171: <strong>{teamName}</strong> can view this channel{showTrailingPeriod}
+shared_channels.b783be0: Ask in DM
+shared_channels.45d82c9: Ask your workspace owner to enable AI search
 shared_channels.77dfd21: Cancel
+shared_channels.4058649: Change Settings
 shared_channels.672d82d: Copy Link
 shared_channels.ad70238: Don’t show again
 shared_channels.2ee30cf: Edit Message
+shared_channels.45d2649: Enable AI search for your workspace <link>Manage access</link>
+shared_channels.17b5a7b: Got it. We won’t ask again.
 shared_channels.c2e9847: Link copied
+shared_channels.7c36f14: Manage Shared Channels
 shared_channels.72bb708: Manage Slack Connect Invitations
 shared_channels.50160ef: Remove Organization
 shared_channels.9c20c86: Remove your organization
@@ -21419,6 +21435,7 @@ shared_channels.9bc2575: Send
 shared_channels.2d19925: Send a Message
 shared_channels.2f05bc5: Send later
 shared_channels.dae3301: Send now
+shared_channels.f14ec8f: Share a File
 shared_channels.56c43f3: To rejoin this channel in the future, you’ll need to be added by {ownerTeam} again
 shared_channels.29536b1: Upgrade before your trial ends on {formattedTrialEndDate} to stay connected
 shared_channels.907b3be: View Details
@@ -25800,7 +25817,6 @@ slackforce.5553511: Generating AI draft
 slackforce.94f22ca: Get a deep dive on the latest about a record, sourced from inside Slack and beyond.
 slackforce.1474a61: Get a detailed agenda, talking points and more.
 slackforce.9613f4a: Get a dynamic view of the metrics, trends, and insights that matter to you — Slackbot can create a custom report with just a prompt.
-slackforce.382c268: Get an automatic weekly update of your sales records
 slackforce.dddc8be: Get prepped for a customer meeting, with a detailed agenda, talking points and more.
 slackforce.3e94cd0: Get ready for your meetings
 slackforce.90e40d5: Get started
@@ -26051,7 +26067,6 @@ slackforce.ae256b1: Resume this workflow
 slackforce.07ca91b: Resumed this workflow
 slackforce.9f5cd8a: Retry
 slackforce.7e09bc0: Review your current pipeline
-slackforce.d663461: Run a pipeline update.
 slackforce.8fdb33b: Sales Hub
 slackforce.fcc9a72: Sales Hub is no longer available. The Salesforce org was disconnected.
 slackforce.9762a89: Sales Tracker
@@ -26135,7 +26150,6 @@ slackforce.77cb0a8: Slack is unable to open this file at this time.<br></br>Our 
 slackforce.04d9893: Slack logo
 slackforce.9fbb94b: Slackbot
 slackforce.c464a00: Slackbot can create records from spreadsheets, notes, emails, or anything you want to share.
-slackforce.980c5db: Slackbot can review your pipeline each week, update records from recent Slack conversations, and suggest next steps.
 slackforce.9fbe5e4: Slackbot couldn’t check your Slack admin’s settings, so it didn’t load this record. Try again in a few minutes.
 slackforce.b548eab: Slackbot created lead and opportunity records for you. Open the Sales Tracker to check them out.
 slackforce.21374e6: Slackbot created {lead} and {opportunity} records for you. Open the Sales Tracker to check them out.
@@ -26243,7 +26257,6 @@ slackforce.ab7d7d7: Track the follow-ups, next steps and tasks that need doing t
 slackforce.7940363: Track your customer accounts together
 slackforce.9408da9: Track your {accounts} together
 slackforce.cef2fe0: Try Again
-slackforce.d552af5: Try a pipeline update
 slackforce.042c862: Try again
 slackforce.0613fd4: Try out Slackbot’s sales skills
 slackforce.19e5f94: Try scanning Slack again
