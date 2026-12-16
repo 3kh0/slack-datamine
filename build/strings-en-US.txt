@@ -1721,6 +1721,7 @@ ai-translations.f078b8e: translation available,
 ai-translations.ad7bc62: translation available.
 ai_apps.a081cb6: <strong>Access updated.</strong> You can make changes anytime from the app’s <about-link>About tab.</about-link>
 ai_apps.6b21fb7: About
+ai_apps.156b60d: About {agentName}
 ai_apps.bbd3e6e: About {appName}
 ai_apps.51b5c8d: Active in {count, plural, one {# channel or DM} other {# channels and DMs}}
 ai_apps.61cc55a: Add
@@ -1807,9 +1808,11 @@ ai_apps.0578fa6: No sidekicks
 ai_apps.5e8a899: No sidekicks created by you
 ai_apps.b1e5359: Not Now
 ai_apps.384d197: Only visible to you
+ai_apps.3b45abf: Open DM with {agentName}
 ai_apps.6cb1b2d: Open as me
 ai_apps.fcb0f48: Open as test user
 ai_apps.8ee6637: Open in Slack Marketplace
+ai_apps.d79ad53: Open in Slack Marketplace for {agentName}
 ai_apps.a75732d: Open in new window
 ai_apps.03a322d: Open in split view
 ai_apps.2fb9609: Open in split view for {agentName}
@@ -2255,6 +2258,9 @@ app_details.96cb78d: ‘{appName}’ will be able to view
 app_dialog.b16c7ac: (optional)
 app_dialog.2dacf65: Submit
 app_dialog.ab90d9d: This field is required.
+app_dialog.26dc55d: We had some trouble connecting. <a>Try again?</a>
+app_dialog.38ffdb9: You can't enter more than {maxLength, plural, =1 {# character} other {# characters}}.
+app_dialog.d800655: You must enter at least {minLength, plural, =1 {# character} other {# characters}}.
 app_home.f0ee13e: Access restricted
 app_home.50b5f3f: In the meantime, learn more about {app} and what it can do by visiting the About tab.
 app_home.378cbbf: Learn More
@@ -2432,6 +2438,7 @@ app_view.77dfd21: Cancel
 app_view.bbfa773: Close
 app_view.2e02623: Continue
 app_view.9ce3bd4: OK
+app_views.26dc55d: We had some trouble connecting. <a>Try again?</a>
 app_views.e5b8f14: We had some trouble connecting. Please try again.
 apps_browser.61cc55a: Add
 apps_browser.3ce6301: Add agents and apps to {channelName}
@@ -4190,9 +4197,6 @@ channel-agent-sessions.042c862: Try again
 channel-agent-sessions.3deb745: Type
 channel-agent-sessions.1f72214: Updated {ago}
 channel-agent-sessions.366b768: {count, plural, =1 {# agent session found} other {# agent sessions found}}
-channel-email-addresses.8649c34:  about sending email to Slack.
-channel-email-addresses.d26cbba: :wave: I’ve set up an email address for this channel:
-channel-email-addresses.21210b3: Any email sent or forwarded to this address will be posted directly to {channelDisplayName} :sparkles:
 channel-email-addresses.af74f7c: Copy
 channel-email-addresses.84add5b: Email
 channel-email-addresses.1ac9085: Email address copied to clipboard.
@@ -5876,9 +5880,11 @@ channel_sidebar.879b0c2: {agentName} needs input
 channel_sidebar.f430633: {appName}, opens in app marketplace
 channel_sidebar.6db181e: {authorName}: {preview}
 channel_sidebar.c2c005b: {badgeCount} unread {badgeCount, plural, =1 {invite} other {invites}}
+channel_sidebar.3df1ef7: {channelName}, {count, plural, =1 {# mention} other {# mentions}}
 channel_sidebar.2d891d6: {channel}, failed to send message
 channel_sidebar.57c546d: {count, plural, =1 {# file} other {# files}}
 channel_sidebar.12f139d: {count, plural, =1 {# mention} other {# mentions}}
+channel_sidebar.3ac3e22: {count, plural, =1 {# mention} other {# mentions}} in a channel you haven’t joined
 channel_sidebar.9b502f1: {count, plural, =1 {# needs input} other {# need input}}
 channel_sidebar.accd9c4: {count, plural, =1 {# new message} other {# new messages}}
 channel_sidebar.9cc6424: {count, plural, =1 {# selected} other {# selected}}
@@ -5893,6 +5899,7 @@ channel_sidebar.8b35716: {hours, plural, =1 {# hour} other {# hours}}
 channel_sidebar.82badf9: {maxPicks} of {maxPicks} selected. Uncheck a conversation to pick a different one.
 channel_sidebar.09a22c2: {minutes} min
 channel_sidebar.26d4d69: {name} (you)
+channel_sidebar.5934935: {name}, Slack Connect invitation
 channel_sidebar.a9d2f4b: {numFiles, plural, =1 {# file} other {# files}}
 channel_sidebar.3b2e865: {numMutedChannels} channels are now hidden
 channel_sidebar.835c272: {numSelected} of {maxPicks} selected
@@ -6429,10 +6436,12 @@ client-v2.e71a391: Your trial
 client_error_screens.c828370: <a>Check the Slack service</a> to make sure it’s not a Slack issue.
 client_error_screens.1cfdfef: <a>Restart Slack</a>. Sometimes that’s all it takes.
 client_error_screens.bcb2fef: <a>Try our suggestions for troubleshooting</a> connection issues.
+client_error_screens.e6de983: Continue to Your Workspace
 client_error_screens.cce7155: Reload
 client_error_screens.34b1507: Reload Slack
 client_error_screens.7e08abd: This is one of those times when we’re not sure what went wrong, but we do have some suggestions that might help.
 client_error_screens.5c545dd: We’re having trouble loading your workspace
+client_error_screens.a0a573b: Your workspace is joining an organization!
 cmd_handlers.ae237f2: *{agent_name}* can be added in Channel Settings.
 cmd_handlers.8ebc66c: *{agent_name}* can be removed in Channel Settings.
 cmd_handlers.ee6c628: *{cmd}* can only invite a user to a single channel.
@@ -13451,12 +13460,15 @@ lists.f11bfec: Remove from recently viewed
 lists.61af6d7: Remove group by
 lists.8d48d1f: Remove link
 lists.5f56fdb: Remove message link
+lists.8c1345a: Remove sorted field
+lists.2414c62: Remove sorted field (sort {position})
 lists.0f1d1ca: Remove task tracking fields
 lists.693bac8: Remove task tracking fields?
 lists.3be626d: Remove to-do
 lists.ce6f28e: Remove {field}
 lists.12c60b4: Removes
 lists.b633aa5: Rename view
+lists.dafca36: Reorder sort {position}
 lists.30a9acd: Replaces each item’s current values
 lists.7f16c8d: Reply in thread
 lists.1a07af9: Reply to {firstName}
@@ -13546,6 +13558,7 @@ lists.adc4e96: Sort
 lists.98bdfe4: Sort ({sortCount} applied)
 lists.35d6a8c: Sort ascending
 lists.a2a5bde: Sort by
+lists.41f0474: Sort by (sort {position})
 lists.9ac0b36: Sort descending
 lists.f439a82: Sort field
 lists.3743b43: Sort fields
@@ -15037,6 +15050,20 @@ messages_action_items.c551b66: Report to Slack
 messages_action_items.ec85297: Restore response
 messages_action_items.00e8abf: Summarize message
 messages_action_items.bfa17ca: Summarize thread
+migration_blocker_page.9ee1132:  You’ll receive an email when it’s all done.
+migration_blocker_page.e6de983: Continue to Your Workspace
+migration_blocker_page.3b75a0e: It’s moving day! Your workspace is being migrated into an Enterprise Grid organization, and will be temporarily unavailable until the process is complete.
+migration_blocker_page.1858aae: It’s moving day! Your workspace is being migrated into the <b>{enterpriseName}</b> Enterprise Grid organization, and will be temporarily unavailable until the process is complete.
+migration_blocker_page.340dcc2: Migration status is only visible to owners and admins.
+migration_blocker_page.b66aec6: Starting today, your workspace is part of an organization. That means you can now message and share files with anyone in the organization — even if you’re not on the same workspace. Continue to your workspace, and we’ll show you what’s new.
+migration_blocker_page.7129d15: Starting today, your workspace is part of the <b>{enterprise_name}</b> organization. That means you can now message and share files with anyone at {enterprise_name} — even if you’re not in the same workspace. Continue to your workspace, and we’ll show you what’s new.
+migration_blocker_page.75968ad: The {teamName} workspace is joining an organization!
+migration_blocker_page.cecef0c: The {teamName} workspace is joining {enterpriseName}!
+migration_blocker_page.7f425d9: View migration status
+migration_blocker_page.7d85f1d: Welcome to Slack Enterprise Grid!
+migration_blocker_page.52a6cfa: Your workspace has just been upgraded to Slack Enterprise Grid, which makes it simpler for large organizations to work together.
+migration_blocker_page.a0a573b: Your workspace is joining an organization!
+migration_blocker_page.1c1ee41: Your workspace is joining {enterpriseName}!
 missing_entity.0b3ee71: Couldn’t load this app
 missing_entity.d0216e0: Couldn’t load this channel
 missing_entity.a7c6871: Couldn’t load this organization
@@ -24867,6 +24894,7 @@ slackbot-ai.9c96af1: Star conversation
 slackbot-ai.3e7c8b7: Star conversation: {title}
 slackbot-ai.e61561a: Starred
 slackbot-ai.d4bac89: Start every day with a plan
+slackbot-ai.2b6722c: Starting soon
 slackbot-ai.bae7d5b: Status
 slackbot-ai.8d183db: Subject
 slackbot-ai.de89b41: Suggested tasks
@@ -26149,7 +26177,7 @@ slackforce.82d8143: Task actions
 slackforce.1999ee3: Task marked complete.
 slackforce.090ec5f: Tasks
 slackforce.24db343: Tell me what changed on a record and I’ll update it.
-slackforce.f487e38: Thanks for being part of this pilot! Share your feedback with us in <link>#proj-slackforce-crm-pulse</link>.
+slackforce.81052cf: Thanks for being part of this pilot! Share your feedback with us in <link>#slackforce-sales-eng-pulse-alignment</link>.
 slackforce.1b8b2f5: The <b>#{recordName}</b> channel will not be impacted. The channel can be archived or renamed by one of its channel managers.
 slackforce.b0a8b77: The entry you are trying to update has changed.
 slackforce.bbefda2: The owner of this {lead} record is inactive. Please contact your administrator to reassign ownership.
@@ -31635,7 +31663,6 @@ workspace_apps_manage.84d8abf: Cancel Request
 workspace_apps_manage.84837a2: Cancel request
 workspace_apps_manage.9dd59ff: Canceling…
 workspace_apps_manage.256ad78: Can’t cancel this request.
-workspace_apps_manage.580796b: Can’t open this request here.
 workspace_apps_manage.f4ce68d: Can’t reach agent
 workspace_apps_manage.2162fc3: Can’t reach an agent at this URL. Check the URL and try again.
 workspace_apps_manage.ca09c54: Capabilities
@@ -31683,7 +31710,6 @@ workspace_apps_manage.0a640ad: Couldn’t connect this agent. Try again.
 workspace_apps_manage.74bc7ab: Couldn’t deny {appName}
 workspace_apps_manage.6700697: Couldn’t load the access requested for this app.
 workspace_apps_manage.26e7286: Couldn’t load this app’s channels. Close this and try again.
-workspace_apps_manage.1db6eae: Couldn’t load this request.
 workspace_apps_manage.2675884: Couldn’t preview this agent card. Try again.
 workspace_apps_manage.0d8456b: Couldn’t reach an agent at this URL. Check the URL and try again.
 workspace_apps_manage.0ade016: Couldn’t read the docs. Check your connection and try again.
@@ -31891,8 +31917,6 @@ workspace_apps_manage.1dcb017: Restrict this app from installation?
 workspace_apps_manage.9f5cd8a: Retry
 workspace_apps_manage.90f7659: Retry Deny
 workspace_apps_manage.3090185: Review agent details
-workspace_apps_manage.dba97de: Review it on the Requests page
-workspace_apps_manage.525f174: Review request
 workspace_apps_manage.175b411: Review your AI agent
 workspace_apps_manage.27f4a61: Salesforce (each user connects their own account)
 workspace_apps_manage.efc007a: Save
