@@ -4163,10 +4163,13 @@ champion_welcome_dm.db48290: profile photo
 champion_welcome_dm.72c5853: {linkText} to stay connected
 channel-agent-sessions.5ce2e6f: Agent
 channel-agent-sessions.05989d8: Agent sessions
+channel-agent-sessions.8d3d657: Agent: {agent}
 channel-agent-sessions.6a5f390: All sessions
 channel-agent-sessions.eddc813: Archived
 channel-agent-sessions.dd6947b: Code channels
 channel-agent-sessions.817b79b: Creator
+channel-agent-sessions.9b6f8fb: Creator: You
+channel-agent-sessions.61e19c3: Creator: {name}
 channel-agent-sessions.bf5a147: Filter agent sessions
 channel-agent-sessions.35202c4: Filter by agent
 channel-agent-sessions.7fd246c: Filter by creator
@@ -6576,6 +6579,7 @@ code-channels-browser.5ce2e6f: Agent
 code-channels-browser.05989d8: Agent sessions
 code-channels-browser.b2fc5bc: Agent thread · {ago}
 code-channels-browser.ad2571a: Agent threads
+code-channels-browser.8d3d657: Agent: {agent}
 code-channels-browser.6a72085: All
 code-channels-browser.6a5f390: All sessions
 code-channels-browser.6405179: All statuses
@@ -6597,10 +6601,14 @@ code-channels-browser.8fc7e38: Copy thread link
 code-channels-browser.430175c: Couldn’t load agents. Close this and try again.
 code-channels-browser.04873b6: Couldn’t load code channels
 code-channels-browser.e89b20b: Couldn’t load more code channels.
+code-channels-browser.f5b2b4b: Couldn’t load more sessions.
+code-channels-browser.f528fa8: Couldn’t load sessions
 code-channels-browser.6e157c5: Create
 code-channels-browser.4e2f50a: Create a Code Channel
 code-channels-browser.8c29271: Created by you
 code-channels-browser.817b79b: Creator
+code-channels-browser.9b6f8fb: Creator: You
+code-channels-browser.61e19c3: Creator: {name}
 code-channels-browser.56db6a4: Describe the task you’d like the agent to help with.
 code-channels-browser.25df03a: Describe the task you’d like the agent to help with. You can attach screenshots and files.
 code-channels-browser.dc3decb: Details
@@ -6628,6 +6636,7 @@ code-channels-browser.09af574: Inactive
 code-channels-browser.14de9dc: Leave this blank and the agent will name the channel for you.
 code-channels-browser.42c9975: Loading latest message…
 code-channels-browser.5c91419: Loading more code channels
+code-channels-browser.a87d40d: Loading more sessions
 code-channels-browser.a1e34f9: More actions
 code-channels-browser.04549c7: More actions for {channelName}
 code-channels-browser.2ecb68b: More actions for {title}
@@ -6688,6 +6697,7 @@ code-channels-browser.fd6c5e0: That channel name can’t be used. Try a differen
 code-channels-browser.d43dcf6: That message can’t be used to start a code channel. It may have been deleted or archived, or you may no longer be able to see it.
 code-channels-browser.ba85712: The selected agent is no longer available
 code-channels-browser.978e585: There was a problem loading these channels. Give it another try.
+code-channels-browser.fc2d902: There was a problem loading these sessions. Give it another try.
 code-channels-browser.73ad5dd: This agent can’t be used to create a code channel.
 code-channels-browser.e263c7b: This workspace doesn’t allow file uploads. Remove the files before creating this channel.
 code-channels-browser.ec63ff0: Thread in {channel}
@@ -6719,6 +6729,7 @@ code-channels-browser.ded5cc7: {ago} · {count, plural, =1 {# member} other {# m
 code-channels-browser.366b768: {count, plural, =1 {# agent session found} other {# agent sessions found}}
 code-channels-browser.0d92cb0: {count, plural, =1 {# code channel found} other {# code channels found}}
 code-channels-browser.8e01e6c: {count, plural, =1 {# more code channel loaded} other {# more code channels loaded}}
+code-channels-browser.631a915: {count, plural, =1 {# more session loaded} other {# more sessions loaded}}
 code-channels-browser.44fcfb6: {count, plural, =1 {A file couldn’t be shared in this channel and was left off your prompt.} other {# files couldn’t be shared in this channel and were left off your prompt.}}
 code-channels-browser.1af0652: {count, plural, =1 {Your file couldn’t be shared in this channel, so the agent wasn’t started.} other {Your files couldn’t be shared in this channel, so the agent wasn’t started.}}
 code-channels-browser.6eeabfd: {names} +{count} more
@@ -11363,7 +11374,6 @@ huddles.6fe65e8: Huddle preferences
 huddles.1b0f2b4: Huddle primary actions
 huddles.a46e780: Huddle request approved
 huddles.b48a76b: Huddle requests expire after {minutes, plural, =1 {# minute} other {# minutes}}.
-huddles.c5b6c3a: Huddle scheduled
 huddles.a548efe: Huddle secondary content
 huddles.e3e2f46: Huddle type
 huddles.e108c1d: Huddle window actions
@@ -11681,6 +11691,7 @@ huddles.e52ecee: Start huddle in {channelName}
 huddles.5aba7b0: Start huddle with {dmPersons}
 huddles.88d8206: Start time
 huddles.f36f789: Start transcription automatically for every huddle in {channelDisplayName}?
+huddles.68c1c5a: Start typing a name…
 huddles.df08177: Starting a huddle?
 huddles.29fddb6: Stop Sharing
 huddles.e5580a1: Stop drawing on your own screen
@@ -17118,7 +17129,6 @@ platform-admin.789c821: Everyone with app access, except {usergroupCount, plural
 platform-admin.18001c5: Failed to save app access settings
 platform-admin.0940563: Filter by channel name
 platform-admin.e2722c7: Get unlimited apps, including AI assistants
-platform-admin.4fa0338: If you don’t unpublish the workflow it will continue to run but it won’t appear in the workflows tab. Unpublishing will stop the workflow from running until you publish it again in workflow builder.
 platform-admin.6878f62: Learn how to get started connecting your IDP to Slack
 platform-admin.be5f086: Load More Channels
 platform-admin.61afdda: Loading channels
@@ -17138,8 +17148,6 @@ platform-admin.d3d93f1: No one can use the app.
 platform-admin.9bd7a98: Not seeing your workflows? Workflows are a paid feature, so all workflows have been unpublished. Upgrade to a paid plan to publish an unlimited number of workflows. <a>Upgrade Now</a>
 platform-admin.a7d83b8: Only specific channels
 platform-admin.031691a: Only specific people or groups
-platform-admin.ffb4cbc: Remove & Unpublish
-platform-admin.75c6b02: Remove Only
 platform-admin.aa2a08d: Restricted
 platform-admin.efc007a: Save
 platform-admin.943a4ee: Save anyway
@@ -17170,7 +17178,6 @@ platform-admin.abad5d1: Who can use {appName}?
 platform-admin.679a33a: With Slack Pro, you can install unlimited apps, including AI assistants. {bannerCta}
 platform-admin.f837044: With Slack’s Pro plan, you can effortlessly embed conversations with AI assistants.
 platform-admin.205b456: Workspaces
-platform-admin.4dc3277: Would you also like to unpublish?
 platform-admin.cec647d: You don’t have access to this page.
 platform-admin.2266fe4: You’re all caught up
 platform-admin.ba76df8: You’ve reached your limit of 10 installed apps. With Slack Pro, you can install unlimited apps including AI assistants. {bannerCta}
@@ -17192,9 +17199,7 @@ platform-admin.dc48661: {status, select, approved {{decider, select, you {Approv
 platform-admin.58f233d: {text}, opens in new window
 platform-admin.0edc8b1: {unresolvedCount, plural, =1 {# previously-configured channel couldn’t be loaded and will be removed if you save.} other {# previously-configured channels couldn’t be loaded and will be removed if you save.}}
 platform-admin.4b9addc: {usergroupCount, plural, =1 {# group} other {# groups}} and {userCount, plural, =1 {# person} other {# people}}
-platform-admin.1acd3e9: {workflowName} will be removed from all workspaces in your organization, and people won’t be able to use it anymore.
 platform-admin.2864df0: {workflow} has been removed from bookmarks
-platform-admin.50f51ff: {workflow} has been unpublished
 platform_ai.b7d1ca2: AI in Slack is still learning and might not always hit the mark <LearnMoreLink>Learn more</LearnMoreLink>
 platform_ai.6d73be4: About building workflows with AI
 platform_ai.a5bbeb0: Ask for meeting items and update a canvas
@@ -24997,6 +25002,7 @@ slackbot-ai.b01bfc1: Your calendar’s connected, here’s your day:
 slackbot-ai.4515b6c: Your day
 slackbot-ai.0b94486: Your plan for today is ready
 slackbot-ai.a34f1eb: Your preview ended. Upgrade to pick up where you left off.
+slackbot-ai.7375cd0: Your preview of Slackbot’s AI abilities on your plan ends {previewEndDate}.
 slackbot-ai.22638f9: Your task is running. Its results will appear in your DM with Slackbot.
 slackbot-ai.0668c72: Your task is running. Slackbot will post its results in the channel.
 slackbot-ai.e239c82: Your tasks
@@ -25045,6 +25051,7 @@ slackbot-ai.d4c72fe: {title}, in a project
 slackbot-ai.d9c9a5e: {title}, responding
 slackbot-ai.f909122: {title}, unread
 slackbot-ai.4a77481: {usedRuns}/{totalRuns} daily runs
+slackbot-ai.8c78cf4: {usesRemaining, plural, =1 {# message} other {# messages}} left before your preview ends {previewEndDate}.
 slackbot-ai.9554580: {usesRemaining, plural, =1 {# message} other {# messages}} left in your preview.
 slackbot-ai-conversation-tab-view.90ccd64: History
 slackbot-ai-conversation-tab-view.364e701: New Chat
