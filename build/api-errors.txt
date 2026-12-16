@@ -167,11 +167,12 @@ slackbot.memories.create: blocked_by_guardrails, create_failed, invalid_argument
 slackbot.memories.import: empty_input, import_failed, memory_disabled, parse_failed, too_many_memories, unknown_method
 slackbot.memories.update: blocked_by_guardrails, invalid_arguments, invalid_id, memory_not_found, regional_inference_emergency_stopped, regional_routing_not_enabled, regional_routing_preflight_failed, unknown_method, update_failed
 slackbot.memories.updateProfileSection: blocked_by_guardrails, content_too_long, invalid_arguments, memory_disabled, profile_changed, profile_not_found, regional_inference_emergency_stopped, regional_routing_not_enabled, regional_routing_preflight_failed, unknown_method, update_failed
+slackbot.promptLinks.info: invalid_ref, prompt_not_found, prompt_unavailable, slackbot_not_enabled, unknown_method
 slackbot.skills.library.add: agent_skill_limit_reached, app_id_mismatch, app_not_agent, app_not_found, feature_not_enabled, internal_error, restricted_action, skill_enabled_for_other_agent, skill_not_found
 slackbot.skills.list: app_id_mismatch, app_not_agent, app_not_found, custom_category_not_found, feature_not_enabled, internal_error, invalid_arguments, invalid_category, invalid_cursor, invalid_filter, restricted_action
 subscriptions.thread.mark: channel_not_found, invalid_timestamp, message_not_found, not_in_channel
 subteams.info: subteam_not_found, user_removed_from_team
-tasksV2.create: cannot_see_task, channel_not_found, invalid_arguments, invalid_title, message_has_task, message_not_found, task_not_found, user_not_found
+tasksV2.create: cannot_see_task, channel_not_found, invalid_arguments, invalid_title, label_not_found, message_has_task, message_not_found, task_not_found, too_many_labels, user_not_found
 tasksV2.info: task_not_found
 tasksV2.labels.create: invalid_name, label_create_conflict, too_many_labels
 tasksV2.labels.save: access_denied, duplicate_label, invalid_name, label_not_found, name_taken
@@ -180,6 +181,7 @@ tasksV2.lists.checkShare: access_denied, channel_not_found, invalid_arguments, n
 tasksV2.lists.info: invalid_cursor, not_task_list
 tasksV2.lists.removeTask: access_denied, cannot_dm, cannot_share, not_in_list, task_not_found, too_many_shares, user_not_found
 tasksV2.update: access_denied, cannot_see_task, invalid_arguments, invalid_title, label_not_found, task_not_found, user_not_found, version_conflict
+team.changeInfo: bad_url, denied, failed_to_set_icon, failed_to_update_description, file_too_large, insufficient_permissions, invalid_team_name, long_url, missing_target_team, name_taken_in_org, no_name, no_url, taken_url, target_team_is_org, team_name_has_url, team_name_too_long, team_not_found
 team.stateMachine: internal_error, metadata_invalid, metadata_parse_failed, state_machine_not_found, state_update_failed
 today.focus: failed_to_enqueue_focus, today_focus_rate_limited
 users.admin.inviteBulk: cannot_combine_frontline_and_ultra_restricted, channel_not_found, custom_message_not_allowed, email_in_message, frontline_not_allowed, guest_expiration_exceeds_max_guest_duration, invalid_json, invalid_team_id, invite_failed, invite_limit_reached, inviter_email_not_verified, missing_team_id, no_perms, not_workspace_member, paid_teams_only, request_limit_reached, requires_channel, requires_one_channel, team_not_found, too_many_channels, too_many_frontline_channels, ura_limit_reached, url_in_message
