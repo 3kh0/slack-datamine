@@ -580,11 +580,7 @@ about_page_security.1d30108: Uses token rotation
 about_page_security.44ac545: Vulnerability disclosure program URL
 about_page_security.7528fba: Vulnerability disclosure program covers Slack app
 about_page_security.5397e05: Yes
-access_limited.6934343: <strong>Your current network has blocked this workspace.</strong> Your current network will only allow you to access certain Slack workspaces (usually, just the ones you use for work). To get connected, change networks and <a>try again</a>.
-access_limited.a0fded3: To get connected, change networks and try again.
 access_limited.cef2fe0: Try Again
-access_limited.34ac7fd: Your current network has blocked this workspace.
-access_limited.5774fbf: Your current network will only allow you to access certain Slack workspaces (usually, just the ones you use for work).
 activate_solution_gallery.44b972e: Canvas template
 activate_solution_gallery.1e67887: Examine {content}
 activate_solution_gallery.9b69a35: Invitations
@@ -1879,6 +1875,8 @@ ai_apps.7eb0bdd: You’ve created the most agent sandboxes allowed this month.
 ai_apps.0608c40: agent
 ai_apps.3396883: {appName} is working with limited access. You can <update-access-link>update access</update-access-link> anytime.
 ai_apps.2f2bbaa: {isConnecting, select, true {Connecting…} other {Connect}}
+ai_apps.a814b2e: {name} pinned, moved to top
+ai_apps.6603724: {name} unpinned
 ai_apps.a2629ba: {name}, pinned
 ai_apps.0c8333b: {sandboxName} and everything in it will be deleted. This can’t be undone.
 ai_apps.cc1489e: {used} of {max} used
@@ -2540,7 +2538,6 @@ assistant.5c4698b: About you
 assistant.03dddf5: Accurate information
 assistant.834f111: Action items were helpful and assigned correctly
 assistant.b894544: Action items were missing or not assigned correctly
-assistant.b8ab8b6: Active in
 assistant.61cc55a: Add
 assistant.cdc2e4b: Add an associated account
 assistant.8537a10: Add channels or DMs
@@ -2613,7 +2610,6 @@ assistant.ad9c808: Citations were missing or linked to irrelevant messages
 assistant.0a6cd6e: Citations were missing or linked to irrelevant sources
 assistant.da7a80c: Clear wording
 assistant.bbfa773: Close
-assistant.8e01938: Close collaborators
 assistant.9b6e9be: Close summary of channel
 assistant.c0d48b2: Close summary of thread
 assistant.beac54a: Collaborate on this canvas
@@ -2683,8 +2679,6 @@ assistant.5301648: Edit
 assistant.e9af454: Edit Channels
 assistant.baf0d86: Edit preference
 assistant.d8560c4: Edit topic
-assistant.16300bd: Edit {section}
-assistant.fcf0466: Edited by you
 assistant.d9b6d60: Enable mic in browser address bar
 assistant.6936bb1: End date (ex. {dateExample})
 assistant.493609f: End voice mode
@@ -2790,7 +2784,6 @@ assistant.3a4f3b7: Left {channelName}
 assistant.9d81860: Less detail
 assistant.8a0f0ad: Let Slack AI send daily recaps of channels you can’t always make time for, and mute them in your sidebar for better focus.
 assistant.8a01946: Let Slackbot Write It
-assistant.873c084: Let Slackbot write this
 assistant.193a69d: Let Slackbot write “{section}”?
 assistant.8c35c92: Let me know how I can help with this list.
 assistant.6953ce0: Let’s dive in
@@ -2982,7 +2975,6 @@ assistant.0fe6b37: Slackbot ended voice mode
 assistant.df95455: Slackbot is listening
 assistant.ce56418: Slackbot is speaking
 assistant.98da6cb: Slackbot keeps this short summary of you up to date from your memory. Edit a section to put it in your own words.
-assistant.b8c922b: Slackbot keeps what you write here as it is, and stops updating this section. Leave it empty to keep this section out of your summary.
 assistant.88ac2d5: Slackbot needs you to connect an account to continue
 assistant.e88e0b7: Slackbot needs your okay
 assistant.5b870dc: Slackbot needs your okay to continue
@@ -3107,7 +3099,6 @@ assistant.d1f5e1f: To learn more about how data is used and opt outs please read
 assistant.540bc86: Too many requests. Please try again in a moment.
 assistant.da4e18e: Too much detail
 assistant.c55efd5: Took too long to receive AI notes
-assistant.5c57c7d: Tools and sources
 assistant.1e7571c: Transcribing…
 assistant.5bcd602: Transcript
 assistant.9e8a484: Transcript was accurate
@@ -3175,7 +3166,6 @@ assistant.5397e05: Yes
 assistant.93731f9: You already have a topic with that name. Edit it instead.
 assistant.7e76add: You can always skip muting for now and make changes later.
 assistant.e0e2928: You can manage AI features and who can access them at any time in the admin dashboard.
-assistant.dafb728: You left this empty, so Slackbot leaves it out.
 assistant.abd3e82: You made it
 assistant.cb6ad96: You may spot something that’s not quite right. Please review AI outputs to ensure accuracy.
 assistant.7a37251: You missed some days, but not a beat
@@ -3361,8 +3351,6 @@ bbm.a603825: Add Workspace
 bbm.b52b36b: Back
 bbm.0ecef6f: Breadcrumbs
 bbm.e9b450d: Done
-bbm.f83b6fe: Exit
-bbm.b77f462: Exit Simplified layout mode
 bbm.f03e2d0: Go Back
 bbm.de33883: Has new messages
 bbm.4bab2d8: More
@@ -6244,7 +6232,7 @@ classic_nav.5200ffa: See upgrade options
 classic_nav.08d7aa3: Select an option
 classic_nav.02d1eda: Set yourself as <strong>{presenceLabel}</strong>
 classic_nav.bef780e: Share your feedback on Search
-classic_nav.1c69e35: Show history
+classic_nav.82f7a72: Show Workspace Switcher
 classic_nav.b318b8b: Show workspace switcher
 classic_nav.ada2e9e: Sign in
 classic_nav.4212b2a: Sign in on mobile
@@ -6432,22 +6420,19 @@ client.5d7024a: Workflow Editor
 client.825ce9e: Workflows
 client.eff15f6: Workflows managed by you
 client.47b649e: You don’t have permission to start a huddle. You can use /huddle to join an active huddle.
-client.003c810: You have been removed from <strong>{team_name}</strong>.
 client.289f364: Your workflow templates
 client.40b10c0: {appName} App
 client.fd49d0d: {groupName} User Group
 client.b10139f: {name} Profile
 client.27129a2: {viewName} collapsed
+client-v2.e71a391: Your trial
 client_error_screens.c828370: <a>Check the Slack service</a> to make sure it’s not a Slack issue.
 client_error_screens.1cfdfef: <a>Restart Slack</a>. Sometimes that’s all it takes.
 client_error_screens.bcb2fef: <a>Try our suggestions for troubleshooting</a> connection issues.
-client_error_screens.e6de983: Continue to Your Workspace
 client_error_screens.cce7155: Reload
 client_error_screens.34b1507: Reload Slack
 client_error_screens.7e08abd: This is one of those times when we’re not sure what went wrong, but we do have some suggestions that might help.
 client_error_screens.5c545dd: We’re having trouble loading your workspace
-client_error_screens.34ac7fd: Your current network has blocked this workspace.
-client_error_screens.a0a573b: Your workspace is joining an organization!
 cmd_handlers.ae237f2: *{agent_name}* can be added in Channel Settings.
 cmd_handlers.8ebc66c: *{agent_name}* can be removed in Channel Settings.
 cmd_handlers.ee6c628: *{cmd}* can only invite a user to a single channel.
@@ -12238,7 +12223,6 @@ ia4.4fb52d2: More analytics, data exports, control and access.
 ia4.86c0a35: More options
 ia4.5e2f04f: Move between workspaces
 ia4.e47cb95: My day
-ia4.335e0ef: New Slack
 ia4.09c8ea4: New activity within the last 30 days
 ia4.bc98198: Next
 ia4.38f859d: Next day
@@ -12346,7 +12330,6 @@ ia4.4fa8cc8: Tools
 ia4.3b3ca9e: Tools & settings
 ia4.6260d1c: Try Business+ at no extra cost
 ia4.69f95df: Try Business+ for the price of Pro
-ia4.14391aa: Try the New Slack
 ia4.e1b23f4: Unleash your team’s potential
 ia4.c32f0ec: Unlock SSO, automated user management, data exports, channel management and more.
 ia4.1174433: Untitled meeting
@@ -15054,20 +15037,6 @@ messages_action_items.c551b66: Report to Slack
 messages_action_items.ec85297: Restore response
 messages_action_items.00e8abf: Summarize message
 messages_action_items.bfa17ca: Summarize thread
-migration_blocker_page.9ee1132:  You’ll receive an email when it’s all done.
-migration_blocker_page.e6de983: Continue to Your Workspace
-migration_blocker_page.3b75a0e: It’s moving day! Your workspace is being migrated into an Enterprise Grid organization, and will be temporarily unavailable until the process is complete.
-migration_blocker_page.1858aae: It’s moving day! Your workspace is being migrated into the <b>{enterpriseName}</b> Enterprise Grid organization, and will be temporarily unavailable until the process is complete.
-migration_blocker_page.340dcc2: Migration status is only visible to owners and admins.
-migration_blocker_page.b66aec6: Starting today, your workspace is part of an organization. That means you can now message and share files with anyone in the organization — even if you’re not on the same workspace. Continue to your workspace, and we’ll show you what’s new.
-migration_blocker_page.7129d15: Starting today, your workspace is part of the <b>{enterprise_name}</b> organization. That means you can now message and share files with anyone at {enterprise_name} — even if you’re not in the same workspace. Continue to your workspace, and we’ll show you what’s new.
-migration_blocker_page.75968ad: The {teamName} workspace is joining an organization!
-migration_blocker_page.cecef0c: The {teamName} workspace is joining {enterpriseName}!
-migration_blocker_page.7f425d9: View migration status
-migration_blocker_page.7d85f1d: Welcome to Slack Enterprise Grid!
-migration_blocker_page.52a6cfa: Your workspace has just been upgraded to Slack Enterprise Grid, which makes it simpler for large organizations to work together.
-migration_blocker_page.a0a573b: Your workspace is joining an organization!
-migration_blocker_page.1c1ee41: Your workspace is joining {enterpriseName}!
 missing_entity.0b3ee71: Couldn’t load this app
 missing_entity.d0216e0: Couldn’t load this channel
 missing_entity.a7c6871: Couldn’t load this organization
