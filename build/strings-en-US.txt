@@ -2011,10 +2011,12 @@ answer_comparison.307b27d: Writing two answers. You can choose once both are don
 answer_comparison.3aac9d6: {answer} is still being written
 app-config.bb54db5: Accept
 app-config.a3abad3: Activity Log
+app-config.77fccce: Admin setting
 app-config.b52b36b: Back
 app-config.77dfd21: Cancel
 app-config.2d3a460: Heads up, this workflow has {remaining_step_count, plural, one {# step} other {# steps}} remaining before reaching the {max_number_of_steps}-step limit
 app-config.3da4745: Skip
+app-config.a693bf2: This was locked by a system administrator
 app-config.2fab0fb: This workflow has reached the {max_number_of_steps}-step limit. To add more steps, you need to remove some first.
 app-config.dda6ac2: Verify
 app-home-html.3711f05: App home
@@ -4071,6 +4073,7 @@ calendar.72af9c9: {title}, opens event details
 calendar.1e44bbd: {title}, opens in new window
 calendar.5b218e2: {weekday}, {month} {day}
 calendar.38b2a8e: {yes} yes, {maybe} maybe, {awaiting} awaiting
+calls.941865e: (Optional) To give camera access to Slack please check your system preferences, <a>click here</a>
 calls.cf06818: Call {name}
 calls.a49dacc: Calling {dmCallName}
 calls.77dfd21: Cancel
@@ -4083,6 +4086,9 @@ calls.9bd0313: Please check your system preferences to give screen share access 
 calls.73989d9: Running
 calls.4bea04a: Show me how
 calls.ccb10e6: This call has ended
+calls.6cad65a: To give camera access to Slack please check your system preferences, <a>click here</a>
+calls.a2e7377: To give microphone access to Slack please check your system preferences, <a>click here</a>.
+calls.70f3634: To give screen share access to Slack please check your system preferences, <a>click here</a>
 calls.a6f47e0: Upgrade
 calls.905cb32: You
 calls.f5cc90d: You are on this call
@@ -4187,7 +4193,6 @@ channel-email-addresses.48faa2a: Sorry! Something went wrong. Please try again.
 channel-resources.c0ae8f6: Saved
 channel-retention.902773b: Messages in this channel are deleted after {numDays, plural, =1 {# day} other {# days}}
 channel-sidebar-unread-threads.140b367: Add to-do
-channel-sidebar-unread-threads.75a07b1: Comment from {name}
 channel-sidebar-unread-threads.087aeb2: Complete to-do
 channel-sidebar-unread-threads.2f84eea: Copy link
 channel-sidebar-unread-threads.a1a762f: Follow thread
@@ -4198,7 +4203,6 @@ channel-sidebar-unread-threads.c1ee860: Mark as read
 channel-sidebar-unread-threads.68f4145: Message
 channel-sidebar-unread-threads.949184b: Message actions
 channel-sidebar-unread-threads.a1e34f9: More actions
-channel-sidebar-unread-threads.1caf1cf: No unread activity
 channel-sidebar-unread-threads.b3b4d9e: Open in main view
 channel-sidebar-unread-threads.a75732d: Open in new window
 channel-sidebar-unread-threads.03a322d: Open in split view
@@ -4214,8 +4218,6 @@ channel-sidebar-unread-threads.f3c2740: Unread threads for you
 channel-sidebar-unread-threads.a3f32e0: Unreads for you
 channel-sidebar-unread-threads.374ffdd: Unsubscribe from thread
 channel-sidebar-unread-threads.7a3e66c: View all threads
-channel-sidebar-unread-threads.8df5c75: replied to: 
-channel-sidebar-unread-threads.eb19cc4: {count, plural, =1 {# mention in this canvas} other {# mentions in this canvas}}
 channel-sidebar-unread-threads.12f139d: {count, plural, =1 {# mention} other {# mentions}}
 channel-sidebar-unread-threads.aac8075: {count, plural, =1 {# message} other {# messages}}
 channel-sidebar-unread-threads.0473ea8: {count, plural, =1 {# unread thread} other {# unread threads}}
@@ -5491,7 +5493,6 @@ channel_sidebar.130cd7f: Classic
 channel_sidebar.fb99bef: Clear out the clutter and hide {numMutedChannels} {numMutedChannels, plural, =1 {muted channel} other {muted channels}} from view. They’ll only pop up again if someone mentions you.
 channel_sidebar.247fd63: Clear selection
 channel_sidebar.a46f533: Close split view
-channel_sidebar.af6f23d: Close workflow
 channel_sidebar.adac693: Code
 channel_sidebar.49bcd35: Code channel
 channel_sidebar.dd6947b: Code channels
@@ -5658,7 +5659,6 @@ channel_sidebar.c154d60: Notifications set to all new posts
 channel_sidebar.53543e7: Notifications set to just mentions
 channel_sidebar.9049037: Notifications set to nothing
 channel_sidebar.27759e7: Now that your workspace is on a free plan, all your conversations are organized in default sections. You can also still star any conversations you’d like.
-channel_sidebar.a334298: Older sessions
 channel_sidebar.311a5ee: Open DM
 channel_sidebar.4945534: Open Slackbot on the side
 channel_sidebar.e23fa2c: Open in floating window
@@ -5667,6 +5667,7 @@ channel_sidebar.03a322d: Open in split view
 channel_sidebar.9ba0201: Open {agentName} on the side
 channel_sidebar.8b3e6ec: Other code channels
 channel_sidebar.ca0401e: Other models to compare
+channel_sidebar.68f83ff: Other sessions
 channel_sidebar.e0d1e21: Other unreads
 channel_sidebar.d613d88: PDF
 channel_sidebar.48cd636: PR blocked
@@ -5734,11 +5735,9 @@ channel_sidebar.cc2be5a: Sections reset.
 channel_sidebar.3f2535a: See new messages from this conversation in Important unreads.
 channel_sidebar.3ab61e3: Select an agent, conversation, or file most relevant to your current work. Recommendations are based on your activity.
 channel_sidebar.1cfb4ed: Send DM as email
-channel_sidebar.c295708: Sessions an agent is working on now
+channel_sidebar.aed2037: Sessions other people started that you’re in
 channel_sidebar.129809d: Sessions waiting on you or that mention you
-channel_sidebar.6b753d0: Sessions with activity you haven’t read
-channel_sidebar.d3fca9d: Sessions with no activity in the last day
-channel_sidebar.695efce: Sessions you’ve read that were active in the last day
+channel_sidebar.23e5e8a: Sessions you started
 channel_sidebar.1410691: Set up your channel and bring the right collaborators together
 channel_sidebar.09ca55c: Share
 channel_sidebar.a9d3b7b: Share {userGroupName}
@@ -5850,6 +5849,7 @@ channel_sidebar.750eb6e: Your experiment assignment
 channel_sidebar.8443926: Your go-to conversations, front and center. Try <try>Focused sidebar</try>.
 channel_sidebar.a446b02: Your latest messages with people
 channel_sidebar.ec063f7: Your sections
+channel_sidebar.b3ddc08: Your sessions
 channel_sidebar.2bb6b98: active
 channel_sidebar.aa9a2c5: audio and video calls with people outside Slack
 channel_sidebar.f416d44: away
@@ -5873,11 +5873,9 @@ channel_sidebar.879b0c2: {agentName} needs input
 channel_sidebar.f430633: {appName}, opens in app marketplace
 channel_sidebar.6db181e: {authorName}: {preview}
 channel_sidebar.c2c005b: {badgeCount} unread {badgeCount, plural, =1 {invite} other {invites}}
-channel_sidebar.3df1ef7: {channelName}, {count, plural, =1 {# mention} other {# mentions}}
 channel_sidebar.2d891d6: {channel}, failed to send message
 channel_sidebar.57c546d: {count, plural, =1 {# file} other {# files}}
 channel_sidebar.12f139d: {count, plural, =1 {# mention} other {# mentions}}
-channel_sidebar.3ac3e22: {count, plural, =1 {# mention} other {# mentions}} in a channel you haven’t joined
 channel_sidebar.accd9c4: {count, plural, =1 {# new message} other {# new messages}}
 channel_sidebar.9cc6424: {count, plural, =1 {# selected} other {# selected}}
 channel_sidebar.2743d1b: {count, plural, =1 {# unread message} other {# unread messages}}
@@ -5890,7 +5888,6 @@ channel_sidebar.8b35716: {hours, plural, =1 {# hour} other {# hours}}
 channel_sidebar.82badf9: {maxPicks} of {maxPicks} selected. Uncheck a conversation to pick a different one.
 channel_sidebar.09a22c2: {minutes} min
 channel_sidebar.26d4d69: {name} (you)
-channel_sidebar.5934935: {name}, Slack Connect invitation
 channel_sidebar.a9d2f4b: {numFiles, plural, =1 {# file} other {# files}}
 channel_sidebar.3b2e865: {numMutedChannels} channels are now hidden
 channel_sidebar.835c272: {numSelected} of {maxPicks} selected
@@ -8890,7 +8887,6 @@ emoji_keywords.6c6bb34: xmas
 emoji_keywords.6b3bebb: yoga
 emoji_keywords.8af56de: you
 emoji_keywords.9229881: zoom
-emoji_names.1f310bb: )||e}let f=(0,i.useCallback)(e=>{let{currentTarget:t}=e,a=makeFilterFn(t);n(e);let i=(0,s.LQ)(t,a);i&&(i?.type==="radio"&&i.name?findSelectedRadioButton(i,t).focus():i.focus())},[n]),g=(0,i.useCallback)(e=>{let{currentTarget:t}=e,n=makeFilterFn(t);o(e);let a=(0,s.Fp)(t,n);a&&(a?.type==="radio"&&a.name?findSelectedRadioButton(a,t).focus():a.focus())},[o]),_=(0,i.useCallback)(e=>{let{target:t,currentTarget:n}=e,{firstElementChild:a,lastElementChild:i}=n,r=t===a;if(u(e),r||t===i){if(r)return void f(e);g(e)}},[f,g,u]),y=(0,i.useCallback)(e=>{m(e)},[m]),b=c?0:-1;return(0,a.jsxs)("div",{role:"none",onFocus:_,onBlur:y,style:p,...h,ref:e,children:[(0,a.jsx)("div",{className:"offscreen","aria-hidden":"true",tabIndex:b}),t,(0,a.jsx)("div",{className:"offscreen","aria-hidden":"true",tabIndex:b})]})};ManagedTabNavigationContainer.displayName="ManagedTabNavigationContainer";let d=(0,o.A)(({ref:e,...t})=>(0,a.jsx)(ManagedTabNavigationContainer,{...t,refToForward:e}));n.d(t,{},{A:d,K:ManagedTabNavigationContainer})}),DurG:(function(e,t,n){"use strict";var a=n("q1tI"),i=n("/9+4"),r=n("o0Ml"),s=n("c5r0");function Refocus({onFocus:e,onBlur:t,onFocusedElementRemoved:n,children:o}){let{isFocusTransitioning:l}=(0,a.useContext)(s.Ay),{windowRef:d}=(0,a.useContext)(r._0),c=(0,a.useRef)(null),u=(0,a.useRef)(null),m=(0,a.useRef)(null),p=(0,a.useCallback)(()=>{m.current&&(m.current.disconnect(),m.current=null)},[]);(0,a.useEffect)(()=>()=>p(),[p]);let h=(0,a.useCallback)(e=>{if(!c.current)return;let t=u.current;if(!t||l())return;let a=d.deref();if(a&&a.document.activeElement&&t!==a.document.activeElement&&a.document.activeElement!==a.document.body){u.current=null;return}!e.some(e=>Array.from(e.removedNodes).some(e=>e.contains(t)))||e.some(e=>Array.from(e.addedNodes).some(e=>e.contains(t)))&&t.closest("body")||(n?.({currentTarget:c.current,target:t}),u.current=null)},[l,n,d]),f=(0,a.useCallback)(t=>{let{currentTarget:n,target:a}=t;if(!n.contains(a)){u.current=null;return}u.current=a,c.current!==n&&(c.current=n,p(),m.current=new MutationObserver(h),m.current.observe(c.current,{childList:!0,subtree:!0})),e?.(t)},[p,h,e]),g=(0,a.useCallback)(e=>{let{currentTarget:n,relatedTarget:a}=e;a&&n.contains(a)||(u.current=null),t?.(e)},[t]);return(0,i.A)(o,{onFocus:f,onBlur:g})}n.d(t,{},{A:Refocus})}),sq5a:(function(e,t,n){"use strict";var a,i=n("nKUr"),r=n("q1tI"),s=n("BHdc"),o=n("d73N"),l=n("PpMy"),d=n("nBSn"),c=n("WK7U"),u=n("iTBo"),m=n("Byuf");let p=new l.Ay("sk_banner");var h=((a={}).left="left",a.center="center",a.right="right",a);let f={elementName:"close",elementType:15,action:21,onClick:{enableClogAction:!0}},g=new Map([["default","slack-logo"],["info","info"],["success","check-circle"],["error","warning"],["warning","warning"]]),Alert=({align:e="left",autoClogProps:t={},className:n,heading:a,icon:l,customIcon:h,id:_,level:y="default",type:b="boxed",children:A,"data-qa":S,isIconVisible:v=!0,showCloseButton:w=!1,onClose:T,ariaLabelForCloseBtn:E})=>{let I=(0,u.f)(c.j.Alert),[k,C]=(0,r.useState)(!1),R=(0,s.A)("c-alert",{"c-alert--boxed":"boxed"===b,"c-alert--inline_boxed":"inline_boxed"===b,"c-alert--nested_box":"nested_box"===b,"c-alert--flush":"flush"===b,"c-alert--inline":"inline"===b,"c-alert--level_default":"default"===y,"c-alert--level_info":"info"===y,"c-alert--level_success":"success"===y,"c-alert--level_warning":"warning"===y,"c-alert--level_error":"error"===y,"c-alert--align_left":"left"===e,"c-alert--align_center":"center"===e,"c-alert--align_right":"right"===e,"c-alert--multiline":!!a},n,I),D=g.get(y)||"slack-logo",N=(h||D)&&"inline"!==b,O=(0,r.useCallback)(()=>{C(!0),T?.()},[T]);return k?null:(0,i.jsx)(o.A,{...t,elementType:10,children:(0,i.jsxs)("div",{className:R,id:_,"data-qa":S,"data-qa-alert":!0,"data-qa-alert-level":y,"data-qa-alert-type":b,"data-qa-alert-align":e,children:[v&&N&&(h||(0,i.jsx)("div",{className:"c-alert__icon",children:(0,i.jsx)(m.Ah,{name:l||D,size:"nested_box"===b?"inherit":"20","data-qa-alert-icon":!0,"data-qa-alert-icon-type":l||D})})),(0,i.jsxs)("span",{className:"c-alert__message","data-qa-alert-message":!0,children:[!!a&&(0,i.jsx)("strong",{className:"c-alert__heading","data-qa-alert-heading":!0,children:a}),A]}),w&&(0,i.jsx)("div",{className:"c-alert__close","data-qa":"alert_close_btn",children:(0,i.jsx)(d.A,{onClick:O,type:"ghost","aria-label":E??p.t("Dismiss"),autoClogProps:f,size:"small",icon:"close"})})]})})};Alert.displayName="Alert",Alert.displayName="Alert",n.d(t,{},{AO:h,Ay:Alert})}),BRVm:(function(e,t,n){"use strict";var a,i=n("nKUr"),r=n("q1tI"),s=n("BHdc"),o=((a={}).black="black",a.red="red",a.white="white",a.blue="blue",a.minGray="min_gray",a.themed="themed",a.inverseThemed="inverse_themed",a.education="education",a.inverseEducation="inverse_education",a.dimmed="dimmed",a);let l={pill:["c-badge--pill"],circle:["c-badge--circle"],dot:["c-badge--dot","c-badge--pill"]},d={black:"c-badge--black",red:"c-badge--red",white:"c-badge--white",blue:"c-badge--blue",min_gray:"c-badge--min_gray",themed:"c-badge--themed",inverse_themed:"c-badge--inverse_themed",education:"c-badge--education",inverse_education:"c-badge--inverse_education",dimmed:"c-badge--dimmed"},c=r.memo(({className:e,count:t,maxCount:n=9,style:a="black",shape:r="pill",displayAsHovered:o=!1})=>{if(!t||t<0)return null;let c=t>n?
 emoji_names.310b86e: 100
 emoji_names.32e6c5c: airplane
 emoji_names.4f468a6: art
@@ -11783,6 +11779,7 @@ huddles.2eba6a0: Unpin
 huddles.523baab: Upcoming
 huddles.ed39441: Use Both Devices
 huddles.794b563: Use Microphone
+huddles.46bf85e: Use arrow keys to move your video tile between corners
 huddles.3eb16ed: Use camera only
 huddles.2c01a4f: Use microphone only
 huddles.6e65c8a: Use this message as a jumping off point for a huddle with anyone in <strong>{channelName}</strong>. Huddles with more than 2 people are a paid feature, available with your free trial through {trialEndDate}.
@@ -14267,6 +14264,7 @@ menu.c313beb: Unmute all conversations
 menu.2c24b95: Unmute conversation
 menu.f5fa42f: Unread conversations
 menu.e6ba0dd: Unreads
+menu.1796692: Unreads and recents
 menu.59cdce6: Unreads only
 menu.10dad62: Unstar channel
 menu.7c11f7e: Unstar conversation
@@ -17266,6 +17264,7 @@ prefs.a488d0b: <strong>Note:</strong> You can set notification keywords and chan
 prefs.c11adfd: @you, @channel, @here
 prefs.dbadfe6: A Workspace Owner has restricted who can post to {channelName} to admins and/or owners. These notifications can not be ignored.
 prefs.4e09fe2: A clearer font is coming to Slack.
+prefs.b8c96ee: ARIA Application Role Usage
 prefs.d660049: Accessibility
 prefs.e5a176a: Active only
 prefs.61cc55a: Add
@@ -17281,7 +17280,6 @@ prefs.e6ea411: After every meeting
 prefs.6a72085: All
 prefs.9b6c1f2: All new messages
 prefs.b36ed0c: All new posts
-prefs.2442e04: All of Slack’s functionality in a compact, more predictable layout designed to be easier to navigate and promote focus.
 prefs.0c8123c: Alphabetically
 prefs.d5bf2d0: Already shown
 prefs.246c6d4: Also include {atChannel} and {atHere}
@@ -17289,8 +17287,10 @@ prefs.f65b78c: Alt text reminders
 prefs.a91bcce: Always
 prefs.41def7a: Appearance
 prefs.cfea419: Apply
+prefs.4fa742a: Apply to list views
 prefs.87b56ec: Are you sure you want to set your verbosity settings to default?
 prefs.410bf23: Are you sure?
+prefs.6d920a5: Ask if I want to toggle my away status when I log in after having set myself away
 prefs.5fda23d: Author
 prefs.20ec7e3: A–Z
 prefs.74f3969: Before
@@ -17299,12 +17299,16 @@ prefs.77dfd21: Cancel
 prefs.4a5c25d: Capture is turned off by admin
 prefs.9622983: Caret browsing
 prefs.6ccb600: Categories
+prefs.d63cb50: Change download location
+prefs.49b1cd8: Change…
 prefs.9b3ce53: Channel member suggestions
 prefs.18e03e2: Channels
 prefs.643678e: Channels set to “All new posts”
+prefs.b27e05e: Choose location for each download
 prefs.bbfa773: Close
 prefs.36a5cc4: Cmd
 prefs.1df39aa: Compact
+prefs.2c4b31d: Confirmations and warnings
 prefs.b65463c: Connect
 prefs.aa27afd: Connect Gmail
 prefs.4c0c87f: Connect Gmail or Outlook to log your emails with contacts and leads.
@@ -17329,7 +17333,10 @@ prefs.9747db9: Disconnect Einstein Activity Capture?
 prefs.574ff9b: Display
 prefs.08482ad: Dogfood
 prefs.e9b450d: Done
+prefs.b82af0c: Download Location
+prefs.de3f125: Download location
 prefs.5301648: Edit
+prefs.7c516a7: Edit your last message
 prefs.b2222e7: Einstein Activity Capture
 prefs.df9983f: Einstein Activity Capture already logs your email.
 prefs.c63fd55: Email activity capture
@@ -17355,11 +17362,13 @@ prefs.308cfff: Get notified about all thread replies in this channel
 prefs.9c70b6c: Get notified about all thread replies in this conversation
 prefs.c8a4874: Got It
 prefs.d7925e8: Halloween
+prefs.b701146: Hello World.
 prefs.70f8bb9: Home
 prefs.7eefba1: Icons only
 prefs.88a7229: If you disconnect {eacConnectedEmail}, future emails and events from this account don’t appear on the activity timeline of related Salesforce records. Past emails and events remain.
 prefs.f034e50: If you want desktop or mobile notifications for thread replies, update your settings in <a>Preferences</a>.
 prefs.d6fbc9d: Import
+prefs.3098fd1: In reply to: Anyone available for a review?
 prefs.7684c07: Just mentions
 prefs.ced7d4a: Keep Editing
 prefs.6662c40: Keyboard
@@ -17380,6 +17389,8 @@ prefs.932eeb1: Monday
 prefs.a1e34f9: More actions
 prefs.88ac2cf: Most recent
 prefs.71b35d4: Most relevant
+prefs.1bdf634: Move focus to the message list
+prefs.ddade2b: Move focus to the message list, only if the message field is empty
 prefs.3a4727a: Mute channel
 prefs.b9e78ce: Muted
 prefs.9764196: Muted channels are greyed out at the bottom of your channel list. You’ll still see a badge in the sidebar if you’ve been mentioned.
@@ -17392,6 +17403,8 @@ prefs.41c06c1: No one
 prefs.6eef664: None
 prefs.5cb5187: Not available for this organization.
 prefs.8b02f3d: Not connected
+prefs.aaeb3b6: Note: You can always press {modifier_key} + {up_arrow_key} to edit your last message.
+prefs.5b5e2a6: Note: this setting is for this computer only and affects all workspaces you are signed in to.
 prefs.4481948: Nothing
 prefs.753a22b: Notifications
 prefs.9ce3bd4: OK
@@ -17402,6 +17415,7 @@ prefs.0c6e3f4: Other display options
 prefs.f931216: Pinned
 prefs.16a4155: Please select an option
 prefs.9dfd349: Preferences
+prefs.1024b98: Press {up_arrow_key} in the empty message field to:
 prefs.886cbff: Priority
 prefs.df70fc7: Production
 prefs.a49698c: Recap
@@ -17429,6 +17443,8 @@ prefs.09ca55c: Share
 prefs.cfc0f27: Share file…
 prefs.469d5b1: Shift
 prefs.114b300: Show a badge in your channel list ({mentionBadge}) for every message sent
+prefs.894e1d8: Show me a confirmation when I use {modifierKey}{zKey} to unsend a message I just sent
+prefs.3248f2a: Show previews when hovering over tabs
 prefs.6e780f3: Show workspaces in {currentTeamName}
 prefs.f5171c9: Sidebar
 prefs.87403e6: Simplified Layout is not yet supported in Slack 6
@@ -17443,6 +17459,9 @@ prefs.88d8206: Start time
 prefs.bc5dd04: Sunday
 prefs.24fae0b: Sync across workspaces
 prefs.7bb0ddf: Task
+prefs.fa7af7d: Team photo
+prefs.5894841: The last message you sent will be selected and in editing mode
+prefs.16eb2de: The most recent message in the list will be selected
 prefs.a797e30: Theme
 prefs.d56662b: Thread replies
 prefs.76031dd: Thursday
@@ -17467,6 +17486,9 @@ prefs.59cdce6: Unreads only
 prefs.cee4949: Use different settings for mobile devices
 prefs.944b88d: VIP
 prefs.6491e3d: View your organization’s policies.
+prefs.e17618b: Warn me about potentially malicious links
+prefs.fb6fc48: Warn me when sharing canvases with external organizations
+prefs.aa7dd10: Warn me when sharing files with external organizations
 prefs.89efa12: We can automatically prompt you to add alt text to your images before sending messages. You can always turn these reminders on or off in the Accessibility section of Preferences.
 prefs.381cedd: Web search
 prefs.5656b9b: Wednesday
@@ -17475,7 +17497,6 @@ prefs.4538e18: What to show in Activity
 prefs.205b456: Workspaces
 prefs.aa0aa33: Would you like reminders to add alt text?
 prefs.5397e05: Yes
-prefs.40ffef2: You can also change the zoom level by pressing {cmdKey} +/-
 prefs.caa8542: You can improve the way you use Slack by learning our {keyboardShortcutsLink}.
 prefs.94747cd: You can switch now, before everyone gets the update.
 prefs.dcf07a3: Your browser does not support desktop notifications. <a>Try using our app instead.</a>
@@ -17497,6 +17518,8 @@ prefs.4374aae: to
 prefs.eefa363: {font} (Default)
 prefs.063ebf7: {font} (System)
 prefs.18f628e: {name}
+prefs.af5d649: {query}, no results found
+prefs.458aba6: {query}, {count, plural, =1 {# result} other {# results}} found
 presence.a733b80: Active
 presence.95bf7a4: Active, notifications snoozed
 presence.4fae892: Away
@@ -19526,7 +19549,6 @@ sc_trial_onboarding.fa1f17c: You’ve been added to <strong>#{channelName}</stro
 search.87b7455:  (formerly {icon}{name})
 search.fa92957:  — Ask
 search.f2b18ba:  — Open
-search.8c47c42:  — Search
 search.c53994e: (Optional)
 search.c8ed86b: (Required)
 search.128aefc: (archived)
@@ -19863,7 +19885,6 @@ search.9a3eb2d: Hide search history
 search.ac90094: Hot highlight
 search.9bdf032: Huddle AI Notes
 search.2e4c8c4: Huddle in {channelName}
-search.e04e1be: Huddle with {channelName}
 search.eee102c: I had a general idea, but wasn’t sure it existed
 search.2d5b7b0: I had seen it before, but didn’t remember the details
 search.5d0abe6: I knew exactly what I was looking for and where it was
@@ -20201,7 +20222,6 @@ search.a5fe3b3: Shared by
 search.3764e18: Shared in
 search.f40ca84: Shared with me
 search.0bd80a1: Show as a left sidebar
-search.d94dfbe: Show fewer
 search.4c852b2: Show less
 search.7f83353: Show me the latest messages where I’m tagged
 search.25911d4: Show more
@@ -20469,8 +20489,6 @@ search.ae02600: {name} (Deactivated)
 search.9300987: {numRemaining} remaining
 search.564afcc: {reactionAmount} {reactionAmount, plural, =1 {reaction} other {reactions}}
 search.b80ac7a: {replies} · last reply {ago}
-search.fcccd96: {roomName} in {channelName}
-search.7239f09: {roomName} with {channelName}
 search.1db5227: {sender}:
 search.adc9d5d: {startDate} - {endDate}
 search.bbee91a: {step} of {total}
@@ -22961,6 +22979,7 @@ singer.6c9ce6b: Some invitees aren’t listed. They may be outside your company.
 singer.892b990: Some people here are outside your company. Make sure they’re OK with being recorded.
 singer.416cfcc: Some people here may be outside your company. Make sure everyone is OK with being recorded.
 singer.fc30e76: Some updates couldn’t be marked read. Try again.
+singer.35bb097: Someone
 singer.48f88ac: Something else
 singer.b4eb8e8: Sound check
 singer.bbb8499: Sounds like the call ended. Stop and make notes?
@@ -25485,7 +25504,6 @@ slackforce.5d10dd9: Add profile details
 slackforce.b22f873: Add records and open Sales Tracker
 slackforce.7c101fb: Add sales data from outside Slack
 slackforce.70af8a4: Add to Section
-slackforce.eec8273: Add your own sales data
 slackforce.cfdca78: Add {subject} Manually
 slackforce.0ae84aa: Added:
 slackforce.2399034: Affected opportunities still show the previous stage name and can be updated manually on the Sales Tracker.
@@ -25518,7 +25536,6 @@ slackforce.e5f90fb: Ask Slackbot to update details or log events.
 slackforce.20b8b1c: Ask about this record, prep for a customer meeting, or make quick updates.
 slackforce.58ef49b: Ask something else
 slackforce.acdac20: Audio
-slackforce.a589dc7: Available once Slackbot is ready.
 slackforce.3b38b4b: B2B SaaS
 slackforce.b52b36b: Back
 slackforce.74f3969: Before
@@ -25555,7 +25572,6 @@ slackforce.67300d0: Clear search
 slackforce.bbfa773: Close
 slackforce.7c5cb56: Close Case
 slackforce.4dd1f29: Close and Discard
-slackforce.510ca08: Close deals faster with your team. Only people with access can manage sales records.
 slackforce.ad479b5: Close deals with your team
 slackforce.5da64a5: Close {case}
 slackforce.bf9f75e: Close {opportunities} with your team
@@ -25568,20 +25584,15 @@ slackforce.1798b3b: Completed
 slackforce.0a3b2ca: Completed, {count} task{count, plural, one {} other {s}}
 slackforce.d44c9d7: Compose email
 slackforce.aa27afd: Connect Gmail
-slackforce.39c9a72: Connect Gmail for everyone on your domain. A Google Workspace admin has to approve it, and you can send them a link.
 slackforce.be9120d: Connect Gmail for everyone on your domain. A Google Workspace admin has to approve it, and you can send them a link. Each person still chooses whether their emails are logged.
-slackforce.5b291c0: Connect Gmail to log emails with your contacts and leads.
-slackforce.0ee491c: Connect Gmail to log emails with your {contacts} and {leads}.
 slackforce.bf68436: Connect Gmail to send email
 slackforce.c3111eb: Connect a support address to respond to a case
 slackforce.dec4d4d: Connect a support address to respond to {cases}
 slackforce.9b9351c: Connect a webhook
 slackforce.5741fe5: Connect email
-slackforce.1f1ab54: Connect email for your team
 slackforce.a921d52: Connect your Gmail and log emails with your contacts and leads.
 slackforce.dc2c395: Connect your Gmail and log emails with your {contacts} and {leads}.
 slackforce.02fbb5b: Connect your account to send email
-slackforce.03a6aa5: Connect your email
 slackforce.2b20484: Connecting to Salesforce
 slackforce.b37456c: Contact
 slackforce.222e058: Contact an admin to make changes.
@@ -25638,7 +25649,6 @@ slackforce.21648bb: Create a channel for {record} and link it to the record.
 slackforce.57fefb4: Create a {slackSurface} of my current pipeline
 slackforce.16d4ff2: Create accounts for current and future customers so your team can collaborate on sales, service and more.
 slackforce.21eebd0: Create records based on conversations found in Slack or any connected calendars and inboxes.
-slackforce.ff2eb17: Create records based on messages found in Slack or any connected calendars and inboxes.
 slackforce.9a5823c: Create records for more of your customers so you can manage your whole pipeline.
 slackforce.8387245: Create records from spreadsheets, notes, emails, or anything you want to share.
 slackforce.3cde32a: Create with Slackbot
@@ -25647,7 +25657,6 @@ slackforce.6e1068a: Create {accounts} for current and future customers so your t
 slackforce.d8e6819: Create {subject}
 slackforce.9800ee7: Customize CRM
 slackforce.7a15ca5: Customize CRM sections
-slackforce.c884c05: Customize your CRM
 slackforce.458b688: Data was added to your Sales Tracker.
 slackforce.e88b8d1: Deal amount
 slackforce.aad1896: Deal amount ({currencySymbol})
@@ -25676,6 +25685,9 @@ slackforce.35ef3fd: Draft my follow-up email to the people from my last meeting,
 slackforce.7f82e85: Draft my follow-up email to {attendee} from my last meeting, with the next step and date spelled out.
 slackforce.3e8bff2: Draft my follow-up email to {attendee} from my meeting "{meeting}", with the next step and date spelled out.
 slackforce.2018a59: Drafting email…
+slackforce.11ea0f1: Due today
+slackforce.4fc752f: Due tomorrow
+slackforce.13cb39a: Due {date}
 slackforce.2b9b35e: Each weekday morning, I’ll send you the deals and leads that changed and what needs you today.
 slackforce.1bae142: Each weekday morning, I’ll send you the {opportunity} and {lead} records that changed and what needs you today.
 slackforce.a51bf58: Easily keep records up to date
@@ -25738,7 +25750,6 @@ slackforce.37e2a54: Filter by type of update
 slackforce.73e7b35: Filter value for {column_name}
 slackforce.65808bb: Filters won’t be saved right now
 slackforce.306e04d: Find your Salesforce records
-slackforce.9df7624: Finish setting up Slack CRM
 slackforce.909e0ec: Focus on taking action on opportunity
 slackforce.63b2476: Focus on taking action on {opportunities}
 slackforce.1ca55c0: Follow up after your meetings
@@ -25755,7 +25766,6 @@ slackforce.94f22ca: Get a deep dive on the latest about a record, sourced from i
 slackforce.1474a61: Get a detailed agenda, talking points and more.
 slackforce.9613f4a: Get a dynamic view of the metrics, trends, and insights that matter to you — Slackbot can create a custom report with just a prompt.
 slackforce.382c268: Get an automatic weekly update of your sales records
-slackforce.72be152: Get an overview of how to manage sales and more in Slack CRM.
 slackforce.dddc8be: Get prepped for a customer meeting, with a detailed agenda, talking points and more.
 slackforce.3e94cd0: Get ready for your meetings
 slackforce.90e40d5: Get started
@@ -25763,7 +25773,6 @@ slackforce.493e1f5: Get started with contacts
 slackforce.c710d96: Get started with {contacts}
 slackforce.8d31273: Give it another try
 slackforce.f89510a: Give me a preview of Slackbot’s sales capabilities using the {skillName} skill
-slackforce.7666588: Give teammates access to Slack CRM
 slackforce.821fcc7: Gmail connected, but logging didn’t turn on. Try again.
 slackforce.15c7686: Gmail connected. Your emails are being logged.
 slackforce.b43864a: Gmail is connected for your team. Turn on email logging to save emails with your contacts and leads automatically.
@@ -25834,10 +25843,6 @@ slackforce.feb9b06: Loading more files
 slackforce.e396956: Loading record…
 slackforce.1ad7977: Loading workflows
 slackforce.33ce417: Loading…
-slackforce.1811461: Log emails with your contacts and leads, for you or your whole team.
-slackforce.59bdb25: Log emails with your contacts and leads.
-slackforce.b51bf0e: Log emails with your {contacts} and {leads}, for you or your whole team.
-slackforce.e810868: Log emails with your {contacts} and {leads}.
 slackforce.3d53a4f: Looks like you don’t have access to this list
 slackforce.31633d8: Manage access in Salesforce
 slackforce.cd71d2d: Manage this workflow
@@ -25861,6 +25866,7 @@ slackforce.795434c: Move failed
 slackforce.b4f57cd: Move up
 slackforce.ed9225a: Name a company. I’ll write you a one-page brief.
 slackforce.f4371ef: Name of stage {position}
+slackforce.e51f426: Needs your attention
 slackforce.3a7087e: Negotiate
 slackforce.6403f2b: New
 slackforce.1d19564: New Account
@@ -25930,6 +25936,7 @@ slackforce.28c6606: Or create a new {account} record
 slackforce.94414f8: Or create a new {contact} record
 slackforce.5ed7647: Other business
 slackforce.5649177: Outreach
+slackforce.cc043f3: Overdue · {timeAgo}
 slackforce.c6483bc: Owned by me
 slackforce.eb102d8: Owner name
 slackforce.8c85c11: PDFs
@@ -25956,8 +25963,6 @@ slackforce.f746c82: Prep me for my next customer meeting.
 slackforce.8bd187c: Prepare for a customer meeting
 slackforce.f9b13bc: Preparing download
 slackforce.25c4116: Presentations
-slackforce.9d95b73: Preview how Slackbot can research accounts, prep for meetings, and more.
-slackforce.ed1ca2e: Preview how Slackbot can research {accounts}, prep for meetings, and more.
 slackforce.325f218: Proposal sent
 slackforce.97ee6e5: Propose
 slackforce.99b3f65: Prospect
@@ -26027,6 +26032,7 @@ slackforce.2397b02: Salesforce and Slack. Better Together 🙌
 slackforce.25b544f: Salesforce channels bring record details and team conversation together. No switching between tools.
 slackforce.b09a7ee: Salesforce logo
 slackforce.c35a560: Salesforce standard stages
+slackforce.c0cfc41: Salesforce tasks
 slackforce.5b0baaa: Salesforce {objectLabel} in Slack
 slackforce.efc007a: Save
 slackforce.fa2984b: Save Changes
@@ -26036,7 +26042,6 @@ slackforce.cbc6364: Scoping
 slackforce.bce0641: Search
 slackforce.0a6a01b: Search accounts
 slackforce.4210f27: Search contacts
-slackforce.e2e904a: Search failed
 slackforce.7dd919e: Search for new owner
 slackforce.c5be552: Search for sales data in Slack
 slackforce.fc286fc: Search for sales records in Slack
@@ -26047,7 +26052,6 @@ slackforce.16949ce: Search {contacts}
 slackforce.787447b: Search: {query}
 slackforce.786c9aa: Searching for existing records
 slackforce.e84d31f: Searching for sales context…
-slackforce.f13204c: See a sample of Slackbot’s sales skills
 slackforce.2941c5c: See all
 slackforce.c8a4bad: See all activity
 slackforce.07f42f8: See all files ({total})
@@ -26071,7 +26075,6 @@ slackforce.496b743: Services & agency
 slackforce.30b8c9f: Set Up for Your Team
 slackforce.8da7bf8: Set up a form for new {lead} records
 slackforce.b309a22: Set up a lead form
-slackforce.150252d: Set your sales stages and use your team’s words for accounts, opportunities and more.
 slackforce.d33bd23: Set your status
 slackforce.09ca55c: Share
 slackforce.953ef8a: Share email
@@ -26082,8 +26085,8 @@ slackforce.00bc0f9: Show All Open Tasks
 slackforce.50a279d: Show all
 slackforce.07b8728: Show all open tasks
 slackforce.922ab0b: Show completed tasks
-slackforce.d94dfbe: Show fewer
 slackforce.84b8a08: Show fewer details
+slackforce.25911d4: Show more
 slackforce.6d79faa: Show more details
 slackforce.fb18328: Show past events
 slackforce.ee611fd: Show recently completed tasks
@@ -26110,6 +26113,7 @@ slackforce.a6b22ec: Slackbot will search in Slack and connected accounts for peo
 slackforce.ee37909: Slackbot’s message
 slackforce.23a8ef9: Some of your changes were not applied. Try again in a few minutes.
 slackforce.e8b0dc6: Some types of records can’t be viewed in Slack. To see this list, open it in Salesforce.
+slackforce.35bb097: Someone
 slackforce.8d886c0: Something went wrong
 slackforce.bc8bb4b: Something went wrong drafting the email
 slackforce.95dc0cf: Something went wrong while converting this lead. Please try again.
@@ -26212,7 +26216,6 @@ slackforce.0613fd4: Try out Slackbot’s sales skills
 slackforce.19e5f94: Try scanning Slack again
 slackforce.af01dd7: Turn On Email Logging
 slackforce.13fc5b4: Turn a lead into a sales opportunity, with a related contact and account.
-slackforce.81f0542: Turn on email logging
 slackforce.c160945: Turn on logging for your connected Gmail to log emails with your contacts and leads.
 slackforce.bd60fbc: Turn on logging for your connected Gmail to log emails with your {contacts} and {leads}.
 slackforce.434d647: Turn this {lead} record into {opportunity}, {contact} and {account} records.
@@ -26265,7 +26268,6 @@ slackforce.3091c84: Voice
 slackforce.ac0584a: Voice calls
 slackforce.67e6c62: Want this every day? Each morning, I’ll send you a brief for each of your customer meetings.
 slackforce.6bc905b: Watch Slack CRM in action
-slackforce.5c0b18b: Watch a video of Slack CRM in action
 slackforce.ac44d10: We found an existing account that could match this lead. Make sure it’s correct before proceeding.
 slackforce.63e218d: We found an existing contact and account that could match this lead. Make sure they’re correct before proceeding.
 slackforce.5d7525d: We found an existing contact that could match this lead. Make sure it’s correct before proceeding.
@@ -26324,6 +26326,7 @@ slackforce.17e2a7f: Your newest lead just landed here. I’ll research them and 
 slackforce.836310d: Your newest {lead} record just landed here. I’ll research them and draft a first message.
 slackforce.f2497ce: Your next meeting is coming up. I’ll get you ready.
 slackforce.7db668d: Your records that need you
+slackforce.61b89cd: Your tasks and suggestions will show up here as soon as setup finishes. It usually takes a few moments.
 slackforce.f5709b3: Your tasks will show up here as soon as setup finishes. It usually takes a few moments.
 slackforce.267dc60: Your team has a Salesforce integration to make viewing data and updating info easier without leaving Slack.
 slackforce.26ee62d: Your team will see these stages on all {opportunity} records. {opportunity} records on a stage that’s no longer in your list may need to be moved to a new one.
@@ -26331,6 +26334,7 @@ slackforce.43820fc: Your team will see these stages on every opportunity. Opport
 slackforce.f19e382: You’ll get its messages from now on.
 slackforce.de97cfe: You’ll need to upgrade your plan to access Sales Hub.
 slackforce.c14f755: You’ll need to upgrade your plan to be able to access this list.
+slackforce.2266fe4: You’re all caught up
 slackforce.f6037ce: You’re all caught up. New things that need you will show up here.
 slackforce.04c91cd: You’ve got a meeting coming up. Want help getting ready?
 slackforce.74ada5a: You’ve reached the limit for stages
@@ -29152,7 +29156,6 @@ view.b34fd41: Send An Invitation
 view.cdd7bb2: Setup
 view.d97d1ee: Show
 view.abeed86: Show More
-view.d94dfbe: Show fewer
 view.f5171c9: Sidebar
 view.3da4745: Skip
 view.430b38b: Slack
@@ -29909,7 +29912,6 @@ workflow_builder.719ea39: Clear
 workflow_builder.f641dcd: Clear Filter
 workflow_builder.87e328d: Clear Search
 workflow_builder.8b97ba4: Clicks
-workflow_builder.68a82e0: ClientSettings
 workflow_builder.bbfa773: Close
 workflow_builder.91fd90e: Close activity side panel
 workflow_builder.4dd1f29: Close and Discard
