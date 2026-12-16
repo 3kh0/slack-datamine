@@ -911,6 +911,8 @@ activity.732651d: Select unreads
 activity.a2e9e4b: Selected ({selectedDraftIdsLength})
 activity.4e5cf5e: Selected. 
 activity.35f49dc: Sent
+activity.6dfe35c: Sent Messages
+activity.a8c8baf: Sent Messages, {count, plural, =1 {# scheduled} other {# scheduled}}
 activity.3643c43: Sent, {count, plural, =1 {# scheduled} other {# scheduled}}
 activity.20fac06: Set Reminder
 activity.28910c0: Show notifications from
@@ -2788,7 +2790,9 @@ assistant.6953ce0: Let’s dive in
 assistant.a8e97c7: Level of detail was helpful
 assistant.cf544a8: Link copied to clipboard
 assistant.6c19a47: Listening…
+assistant.6402331: Load Older Conversations
 assistant.d19f9cd: Loading conversation history
+assistant.237aacd: Loading more conversations…
 assistant.9bc152e: Look at you go
 assistant.1f56bf0: Lost network connection. We’re attempting to reconnect…
 assistant.4fc6e86: Manage AI Permissions
@@ -2857,6 +2861,7 @@ assistant.d3a0aef: No saved preferences yet
 assistant.a93be73: No saved topics yet
 assistant.fec937e: No speech detected. Please try again.
 assistant.4d258ae: No summary available for this file yet.
+assistant.ed11f11: No unread conversations in recent history
 assistant.b7ac241: No unreads or recent activity to summarize
 assistant.cf338d0: None of your <strong>{channelCount}</strong> recap channels had messages to summarize — you’re in the clear! Your next recap will be ready {date} at <strong>{time}</strong>
 assistant.45e118d: Normal
@@ -2997,6 +3002,7 @@ assistant.3dc5e24: Something went wrong on our end. Try closing and reopening th
 assistant.9a3ea05: Something went wrong. Please try again.
 assistant.adc4e96: Sort
 assistant.d952db5: Sort by {sortLabel}
+assistant.3c3fc79: Sort search results: {currentSort}
 assistant.89ab448: Source no longer available
 assistant.2eb56be: Sources
 assistant.cfa1db7: Speaking speed
@@ -3207,6 +3213,8 @@ assistant.3e84ff6: {channelName} muted
 assistant.a2ce024: {channelName} unmuted
 assistant.eb0d11e: {channelName}, {isChannelSelected, select, selected {selected} other {not selected}}, {isChannelMuted, select, muted {muted} other {not muted}}
 assistant.6838bdd: {count, plural, =1 {This is unavailable because the messages Slackbot saved it from are no longer available. Slackbot doesn’t use it, and you can only remove it.} other {These are unavailable because the messages Slackbot saved them from are no longer available. Slackbot doesn’t use them, and you can only remove them.}}
+assistant.9e04b10: {count, plural, one {# result} other {# results}}
+assistant.7673c56: {count, plural, one {# unread conversation} other {# unread conversations}}
 assistant.452db9d: {count, plural, one {Moving your conversation, but # person couldn’t be added.} other {Moving your conversation, but # people couldn’t be added.}}
 assistant.7e20641: {current} of {total}
 assistant.7d59625: {dateRange} summary not available
@@ -3230,6 +3238,7 @@ assistant.aaf9b41: {startDate} from {startTime} to {stopDate} at {stopTime}
 assistant.d03fa79: {startDate} from {startTime} to {stopTime}
 assistant.e22d643: {startTime} to {stopTime}
 assistant.9dabc64: {stepNumber} of {totalStepCount}
+assistant.1501fe8: {title}, needs input
 assistant.f909122: {title}, unread
 assistant.3bea691: {title}, working
 assistant.bc5052b: {title}, {kind}, {date}
@@ -3595,6 +3604,7 @@ block_kit.9f029f3: private {fileType}
 block_kit.c3ee137: table
 block_kit.3094d0e: {caption}, table with {columnCount, plural, =1 {# column} other {# columns}} and {rowCount, plural, =1 {# row} other {# rows}}.
 block_kit.ee168fb: {chartType}: {title}
+block_kit.9e04b10: {count, plural, one {# result} other {# results}}
 block_kit.7e20641: {current} of {total}
 block_kit.92ac54c: {enter_icon} Press 'enter' to submit
 block_kit.e08f461: {fileCount, plural, =1 {# file uploaded.} other {# files uploaded.}}
@@ -12261,8 +12271,10 @@ includes_client.87a9243: Show formatting
 inline-agent-view-canvas-block.232f7ea: Open {title}
 inline-agent-view-html-block.232f7ea: Open {title}
 inline-code-diff-block.525dedc: {count, plural, one {# file changed} other {# files changed}}
+inline_attachments.9ce3bd4: OK
 inline_attachments.e963907: Remove
 inline_attachments.645831c: Remove preview?
+inline_attachments.8d886c0: Something went wrong
 inline_member.8b26e30: (Unavailable)
 inline_member.9bd4188: (deactivated)
 inline_member.1647df1: (you)
@@ -16219,12 +16231,15 @@ modernselling.1af4c75: 🦄 <strong>Salesforce lists in Slack!</strong> Pick a l
 monkey_bear.6792543: Please select a valid channel
 monkey_bear.e15cc88: Select an existing channel
 monkey_bear.d921a79: Uploading…
+move-message-to-thread.e643758: Add to this message
+move-message-to-thread.7822cbc: Add to this thread
 move-message-to-thread.f9fd099: Drop your message into the right conversation.
-move-message-to-thread.1f7a4f9: Esc
 move-message-to-thread.231f2d0: Message moved to thread
 move-message-to-thread.b2dd4d3: Message picked up. Press Escape to cancel.
+move-message-to-thread.fec6a04: Press <key>Esc</key> to <button>Cancel</button>
+move-message-to-thread.4c2cc60: This message was sent after the one you’re moving.
+move-message-to-thread.61740e3: This thread started after the message you’re moving.
 move-message-to-thread.39fc721: Undo
-move-message-to-thread.f88e9dc: {key} to cancel
 mpdm_audience_expansion.b21e139: Add People
 mpdm_audience_expansion.e5f8519: Add people to this conversation
 mpdm_audience_expansion.7541c4e: Add people to this conversation. DMs can have up to {maxCount} people (including you).
@@ -29443,6 +29458,7 @@ workflow_builder.cce8442: Activity log
 workflow_builder.6825376: Activity log details
 workflow_builder.375c3b0: Activity updated
 workflow_builder.7564d19: Add Another Button
+workflow_builder.260aeff: Add Another File
 workflow_builder.0bc41c3: Add Another Question
 workflow_builder.89a2a46: Add Branches for Each Button
 workflow_builder.edd8500: Add Branches for Each Emoji Reaction
@@ -29489,7 +29505,6 @@ workflow_builder.90d24ab: Add a step
 workflow_builder.e1142a4: Add a value…
 workflow_builder.9b0afe2: Add a {emoji} reaction to a message
 workflow_builder.25c2c27: Add an integer…
-workflow_builder.ddc93d6: Add another file
 workflow_builder.4408b79: Add any other fields you want updated in {serviceName}. These fields won’t be in the form.
 workflow_builder.a0f346e: Add branch after branch {branchIndex}
 workflow_builder.addeeb0: Add branch before fallback
@@ -29650,7 +29665,6 @@ workflow_builder.7811f4a: Channels where the workflow starts are not imported. T
 workflow_builder.bcd9a86: Checkbox options
 workflow_builder.2c523bf: Checkboxes
 workflow_builder.6ebdff4: Checking file…
-workflow_builder.811bc46: Child Object {index}
 workflow_builder.79dd888: Choose Image
 workflow_builder.53ce6b7: Choose a canvas that has been added as a tab in the channel, or add a canvas as a tab, and then refresh to select it here.
 workflow_builder.0f6f94b: Choose a category…
@@ -29797,7 +29811,6 @@ workflow_builder.6a570f9: Delay for {delayDisplay} {delayNumber, plural, =1 {sec
 workflow_builder.eea47a1: Delaying this workflow
 workflow_builder.f6fdbe4: Delete
 workflow_builder.ae4bfc4: Delete It
-workflow_builder.9ae0c06: Delete child object
 workflow_builder.8dad260: Delete condition
 workflow_builder.218913f: Delete condition group
 workflow_builder.07f977e: Delete filter
@@ -30905,7 +30918,7 @@ workflow_builder.5edc95d: Updating a list item
 workflow_builder.c644177: Updating canvas variables
 workflow_builder.711e858: Updating the channel topic
 workflow_builder.8bdf057: Upload
-workflow_builder.503a3d8: Upload file
+workflow_builder.dcf4cc6: Upload File
 workflow_builder.0d12b3d: Upload workflow avatar image
 workflow_builder.96523b9: Uploaded files
 workflow_builder.abe096e: Uploading your photo…
@@ -31138,7 +31151,6 @@ workflow_builder.27e90df: at
 workflow_builder.d92e795: canvas templates dropdown menu
 workflow_builder.ad256c7: canvases
 workflow_builder.75e4aed: checked
-workflow_builder.c5c9341: child object filter field
 workflow_builder.caeb909: contains
 workflow_builder.20eb322: contains all of
 workflow_builder.b2e7d2b: contains any of
@@ -31245,7 +31257,6 @@ workflow_builder.0a6aaf9: {fieldName} contains {value}
 workflow_builder.a9999f0: {fieldName} has changed
 workflow_builder.faec2f8: {fieldName} has changed to {value}
 workflow_builder.29299de: {fieldName} is equal to {value}
-workflow_builder.855bc57: {filterFieldName}
 workflow_builder.587fb47: {length} {serviceName} {length, plural, =1 {field} other {fields}} included
 workflow_builder.5920522: {listName} · {count} rows
 workflow_builder.455ac29: {listifiedIncludeKeywords}, but not {listifiedExcludeKeywords}
