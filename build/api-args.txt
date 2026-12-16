@@ -655,7 +655,6 @@ platform.requests.create: entity_id, request_type
 presence.set: presence
 profiling.addJSTrace: trace, type
 promo.campaigns.eligibilityInfo: campaign_sub_type, campaign_type, context
-promo.campaigns.optOut: campaign_type
 promo.campaigns.redeem: campaign_sub_type, campaign_type, context
 quip.cloneCanvas: file_id, keep_original_title, target_file_created, target_file_id, title
 quip.getCanvasBulkSectionIdsData: file_id, include_dependent_sections, section_ids
@@ -992,7 +991,7 @@ workflows.templates.localize: template_id, template_type
 workflows.templates.setStatus: status, template_id, template_type
 workflows.templates.update: categories, description, icon, madlibs_config, name, steps_configuration, template_id, trigger_configuration, workflow_id
 workflows.templates.validate: name
-workflows.triggers.create: inputs, name, team_id, type, webhook, workflow, workflow_app_id
+workflows.triggers.create: inputs, name, type, webhook, workflow, workflow_app_id
 workflows.triggers.delete: trigger_id
 workflows.triggers.info: include_workflow_details, trigger_id
 workflows.triggers.list: app_id

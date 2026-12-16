@@ -1934,7 +1934,6 @@ all_unreads.0c8123c: Alphabetically
 all_unreads.431e2f1: Boom.
 all_unreads.8703a74: Catch up
 all_unreads.7eecea2: Clear screens ahead.
-all_unreads.e9b450d: Done
 all_unreads.da5a17e: Done and done. Nothing unread in {sectionName}.
 all_unreads.b31a999: Everything else
 all_unreads.8199157: Everything in {sectionName} is now read.
@@ -2050,7 +2049,6 @@ app_action_picker.3ac4864: Create a channel
 app_action_picker.4759d42: Create a document
 app_action_picker.febc2fd: Create a presentation
 app_action_picker.743e1bd: Create a spreadsheet
-app_action_picker.cb43368: Create a workflow
 app_action_picker.e8161b7: DM muted
 app_action_picker.b978411: DM unmuted
 app_action_picker.70afe9e: Dismiss
@@ -5459,6 +5457,7 @@ channel_sidebar.4545739: Agent chats
 channel_sidebar.e06b53b: Agent chats height
 channel_sidebar.05989d8: Agent sessions
 channel_sidebar.61cbdd2: Agent sessions sections
+channel_sidebar.ad2571a: Agent threads
 channel_sidebar.2fb458a: Agentforce
 channel_sidebar.64acf7e: Agents
 channel_sidebar.3d1167e: Agents & apps
@@ -5500,6 +5499,7 @@ channel_sidebar.130cd7f: Classic
 channel_sidebar.fb99bef: Clear out the clutter and hide {numMutedChannels} {numMutedChannels, plural, =1 {muted channel} other {muted channels}} from view. They’ll only pop up again if someone mentions you.
 channel_sidebar.247fd63: Clear selection
 channel_sidebar.a46f533: Close split view
+channel_sidebar.af6f23d: Close workflow
 channel_sidebar.adac693: Code
 channel_sidebar.49bcd35: Code channel
 channel_sidebar.dd6947b: Code channels
@@ -5742,6 +5742,7 @@ channel_sidebar.cc2be5a: Sections reset.
 channel_sidebar.3f2535a: See new messages from this conversation in Important unreads.
 channel_sidebar.3ab61e3: Select an agent, conversation, or file most relevant to your current work. Recommendations are based on your activity.
 channel_sidebar.1cfb4ed: Send DM as email
+channel_sidebar.21d573e: Session types
 channel_sidebar.aed2037: Sessions other people started that you’re in
 channel_sidebar.129809d: Sessions waiting on you or that mention you
 channel_sidebar.23e5e8a: Sessions you started
@@ -5781,7 +5782,6 @@ channel_sidebar.9c96af1: Star conversation
 channel_sidebar.7da90c4: Star conversation with {memberName}
 channel_sidebar.e61561a: Starred
 channel_sidebar.e0a80c8: Start a direct message
-channel_sidebar.40d40e0: Suggested: pin {agentName}
 channel_sidebar.7da602c: Switch mode
 channel_sidebar.03f749c: Teammates who aren’t on Slack yet will get your messages by email
 channel_sidebar.5f84b8c: Temporarily mute…
@@ -5880,11 +5880,9 @@ channel_sidebar.879b0c2: {agentName} needs input
 channel_sidebar.f430633: {appName}, opens in app marketplace
 channel_sidebar.6db181e: {authorName}: {preview}
 channel_sidebar.c2c005b: {badgeCount} unread {badgeCount, plural, =1 {invite} other {invites}}
-channel_sidebar.3df1ef7: {channelName}, {count, plural, =1 {# mention} other {# mentions}}
 channel_sidebar.2d891d6: {channel}, failed to send message
 channel_sidebar.57c546d: {count, plural, =1 {# file} other {# files}}
 channel_sidebar.12f139d: {count, plural, =1 {# mention} other {# mentions}}
-channel_sidebar.3ac3e22: {count, plural, =1 {# mention} other {# mentions}} in a channel you haven’t joined
 channel_sidebar.9b502f1: {count, plural, =1 {# needs input} other {# need input}}
 channel_sidebar.accd9c4: {count, plural, =1 {# new message} other {# new messages}}
 channel_sidebar.9cc6424: {count, plural, =1 {# selected} other {# selected}}
@@ -5899,7 +5897,6 @@ channel_sidebar.8b35716: {hours, plural, =1 {# hour} other {# hours}}
 channel_sidebar.82badf9: {maxPicks} of {maxPicks} selected. Uncheck a conversation to pick a different one.
 channel_sidebar.09a22c2: {minutes} min
 channel_sidebar.26d4d69: {name} (you)
-channel_sidebar.5934935: {name}, Slack Connect invitation
 channel_sidebar.a9d2f4b: {numFiles, plural, =1 {# file} other {# files}}
 channel_sidebar.3b2e865: {numMutedChannels} channels are now hidden
 channel_sidebar.835c272: {numSelected} of {maxPicks} selected
@@ -6837,8 +6834,6 @@ code-tab.41b81eb: Approved
 code-tab.dffe203: Ask a Slack admin to approve this {provider} organization for code channels.
 code-tab.e1e6574: Auto-merge on
 code-tab.f3a4aa0: Branch {branch}
-code-tab.4c72ba3: Branch: {branch}
-code-tab.48efe84: Branch: {repo} {branch}
 code-tab.77dfd21: Cancel
 code-tab.5d1a23a: Can’t load this pull request from {provider}. Make sure the <link>Slack Code app</link> is installed for this organization and you have access to the repository.
 code-tab.6fc0529: Change status
@@ -6862,8 +6857,6 @@ code-tab.c07bfa8: Comments only
 code-tab.74536b5: Commits
 code-tab.5eb9d05: Commits to show
 code-tab.73ea9a9: Comparing {base} ← {head}
-code-tab.5e4749d: Comparing: {base} ← {head}
-code-tab.b37ee02: Comparing: {repo} {base} ← {head}
 code-tab.587e74c: Connect to {provider}
 code-tab.ff4aceb: Connect your GitHub account to change this pull request’s status.
 code-tab.2b56f45: Connect your GitHub account to delete this comment.
@@ -6877,8 +6870,10 @@ code-tab.2a20c75: Conversation
 code-tab.25aaa3e: Conversation resolved
 code-tab.0783fd9: Conversation unresolved
 code-tab.07c59b4: Conversations
+code-tab.b7c3ca0: Copied!
 code-tab.8c0451d: Copy GitHub link
 code-tab.2f84eea: Copy link
+code-tab.17eb38b: Copy pull request number
 code-tab.a310281: Couldn’t change this pull request’s status. Give it another try.
 code-tab.cfde2a9: Couldn’t load changes
 code-tab.0443378: Couldn’t load pull request
@@ -8147,7 +8142,6 @@ dev_build_link_popover.c1d9f14: You need TSAuth to run dev builds in client.
 developer_app_settings.af4f476: Arabic
 developer_app_settings.2c5e77f: Catalan
 developer_app_settings.6ccb600: Categories
-developer_app_settings.15dc188: Chinese
 developer_app_settings.78bba35: Chinese (Simplified)
 developer_app_settings.db2dff4: Chinese (Traditional)
 developer_app_settings.3e5488a: Croatian
@@ -8155,11 +8149,9 @@ developer_app_settings.eea467c: Czech
 developer_app_settings.9f9f264: Danish
 developer_app_settings.f58c836: Destructive
 developer_app_settings.334a85f: Dutch
-developer_app_settings.649df08: English
 developer_app_settings.6f16e4c: English (U.K.)
 developer_app_settings.c4ab252: English (U.S.)
 developer_app_settings.57eef27: Finnish
-developer_app_settings.44389f6: French
 developer_app_settings.33f0ca3: French (Canada)
 developer_app_settings.950e3b8: French (France)
 developer_app_settings.da91388: German
@@ -8176,7 +8168,6 @@ developer_app_settings.08f0c0c: Malay
 developer_app_settings.79b7230: Norwegian
 developer_app_settings.41995c5: Open world
 developer_app_settings.d011986: Polish
-developer_app_settings.23882c5: Portuguese
 developer_app_settings.f3f91e1: Portuguese (Brazil)
 developer_app_settings.0210d3e: Portuguese (Portugal)
 developer_app_settings.9b19a5a: Read-only
@@ -8184,7 +8175,6 @@ developer_app_settings.cfd5233: Romanian
 developer_app_settings.74ad93c: Russian
 developer_app_settings.fa2984b: Save Changes
 developer_app_settings.d6a8b06: Slovak
-developer_app_settings.8df7f1b: Spanish
 developer_app_settings.6ae3588: Spanish (Latin America)
 developer_app_settings.b33ae97: Spanish (Spain)
 developer_app_settings.04a422d: Swedish
@@ -12317,6 +12307,7 @@ ia4.78501f9: Slackbot replied.
 ia4.f421414: Slackbot will no longer use your view as context
 ia4.737f60e: Slack’s sidebar got simpler. Everything you had is still here.
 ia4.108b931: Sort conversations by:
+ia4.f6d7eaa: SqAqOF
 ia4.dbec140: Suggested channel sections
 ia4.22b4b0c: Surfaces
 ia4.9dde0cd: Swap {agentName} for another agent
@@ -14304,7 +14295,6 @@ menu.c313beb: Unmute all conversations
 menu.2c24b95: Unmute conversation
 menu.f5fa42f: Unread conversations
 menu.e6ba0dd: Unreads
-menu.1796692: Unreads and recents
 menu.59cdce6: Unreads only
 menu.10dad62: Unstar channel
 menu.7c11f7e: Unstar conversation
@@ -23455,7 +23445,6 @@ slack-docs.c326a46: Field
 slack-docs.6ce6c51: Files
 slack-docs.6f091e5: Form questions
 slack-docs.6704d62: Form title
-slack-docs.c4eab01: Formatting options
 slack-docs.9b4457e: Forward workflow
 slack-docs.bd2cb05: Get Started
 slack-docs.b533b2b: Go to variables
@@ -23467,7 +23456,6 @@ slack-docs.3a55dfc: If the problem persists, please <a>drop us a line.</a>
 slack-docs.95802da: Insert
 slack-docs.f8611e0: Insert a variable
 slack-docs.b465751: Keyboard Shortcuts
-slack-docs.0469340: Layout options
 slack-docs.824d76b: Learn more
 slack-docs.a1fffaa: List
 slack-docs.f8dc54c: Loading automations
@@ -29617,7 +29605,6 @@ workflow-permissions.2d55045: You must select users, channels, or workspaces
 workflow_access.61cc55a: Add
 workflow_access.1c83180: Add workflow to channel
 workflow_access.77dfd21: Cancel
-workflow_builder.4f41336:  and 
 workflow_builder.0e37539: "Only visible to you" Message
 workflow_builder.127f729: "{segmentTitle}" step added
 workflow_builder.7f74002: "{segmentTitle}" step updated
@@ -30432,7 +30419,6 @@ workflow_builder.8b02f3d: Not connected
 workflow_builder.040e9ba: Not posted: the same failure already sent an alert in the last hour. The next alert will count it. Saving a change here sends the next failure right away.
 workflow_builder.8430e7c: Not posted: this workflow reached its limit of alerts for the hour.
 workflow_builder.2800370: Not sure where to begin? Start from an example:
-workflow_builder.2c924e3: Note
 workflow_builder.288e718: Now, choose what to do with the AI response.
 workflow_builder.b7baa1d: Number
 workflow_builder.9ce3bd4: OK
