@@ -2059,7 +2059,6 @@ app_action_picker.a8bbfcc: Opening {connector_name} in a new window
 app_action_picker.67786fd: Opening {connector_name} settings
 app_action_picker.ffd32b1: Rename this channel
 app_action_picker.bbe877a: Request an MCP server
-app_action_picker.633b813: Set yourself a reminder
 app_action_picker.430b38b: Slack
 app_action_picker.d9a37db: Start huddle
 app_action_picker.ef98f1f: Start or join huddle
@@ -2675,6 +2674,8 @@ assistant.5301648: Edit
 assistant.e9af454: Edit Channels
 assistant.baf0d86: Edit preference
 assistant.d8560c4: Edit topic
+assistant.16300bd: Edit {section}
+assistant.fcf0466: Edited by you
 assistant.d9b6d60: Enable mic in browser address bar
 assistant.6936bb1: End date (ex. {dateExample})
 assistant.493609f: End voice mode
@@ -2780,6 +2781,7 @@ assistant.3a4f3b7: Left {channelName}
 assistant.9d81860: Less detail
 assistant.8a0f0ad: Let Slack AI send daily recaps of channels you can’t always make time for, and mute them in your sidebar for better focus.
 assistant.8a01946: Let Slackbot Write It
+assistant.873c084: Let Slackbot write this
 assistant.193a69d: Let Slackbot write “{section}”?
 assistant.8c35c92: Let me know how I can help with this list.
 assistant.6953ce0: Let’s dive in
@@ -2974,6 +2976,7 @@ assistant.0fe6b37: Slackbot ended voice mode
 assistant.df95455: Slackbot is listening
 assistant.ce56418: Slackbot is speaking
 assistant.98da6cb: Slackbot keeps this short summary of you up to date from your memory. Edit a section to put it in your own words.
+assistant.b8c922b: Slackbot keeps what you write here as it is, and stops updating this section. Leave it empty to keep this section out of your summary.
 assistant.88ac2d5: Slackbot needs you to connect an account to continue
 assistant.e88e0b7: Slackbot needs your okay
 assistant.5b870dc: Slackbot needs your okay to continue
@@ -3165,6 +3168,7 @@ assistant.5397e05: Yes
 assistant.93731f9: You already have a topic with that name. Edit it instead.
 assistant.7e76add: You can always skip muting for now and make changes later.
 assistant.e0e2928: You can manage AI features and who can access them at any time in the admin dashboard.
+assistant.dafb728: You left this empty, so Slackbot leaves it out.
 assistant.abd3e82: You made it
 assistant.cb6ad96: You may spot something that’s not quite right. Please review AI outputs to ensure accuracy.
 assistant.7a37251: You missed some days, but not a beat
@@ -4481,6 +4485,7 @@ channel_details.bbd5d41: Couldn’t disconnect {name}. Try again.
 channel_details.3dca9ac: Couldn’t ignore requests. Try again.
 channel_details.2970307: Couldn’t ignore. Try again.
 channel_details.b6c3959: Couldn’t load agents.
+channel_details.ccf4872: Couldn’t reload tools. Try again.
 channel_details.ba4f541: Couldn’t remove {agentName} from this conversation.
 channel_details.faebacf: Couldn’t remove {agentName}. Try again.
 channel_details.55c8426: Couldn’t update sharing settings. Please change permissions manually in Google Docs.
@@ -4503,6 +4508,7 @@ channel_details.5f83735: Details for channel {channelName}
 channel_details.b61dc7a: Details for conversation with {memberOrAppName}
 channel_details.b1996c9: Details for conversation with {mpdmNames}
 channel_details.41aeee1: Details for {quipLabel} {name}
+channel_details.8cf787b: Disable {name}
 channel_details.f4f4473: Disabled
 channel_details.ed28e06: Disconnect
 channel_details.18b2a46: Disconnect from Salesforce record
@@ -4656,6 +4662,7 @@ channel_details.d4fb311: Let workflows take tasks off your plate
 channel_details.ceeaa74: Limited
 channel_details.bc06c94: Limited access group
 channel_details.8f26c65: Loading
+channel_details.3534999: Loading tools
 channel_details.33ce417: Loading…
 channel_details.21593b8: MCP
 channel_details.f14c935: MCP Integration
@@ -4848,7 +4855,6 @@ channel_details.d2c0905: Selected workspaces
 channel_details.b135296: Send emails to this channel
 channel_details.5c220f8: Send emails to this conversation
 channel_details.c52c0c7: Set Up
-channel_details.633b813: Set yourself a reminder
 channel_details.c7f73bb: Settings
 channel_details.99622de: Share <span>{channelName}</span> with all <span>{totalEnterpriseTeams}</span> workspaces in <strong>{orgName}</strong>.
 channel_details.769172d: Share <span>{channelName}</span> with members of {teamNames}.
@@ -5099,10 +5105,12 @@ channel_details.4dacc1b: {memberCount, plural, =1 {# member in this conversation
 channel_details.9a4f69e: {memberCount, plural, =1 {# person in this channel} other {# people in this channel}}
 channel_details.3bec7ee: {memberCount, plural, =1 {# person in this conversation} other {# people in this conversation}}
 channel_details.9c7fea7: {memberLabel}, channel visitor
+channel_details.c347c0b: {name} account
 channel_details.f30f3ae: {name}’s tools will no longer be available to Slackbot. You can reconnect anytime.
 channel_details.ed12d25: {orgName} has some rules for working with people outside the organization. <link>Read the guidelines</link>
 channel_details.7b2c48e: {server_name} icon
 channel_details.6d51960: {skillName} removed
+channel_details.00d7105: {tabLabel}, {count}
 channel_details.d331f2d: {teamName} is no longer sharing this channel
 channel_details.797dfd0: {time} local time
 channel_details.7027de7: {toolCount} other {toolCount, plural, one {tool} other {tools}}
@@ -5113,9 +5121,11 @@ channel_details.0258f42: {workspaceCount} workspaces
 channel_details_apps_tab.d3a0a22: Add a custom MCP server
 channel_details_apps_tab.c64cae2: Add an MCP server
 channel_details_apps_tab.f4f77d2: Add custom integration
+channel_details_apps_tab.98f6af6: Admin approved, ready to connect
 channel_details_apps_tab.b071ba3: App installed
 channel_details_apps_tab.d9a3685: Apps
 channel_details_apps_tab.5e2d4a5: Apps you connect in Slackbot show up here.
+channel_details_apps_tab.1a43a55: Auth expired, please reconnect
 channel_details_apps_tab.c0774ce: Browse apps
 channel_details_apps_tab.563862b: Check your connection and try again.
 channel_details_apps_tab.b65463c: Connect
@@ -5141,6 +5151,7 @@ channel_details_apps_tab.bbe877a: Request an MCP server
 channel_details_apps_tab.7240901: Request submitted for admin approval
 channel_details_apps_tab.ca3ce8f: Search apps
 channel_details_apps_tab.c7f73bb: Settings
+channel_details_apps_tab.db6d857: Settings for {appName}
 channel_details_apps_tab.50a279d: Show all
 channel_details_apps_tab.8d886c0: Something went wrong
 channel_details_apps_tab.8f2cadf: Try a different search term or filter.
@@ -22357,7 +22368,7 @@ singer.8a5f985: No message preview available
 singer.c04921f: No messages yet
 singer.f759728: No more meetings today
 singer.9f4192f: No speech detected. Try speaking again.
-singer.75b1887: No windows to attach
+singer.7297e48: No windows on this desktop space
 singer.b1e5359: Not Now
 singer.bf3df7b: Not allowed yet
 singer.9d4d510: Not confirmed in the summary.
@@ -23403,6 +23414,7 @@ slack-docs.798385f: {message}, selected.
 slack-docs.27dd423: {placeholderTypeName} placeholder
 slack-docs.1c5cfa0: 🎉 Workflow published!
 slack-kit.6936bb1: End date (ex. {dateExample})
+slack-kit.985bd30: More: {selectedTabLabel}
 slack-kit.ccdaf21: Start date (ex. {dateExample})
 slack_connect.494e134:  Awaiting admin approval from {homeTeam} and {awayTeam}.
 slack_connect.1ab1f19:  Awaiting admin approval from {team}.
@@ -30110,6 +30122,7 @@ workflow_builder.8f26c65: Loading
 workflow_builder.e159202: Loading conditions
 workflow_builder.e8f33ff: Loading filter options
 workflow_builder.1fb7111: Loading servers
+workflow_builder.3534999: Loading tools
 workflow_builder.33ce417: Loading…
 workflow_builder.5d94aec: Local options use your timezone,
 workflow_builder.154d67c: Look up objects like people, channels, or custom records
