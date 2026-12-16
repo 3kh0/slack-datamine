@@ -230,7 +230,6 @@ apps.datasources.external.schema.info: datasource_id
 apps.datasources.external.schema.objects.list: datasource_id, schema_object_id
 apps.datasources.external.schema.resync: datasource_id
 apps.home.open: app_id, app_installed_team_id
-apps.index.filters.list: team_id
 apps.index.list: category, cursor, filter, is_app_launcher, limit, sort, team_id
 apps.index.search: category, cursor, filter, is_app_launcher, limit, query, team_id
 apps.onboarding.list: source
@@ -278,6 +277,7 @@ canvases.getCannedTemplates: is_user_locale, template_names
 canvases.getTemplates: section_type
 canvases.listHeaders: header_id
 canvases.notificationSections: file_id, timestamp
+canvases.thumbnails.lookup: canvas_ids
 channelSections.channels.recommend: limit, section_name
 channelSections.recommend: debug_info, limit, query, source
 channelSuggestions.fileCollaborators.info: file_id
@@ -311,6 +311,7 @@ client.codeChannels.getFileLines: path, pr_url, ranges, revision
 client.codeChannels.getMergeStatus: channel_id, head_sha, pr_url
 client.codeChannels.getPullRequest: channel_id, pr_url
 client.codeChannels.getPullRequestCommits: base_sha, head_sha, pr_url
+client.codeChannels.getPullRequestStatuses: pull_requests
 client.codeChannels.getSummary: channel_id
 client.codeChannels.getViewedFiles: cursor, pr_url
 client.codeChannels.join: channel_id, origin_channel_id
