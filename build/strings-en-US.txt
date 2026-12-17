@@ -3217,6 +3217,7 @@ assistant.0e00092: {actionItems, plural, =1 {# action item for you} other {# act
 assistant.3e84ff6: {channelName} muted
 assistant.a2ce024: {channelName} unmuted
 assistant.eb0d11e: {channelName}, {isChannelSelected, select, selected {selected} other {not selected}}, {isChannelMuted, select, muted {muted} other {not muted}}
+assistant.8edf62c: {count, plural, =1 {# source} other {# sources}}
 assistant.6838bdd: {count, plural, =1 {This is unavailable because the messages Slackbot saved it from are no longer available. Slackbot doesn’t use it, and you can only remove it.} other {These are unavailable because the messages Slackbot saved them from are no longer available. Slackbot doesn’t use them, and you can only remove them.}}
 assistant.9e04b10: {count, plural, one {# result} other {# results}}
 assistant.7673c56: {count, plural, one {# unread conversation} other {# unread conversations}}
@@ -9596,6 +9597,8 @@ file.bbfa773: Close
 file.9cf188d: Collapse
 file.4da8906: Collapse heading
 file.dea8ddc: Collapse {fileTitle}
+file.9ec6ac9: Connect OneDrive
+file.5017187: Connect OneDrive (opens in new window)
 file.50920a2: Convert to canvas
 file.9da6572: Converting to canvas
 file.883f2df: Copy image
@@ -9619,6 +9622,7 @@ file.b9ea4b3: Delete file
 file.a1ebff8: Delete list
 file.07ab522: Delete summary
 file.399bf72: Delete template
+file.70afe9e: Dismiss
 file.529dba0: Display as
 file.0412aac: Distribute columns
 file.f5a2a6d: Dock to corner
@@ -9659,6 +9663,7 @@ file.9baad34: Move to Saved
 file.a7e1276: Move to folder
 file.fe31337: NEGATIVE
 file.bc98198: Next
+file.2ac62f5: OneDrive connected
 file.cf9b770: Open
 file.a483263: Open containing folder
 file.1075ccb: Open file on Box
@@ -9721,6 +9726,7 @@ file.cfc0f27: Share file…
 file.80bb8cf: Share list
 file.dc96bbc: Share skill
 file.0d56d2c: Share template
+file.3a2b5d6: Share {fileName} from OneDrive so everyone sees the latest version.
 file.21a79e1: Sharing Info
 file.d77bc10: Sharing info
 file.7387882: Shortcut options
@@ -14857,6 +14863,7 @@ message_pane_foreword.c8722b5: {agent} uses AI and can make mistakes.
 message_pane_foreword.6401dbc: {name} and {count, plural, one {# more} other {# more}}
 messages.5a1dc37:  {overflowCount} others
 messages.14237cd: <a>See all scheduled messages</a>
+messages.3cacf0d: <strong>{email}</strong> will receive any messages you send as an email. When they reply, you’ll see it here.
 messages.f55ab13: Ctrl+J
 messages.18c25cf: Go online to load more messages.
 messages.72fc116: It’s {time} for {member}
@@ -16376,6 +16383,7 @@ msg_input.8d48d1f: Remove link
 msg_input.2d20629: Remove link preview
 msg_input.591e0e8: Send comment
 msg_input.9e98160: Show attachment
+msg_input.7016176: Suggested reply inserted: {suggestion}
 msg_input.0424f6e: Table
 msg_input.5065dad: That’s a bit too long to paste
 msg_input.2b78fac: This conversation shows automated updates from Slackbot. <link>Start a new conversation.</link>
@@ -16384,10 +16392,12 @@ msg_input.11b80ad: To keep things running smoothly, there’s a limit on the num
 msg_input.b77115a: Trying to add a link? Use {commandKey} + {vKey} instead
 msg_input.2899ad0: Trying to add a link? Use {modifierKey} + V instead.
 msg_input.0e2d9b0: URL
+msg_input.d1211a9: You’ll be able to send messages as soon as you’re back online.
 msg_input.820fdaa: [Name]
 msg_input.3134da9: [channel purpose]
 msg_input.e4aa54d: [next steps]
 msg_input.874ad8d: composer
+msg_input.3e359a9: {cardCount, plural, =1 {{name} link preview added to your message} other {{name} and {otherCardCount} more link previews added to your message}}
 msg_input.57459dc: {waveEmoji} Hi @{inviterMemberName}, thanks for inviting me! I’m here and ready to get started.
 msg_input.dcdbd92: {waveEmoji} Hi team, thanks for inviting me! I’m here and ready to get started.
 multi_channel_guest_invite_modal.b16c7ac: (optional)
@@ -18063,6 +18073,7 @@ quip.77dfd21: Cancel
 quip.bbfa773: Close
 quip.662eae3: Comment filters
 quip.4a12c0a: Connect Google Drive
+quip.9ec6ac9: Connect OneDrive
 quip.5d73cc3: Created by
 quip.d3f0ec6: Created by Slack
 quip.e9b450d: Done
@@ -18115,6 +18126,7 @@ quip.12706a4: Your admins turned off external sharing so only people from {curre
 quip.a7f8e7c: just now
 quip.8af56de: you
 quip.5ae3e65: {numConnectedTeams, plural, =1 {{firstTeamName}} other {{firstTeamName} and {secondTeamName}}}.
+quip-comment-root.fbc143b: This content was deleted.
 quip-files-browser.6a72085: All
 quip-files-browser.31ab08a: All canvases
 quip-files-browser.f7857dc: All files
@@ -22699,6 +22711,7 @@ singer.827c972: Stopping…
 singer.ae8bb93: Suggest asks about
 singer.02a5629: Suggest asks from what you’re working on in Slack.
 singer.67922b7: Suggested asks
+singer.7016176: Suggested reply inserted: {suggestion}
 singer.dcd1737: Summarize my Jira issues by status
 singer.08625d5: Summarize my pipeline by stage
 singer.76e2986: Summarize with Slackbot
@@ -26720,7 +26733,6 @@ surface-draft-pane.e8dca10: Slackbot is painting a surface for you…
 surface-edit-hint.2b9eceb: Enter
 surface-edit-hint.1f7a4f9: Esc
 surface-edit-hint.9b09986: {enter} saves {esc} cancels
-surface-tab.70404ab: AI-generated. Review for accuracy.
 surface-tab.859005b: Add To-do
 surface-tab.93cccf5: Add a person or channel
 surface-tab.79b2d52: Add a to-do
@@ -26749,7 +26761,6 @@ surface-tab.cafe8fd: Couldn’t send the message, so it’s saved as a draft.
 surface-tab.209fe7a: Couldn’t write a draft. You can write your own.
 surface-tab.56b3710: Couldn’t write a to-do. You can write your own.
 surface-tab.4fc0e2b: Current
-surface-tab.a3df9c8: Dashboard actions
 surface-tab.6d8211c: Dashboard refreshed
 surface-tab.2fa37cc: Dashboard title
 surface-tab.63272ff: Dashboard tools
@@ -26763,8 +26774,10 @@ surface-tab.a706abd: Draft saved
 surface-tab.6597b9e: Edit text
 surface-tab.9996af5: Enter a title.
 surface-tab.09fef5d: Failed
-surface-tab.7d3291f: Failed to load surface
+surface-tab.1ca34b9: Generated {ago}
 surface-tab.02e3c3e: Generated {dateTime}
+surface-tab.24f7909: Loading dashboard…
+surface-tab.757df13: Loading surface…
 surface-tab.b8043fa: Loading versions…
 surface-tab.68f4145: Message
 surface-tab.9cf1b68: Message sent
@@ -26777,7 +26790,6 @@ surface-tab.a75732d: Open in new window
 surface-tab.03a322d: Open in split view
 surface-tab.c0a8060: Original
 surface-tab.5eae06d: Out of date
-surface-tab.8e9a775: Past version saved {dateTime}
 surface-tab.43ad838: Press Enter to comment.
 surface-tab.a618b4b: Query
 surface-tab.56e3bad: Refresh
@@ -26798,7 +26810,8 @@ surface-tab.dc2661e: Send a message
 surface-tab.09ca55c: Share
 surface-tab.163d817: Showing
 surface-tab.2eb56be: Sources
-surface-tab.b7fae81: Surface actions
+surface-tab.8fa0262: Surface has no content
+surface-tab.8b6955f: Surface not found
 surface-tab.38af739: Surface updated
 surface-tab.671adf7: That change would make this page too big for Slackbot to edit later. Ask Slackbot to make the change instead.
 surface-tab.8f284dd: That text appears more than once, so it can’t be changed here. Ask Slackbot to make the change instead.
@@ -26817,6 +26830,7 @@ surface-tab.f90fd01: The query returned no rows.
 surface-tab.3cb905e: The refresh didn’t finish.
 surface-tab.d86b278: The refresh didn’t finish. The dashboard was last fully refreshed {ago}.
 surface-tab.872a974: This changed just now. Open Versions and pick again.
+surface-tab.fbc143b: This content was deleted.
 surface-tab.d24b892: This dashboard shows each viewer their own data, so text can’t be changed here. Ask Slackbot instead.
 surface-tab.cc402dc: This data source isn’t allowed in dashboards.
 surface-tab.84c3359: This data source’s tool isn’t available.
@@ -26831,11 +26845,11 @@ surface-tab.7939660: To-do
 surface-tab.2e71505: To-dos aren’t available for you yet.
 surface-tab.e5fd9aa: Unknown error
 surface-tab.07b032b: Unread
+surface-tab.9418194: Updating dashboard…
 surface-tab.6135054: Version deleted.
 surface-tab.a239107: Versions
 surface-tab.41034b4: View drafts
 surface-tab.23a6732: View message
-surface-tab.17fbfdf: View {count, plural, =1 {# comment thread} other {# comment threads}}
 surface-tab.1c8b33a: Writing a draft…
 surface-tab.3d2a70e: Writing a to-do…
 surface-tab.dc87d17: You can’t add more comments to this dashboard.
@@ -26847,7 +26861,7 @@ surface-tab.6a04dc9: Your workspace reviews new files first, so text can’t be 
 surface-tab.ee323ed: You’ve reached your comment limit for this dashboard. You can still reply to existing comments.
 surface-tab.0576fab: You’ve reached your comment limit for this report. You can still reply to existing comments.
 surface-tab.522c3ee: {count, plural, =0 {No replies yet} =1 {# reply} other {# replies}}
-surface-tab.f75263e: {count, plural, =1 {# comment thread} other {# comment threads}}
+surface-tab.8edf62c: {count, plural, =1 {# source} other {# sources}}
 surface-tab.27a52a8: {failed} of {total} data sources didn’t refresh.
 surface-tab.9595c4c: {failed} of {total} data sources didn’t refresh. The dashboard was last fully refreshed {ago}.
 surface-tab.9ab0272: {label} · {link}
