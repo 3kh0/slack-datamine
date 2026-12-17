@@ -4094,7 +4094,6 @@ calendar.72af9c9: {title}, opens event details
 calendar.1e44bbd: {title}, opens in new window
 calendar.5b218e2: {weekday}, {month} {day}
 calendar.38b2a8e: {yes} yes, {maybe} maybe, {awaiting} awaiting
-calls.941865e: (Optional) To give camera access to Slack please check your system preferences, <a>click here</a>
 calls.cf06818: Call {name}
 calls.a49dacc: Calling {dmCallName}
 calls.77dfd21: Cancel
@@ -4107,9 +4106,6 @@ calls.9bd0313: Please check your system preferences to give screen share access 
 calls.73989d9: Running
 calls.4bea04a: Show me how
 calls.ccb10e6: This call has ended
-calls.6cad65a: To give camera access to Slack please check your system preferences, <a>click here</a>
-calls.a2e7377: To give microphone access to Slack please check your system preferences, <a>click here</a>.
-calls.70f3634: To give screen share access to Slack please check your system preferences, <a>click here</a>
 calls.a6f47e0: Upgrade
 calls.905cb32: You
 calls.f5cc90d: You are on this call
@@ -17432,8 +17428,6 @@ prefs.a20bf93: mobile device notifications
 prefs.eefa363: {font} (Default)
 prefs.063ebf7: {font} (System)
 prefs.18f628e: {name}
-prefs.af5d649: {query}, no results found
-prefs.458aba6: {query}, {count, plural, =1 {# result} other {# results}} found
 presence.a733b80: Active
 presence.95bf7a4: Active, notifications snoozed
 presence.4fae892: Away
@@ -21794,6 +21788,7 @@ singer.bbfa773: Close
 singer.fd71a50: Close Browser
 singer.8962525: Close conversation
 singer.11d16ea: Close meeting controls
+singer.58b844f: Close meeting thread
 singer.fa0b7b3: Close panel
 singer.cd78b1d: Close quick switcher
 singer.88d86b7: Closed
@@ -21826,6 +21821,7 @@ singer.9bc71e3: Conversational
 singer.07c59b4: Conversations
 singer.8e1d874: Conversations in this catch-up
 singer.8e3df45: Copied
+singer.d8e88f9: Copied the transcript
 singer.af74f7c: Copy
 singer.a1d6252: Copy Note
 singer.e0e9a46: Copy a Note for the Meeting
@@ -21837,6 +21833,7 @@ singer.78aaebc: Copy member ID
 singer.138ab00: Copy name
 singer.9b2c4b5: Copy note
 singer.f13bb33: Copy this note, then paste and send it in your meeting app so everyone knows.
+singer.58df7ed: Copy transcript
 singer.bf7dc87: Couldn’t ask Slackbot. Your message is still here.
 singer.e0d4218: Couldn’t attach that meeting. Try again.
 singer.c4781dd: Couldn’t attach that window. Try again.
@@ -21846,6 +21843,7 @@ singer.f976026: Couldn’t confirm the note was sent. Check the huddle thread be
 singer.1bd4be0: Couldn’t continue yet. Wait a moment, then try again.
 singer.b4ae53e: Couldn’t finish
 singer.8c9f5ff: Couldn’t finish meeting notes
+singer.1f46709: Couldn’t finish notes
 singer.aa0b5e3: Couldn’t finish notes.
 singer.9db6d76: Couldn’t finish notes. The recording didn’t upload.
 singer.2ca9024: Couldn’t finish this request
@@ -21981,6 +21979,7 @@ singer.355bcc5: Finished
 singer.99a4231: Fix
 singer.b6ba0db: Fold
 singer.c1f34eb: Fold the input when idle
+singer.26a0961: Fold the thread
 singer.a9c5be2: Follow up on activity
 singer.6b96c81: Follow up on activity from {name}
 singer.b2337a8: Follow up with Slackbot
@@ -22179,6 +22178,7 @@ singer.32d7428: Meeting reminder dismissed. You can still find it in Today.
 singer.cf829f1: Meeting reminders
 singer.0d71702: Meeting selection changed. Confirm again before starting.
 singer.1a04629: Meeting thread
+singer.7d09a73: Meeting thread with Slackbot
 singer.de22a5e: Meeting thread, {count} new
 singer.46efbb1: Meeting window
 singer.b23a193: Meetings
@@ -23879,6 +23879,8 @@ slack_first_crm.67bf309: Add an incoming field for {fieldName}. Salesforce needs
 slack_first_crm.1306f85: Add code to your site
 slack_first_crm.a2bb4ae: Add your whole team
 slack_first_crm.6e12a4a: Add {lead} to Salesforce
+slack_first_crm.8f08f13: After you connect Gmail, you can choose to save emails with contacts and leads to the matching records.
+slack_first_crm.4916467: After you connect Gmail, you can choose to save emails with {contacts} and {leads} to the matching records.
 slack_first_crm.e496834: After you connect, you can choose to save emails with contacts and leads to the matching records.
 slack_first_crm.1ef595e: After you connect, you can choose to save emails with {contacts} and {leads} to the matching records.
 slack_first_crm.b804428: An email was sent to {email} from <b>qa_support@salesforce.com</b>. Click the link in the email to verify. You’ll be redirected back to Slack to finish connecting your support address.
@@ -23906,11 +23908,13 @@ slack_first_crm.1a7dec5: Compose and reply to emails to contacts and leads from 
 slack_first_crm.04a2122: Confirm
 slack_first_crm.4821ed1: Confirm Salesforce permissions
 slack_first_crm.aa27afd: Connect Gmail
+slack_first_crm.5bd3ff1: Connect Outlook
 slack_first_crm.07f7b26: Connect Salesforce to create this integration.
 slack_first_crm.58d19a6: Connect Salesforce to map Lead fields.
 slack_first_crm.5a76cf6: Connect Salesforce to map {lead} fields.
 slack_first_crm.acf701a: Connect a tool you already use with a webhook. New leads are posted here, ready to add to Salesforce.
 slack_first_crm.94a66d0: Connect to Google
+slack_first_crm.169147a: Connect to Microsoft
 slack_first_crm.a64114e: Connect your email account to speed up your sales
 slack_first_crm.fa1e808: Connect your support email
 slack_first_crm.b0dd615: Contacts
@@ -23950,6 +23954,7 @@ slack_first_crm.626c18f: Get in touch with us
 slack_first_crm.7cab860: Get new leads from a webhook
 slack_first_crm.ed56132: Get new leads from your website
 slack_first_crm.be04dd7: Google asks you to allow Slack to read and send email from your account.
+slack_first_crm.0c9d9bc: Google asks you to allow Slack to read and send email. Microsoft asks you to allow Slack to send email.
 slack_first_crm.4c4203c: Have your tool create a sample webhook for a new lead, or paste the JSON contents created from a real lead. We’ll help you match the variables to fields in Salesforce.
 slack_first_crm.454dc90: Have your tool create a sample webhook for a new {lead} record, or paste the JSON contents created from a real {lead} record. We’ll help you match the variables to fields in Salesforce.
 slack_first_crm.88b48f3: If you haven’t received the verification email, please double-check your email address or check your spam folder.
@@ -24087,6 +24092,8 @@ slack_first_crm.32ec213: Your team can read logged emails
 slack_first_crm.f5af39a: Your webhook URL will also be visible to the workflow’s managers in the channel settings for #{channelName}. Don’t share your URL publicly — anyone with the link can send messages to your channel.
 slack_first_crm.78cd22f: Your webhook URL will also be visible to the workflow’s managers in this channel’s settings. Don’t share your URL publicly — anyone with the link can send messages to your channel.
 slack_first_crm.f8fa76e: You’ll sign in to Google next.
+slack_first_crm.664ee94: You’ll sign in to Google or Microsoft next.
+slack_first_crm.f124f81: You’ll sign in to Microsoft next.
 slack_first_crm.8bca76a: You’re almost done…
 slack_first_crm.5b1b568: You’re currently connected to <b>{emailAddress}</b>, which forwards to <b>{forwardingAddress}</b>. New emails sent to this address create cases in Slack, and your team can send emails from this address.
 slack_first_crm.c9063ad: You’re currently connected to <b>{emailAddress}</b>, which forwards to <b>{forwardingAddress}</b>. New emails sent to this address create {cases} in Slack, and your team can send emails from this address.
@@ -25284,13 +25291,17 @@ slackforce.0a3b2ca: Completed, {count} task{count, plural, one {} other {s}}
 slackforce.d44c9d7: Compose email
 slackforce.aa27afd: Connect Gmail
 slackforce.be9120d: Connect Gmail for everyone on your domain. A Google Workspace admin has to approve it, and you can send them a link. Each person still chooses whether their emails are logged.
+slackforce.aff724a: Connect Gmail or Outlook to send email
 slackforce.bf68436: Connect Gmail to send email
+slackforce.5bd3ff1: Connect Outlook
 slackforce.c3111eb: Connect a support address to respond to a case
 slackforce.dec4d4d: Connect a support address to respond to {cases}
 slackforce.9b9351c: Connect a webhook
 slackforce.5741fe5: Connect email
 slackforce.a921d52: Connect your Gmail and log emails with your contacts and leads.
 slackforce.dc2c395: Connect your Gmail and log emails with your {contacts} and {leads}.
+slackforce.81dfd64: Connect your Gmail or Outlook and log emails with your contacts and leads.
+slackforce.321ccec: Connect your Gmail or Outlook and log emails with your {contacts} and {leads}.
 slackforce.02fbb5b: Connect your account to send email
 slackforce.2b20484: Connecting to Salesforce
 slackforce.b37456c: Contact
@@ -25630,6 +25641,8 @@ slackforce.e2df5d1: Or create a new contact
 slackforce.28c6606: Or create a new {account} record
 slackforce.94414f8: Or create a new {contact} record
 slackforce.5ed7647: Other business
+slackforce.a2928d8: Outlook connected, but logging didn’t turn on. Try again.
+slackforce.24ca91e: Outlook connected. Your emails are being logged.
 slackforce.5649177: Outreach
 slackforce.cc043f3: Overdue · {timeAgo}
 slackforce.c6483bc: Owned by me
@@ -25793,6 +25806,7 @@ slackforce.bcdc153: Singular
 slackforce.d18af98: Singular name for {object}
 slackforce.c6e6077: Slack 101
 slackforce.08b7c7c: Slack can’t read your Gmail yet, so logging didn’t turn on.
+slackforce.fcdb0e7: Slack can’t read your email yet, so logging didn’t turn on.
 slackforce.77cb0a8: Slack is unable to open this file at this time.<br></br>Our team is working to address this issue quickly.
 slackforce.04d9893: Slack logo
 slackforce.9fbb94b: Slackbot
