@@ -3213,7 +3213,6 @@ assistant.0e00092: {actionItems, plural, =1 {# action item for you} other {# act
 assistant.3e84ff6: {channelName} muted
 assistant.a2ce024: {channelName} unmuted
 assistant.eb0d11e: {channelName}, {isChannelSelected, select, selected {selected} other {not selected}}, {isChannelMuted, select, muted {muted} other {not muted}}
-assistant.8edf62c: {count, plural, =1 {# source} other {# sources}}
 assistant.6838bdd: {count, plural, =1 {This is unavailable because the messages Slackbot saved it from are no longer available. Slackbot doesn’t use it, and you can only remove it.} other {These are unavailable because the messages Slackbot saved them from are no longer available. Slackbot doesn’t use them, and you can only remove them.}}
 assistant.9e04b10: {count, plural, one {# result} other {# results}}
 assistant.7673c56: {count, plural, one {# unread conversation} other {# unread conversations}}
@@ -18063,13 +18062,11 @@ promotions.76dfa4b: {title}, completed
 quick_reactions.7ce8ab5: lightbulb icon
 quip.795b770: <span1>{textMatch}</span1>
 quip.4146894: <strong>{orgCount} organizations.</strong>
-quip.6a72085: All
 quip.1225c9b: All comments
 quip.36ebe24: All comments for {title}
 quip.a5814f5: All threads
 quip.77dfd21: Cancel
 quip.bbfa773: Close
-quip.662eae3: Comment filters
 quip.4a12c0a: Connect Google Drive
 quip.9ec6ac9: Connect OneDrive
 quip.5d73cc3: Created by
@@ -18108,6 +18105,8 @@ quip.042c862: Try again
 quip.39fc721: Undo
 quip.07b032b: Unread
 quip.beb9041: Unread comments
+quip.b42b0b6: Unread threads
+quip.e6ba0dd: Unreads
 quip.91f8658: Version history
 quip.fb58f08: Version history for {title}
 quip.e9901dc: View version history
@@ -22882,6 +22881,7 @@ singer.bc6b225: While you were quiet
 singer.5fd7559: Who answers
 singer.4973f4c: Win
 singer.41dfc0a: Window
+singer.7a823cf: Window detached.
 singer.502ef92: Window edits
 singer.2d7f39a: Words show up here about every 30 seconds.
 singer.d7a4841: Workflow
@@ -26771,6 +26771,7 @@ surface-tab.310efbc: Ask Slackbot
 surface-tab.6972aea: Automate this
 surface-tab.77dfd21: Cancel
 surface-tab.153d7a5: Comment
+surface-tab.49dc4f7: Comment threads
 surface-tab.fb2d626: Comment {pinNumber}
 surface-tab.9622baa: Comment {pinNumber} by {authorName}
 surface-tab.c774ad9: Comment {pinNumber} by {authorName} and {otherCount, plural, =1 {# other} other {# others}}
@@ -26784,9 +26785,12 @@ surface-tab.e2dc6df: Couldn’t add your comment. Please try again.
 surface-tab.a01412d: Couldn’t delete this version.
 surface-tab.e288281: Couldn’t load versions.
 surface-tab.f971d95: Couldn’t make this version current.
+surface-tab.08a7c24: Couldn’t open comments. Please try again.
 surface-tab.1fb4e21: Couldn’t open this version.
+surface-tab.83524fb: Couldn’t re-open this thread. Please try again.
 surface-tab.4a2419d: Couldn’t rename this dashboard.
 surface-tab.997e901: Couldn’t rename this report.
+surface-tab.9cde348: Couldn’t resolve this thread. Please try again.
 surface-tab.a59f354: Couldn’t save that change.
 surface-tab.cafe8fd: Couldn’t send the message, so it’s saved as a draft.
 surface-tab.209fe7a: Couldn’t write a draft. You can write your own.
@@ -26805,10 +26809,7 @@ surface-tab.a706abd: Draft saved
 surface-tab.6597b9e: Edit text
 surface-tab.9996af5: Enter a title.
 surface-tab.09fef5d: Failed
-surface-tab.1ca34b9: Generated {ago}
 surface-tab.02e3c3e: Generated {dateTime}
-surface-tab.24f7909: Loading dashboard…
-surface-tab.757df13: Loading surface…
 surface-tab.b8043fa: Loading versions…
 surface-tab.68f4145: Message
 surface-tab.9cf1b68: Message sent
@@ -26817,6 +26818,7 @@ surface-tab.e2d0d4a: No comments on this surface yet.
 surface-tab.9035ed3: No data sources were recorded for this surface.
 surface-tab.d8fcfe9: No earlier versions yet.
 surface-tab.2f6dbe4: Nothing here can be changed in place yet. Ask Slackbot instead.
+surface-tab.cf9b770: Open
 surface-tab.a75732d: Open in new window
 surface-tab.03a322d: Open in split view
 surface-tab.c0a8060: Original
@@ -26824,7 +26826,6 @@ surface-tab.5eae06d: Out of date
 surface-tab.43ad838: Press Enter to comment.
 surface-tab.a618b4b: Query
 surface-tab.56e3bad: Refresh
-surface-tab.ece1eb9: Refreshing dashboard
 surface-tab.d3f4cb8: Rename
 surface-tab.ceb1d6d: Rename dashboard
 surface-tab.fee5595: Rename report
@@ -26841,8 +26842,6 @@ surface-tab.dc2661e: Send a message
 surface-tab.09ca55c: Share
 surface-tab.163d817: Showing
 surface-tab.2eb56be: Sources
-surface-tab.8fa0262: Surface has no content
-surface-tab.8b6955f: Surface not found
 surface-tab.38af739: Surface updated
 surface-tab.671adf7: That change would make this page too big for Slackbot to edit later. Ask Slackbot to make the change instead.
 surface-tab.8f284dd: That text appears more than once, so it can’t be changed here. Ask Slackbot to make the change instead.
@@ -26860,7 +26859,10 @@ surface-tab.336d92f: The query is only visible to the author
 surface-tab.f90fd01: The query returned no rows.
 surface-tab.3cb905e: The refresh didn’t finish.
 surface-tab.d86b278: The refresh didn’t finish. The dashboard was last fully refreshed {ago}.
+surface-tab.0d04e8e: There aren’t any open threads
+surface-tab.da21369: There’s no room to resolve more threads here.
 surface-tab.872a974: This changed just now. Open Versions and pick again.
+surface-tab.4c04453: This comment isn’t here anymore.
 surface-tab.fbc143b: This content was deleted.
 surface-tab.d24b892: This dashboard shows each viewer their own data, so text can’t be changed here. Ask Slackbot instead.
 surface-tab.cc402dc: This data source isn’t allowed in dashboards.
@@ -26876,7 +26878,6 @@ surface-tab.7939660: To-do
 surface-tab.2e71505: To-dos aren’t available for you yet.
 surface-tab.e5fd9aa: Unknown error
 surface-tab.07b032b: Unread
-surface-tab.9418194: Updating dashboard…
 surface-tab.6135054: Version deleted.
 surface-tab.a239107: Versions
 surface-tab.41034b4: View drafts
@@ -26885,6 +26886,7 @@ surface-tab.1c8b33a: Writing a draft…
 surface-tab.3d2a70e: Writing a to-do…
 surface-tab.dc87d17: You can’t add more comments to this dashboard.
 surface-tab.156c663: You can’t add more comments to this report.
+surface-tab.92c4167: You can’t resolve threads here anymore.
 surface-tab.5ff5cd7: Your admins haven’t turned on Slackbot’s AI for you, so write this message yourself.
 surface-tab.a78b438: Your admins haven’t turned on Slackbot’s AI for you, so write this to-do yourself.
 surface-tab.3b5a264: Your text change wasn’t saved.
@@ -26892,7 +26894,6 @@ surface-tab.6a04dc9: Your workspace reviews new files first, so text can’t be 
 surface-tab.ee323ed: You’ve reached your comment limit for this dashboard. You can still reply to existing comments.
 surface-tab.0576fab: You’ve reached your comment limit for this report. You can still reply to existing comments.
 surface-tab.522c3ee: {count, plural, =0 {No replies yet} =1 {# reply} other {# replies}}
-surface-tab.8edf62c: {count, plural, =1 {# source} other {# sources}}
 surface-tab.27a52a8: {failed} of {total} data sources didn’t refresh.
 surface-tab.9595c4c: {failed} of {total} data sources didn’t refresh. The dashboard was last fully refreshed {ago}.
 surface-tab.9ab0272: {label} · {link}
@@ -31669,6 +31670,7 @@ workspace_apps_manage.620581f: Slack Marketplace
 workspace_apps_manage.0cbfe7c: Slack can talk to {name}. Continue to name it and add it.
 workspace_apps_manage.aeede49: Slack can’t access the agent card. Choose how to provide the card or grant access.
 workspace_apps_manage.c82dc89: Slack can’t connect to private or internal addresses.
+workspace_apps_manage.69e1d33: Slack can’t sign in to this kind of agent yet. Ask whoever runs the agent for another way to sign in, such as a key or token.
 workspace_apps_manage.39685f4: Slack checks what Slack AI wrote and asks it to fix any mistakes. This can take up to a minute.
 workspace_apps_manage.fef10d8: Slack connects to agents only over HTTPS. Check the URLs in this Agent Card.
 workspace_apps_manage.17dfbd5: Slack couldn’t reach the agent
@@ -31780,6 +31782,7 @@ workspace_apps_manage.eab28f6: This URL doesn’t look quite right. Enter an htt
 workspace_apps_manage.180e9f0: This URL doesn’t look quite right. Enter an https URL.
 workspace_apps_manage.264e082: This URL doesn’t point to a valid Agent Card. Check the URL and try again.
 workspace_apps_manage.33d371b: This URL doesn’t point to a valid agent card. Check the URL and try again.
+workspace_apps_manage.c9d5cf3: This URL is a web page, not the agent’s API. Paste the API’s URL instead, which the agent’s docs usually list.
 workspace_apps_manage.d1a4d27: This agent has already been added. Remove it before adding it again.
 workspace_apps_manage.1a410d8: This agent is already connected. Remove the existing one before connecting it again.
 workspace_apps_manage.34df966: This agent is already in this workspace. Find it under Apps.

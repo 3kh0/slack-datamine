@@ -33,11 +33,13 @@ ai.alpha.slackbot.skills.updateMetadata: app_not_agent, app_not_found, category_
 ai.alpha.surfaces.addCommentPin: access_denied, comments_not_enabled, file_not_found, invalid_anchor, invalid_card_id, invalid_position, pin_limit_reached, restricted_action, thread_create_failed, user_pin_limit_reached
 ai.alpha.surfaces.deleteVersion: delete_failed, file_not_found, not_allowed, restricted_action, surface_edits_not_enabled, version_is_current, version_not_found
 ai.alpha.surfaces.editText: content_review_required, content_unavailable, edit_failed, file_not_found, has_viewer_cards, head_changed, not_allowed, page_too_large, restricted_action, surface_edits_not_enabled, text_not_found, text_not_unique, too_many_versions, unsupported_text
+ai.alpha.surfaces.getCommentPin: comments_not_enabled, file_not_found, invalid_thread_ts, pin_not_found, pin_read_failed, restricted_action
 ai.alpha.surfaces.getContent: file_not_found, not_allowed, report_missing_contents, restricted_action, surfaces_not_enabled, version_not_found
 ai.alpha.surfaces.getDraft: restricted_action, surface_creation_mode_off
 ai.alpha.surfaces.listVersions: file_not_found, not_allowed, restricted_action, surface_edits_not_enabled, versions_unavailable
 ai.alpha.surfaces.removeCommentPin: comments_not_enabled, file_not_found, not_pin_creator, pin_has_replies, pin_not_found, pin_remove_failed, pin_resolved, reply_check_failed, restricted_action
 ai.alpha.surfaces.restoreVersion: content_unavailable, file_not_found, head_changed, not_allowed, restore_failed, restricted_action, surface_edits_not_enabled, version_not_found
+ai.alpha.surfaces.setCommentPinResolved: access_denied, comments_not_enabled, file_not_found, pin_limit_reached, pin_not_found, pin_read_failed, pin_update_failed, restricted_action
 ai.crm.drafts.get: draft_already_decided, draft_expired, draft_not_allowed, draft_not_found, draft_unsupported, restricted_action, unknown_method
 ai.crm.drafts.save: draft_already_decided, draft_busy, draft_changed, draft_expired, draft_not_allowed, draft_not_found, draft_save_failed, draft_unsupported, invalid_fields, restricted_action, unknown_method, unsupported_block_kit
 ai.crm.records.create: access_token_exchange_failed, api_disabled, auth_not_available, import_already_in_progress, internal_error, invalid_access, resource_not_found, restricted_action, sales_home_user_config_not_found, salesforce_org_not_found, salesforce_rate_limited, salesforce_timeout, team_not_eligible, token_not_found

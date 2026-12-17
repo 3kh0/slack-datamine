@@ -114,6 +114,7 @@ ai.alpha.sidekicks.testPrompt: effort, history, instructions, knowledge, model, 
 ai.alpha.sidekicks.update: app, avatar_temp_id, effort, instructions, knowledge, model, name, persona, tools
 ai.alpha.singer.browsers.control: acknowledge_unknown, action, expected_revision, task_id
 ai.alpha.singer.browsers.info: task_id
+ai.alpha.singer.meetingPrompts: max_attempts
 ai.alpha.singer.speakMessage: channel_id, segment, ts
 ai.alpha.singer.voiceWindow: client_session_id, operation, transcript_item_id
 ai.alpha.singer.windowConversation: surface_id
@@ -167,6 +168,7 @@ ai.alpha.surfaces.addCommentPin: anchor_hash, anchor_path, anchor_x, anchor_y, c
 ai.alpha.surfaces.deleteVersion: file_id, version_id
 ai.alpha.surfaces.editText: base_version_id, file_id, new_text, old_text
 ai.alpha.surfaces.generateActionDraft: action, card_context, file_id
+ai.alpha.surfaces.getCommentPin: file_id, thread_ts
 ai.alpha.surfaces.getContent: file_id, version_id
 ai.alpha.surfaces.getData: file_id, source
 ai.alpha.surfaces.getDraft: thread_ts, version
@@ -176,6 +178,7 @@ ai.alpha.surfaces.openCardComment: card_id, card_title, file_id
 ai.alpha.surfaces.removeCommentPin: file_id, pin_id
 ai.alpha.surfaces.rename: file_id, title
 ai.alpha.surfaces.restoreVersion: file_id, version_id
+ai.alpha.surfaces.setCommentPinResolved: file_id, max_attempts, pin_id, resolved
 ai.alpha.surfaces.setSourcesShared: file_id, is_sources_shared
 ai.alpha.surfaces.storageGet: file_id, key, scope
 ai.alpha.surfaces.storageList: file_id, prefix, scope
