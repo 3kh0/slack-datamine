@@ -6919,8 +6919,8 @@ code-tab.df251b0: Find
 code-tab.686d4da: Find in diff
 code-tab.986c321: GitHub couldn’t change this pull request’s status. Check it on GitHub.
 code-tab.aad611d: GitHub isn’t available for your organization.
+code-tab.d98bec1: Hide Resolved
 code-tab.c5543c0: Hide file tree
-code-tab.a0d0d0d: Hide resolved
 code-tab.7545b0d: Hide whitespace
 code-tab.3818423: If you add a comment, it’s posted on the pull request on GitHub.
 code-tab.f75f110: It’ll be closed on GitHub without merging. You can reopen it later.
@@ -6980,10 +6980,10 @@ code-tab.efc007a: Save
 code-tab.ccc7c45: Saving comment
 code-tab.ed27be4: Saving description
 code-tab.a414274: Show All Changes
+code-tab.9606d0b: Show Resolved
 code-tab.f5b60f4: Show file tree
 code-tab.4c852b2: Show less
 code-tab.25911d4: Show more
-code-tab.7237359: Show resolved
 code-tab.d4a36c1: Showing changes from some commits. Comments are hidden.
 code-tab.30c9bdc: Some comments aren’t shown. View the pull request on GitHub to see them all.
 code-tab.fc8230b: Split
@@ -10106,6 +10106,7 @@ files.a3bb098: Google Slide
 files.25a65fa: Google {fileType}
 files.da13c60: Grass
 files.4f9beff: Gray
+files.d1842af: Hide edits
 files.8374304: Hmm, something went wrong. Try again?
 files.2f9e6e0: Honeycomb
 files.ba0401e: Horchata
@@ -10144,7 +10145,7 @@ files.24a3adc: Name hidden
 files.dc5586d: Name your section
 files.f9ba4f6: Need permission to view
 files.6cd287b: New canvas
-files.305a556: New edits
+files.7272307: New edits are no longer highlighted
 files.7e289c0: New edits since you last opened this document are highlighted
 files.d44f1a8: New list
 files.1389739: No emails found
@@ -10244,6 +10245,7 @@ files.a9e8005: Shared by {name} on {date}
 files.2ac28d2: Shared on {date}
 files.50a279d: Show all
 files.79e72bd: Show description
+files.801f8e9: Show edits
 files.f1ec2b1: Show in Finder
 files.4c852b2: Show less
 files.25911d4: Show more
@@ -10289,6 +10291,7 @@ files.b1645b5: This canvas was deleted.
 files.5b2c642: This canvas was not found.
 files.3a81fa9: This can’t be undone.
 files.3501e00: This dashboard is already attached to this channel
+files.c475010: This document was edited since you last opened it
 files.2cda597: This feature is in development and not yet available to your organization.
 files.2504a07: This feature is still being rolled out so your organization may not be able to view this canvas yet.
 files.5fe9cba: This file has already been restored.
@@ -18898,7 +18901,6 @@ request_access_done.77dfd21: Cancel
 request_access_done.e9b450d: Done
 request_access_done.0fa5cfd: Request Access
 request_access_done.f90d117: Request Sent
-request_access_done.859ca6c: Request access
 request_access_done.168996e: Request sent
 request_access_done.5667ae3: To get access, you can send a request to the owners of the canvas.
 request_access_done.264f8f9: To get access, you can send a request to the owners of the list.
@@ -23154,7 +23156,6 @@ slack-docs.842d3ba: Navigate to next section to explore AI options or browse tem
 slack-docs.abd5d17: New Canvas
 slack-docs.c1418c2: New Workflow
 slack-docs.6fdf5c4: New canvas title
-slack-docs.305a556: New edits
 slack-docs.94e47cd: No active discussions currently taking place.
 slack-docs.f4e6fbc: No recent files have been shared.
 slack-docs.fcf6d27: No recent messages within last week to summarize!
@@ -26403,7 +26404,6 @@ stock_ticker_snapshots.6dce163: 3M
 stock_ticker_snapshots.f21c381: 52-week high
 stock_ticker_snapshots.8ef5bf0: 52-week low
 stock_ticker_snapshots.d7ca85c: 5D
-stock_ticker_snapshots.4ae6368: <identity>{name} ({symbol})</identity> · {exchange} · USD\n<price>{price}</price> · <movement>{amount} ({percent}) from previous close</movement>\nQuote from {date}\nPrices may be delayed.
 stock_ticker_snapshots.23c9aa1: Add a message, if you’d like.
 stock_ticker_snapshots.06acb90: Checks the quote and open details. Cached data may be returned.
 stock_ticker_snapshots.5112632: Choose a conversation where you can share files.
@@ -26433,18 +26433,14 @@ stock_ticker_snapshots.3daffbf: Loading price history…
 stock_ticker_snapshots.418958c: Loading quote…
 stock_ticker_snapshots.c8836c3: Loading stock details…
 stock_ticker_snapshots.bbba2ab: Loading stock quote
-stock_ticker_snapshots.e3e95dc: Manual refresh may return cached data.
-stock_ticker_snapshots.de0e3f4: May be delayed
 stock_ticker_snapshots.e0def02: Message (optional)
 stock_ticker_snapshots.aa21d9b: No quotes for today yet.
 stock_ticker_snapshots.1827870: Not enough daily prices for this range.
-stock_ticker_snapshots.cb5b802: Open Details
 stock_ticker_snapshots.dbeec2e: Price History
 stock_ticker_snapshots.97f908f: Price history for {symbol} isn’t available.
 stock_ticker_snapshots.680aa7c: Price history for {symbol} loaded.
 stock_ticker_snapshots.45cf152: Price history isn’t available right now.
 stock_ticker_snapshots.5d857bf: Price history range for {symbol}
-stock_ticker_snapshots.4b059c0: Prices may be delayed or unchanged after market close. No automatic refresh.
 stock_ticker_snapshots.c02eecc: Quote unavailable
 stock_ticker_snapshots.37921e9: Quote: {price} at {day}
 stock_ticker_snapshots.a29737f: Quote: {price} at {time}. Waiting for another quote…
@@ -26455,10 +26451,11 @@ stock_ticker_snapshots.c761160: Select a date or press Esc to clear the range.
 stock_ticker_snapshots.770689c: Select another date to compare, or select the same date to clear.
 stock_ticker_snapshots.09ca55c: Share
 stock_ticker_snapshots.cd0ff00: Share Chart
+stock_ticker_snapshots.fea8c46: Share Full Chart
+stock_ticker_snapshots.bed54c7: Share Selection
 stock_ticker_snapshots.b9071ee: Share stock chart
 stock_ticker_snapshots.a260b33: Share to
 stock_ticker_snapshots.3e3f9ac: Sharing chart
-stock_ticker_snapshots.017ad72: Slack checks for a new quote about every 30 seconds while this panel is visible. Prices may be delayed or unchanged after market close.
 stock_ticker_snapshots.5f74074: Snapshot checked
 stock_ticker_snapshots.58eccaf: Snapshot copied
 stock_ticker_snapshots.85f17a5: Some data couldn’t be refreshed. Previous values are still shown.
@@ -26473,6 +26470,7 @@ stock_ticker_snapshots.101c6b8: Try again in a few seconds.
 stock_ticker_snapshots.2c9c1f7: Unavailable
 stock_ticker_snapshots.9c97fac: You can refresh once a minute.
 stock_ticker_snapshots.86c1e5e: {cashtag} stock details
+stock_ticker_snapshots.9057608: {description} Change: {change}.
 stock_ticker_snapshots.019c5b0: {exchange} · {symbol} · USD
 stock_ticker_snapshots.5ddfd1b: {low} – {high}
 stories_av.0a9b013: (Optional) Check your <a>system preferences</a> to make sure Slack has permission to access your camera, and try again.
