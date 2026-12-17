@@ -2247,6 +2247,7 @@ app_details.1d06648: {appName} is installed on {teamName}
 app_details.2a4c7f0: ‘{appName}’ will be able to do
 app_details.96cb78d: ‘{appName}’ will be able to view
 app_dialog.b16c7ac: (optional)
+app_dialog.0997bad: Header Icon
 app_dialog.2dacf65: Submit
 app_dialog.ab90d9d: This field is required.
 app_dialog.26dc55d: We had some trouble connecting. <a>Try again?</a>
@@ -8124,6 +8125,12 @@ deeplink_creator_onboarding.518858f: This channel is for everything {channelName
 deeplink_creator_onboarding.c48a1ab: Track and triage bugs
 deeplink_creator_onboarding.9a94131: Track sales deals
 deeplink_creator_onboarding.0db9d80: 👋 Welcome to the {channelName}
+depreactions_banners.fe40da6: This version of the app won’t be supported starting {date}. Ask your admins for help getting up to date. <HelpLink>Learn more</HelpLink>
+depreactions_banners.d4cfda8: This version of the app won’t be supported starting {date}. To continue using Slack, update to the latest version. <HelpLink>Update now</HelpLink>
+depreactions_banners.1c129e0: To keep your data safe and secure, we recommend updating your OS to meet <HelpLink>Slack’s system requirements</HelpLink> by {date}.
+depreactions_banners.d08fb57: To keep your data safe and secure, we recommend updating your OS to meet <HelpLink>Slack’s system requirements</HelpLink> by {date}. Contact your admins for more details.
+depreactions_banners.f70ec00: Your app and operating system versions won’t be supported starting {date}. Ask your admins for help getting up to date. <HelpLink>Learn more</HelpLink>
+depreactions_banners.1413d89: Your app and operating system versions won’t be supported starting {date}. Update them to continue using Slack without interruption. <HelpLink>Learn more</HelpLink>
 depreactions_modals.1e27c65: Get the Slack App
 depreactions_modals.378cbbf: Learn More
 depreactions_modals.490df2e: Skip for Now
@@ -16954,16 +16961,9 @@ page_pricing.a6f47e0: Upgrade
 page_pricing.935af2c: Upgrade Now
 page_pricing.c8ad87f: Upgrade to {planName}
 page_pricing.d4db845: {freeLimit} app integrations
-pages_account.b9ef64b: Add Backup Email
 pages_account.5bf7da6: Add backup email
-pages_account.f0c34de: As a Primary Owner, a backup email lets you get back into your workspace without contacting Slack support if you lose access.
 pages_account.b1e5359: Not Now
 pages_account.8375f5c: Protect your account
-pages_account.74bf906: Sign in if you can’t reach your primary email.
-pages_account.7ed3b60: Turn off 2FA if you lose your device. You’ll set it up again right away.
-pages_account.8b289f1: Verify a change to your primary email.
-pages_account.a869b54: Why add a backup email?
-pages_account.8f61793: {daysLeft, plural, =1 {Required in # day.} other {Required in # days.}}
 pages_downloads.bbfa773: Close
 pages_downloads.e9b450d: Done
 pages_downloads.3900f57: Done downloading? Next:
@@ -20441,8 +20441,6 @@ setup_page.2f4782c: Are you sure you want to skip this step without inviting <st
 setup_page.b8ae4d6: Are you sure you want to skip this step without inviting <strong>{email}</strong>?
 setup_page.875f30e: Are you sure? Without someone else here, you’ll be missing out on what makes Slack great, including:
 setup_page.b52b36b: Back
-setup_page.824ce01: Back to region selection
-setup_page.9240e6a: By selecting “My region,” you agree to these <a>data residency terms</a>.
 setup_page.77dfd21: Cancel
 setup_page.cbf8ad5: Change team logo
 setup_page.18e03e2: Channels
@@ -20523,7 +20521,6 @@ setup_page.68f4145: Message
 setup_page.23965b2: Message #project
 setup_page.f1702b4: Messages
 setup_page.4bab2d8: More
-setup_page.e535d8b: My region
 setup_page.405ec7a: Name your Slack workspace
 setup_page.6fa4f19: New Workspace
 setup_page.23972c6: New channel
@@ -20604,17 +20601,13 @@ setup_page.1f52262: Welcome! Let’s use this list to manage our tasks:
 setup_page.de5d60a: Welcome! Let’s use this list to…
 setup_page.6aa2ae7: We’ll put their names in your sidebar, so you can easily start a conversation. (This won’t message or notify them, though.)
 setup_page.7bcb831: What do you want to call your Slack workspace?
-setup_page.391732c: What does this mean
 setup_page.041e6ec: What’s your name?
-setup_page.acf1543: Where should we store your workspace data?
 setup_page.667fe3c: While you wait for approval, <a>send {member} a message</a> to let them know you accepted the invite.
 setup_page.f9094d6: Who else is on the <t1>{teamName}</t1> team?
 setup_page.96d67ce: Workspace created :tada:
 setup_page.46bfc6e: Write a message
 setup_page.0ff7c5a: You can’t invite yourself
 setup_page.6c9ebb6: Your Slack workspace is ready to go {sparklesEmoji}
-setup_page.23caa8f: Your data is protected in every region. Choose where you want messages, files, searches, and certain other types of data to be stored at rest.
-setup_page.0eeb148: Your data will be stored in: <flag>Frankfurt, Germany</flag>
 setup_page.e4da3d8: Your data will be stored in: <flag>US</flag>
 setup_page.1449bff: Your file doesn’t seem to be an image. Try again?
 setup_page.ab42293: Your name
@@ -21248,11 +21241,17 @@ shared_channels.690a451: <strong>{numExternalMembers} external {totalExtMembers,
 shared_channels.86ed774: <strong>{numExternalMembers} external {totalExtMembers, plural, =1 {person} other {people}}</strong> {totalExtMembers, plural, =1 {is} other {are}} from {teamName}{showTrailingPeriod}
 shared_channels.239e887: <strong>{teamName}</strong> can view this channel, connected through your free trial through <strong>{trialEndDate}</strong>{showTrailingPeriod}
 shared_channels.5751171: <strong>{teamName}</strong> can view this channel{showTrailingPeriod}
+shared_channels.b783be0: Ask in DM
+shared_channels.45d82c9: Ask your workspace owner to enable AI search
 shared_channels.77dfd21: Cancel
+shared_channels.4058649: Change Settings
 shared_channels.672d82d: Copy Link
 shared_channels.ad70238: Don’t show again
 shared_channels.2ee30cf: Edit Message
+shared_channels.45d2649: Enable AI search for your workspace <link>Manage access</link>
+shared_channels.17b5a7b: Got it. We won’t ask again.
 shared_channels.c2e9847: Link copied
+shared_channels.7c36f14: Manage Shared Channels
 shared_channels.72bb708: Manage Slack Connect Invitations
 shared_channels.50160ef: Remove Organization
 shared_channels.9c20c86: Remove your organization
@@ -21262,6 +21261,7 @@ shared_channels.9bc2575: Send
 shared_channels.2d19925: Send a Message
 shared_channels.2f05bc5: Send later
 shared_channels.dae3301: Send now
+shared_channels.f14ec8f: Share a File
 shared_channels.56c43f3: To rejoin this channel in the future, you’ll need to be added by {ownerTeam} again
 shared_channels.29536b1: Upgrade before your trial ends on {formattedTrialEndDate} to stay connected
 shared_channels.907b3be: View Details
@@ -24370,8 +24370,10 @@ slackbot-ai.f97a067: Can’t save tool permissions. Try again.
 slackbot-ai.ca09c54: Capabilities
 slackbot-ai.6ccb600: Categories
 slackbot-ai.1fd6a88: Cc
+slackbot-ai.fa7143b: Channel join
 slackbot-ai.18e03e2: Channels
 slackbot-ai.563862b: Check your connection and try again.
+slackbot-ai.8804dbc: Choose a channel
 slackbot-ai.6d24a4c: Choose a name without these special characters: <b>{characters}</b>
 slackbot-ai.5fb20ec: Choose a reaction
 slackbot-ai.0636f3d: Choose a schedule
@@ -24444,6 +24446,7 @@ slackbot-ai.647cfa0: Dismiss projects intro
 slackbot-ai.36f3be0: Don’t include selection
 slackbot-ai.24da7bb: Draft email
 slackbot-ai.4a77481: ENABLE_LOGGING
+slackbot-ai.95f8d49: Edit channel join
 slackbot-ai.4173a96: Edit details
 slackbot-ai.5e7a8c4: Edit reaction
 slackbot-ai.9850bce: Edit schedule
@@ -27791,8 +27794,10 @@ threads.5caecd4: You don’t have any threads with VIPs
 threads.ac0cc10: Your admins have disabled file upload in this Slack Connect conversation.
 threads.732f940: Your two organizations are no longer connected.
 threads.ee1bf80: has new replies
+threads.f3273b7: replied to <a>a thread</a>
 threads.b6a61f6: replied to a thread
 threads.2629738: replied to section
+threads.bd37e5e: started in <a>a thread</a>
 threads.8af56de: you
 threads.f2ef5af: {count, plural, =1 {# comment} other {# comments}}
 threads.b0442f3: {count, plural, =1 {# person will be added to the new channel.} other {# people will be added to the new channel.}}
@@ -30639,6 +30644,8 @@ workflow_builder.92c7b6d: Starts when a message about a topic is posted
 workflow_builder.f15de45: Starts when a message is posted with keywords
 workflow_builder.43e1d7d: Starts when a message uses the exact words or phrases you list
 workflow_builder.a0b279b: Starts when a person joins a channel
+workflow_builder.d1d88e4: Starts when a person joins {channel}
+workflow_builder.0a46d39: Starts when a person joins {channel}, if the agent’s other conditions are met
 workflow_builder.9572787: Starts when someone joins a channel
 workflow_builder.e6630a6: Starts when someone reacts with ✅
 workflow_builder.f1fd661: Starts when someone reacts with 🎉
