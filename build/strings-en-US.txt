@@ -9866,6 +9866,7 @@ file-upload.5b8027f: Got it
 file-upload.8374304: Hmm, something went wrong. Try again?
 file-upload.824d76b: Learn more
 file-upload.d374fe9: One or more of your Box files is missing a shared link, which we’ll need to add it to Slack.
+file-upload.807e444: Review this message before sending
 file-upload.6dcd151: Send Message
 file-upload.dda522c: Sharing file in a thread
 file-upload.8d886c0: Something went wrong
@@ -9873,6 +9874,8 @@ file-upload.d0b9b7a: Team not able to upload files
 file-upload.6d99e1f: That file is too large and cannot be uploaded. Please contact your Box admin for file size limit.
 file-upload.5366065: That file is too large and cannot be uploaded. Please contact your Box admin.
 file-upload.5aaa16a: That file is too large and cannot be uploaded. The limit is {limit}.
+file-upload.1424ac1: This canvas contains at least one file. Your message couldn’t be sent. File sharing has been disabled in conversations using Slack Connect.
+file-upload.e147fab: This list contains at least one file. Your message couldn’t be sent. File sharing has been disabled in conversations using Slack Connect.
 file-upload.cef2fe0: Try Again
 file-upload.c11fb4a: We’ll upload what we can, but one or more of those files is too large and cannot be uploaded. Please contact your Box admin for file size limit.
 file-upload.92fccb2: We’ll upload what we can, but one or more of those files is too large and cannot be uploaded. The limit is {limit}.
@@ -12194,8 +12197,6 @@ ia4.5982a29: Show sidebar
 ia4.b318b8b: Show workspace switcher
 ia4.ba86b15: Show {agentName} at top of sidebar
 ia4.ce535d3: Show {agentName} at top of sidebar in place of {replacedAgentName}
-ia4.7ca4f21: Showing only conversations <strong>without external people</strong>
-ia4.ee217b8: Showing only conversations that <strong>include external people</strong>
 ia4.ea6051e: Sidebar width
 ia4.ada2e9e: Sign in
 ia4.dc1649a: Sign out
@@ -12283,7 +12284,6 @@ ia4.3438496: {todoCount, plural, =1 {# overdue to-do} other {# overdue to-dos}} 
 ia4.0c8d439: {value}, fully expanded
 ia4.c9eadff: {value}, minimum width
 ia4.b66a9ff: {workspaceName}, has new messages
-ia4.7afbc42: {workspace}, workspace filter
 ia4_peeks.08482ad: Dogfood
 im_foreword.77dfd21: Cancel
 im_foreword.d6bc57a: Help your new teammate feel welcome. Share a channel where they can get to know the rest of the team.
@@ -14240,6 +14240,9 @@ menu_file.d7a4841: Workflow
 message.cf48a98: (To adjust the message editing window, visit <a>Workspace Settings</a>)
 message.2e5d1e3: (you have <b>{seconds, number}</b> {seconds, plural, =1{second}other{seconds}})
 message.4a549b0: (your time to edit ran out)
+message.53fd84f: <a>Also sent as direct message</a>
+message.d688704: <a>Also sent to the channel</a>
+message.5018bbf: <a>Also sent to the group</a>
 message.f963e8a: <a>{user}</a> joined {channel}. They’re also new to {team}.
 message.48becc6: <actor>{actorName}</actor> moved <author>{authorName}</author>’s message {messageSlug} into a thread with <root>{rootName}</root>.
 message.4298107: <actor>{actorName}</actor> moved <author>{authorName}</author>’s message {messageSlug} to {channelName}.
@@ -14436,6 +14439,7 @@ message.4e3de93: Response actions
 message.ae256b1: Resume this workflow
 message.86a9586: Review requested
 message.0744203: Review these edits before sending
+message.807e444: Review this message before sending
 message.069427d: Review this message before sharing
 message.02aa629: S
 message.0cd9450: Saved for later
@@ -14461,6 +14465,7 @@ message.ae57ad8: Shared a call: {callName}. {callDescription}.
 message.2d22fde: Shout out to {ownerName} for closing the deal! :tada:
 message.0d20f19: Show anyway
 message.548442d: Show instructions
+message.ee416c8: Slack couldn’t send this message
 message.33c9c0a: Some older messages are unavailable
 message.cf336f6: Someone removed this response.
 message.01dc42b: Someone you hid <b>mentioned you</b> in this message.
@@ -14488,20 +14493,30 @@ message.c43dbc0: The link <label></label> is taking you to another site: <url></
 message.0fc1f79: This automated message was set up by a workspace admin.
 message.4e76e01: This automated message was set up by someone in your workspace.
 message.b6acef7: This canvas contains at least one file, and file sharing with external people has been disabled by your admin.
+message.1424ac1: This canvas contains at least one file. Your message couldn’t be sent. File sharing has been disabled in conversations using Slack Connect.
 message.b5b72b1: This file can’t be shown
 message.79dff1e: This list contains at least one file, and file sharing with external people has been disabled by your admin.
+message.e147fab: This list contains at least one file. Your message couldn’t be sent. File sharing has been disabled in conversations using Slack Connect.
 message.703e2c9: This message can’t be shown
 message.2e93bf2: This message is hidden
 message.4b79c57: This message may include info that your admins don’t want shared. This can include social security numbers, credit card info, or other info they choose to restrict. Make sure everything looks okay before saving these changes.
 message.8e2f6b1: This message may include info that your admins don’t want shared. This can include social security numbers, credit card info, or other info they choose to restrict. Make sure everything looks okay before sharing.
 message.4d12635: This message may include sensitive info that your admins don’t want shared. Make sure everything looks okay before sending.
 message.ce3ffd5: This message was deleted.
+message.c0b3624: This message was removed.
+message.8c23107: This thread has been removed by an admin.
 message.269292c: Thread in {channelName}
 message.3bbd925: Thread response: {broadcastText}
 message.768e0c1: Title
 message.d05ace6: To-do added
 message.221deca: To-do added, 
 message.4cbc48e: To-do added.
+message.6cd05c2: To-do due {dateString}
+message.6f9bd9b: To-do due {dateString}, 
+message.3b55d29: To-do due {dateString}.
+message.296dc95: To-do overdue by {dateString}
+message.e4eb646: To-do was due {dateString}, 
+message.f4281c5: To-do was due {dateString}.
 message.1592c7a: Today at {time}
 message.7e13bd1: Topic
 message.ec7e232: Translate message
@@ -14529,6 +14544,12 @@ message.ab6e11e: Why are you flagging this?
 message.107ebe1: Write your own prompt
 message.b1ac9d3: Yesterday at {time}
 message.b639cf6: Your edit was saved in the thread, but it couldn’t be sent to the conversation.
+message.72c8c9e: Your message couldn’t be sent because your admins have disabled sending messages to this channel.
+message.2f702dd: Your message couldn’t be sent. A canvas or list in it can’t be shared in Slack Connect because of its sensitivity label.
+message.2d1a458: Your message couldn’t be sent. Canvas sharing has been disabled in conversations using Slack Connect.
+message.5c22f9d: Your message couldn’t be sent. File sharing has been disabled in conversations using Slack Connect.
+message.8c179da: Your message couldn’t be sent. The organizations in this conversation do not have Slack Connect canvas sharing enabled.
+message.5fec6cf: Your message couldn’t be sent. The organizations in this conversation do not have canvases enabled.
 message.7ef291e: Your organization’s Content Admins will review your report and have the option to hide or update the content based on your organization’s policies.
 message.2c4317e: Your organization’s Content Admins will review your report and have the option to hide this message based on your organization’s policies. 
 message.37f7798: Your organization’s Content Admins will review your report and have the option to take action based on your organization’s policies.
@@ -14613,6 +14634,10 @@ message.4e5db09: the conversation
 message.440cf25: this thread
 message.9e791a1: to-do added, 
 message.a5cfd0a: to-do added.
+message.ffa29d9: to-do due {dateString}, 
+message.36d0c14: to-do due {dateString}.
+message.72bfbb6: to-do was due {dateString}, 
+message.392b17b: to-do was due {dateString}.
 message.b6b70e1: uploaded and commented on this email
 message.c0e3cc4: uploaded and commented on this file
 message.1208be8: uploaded and commented on this image
@@ -20418,7 +20443,6 @@ setup_page.d56f703: Creating your workspace…
 setup_page.b7403ed: Data storage region
 setup_page.a986560: Default region
 setup_page.e7596a0: Direct messages
-setup_page.c8190ed: Direct messages section
 setup_page.91ea4d3: Dismiss message suggestions
 setup_page.3456bcb: Do later
 setup_page.e9b450d: Done
@@ -20483,7 +20507,6 @@ setup_page.bc98198: Next
 setup_page.2b4fe9e: Next ({count, plural, one {# invite} other {# invites}})
 setup_page.2746cc2: No matches found - Try searching for a different teammate
 setup_page.10edcb1: No matches found - Try using their email instead
-setup_page.615f87d: No one’s been added yet. <br></br>You can add up to 15 people.
 setup_page.5f5c438: No, thanks
 setup_page.67c4d05: Not applicable
 setup_page.9ce3bd4: OK
@@ -20497,7 +20520,6 @@ setup_page.6e6a6f2: Other
 setup_page.8607943: Other coworkers who received this invite from {invitingMemberName} at {invitingTeamName} may have a harder time finding and joining this workspace.
 setup_page.b37554f: People
 setup_page.c445e21: People added here will have access to your Slack workspace, where they can collaborate with you and each other.
-setup_page.a70b5d2: People section
 setup_page.f97147f: Please search by name instead
 setup_page.e82cd59: Project brief
 setup_page.4d89a20: Project tracker
@@ -20509,9 +20531,7 @@ setup_page.9762a89: Sales Tracker
 setup_page.28abc03: Search by name
 setup_page.db074aa: Search by name or email
 setup_page.2990072: Search for a teammate or enter an email.
-setup_page.83cb601: See {extraItemsCount} more
 setup_page.81a5f00: Selected channels
-setup_page.3005f8b: Selected channels section
 setup_page.6dcd151: Send Message
 setup_page.a0630b0: Share invite link
 setup_page.53498db: Share link with email template
@@ -30748,6 +30768,7 @@ workflow_builder.44ad6c1: This account lets Slack connect to the external servic
 workflow_builder.cb32300: This account lets Slack connect to {providerName} while you’re building, so you can use {providerName} steps in the workflow.
 workflow_builder.aeeb15d: This agent can’t create code channels. Select a different agent.
 workflow_builder.6cba089: This channel is restricted from use with AI steps.
+workflow_builder.b3e3392: This child object relationship is no longer available: {relationshipLabel}
 workflow_builder.5773fd2: This condition has missing fields.
 workflow_builder.4918312: This data is available as variables in next steps.
 workflow_builder.67c35f5: This feature is available upon renewal.
@@ -31257,7 +31278,6 @@ workflow_builder.5920522: {listName} · {count} rows
 workflow_builder.455ac29: {listifiedIncludeKeywords}, but not {listifiedExcludeKeywords}
 workflow_builder.0f7ae9a: {maxSelectedItemQty} items
 workflow_builder.c7130fb: {name} ({host})
-workflow_builder.5d96d3b: {name} has been published!
 workflow_builder.6919ea9: {nthDay} {dayOfWeek} of the month
 workflow_builder.42d64ae: {providerName} account connected
 workflow_builder.0081538: {providerName} account used
