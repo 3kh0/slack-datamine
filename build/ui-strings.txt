@@ -1416,6 +1416,7 @@ Ask Slackbot instead
 Ask Slackbot questions live during the call
 Ask Slackbot to create a task
 Ask Slackbot to customize
+Ask Slackbot to customize sidebar
 Ask Slackbot to draft a reply in Singer
 Ask Slackbot to edit lead statuses
 Ask Slackbot to edit opportunity stages
@@ -2583,7 +2584,6 @@ Clear all filters set on the huddles history object
 Clear all unreads?
 Clear all video alert messages for huddle call
 Clear called
-Clear client unreads API interval
 Clear contents
 Clear downloads
 Clear edit history for a list
@@ -3684,6 +3684,7 @@ Customize notifications
 Customize quick reactions
 Customize resources
 Customize settings
+Customize sidebar
 Customize slot 1
 Customize slot 2
 Customize slot 3
@@ -4773,7 +4774,6 @@ Error parsing session config
 Error persisting SUGGESTED_CHANNELS_FROM_GOOGLE_FILES viewed ids
 Error persisting thread_shown_in_flexpane flag
 Error reading native microphone mode
-Error reading permissions from local storage
 Error rendering emoji component
 Error requesting a list of approved admin app
 Error requesting a list of installed admin app
@@ -4783,6 +4783,7 @@ Error saving draft feedback text in flexpane
 Error saving env variables
 Error saving new data source
 Error saving permissions to local storage
+Error saving screen permission history to local storage
 Error searching admin apps
 Error sending email
 Error sending invite from onboarding tasks Teammate Intro modal
@@ -5805,6 +5806,7 @@ Flexbox Layout Container Section Handler
 Flexbox Layout Handler
 Flipped Triangle
 Flushing current window restoration data and ignoring all future saves due to app quit
+Flushing delayed marks failed; replaying persisted calls anyway
 Fly with the Left and Right arrow keys. Press Space to blast, P to pause, or Escape to close.
 Focus Beats
 Focus areas cleared for the day
@@ -5877,6 +5879,7 @@ Forget all browser sign-ins?
 Forget browser sign-ins
 Forget the Quip client without tearing it down
 Forget the current user explicit personal default view by list ID
+Forget the pending state of a persisted mark replay discarded
 Forget which secondary containers were left expanded
 Forked heads not found.
 Form Responses
@@ -6386,7 +6389,6 @@ Heading level 4
 Heading level 5
 Heading level 6
 Heading to another meeting
-Heads up
 Heads up that some of the original messages are in a different language than this response.
 Health Plan Summaries
 Heard Island and Mcdonald Islands
@@ -8428,7 +8430,6 @@ Maybe disable screenshare of self
 Maybe hide the green screenshare border on SSB
 Maybe initiate AI thunks when top level permissions boot data is fetched
 Maybe mark Meet Slackbot as clicked
-Maybe open Activity in tile view
 Maybe open a modal on boot based on query params
 Maybe open onboarding tasks popover on EditProfileModal or OnboardingTasksProfileModal close if user has completed profile task
 Maybe open thread with failed reply when navigating to a channel
@@ -9468,6 +9469,7 @@ No selection found to apply range for mutation
 No sessions match these filters.
 No sessions yet
 No sessions yet.
+No settings yet
 No setup published for Slack
 No shared working hours. You should expect a delayed response.
 No sidekicks
@@ -9948,7 +9950,6 @@ Oops! You still have placeholder text.
 Oops, something went wrong
 Oops, something went wrong with updating message retention settings. Please try again.
 Oops, something went wrong. Please try again.
-Open Activity in either page or flexpane
 Open App
 Open Browser
 Open Card
@@ -10456,7 +10457,6 @@ Permission sets
 PermissionSetLicenseDefinition (Developer Preview)
 Permissions changed
 Permissions denied. Please update permissions in browser settings.
-Permissions not considered trustworthy. Requiring refresh
 Permissions, security and compliance
 Perpetua Titling MT
 Persist data for all booted teams
@@ -10606,7 +10606,6 @@ Pocket agent
 Pocket agent, meeting in progress
 Polish your writing
 Poll client unreads API after delay
-Poll client unreads API on interval
 Pop back into huddle window
 Pop up new activity
 Popover dismissed before draft insertion.
@@ -11607,6 +11606,7 @@ Replacing a stale (already shut down) huddlesSdk in the connection manager
 Replay Intro
 Replay a number of specified messages (via keyboard shortcut) for a screen reader user
 Replay intro
+Replay persisted API calls once the client is back online
 Replied in thread
 Replies have been turned off for this thread by your admins.
 Replies have been turned off for this thread.
@@ -12702,9 +12702,7 @@ Session duration
 Session ended
 Session expired
 Session types
-Sessions waiting on you or that mention you
 Sessions you start with this agent show up here.
-Sessions you started
 Set 5s Expiry Error
 Set A2A agents fetch error
 Set A2A agents fetch status
@@ -12978,6 +12976,7 @@ Share Your Anniversary
 Share a Tasks v2 task with one person in a DM
 Share a canvas
 Share a canvas for a message that was shared
+Share a copy of this checklist?
 Share a link to this skill instead.
 Share canvas
 Share canvas with user
@@ -13163,6 +13162,7 @@ Show formatting
 Show full action menu on hover only
 Show full calendar
 Show full email
+Show full history
 Show full link
 Show history
 Show huddle invite notification
@@ -13993,6 +13993,7 @@ Start with Limited Slack
 Start with Pro
 Start with Slack Pro
 Start with a Free 30-Day Trial of Slack Pro
+Start with a preset
 Start with the Limited Free Version
 Start workflow
 Start working with external people
@@ -14414,7 +14415,6 @@ Tasks not available
 Tasks run a prompt on a schedule or trigger, so the work is done before you ask.
 Tasks start within 15 minutes of your scheduled time.
 Teach Slackbot new tricks
-Teacher or student
 Team Actions
 Team Member Actions
 Team Page
@@ -15299,6 +15299,7 @@ Tools loaded.
 Tools reloaded
 Top channels ranking
 Top left
+Top navigation
 Top of mind
 Top result
 Top results
@@ -17161,7 +17162,6 @@ You will join this channel when you share the file into it.
 You will lose access to certain features unless we process payment.
 Your AI teammate has a new home
 Your Channels
-Your DMs with agents
 Your Google sign-in expired. Sign in again to continue.
 Your Pro features
 Your SSO settings prevent you from inviting people from this email domain.
@@ -17312,6 +17312,7 @@ Your opportunity stages
 Your organization
 Your organization allows workflows that start from Salesforce to send messages to private channels only.
 Your organization cannot create agent sandboxes.
+Your organization currently shows a warning for all links from MCP apps. These sites will open without a warning again if your admin allows it.
 Your organization has reached the limit of 1,000 excluded channels. Allow Slackbot in another channel first.
 Your organizations
 Your personal AI agent
@@ -17440,7 +17441,7 @@ how did this happen?
 in a&&a.templateKey?
 in a?a.layouts?.compact?.title?.text:void 0)??
 in e&&e.disallowedFiles?
-in e&&ot.has(e.type??
+in e&&or.has(e.type??
 in e.insert?
 in e?!!(r&&((0,G.A)(e.url)||(0,b.VH)(e?.url??
 in p&&p.is_shared?
