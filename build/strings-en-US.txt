@@ -2015,12 +2015,10 @@ answer_comparison.307b27d: Writing two answers. You can choose once both are don
 answer_comparison.3aac9d6: {answer} is still being written
 app-config.bb54db5: Accept
 app-config.a3abad3: Activity Log
-app-config.77fccce: Admin setting
 app-config.b52b36b: Back
 app-config.77dfd21: Cancel
 app-config.2d3a460: Heads up, this workflow has {remaining_step_count, plural, one {# step} other {# steps}} remaining before reaching the {max_number_of_steps}-step limit
 app-config.3da4745: Skip
-app-config.a693bf2: This was locked by a system administrator
 app-config.2fab0fb: This workflow has reached the {max_number_of_steps}-step limit. To add more steps, you need to remove some first.
 app-config.dda6ac2: Verify
 app-home-html.3711f05: App home
@@ -2492,7 +2490,6 @@ aria_msg_summary.6829c9f: edited.
 aria_msg_summary.fbf4826: resolved {date} at {time}, 
 aria_msg_summary.1243ea6: resolved {date} at {time}.
 aria_msg_summary.870984d: {date} at {time}
-aria_msg_summary.64d1cfa: {senderName} via {appName}
 aria_msg_summary.1db5227: {sender}:
 ask_user_question.e0aafff: Answered
 ask_user_question.ac09f16: Answered by {name}
@@ -3777,6 +3774,7 @@ browsers.96e5782: Filters
 browsers.e0a09e2: For some reason, Slack wasn’t able to complete your search.
 browsers.e8055c3: Found in profile
 browsers.b27e958: Huddle notes
+browsers.50e19fd: Image
 browsers.09e871c: Images
 browsers.a937c4a: Invite People
 browsers.e1eb97a: Invite people
@@ -8728,6 +8726,7 @@ emoji.22dbe88: {size} {emojiName} {size, plural, =1 {emoji} other {emojis}} with
 emoji_button.5090a9e: Emoji
 emoji_button.95ca80d: Emoji and GIFs
 emoji_keywords.501e85c: );e((0,l.BV)(t())[a]?(0,s.p6)({appId:a,isInteractable:n.is_interactable}):(0,o.G)([n]))}catch(e){(0,i.A)({getState:t}).error(
+emoji_keywords.b7cf5b9: ,aY={eventId:1824,uiComponentName:x.No,elementName:"onboarding_refresh_step",elementValue:"hover_actions_coachmark"},aX=(0,w.A)({label:"sales-tracker-hover-actions-nux"}),clamp=(e,a,t)=>Math.min(Math.max(e,a),t),SalesTrackerHoverActionsNux=({anchorRef:e,claimCardShownRequest:a,firstRecordId:t,firstRecordName:i,firstRecordType:c,salesforceOrgId:d})=>{let u=(0,l.wA)(),m=(0,U.A)(),p=(0,n.d4)(k.WS),h=(0,n.d4)(aD.o),g=(0,n.d4)(a$.H7),b=(0,Q.s)(d,c,{fetchIfMissing:!1}),{isOpen:f,closeCoachmark:S}=(0,aP.A)(aM.ze.DOWNMARKET_CRM_SALES_TRACKER_CARD_SLACKBOT_ACTIONS_COACHMARK),{windowRef:_}=(0,s.useContext)(aw._0),v=(0,n.d4)(o.ZT),y=(0,n.d4)(isInProductCoachmarkBootSettled),C=(0,n.d4)(e=>(0,aL.Hp)(e,aM.xu.IN_PRODUCT_COACHMARK)),A=(0,s.useCallback)(()=>!!v&&(0,aB.lb)(v),[v]),j=(0,s.useSyncExternalStore)(aB.l4,A);(0,s.useEffect)(function(){!h||!v||!y||j||(0,aB.lb)(v)||C||a()&&(0,aB.Dm)(v,async()=>{try{await u((0,aU.iR)({event:{type:aM.jo.DOWNMARKET_CRM_SALES_TRACKER_CARD_SHOWN}}))}catch(e){aX.warn("Failed to request the Sales Tracker card coachmark",e)}})},[h,a,u,j,y,C,v]);let[N,T]=(0,s.useState)(!1),[w,R]=(0,s.useState)(null),[E,I]=(0,s.useState)(null),[O,L]=(0,s.useState)(void 0),M=(0,s.useRef)(null),D=(0,s.useRef)(!1),P=f&&h;(0,s.useEffect)(function(){let a;if(!P)return;let t=_.deref();if(!t)return void aX.warn("Coachmark suppressed: window unavailable while anchor poll requested");let checkBounds=()=>{let a=e.current?.getBoundingClientRect();return null!=a&&a.width>0&&a.height>0};if(checkBounds())T(!0);else{let e=0;a=t.setInterval(()=>{e+=1,checkBounds()?(T(!0),t.clearInterval(a)):e>=100&&(aX.warn("Coachmark suppressed: anchor never reached non-zero bounds"),t.clearInterval(a))},100)}return()=>{void 0!==a&&t.clearInterval(a),T(!1)}},[P,e,_,t]),(0,s.useEffect)(function(){f&&!D.current&&e.current&&(e.current.scrollIntoView({behavior:"instant",block:"center"}),D.current=!0),f||(D.current=!1)},[f,e]),(0,s.useEffect)(function(){if(!f){I(null),M.current=null;return}let e=_.deref();if(!e?.document)return;let a=null,t="",r=!1,setupMenu=e=>{M.current=e,t=M.current.style.pointerEvents,r=M.current.inert,M.current.style.pointerEvents="none",M.current.inert=!0;let a=M.current.querySelector(aG);a&&a.classList.add("c-menu_item__button--highlighted"),I(M.current.getBoundingClientRect())},s=e.document.querySelector(aq);return s?setupMenu(s):(a=new MutationObserver(()=>{let t=e.document.querySelector(aq);t&&(a?.disconnect(),setupMenu(t))})).observe(e.document.body,{childList:!0,subtree:!0}),()=>{if(a?.disconnect(),M.current){M.current.style.pointerEvents=t,M.current.inert=r;let e=M.current.querySelector(aG);e&&e.classList.remove("c-menu_item__button--highlighted")}}},[f,_]);let B=(0,s.useMemo)(()=>g&&d&&t?(0,aH._)({team:g,orgId:d,recordId:t}):null,[g,d,t]),H=(0,s.useCallback)(()=>{let e=(b?.label||c).toLowerCase(),a=buildLinkedPromptDelta(p?aW.t("Research {name} {recordType} using the Salesforce Research Skill.",{name:"​",recordType:e}):`Research ​ ${e} using the Salesforce Research Skill.`,i,B),r=(0,aF.j)(d,t);u((0,az.k)({entryPoint:aK.XM.SalesTrackerHoverActionsCoachmark,canOpenNewView:!0,delta:a,recordId:r,objectApiName:c,xArgs:{ai_context_type:"slackbot_embed"}})),u(aV()),S(!0)},[u,p,t,i,c,b,d,B,S]),F=(0,s.useCallback)(e=>{(0!==e.width||0!==e.height)&&(R(e),L(_.deref()?.innerWidth),M.current&&I(M.current.getBoundingClientRect()))},[_]),z=E?E.height:0,{offsetX:K,arrowPosition:V}=((e,a,t)=>{if(!e||!a||!t)return{offsetX:-66,arrowPosition:50};let r=a.left+a.width/2,s=clamp(r-218.5,16,Math.max(16,t-16-437)),l=clamp(r-s,40,397);return{offsetX:s-e.left,arrowPosition:l/437*100}})(w,E,O),$=(0,s.useCallback)(()=>{S()},[S]),W=(0,s.useCallback)(()=>{(0,x.rG)(m,{elementName:`${aY.elementName}_close_cta`,elementValue:aY.elementValue??""}),S()},[m,S]),q=(0,s.useCallback)(e=>{let a=e.target;"slack_kit_coachmark_overlay_cutout"!==a.id&&null===a.closest(".c-coachmarkv2")&&W()},[W]),G=(0,s.useMemo)(()=>w?{width:w.width+8,height:w.height+8,left:w.left-4,top:w.top-4,borderRadius:8}:{},[w]),Y=(0,s.useCallback)((e,a)=>(0,r.jsxs)("div",{className:"c-coachmark__transparent_overlay","data-qa":"hover-actions-nux-overlay",role:"none",onClick:q,children:[(0,r.jsx)("div",{id:"slack_kit_coachmark_overlay_cutout",className:"c-coachmark__overlay_cutout",style:G}),a]}),[q,G]),X=b?.label||c,Z=p?aW.t("Try {recordType} Research",{recordType:X}):`Try ${X} Research`,J=X.toLowerCase(),ee=J.endsWith("y")?`${J.slice(0,-1)}ies`:`${J}s`,ea=b?.labelPlural.toLowerCase()||ee,et=p?aW.t("Slackbot is here to research {recordTypePlural}, prep for meetings and more",{recordTypePlural:ea}):`Slackbot is here to research ${ea}, prep for meetings and more`,er=p?aW.t("Slackbot can help you manage your whole sales cycle. To try it out, ask Slackbot to research this {recordType}.",{recordType:J}):`Slackbot can help you manage your whole sales cycle. To try it out, ask Slackbot to research this ${J}.`;return f&&h&&N?(0,r.jsx)(aR.Ay,{isOpen:f,title:et,bodyText:er,closeCoachmark:$,closeCoachmarkFromOutsideClick:W,orientation:aE.YC.Bottom,arrowPosition:V,offsetX:K,offsetY:z-4,overlayElement:Y,onClickPrimaryButton:H,primaryCallToActionText:Z,onAnchorPositionChange:F,autoClogProps:aY,alignActionsRight:!0,width:437,anchorRef:e}):null};SalesTrackerHoverActionsNux.displayName="SalesTrackerHoverActionsNux";var aZ=t("SwoS"),aQ=t("Xu/2"),aJ=t("N9jq");let a0=new i.Ay("modernselling"),SalesTrackerLeadCardNux=({anchorRef:e,onOpenFirstRecord:a})=>{let t=(0,n.d4)(k.vW),l=(0,n.d4)(Z.Ic),o=(0,Q.E)((0,X.U)()||void 0,et.Dj.Lead),{isOpen:i,handleNext:c,handleClose:d,stepClassName:u,autoClogProps:m}=(0,aZ.l)(1),{windowRef:p}=(0,s.useContext)(aw._0),[h,g]=(0,s.useState)(aE.YC.Bottom),[b,f]=(0,s.useState)(null),S=(0,s.useRef)(!1);(0,s.useEffect)(()=>{i&&!S.current&&e.current&&(e.current.scrollIntoView({behavior:"instant",block:"center"}),S.current=!0),i||(S.current=!1)},[i,e]);let _=(0,s.useCallback)(()=>{a(),c()},[a,c]),v=(0,s.useCallback)(e=>{let a=p.deref();if(!a)return;f(e);let t=a.innerHeight-e.bottom<300?aE.YC.Top:aE.YC.Bottom;g(e=>e!==t?t:e)},[p]),y=(0,s.useCallback)(e=>{let a=e.target;"slack_kit_coachmark_overlay_cutout"!==a.id&&null===a.closest(".c-coachmarkv2")&&d()},[d]),C=(0,s.useMemo)(()=>b?{width:b.width+16,height:b.height+16,left:b.left-8,top:b.top-8}:{},[b]),x=(0,s.useCallback)((e,a)=>(0,r.jsxs)("div",{className:"c-coachmark__transparent_overlay","data-qa":"lead-card-nux-overlay",role:"none",onClick:y,children:[(0,r.jsx)("div",{id:"slack_kit_coachmark_overlay_cutout",className:"c-coachmark__overlay_cutout",style:C}),a]}),[y,C]),A=t?l?a0.t("Meet your first {lead} record — it’s you! :sparkles:",{lead:o.label,fallbackHash:"a2a089138bafb0f9e619e1138fb0137747601236",__react:!0}):a0.t("Meet your first lead — it’s you! :sparkles:"):"Meet your first lead — it’s you! :sparkles:",j=(0,s.useMemo)(()=>(0,r.jsx)(aJ.A,{text:A,emojiSize:aQ.lw.SMALL}),[A]),N=t?l?a0.t("We’ve created a sample {lead} record for you to check out. Use records like this one to keep track of interactions with your customers.",{lead:o.label,fallbackHash:"f7afbce7a5022d16350f667d32caaa708207e8c6",__react:!0}):a0.t("We’ve created a sample lead for you to check out. Use records like this one to keep track of interactions with your customers."):"We’ve created a sample lead for you to check out. Use records like this one to keep track of interactions with your customers.";return i?(0,r.jsx)(aR.Ay,{className:u,isOpen:i,title:j,bodyText:N,closeCoachmark:d,orientation:h,arrowPosition:50,offsetY:8,overlayElement:x,onClickPrimaryButton:_,onClickSecondaryButton:void 0,onAnchorPositionChange:v,autoClogProps:m,alignActionsRight:!0,width:400,anchorRef:e}):null};SalesTrackerLeadCardNux.displayName="SalesTrackerLeadCardNux";var a1=t("nQpy");let a4=new i.Ay("modernselling"),a2="p-board_lane_header__title--nudged",SalesTrackerStageHeaderNux=({anchorRef:e,isRevealed:a,onTryIt:t})=>{let o=(0,l.wA)(),i=(0,n.d4)(k.mT),c=(0,n.d4)(Z.Ic),d=(0,X.U)()||void 0,u=(0,Q.E)(d,et.Dj.Lead),m=(0,Q.E)(d,et.Dj.Opportunity),p=(0,n.d4)(e=>(0,_.Pg)(e,a1.G7.DownmarketCrmSalesTrackerStageHeaderNux)),[h,g]=(0,s.useState)(!1),{windowRef:b}=(0,s.useContext)(aw._0),f=(0,s.useRef)(!1),S=i&&a&&!p&&!h;(0,s.useEffect)(function(){let a=b.deref();S&&!f.current&&a&&e.current&&(e.current.scrollIntoView({behavior:"instant",block:"center"}),f.current=!0),S||(f.current=!1)},[S,e,b]),(0,s.useEffect)(function(){if(!S)return;let a=e.current;if(a)return a.classList.add(a2),()=>{a.classList.remove(a2)}},[S,e]);let y=(0,s.useCallback)(()=>{g(!0),o((0,v.z)({component:a1.G7.DownmarketCrmSalesTrackerStageHeaderNux,type:a1.X8.Dismiss,reason:"dismiss-sales-tracker-stage-header-nux"}))},[o]),C=(0,s.useCallback)(()=>{y(),t()},[y,t]),x=i?a4.t("Customize your sales stages with Slackbot"):"Customize your sales stages with Slackbot",A=i?c?a4.t("You can ask Slackbot to update your {lead} statuses and {opportunity} stages to match your team’s sales process.",{lead:u.label,opportunity:m.label,fallbackHash:"408cf212d07c71fb7673a1555fe808b1d6d181ec",__react:!0}):a4.t("You can ask Slackbot to update your lead statuses and opportunity stages to match your team’s sales process."):"You can ask Slackbot to update your lead statuses and opportunity stages to match your team’s sales process.",j=i?a4.t("Try It"):"Try It",N=i?a4.t("Not Now"):"Not Now";return S?(0,r.jsx)(aR.Ay,{isOpen:S,title:x,bodyText:A,closeCoachmark:y,orientation:aE.YC.Top,arrowPosition:85,offsetY:-8,onClickPrimaryButton:C,primaryCallToActionText:j,onClickSecondaryButton:y,secondaryCallToActionText:N,alignActionsRight:!0,width:360,anchorRef:e}):null};SalesTrackerStageHeaderNux.displayName="SalesTrackerStageHeaderNux";var a3=t("CYvK"),a6=t("AbGx");let a8=new i.Ay("slackforce"),DeletedStageMoveBlockedModal=({laneType:e})=>{let a=(0,l.wA)(),t=(0,n.d4)(k.mT),o=(0,n.d4)(Z.Ic),i=(0,s.useCallback)(()=>{a((0,a6.O)())},[a]),c="lead"===e,d=t?a8.t("Can’t move a record to a deleted status"):"Can’t move a record to a deleted status",u=t?a8.t("Can’t move a record to a deleted stage"):"Can’t move a record to a deleted stage",m=t?a8.t("Because this lead status has been deleted, you can no longer move records to this column."):"Because this lead status has been deleted, you can no longer move records to this column.",p=o?a8.t("Because this status has been deleted, you can no longer move records to this column."):m,h=t?a8.t("Because this opportunity stage has been deleted, you can no longer move records to this column."):"Because this opportunity stage has been deleted, you can no longer move records to this column.",g=o?a8.t("Because this stage has been deleted, you can no longer move records to this column."):h,b=c?d:u,f=(0,s.useId)();return(0,r.jsxs)(a3.dW,{centered:!0,closeModal:i,role:"alertdialog",contentLabel:b,describedby:f,children:[(0,r.jsx)(a3.rQ,{children:(0,r.jsx)(a3.Rc,{title:b})}),(0,r.jsx)(a3.$m,{children:(0,r.jsx)(a3.qf,{id:f,children:c?p:g})}),(0,r.jsx)(a3.jl,{children:(0,r.jsx)(a3.ox,{children:(0,r.jsx)(aC.Ay,{type:"primary",onClick:i,children:t?a8.t("OK"):"OK"})})})]})};DeletedStageMoveBlockedModal.displayName="DeletedStageMoveBlockedModal";var a7=t("akh5"),a5=t("5qpx"),a9=t("YCdI");let te=new i.Ay("slackforce"),EditSalesTrackerSaveSpeedBump=({isSubmitting:e,onCancel:a,onSubmit:t,autoClogProps:s})=>{let l=(0,n.d4)(k.mT),o=(0,n.d4)(Z.Ic),{lead:i,opportunity:c}=(0,a9.a)(),d=l?te.t("Are you sure you want to save?"):"Are you sure you want to save?",u=l?te.t("Statuses and/or stages you deleted will no longer be available for your team’s leads or opportunities. Records that currently have those statuses or stages will still show the deleted values until new ones are assigned."):"Statuses and/or stages you deleted will no longer be available for your team’s leads or opportunities. Records that currently have those statuses or stages will still show the deleted values until new ones are assigned.",m=o?te.t("Statuses and/or stages you deleted will no longer be available for your team’s {leads} or {opportunities}. Records that currently have those statuses or stages will still show the deleted values until new ones are assigned.",{leads:i.labelPlural,opportunities:c.labelPlural,__react:!0}):u,p=l?te.t("Save"):"Save";return(0,r.jsx)(a3.ty,{heading:d,description:m,continueButtonType:"danger",continueButtonLabel:p,continueButtonIsLoading:e,onCancel:a,onContinue:t,autoClogProps:s})};EditSalesTrackerSaveSpeedBump.displayName="EditSalesTrackerSaveSpeedBump";var ta=t("cMEU"),tt=t("gFDD"),tr=t("E26Y"),ts=t("sq5a"),tl=t("3wmD"),tn=t("zVui"),to=t("YN7y");let ti={tab:"T5wwWb",listBanner:"PB6arI",fields:"PzzvCa",field:"nLUpr6",labelWithIcon:"agQDZ0",labelIcon:"RbwPRo"},StageFieldLabel=({iconName:e,text:a,id:t})=>{let l=(0,s.useMemo)(()=>(0,r.jsxs)("span",{className:ti.labelWithIcon,children:[(0,r.jsx)("span",{className:ti.labelIcon,children:(0,r.jsx)(H.Ah,{name:e,size:"16","aria-hidden":"true"})}),a]}),[e,a]);return(0,r.jsx)(to.A,{text:l,id:t})};StageFieldLabel.displayName="StageFieldLabel";var tc=t("i8i4"),td=t("z/Q2"),tu=t("nBSn"),tm=t("AL4L");let tp="EyzOhB",th="w9U6oI",tg="OrDHCh",tb="H6tED2",tf="ZMJjy7",tk="S1ikvm",DraftStageRow=({labels:e,onCommit:a,onCancel:t})=>{let[l,n]=(0,s.useState)(""),o=(0,s.useRef)(!1),i=(0,s.useCallback)(()=>{if(o.current)return;o.current=!0;let e=l.trim();e?a(e):t()},[l,a,t]),c=(0,s.useCallback)(()=>{o.current||(o.current=!0,t())},[t]),d=(0,s.useCallback)(e=>{if("Enter"===e.key)e.nativeEvent.isComposing||229===e.keyCode||(e.preventDefault(),i());else if("Escape"===e.key){if(e.preventDefault(),e.nativeEvent.isComposing||229===e.keyCode)return;c()}},[i,c]);return(0,r.jsxs)("div",{role:"listitem",className:(0,V.A)(tp,th),children:[(0,r.jsx)("div",{className:tg,children:(0,r.jsx)(H.Ah,{name:"reorder",size:"20","aria-hidden":"true"})}),(0,r.jsx)("div",{className:tb,children:(0,r.jsx)(td.A,{value:l,onChange:n,onKeyDown:d,onBlur:i,placeholder:e.addPlaceholder,ariaLabel:e.addInputAriaLabel,className:tf,focusOnMount:!0})})]})};DraftStageRow.displayName="DraftStageRow";var tS=t("1R3a");let StageRow=({fullName:e,label:a,index:t,draggable:l=!0,isFirst:n,isLast:o,canDelete:i,roleIcon:c,reservedTooltips:d,labels:u,onMoveUp:m,onMoveDown:p,onRename:h,onDelete:g})=>{let b=(0,s.useCallback)(()=>m?.(t),[m,t]),f=(0,s.useCallback)(()=>p?.(t),[p,t]),k=(0,s.useCallback)(()=>g(e),[g,e]),[S,_]=(0,s.useState)(!1),[v,y]=(0,s.useState)(a),C=(0,s.useRef)(!1),x=(0,s.useRef)(null),A=(0,s.useRef)(!1),j=(0,s.useCallback)(()=>{y(a),C.current=!1,_(!0)},[a]),N=(0,s.useCallback)(t=>{if(C.current||(C.current=!0,_(!1),!t))return;let r=v.trim();r&&r!==a&&h(e,r)},[v,a,e,h]),T=(0,s.useCallback)(e=>{if(!e.nativeEvent.isComposing&&229!==e.keyCode)if("Enter"===e.key){if(e.nativeEvent.isComposing||229===e.keyCode)return;e.preventDefault(),A.current=!0,N(!0)}else"Escape"===e.key&&(e.preventDefault(),A.current=!0,N(!1))},[N]),w=(0,s.useCallback)(()=>N(!0),[N]);(0,s.useEffect)(function(){!S&&A.current&&(A.current=!1,x.current?.focus())},[S]);let{windowRef:R}=(0,s.useContext)(aw._0),renderRow=(e,t=!1)=>{let s=(0,r.jsx)("div",{...e?.dragHandleProps,className:(0,V.A)(tg,{FPopxx:l,KjoBc0:!l}),children:(0,r.jsx)(H.Ah,{name:"reorder",size:"20",role:l?"img":void 0,"aria-hidden":l?"false":"true","aria-label":l?u.dragHandleAriaLabel(a):void 0})});return(0,r.jsxs)("div",{...e?.draggableProps,ref:e?.innerRef,role:"listitem",className:(0,V.A)(tp,{fOnCzW:t,[th]:S}),children:[!l&&d?(0,r.jsx)(tm.Ay,{tip:d.moveDisabledTooltip,maxWidth:"large",hideFromScreenReader:!0,children:s}):s,(0,r.jsx)("div",{className:tb,children:S?(0,r.jsx)(td.A,{value:v,onChange:y,onKeyDown:T,onBlur:w,ariaLabel:u.renameInputAriaLabel(a),className:tf,focusOnMount:!0}):(0,r.jsxs)(r.Fragment,{children:[(0,r.jsx)(aC.Nm,{ref:x,className:"dopL5v",onClick:j,children:(0,r.jsx)("span",{className:"GFg_DJ",children:a})}),c?(0,r.jsx)("span",{className:"z16UtL",children:c}):null]})}),S?null:(0,r.jsxs)("div",{className:"xH2bSn",children:[l?(0,r.jsxs)(r.Fragment,{children:[(0,r.jsx)(tm.Ay,{tip:u.moveUpTooltip,hideFromScreenReader:!0,children:(0,r.jsx)(tu.A,{icon:"arrow-up",size:"small","aria-label":u.moveUpAriaLabel(a),"aria-disabled":n,onClick:n?void 0:b})}),(0,r.jsx)(tm.Ay,{tip:u.moveDownTooltip,hideFromScreenReader:!0,children:(0,r.jsx)(tu.A,{icon:"arrow-down",size:"small","aria-label":u.moveDownAriaLabel(a),"aria-disabled":o,onClick:o?void 0:f})})]}):null,!l&&d?(0,r.jsxs)(r.Fragment,{children:[(0,r.jsx)(tm.Ay,{tip:d.moveDisabledTooltip,maxWidth:"large",children:(0,r.jsx)(tu.A,{icon:"arrow-up",size:"small","aria-label":u.moveUpAriaLabel(a),"aria-disabled":!0,"data-reserved-disabled":!0})}),(0,r.jsx)(tm.Ay,{tip:d.moveDisabledTooltip,maxWidth:"large",children:(0,r.jsx)(tu.A,{icon:"arrow-down",size:"small","aria-label":u.moveDownAriaLabel(a),"aria-disabled":!0,"data-reserved-disabled":!0})})]}):null,(0,r.jsx)(tm.Ay,{tip:u.editTooltip,hideFromScreenReader:!0,children:(0,r.jsx)(tu.A,{icon:"edit",size:"small","aria-label":u.editAriaLabel(a),onClick:j})}),d?(0,r.jsx)(tm.Ay,{tip:d.deleteDisabledTooltip,maxWidth:"large",children:(0,r.jsx)(tu.A,{icon:"trash",size:"small","aria-label":u.deleteAriaLabel(a),"aria-disabled":!0,"data-reserved-disabled":!0})}):null,!d&&i?(0,r.jsx)(tm.Ay,{tip:u.deleteTooltip,hideFromScreenReader:!0,children:(0,r.jsx)(tu.A,{icon:"trash",size:"small","aria-label":u.deleteAriaLabel(a),onClick:k})}):null]})]})};return(renderRow.displayName="renderRow",l)?(0,r.jsx)(tS.lO,{draggableId:e,index:t,children:(e,a)=>{let t=renderRow(e,a.isDragging),r=R.deref()?.document.body;return a.isDragging&&r?(0,tc.createPortal)(t,r):t}},e):renderRow()};StageRow.displayName="StageRow";let StageListEditor=({stages:e,onStagesChange:a,stageCap:t,createStage:l,protectedFullNames:n,renderRoleIcon:o,getReservedRowTooltips:i,labels:c,listDescribedBy:d,reservedTrailingActiveCount:u=0})=>{let[m,p]=(0,s.useState)(!1),[h,g]=(0,s.useState)(!1),[b,f]=(0,s.useState)(!1),{sendMessageToAnnouncerAPI:k}=(0,P.V)(),S=(0,s.useRef)(null),_=(0,s.useRef)(!1),v=e.filter(e=>e.is_active),y=Math.min(Math.max(u,0),v.length),C=v.slice(0,v.length-y),x=v.slice(v.length-y),A=null!=t&&e.length>=t;(0,s.useEffect)(function(){_.current&&(_.current=!1,S.current?.focus())},[e,m]);let j=(0,s.useCallback)(t=>{let r=e.filter(e=>!e.is_active);a([...t,...x,...r])},[e,x,a]),N=(0,s.useCallback)(()=>{f(!0)},[]),T=(0,s.useCallback)(e=>{f(!1),e.destination&&j((0,tn.NX)(C,e.source.index,e.destination.index))},[j,C]),w=(0,s.useCallback)((e,a)=>{k({message:c.moveAnnouncement(e,a+1,C.length)})},[k,c,C.length]),R=(0,s.useCallback)(e=>{j((0,tn.NX)(C,e,e-1)),w(C[e].label,e-1)},[j,C,w]),E=(0,s.useCallback)(e=>{j((0,tn.NX)(C,e,e+1)),w(C[e].label,e+1)},[j,C,w]),I=(0,s.useCallback)((t,r)=>{e.some(e=>!e.is_active&&e.label===r)||a(e.map(e=>e.full_name===t?{...e,label:r}:e))},[e,a]),O=(0,s.useCallback)(t=>{_.current=!0;let r=e.find(e=>e.full_name===t);r&&k({message:c.deleteAnnouncement(r.label)}),a(e.map(e=>e.full_name===t?{...e,is_active:!1}:e))},[e,a,k,c]),L=(0,s.useCallback)(()=>{A||m||(g(!1),p(!0))},[A,m]),M=(0,s.useCallback)(t=>{_.current=!0,p(!1);let r=l(t),s=e.find(e=>e.full_name===r.full_name);if(s?.is_active===!0){g(!0),k({message:c.duplicateNameError});return}g(!1);let n=e.filter(e=>e.full_name!==r.full_name);if(u>0){let e=n.filter(e=>e.is_active),t=n.filter(e=>!e.is_active),s=Math.max(0,e.length-u);a([...e.slice(0,s),r,...e.slice(s),...t]);return}a([...n,r])},[e,l,a,u,c,k]),D=(0,s.useCallback)(()=>{_.current=!0,g(!1),p(!1)},[]);return(0,r.jsxs)("div",{className:"Mkgfm_",children:[h?(0,r.jsx)(ts.Ay,{level:"error",type:"boxed",children:c.duplicateNameError}):null,(0,r.jsx)(tS.MR,{onDragStart:N,onDragEnd:T,children:(0,r.jsx)(tS.zv,{droppableId:"stage-list",children:e=>(0,r.jsxs)("div",{...e.droppableProps,ref:e.innerRef,className:(0,V.A)("WnFmVK",{jknLKm:b}),role:"list","aria-label":c.listAriaLabel,"aria-describedby":d,children:[C.map((e,a)=>(0,r.jsx)(StageRow,{fullName:e.full_name,label:e.label,index:a,isFirst:0===a,isLast:a===C.length-1,canDelete:v.length>1&&!n?.has(e.full_name),roleIcon:o?.(e),labels:c,onMoveUp:R,onMoveDown:E,onRename:I,onDelete:O},e.full_name)),e.placeholder,m?(0,r.jsx)(DraftStageRow,{labels:c,onCommit:M,onCancel:D}):null,x.map((e,a)=>(0,r.jsx)(StageRow,{fullName:e.full_name,label:e.label,index:C.length+a,draggable:!1,canDelete:v.length>1&&!n?.has(e.full_name),roleIcon:o?.(e),reservedTooltips:i?.(e),labels:c,onRename:I,onDelete:O},e.full_name)),(0,r.jsx)("div",{className:"JKqrz4",role:"listitem",children:A?(0,r.jsx)(tm.Ay,{tip:c.capReachedTooltip,children:(0,r.jsx)(B.A,{ref:S,"aria-disabled":!0,children:(0,r.jsxs)("span",{className:tk,children:[(0,r.jsx)(H.Ah,{name:"plus",size:"16","aria-hidden":"true"}),c.addButtonAriaLabel]})})}):(0,r.jsx)(B.A,{ref:S,onClick:L,"aria-disabled":m||void 0,children:(0,r.jsxs)("span",{className:tk,children:[(0,r.jsx)(H.Ah,{name:"plus",size:"16","aria-hidden":"true"}),c.addButtonAriaLabel]})})})]})})})]})};StageListEditor.displayName="StageListEditor";let t_=new i.Ay("slackforce"),createLeadStatus=e=>({full_name:e,label:e,is_active:!0,is_default:!1}),LeadStatusesTab=({stages:e,onStagesChange:a,stageCap:t,validationError:l=null,collidingName:o=null})=>{let i=(0,n.d4)(k.mT),c=(0,n.d4)(k.BJ),d=(0,n.d4)(Z.Ic),{lead:u,opportunity:m}=(0,a9.a)(),p=(0,tr.A)(),h=(0,tr.A)(),g=(0,tr.A)(),b=(0,tr.A)(),f=(0,tr.A)(),S=(0,tr.A)(),_=(0,tr.A)(),v=(0,tr.A)(),y=i?t_.t("This status is not visible on the Sales Tracker, but will be applied if a lead is converted to an opportunity. Great for marking leads as qualified."):"This status is not visible on the Sales Tracker, but will be applied if a lead is converted to an opportunity. Great for marking leads as qualified.",C=d?t_.t("This status is not visible on the Sales Tracker, but is applied when converting from {lead} to {opportunity}. Great for marking qualified records.",{lead:u.label,opportunity:m.label,__react:!0}):y,x=i?t_.t("Moving a lead to this status will hide the lead from the Sales Tracker. Leads will still be visible in the other lists."):"Moving a lead to this status will hide the lead from the Sales Tracker. Leads will still be visible in the other lists.",A=d?t_.t("Moving a record to this status hides it from the Sales Tracker. {leads} in this status are still visible in other lists.",{leads:u.labelPlural,__react:!0}):x,j=i?t_.t("Choose which status marks a lead as converted."):"Choose which status marks a lead as converted.",N=d?t_.t("Choose which status marks a record as converted."):j,T=i?t_.t("At least one status is required."):"At least one status is required.",w=i?t_.t("Two statuses can’t have the same name. Rename one to continue."):"Two statuses can’t have the same name. Rename one to continue.",R=i?t_.t("Too many statuses. Remove one to continue."):"Too many statuses. Remove one to continue.",E=i?t_.t("Add three or more statuses to continue."):"Add three or more statuses to continue.",I=o??"",O=i?t_.t("“{name}” is already an opportunity stage. To continue, choose another name for this lead status.",{name:I}):`“${I}” is already an opportunity stage. To continue, choose another name for this lead status.`,L=d?t_.t("“{name}” is already a stage on the {opportunities} tab. To continue, choose another name for this status.",{name:I,opportunities:m.labelPlural,__react:!0}):O,M=c?t_.t("Status names must be {max} characters or fewer.",{max:255}):"Status names must be 255 characters or fewer.",D=i?t_.t("Converted status"):"",P=i?t_.t("Unqualified status"):"",B=i?t_.t("To move this status, mark a different status as Converted"):"To move this status, mark a different status as Converted",F=i?t_.t("To delete this status, mark a different status as Converted"):"To delete this status, mark a different status as Converted",U=i?t_.t("To move this status, mark a different status as Unqualified"):"To move this status, mark a different status as Unqualified",z=i?t_.t("To delete this status, mark a different status as Unqualified"):"To delete this status, mark a different status as Unqualified",K=(0,s.useMemo)(()=>e.filter(e=>e.is_active),[e]),V=(0,s.useMemo)(()=>K.map(e=>({value:e.full_name,label:e.label})),[K]),$=(0,s.useMemo)(()=>V.map(e=>`${e.value}:${e.label}`).join("|"),[V]),W=(0,s.useMemo)(()=>(0,tn.VH)(e),[e]),q=(0,s.useMemo)(()=>W?{value:W.full_name,label:W.label}:null,[W]),G=(0,s.useMemo)(()=>[{id:g,message:C}],[g,C]),Y=(0,s.useMemo)(()=>[{id:v,message:A}],[v,A]),X=K.length>0?K[K.length-1]:void 0,Q=(0,s.useMemo)(()=>X?{value:X.full_name,label:X.label}:null,[X]),J=(0,s.useMemo)(()=>{let e=new Set;return W&&e.add(W.full_name),X&&e.add(X.full_name),e.size>0?e:void 0},[W,X]),ee=(0,s.useCallback)(e=>W&&e.full_name===W.full_name?(0,r.jsx)(H.Ah,{name:"sf-opportunity",size:"16",role:"img","aria-hidden":"false","aria-label":D}):X&&e.full_name===X.full_name?(0,r.jsx)(H.Ah,{name:"archive",size:"16",role:"img","aria-hidden":"false","aria-label":P}):null,[W,X,D,P]),ea=(0,s.useCallback)(e=>W&&e.full_name===W.full_name?{moveDisabledTooltip:B,deleteDisabledTooltip:F}:X&&e.full_name===X.full_name?{moveDisabledTooltip:U,deleteDisabledTooltip:z}:void 0,[W,X,B,F,U,z]),et=(0,s.useCallback)(t=>{t&&a((0,tn.te)((0,tn.Vx)(e,t.value,W?.full_name),t.value,1))},[e,a,W]),er=(0,s.useCallback)(t=>{if(t){if(W?.full_name===t.value&&X){let r=(0,tn.Vx)(e,X.full_name,W.full_name),s=(0,tn.te)(r,X.full_name,1);a((0,tn.te)(s,t.value,0));return}a((0,tn.te)(e,t.value,0))}},[e,a,W,X]),es=(0,s.useMemo)(()=>"converted_count"===l?[{id:b,message:N}]:void 0,[l,b,N]),el=l?({empty:T,duplicate_name:w,exceeds_stage_cap:R,below_minimum:E,name_collision:L,name_too_long:M})[l]??null:null,en=i?t_.t("Lead statuses"):"Lead statuses",eo=d?t_.t("{object} statuses",{object:u.label,__react:!0}):en,ei=(0,s.useMemo)(()=>({listAriaLabel:eo,addInputAriaLabel:i?t_.t("New status name"):"New status name",addPlaceholder:i?t_.t("Add a status"):"Add a status",addButtonAriaLabel:i?t_.t("Add Status"):"Add Status",capReachedTooltip:i?t_.t("You’ve reached the maximum number of statuses"):"You’ve reached the maximum number of statuses",dragHandleAriaLabel:e=>i?t_.t("Reorder {label}",{label:e}):`Reorder ${e}`,moveUpAriaLabel:e=>i?t_.t("Move {label} up",{label:e}):`Move ${e} up`,moveUpTooltip:i?t_.t("Move up"):"Move up",moveDownAriaLabel:e=>i?t_.t("Move {label} down",{label:e}):`Move ${e} down`,moveDownTooltip:i?t_.t("Move down"):"Move down",editAriaLabel:e=>i?t_.t("Edit {label}",{label:e}):`Edit ${e}`,editTooltip:i?t_.t("Edit"):"Edit",renameInputAriaLabel:e=>i?t_.t("Rename {label}",{label:e}):`Rename ${e}`,deleteAriaLabel:e=>i?t_.t("Delete {label}",{label:e}):`Delete ${e}`,deleteTooltip:i?t_.t("Delete"):"Delete",duplicateNameError:i?t_.t("A status with this name already exists."):"A status with this name already exists.",moveAnnouncement:(e,a,t)=>i?t_.t("Moved {label} to position {position} of {total}",{label:e,position:a,total:t}):"",deleteAnnouncement:e=>i?t_.t("Deleted {label}",{label:e}):""}),[i,eo]);return(0,r.jsxs)("div",{className:ti.tab,children:[el?(0,r.jsx)("div",{className:ti.listError,children:(0,r.jsx)(ts.Ay,{id:f,level:"error",type:"boxed",children:el})}):null,(0,r.jsx)(StageListEditor,{stages:e,onStagesChange:a,stageCap:t,createStage:createLeadStatus,protectedFullNames:J,renderRoleIcon:ee,getReservedRowTooltips:ea,labels:ei,listDescribedBy:el?f:void 0,reservedTrailingActiveCount:2}),(0,r.jsxs)("div",{className:ti.fields,children:[(0,r.jsxs)("div",{className:ti.field,children:[(0,r.jsx)(StageFieldLabel,{iconName:"sf-opportunity",text:i?t_.t("Converted status"):"Converted status",id:p}),(0,r.jsx)(tl.Ay,{ariaLabelledBy:p,selectId:h,options:V,selectedOption:q,onSelectionChange:et,hints:G,errors:es,isInvalid:void 0!==es,width:"100%",isRequired:!0},$)]}),(0,r.jsxs)("div",{className:ti.field,children:[(0,r.jsx)(StageFieldLabel,{iconName:"archive",text:i?t_.t("Unqualified status"):"Unqualified status",id:S}),(0,r.jsx)(tl.Ay,{ariaLabelledBy:S,selectId:_,options:V,selectedOption:Q,onSelectionChange:er,hints:Y,width:"100%",isRequired:!0},$)]})]})]})};LeadStatusesTab.displayName="LeadStatusesTab";let tv=new i.Ay("slackforce"),createOpportunityStage=e=>({full_name:e,label:e,is_active:!0,is_default:!1}),OpportunityStagesTab=({stages:e,onStagesChange:a,stageCap:t,validationError:l=null,collidingName:o=null,hasRenamedStage:i=!1})=>{let d=(0,n.d4)(k.mT),u=(0,n.d4)(k.BJ),m=(0,n.d4)(Z.Ic),{lead:p,opportunity:h}=(0,a9.a)(),g=(0,tr.A)(),b=(0,tr.A)(),f=(0,tr.A)(),S=(0,tr.A)(),_=(0,tr.A)(),v=(0,tr.A)(),y=(0,tr.A)(),C=(0,tr.A)(),x=(0,tr.A)(),A=d?tv.t("Moving an opportunity to this stage will mark the deal as won for reporting purposes."):"Moving an opportunity to this stage will mark the deal as won for reporting purposes.",j=m?tv.t("Moving a record to this stage marks it as won for reporting."):A,N=d?tv.t("Moving an opportunity to this stage will hide the record from the Sales Tracker. The opportunity will still be visible in other lists."):"Moving an opportunity to this stage will hide the record from the Sales Tracker. The opportunity will still be visible in other lists.",T=m?tv.t("Moving a record to this stage hides it from the Sales Tracker. {opportunities} in this stage are still visible in other lists.",{opportunities:h.labelPlural,__react:!0}):N,w=d?tv.t("Choose which stage counts as won."):"Choose which stage counts as won.",R=d?tv.t("Choose which stage counts as closed and lost."):"Choose which stage counts as closed and lost.",E=d?tv.t("At least one stage is required."):"At least one stage is required.",I=d?tv.t("Two stages can’t have the same name. Rename one to continue."):"Two stages can’t have the same name. Rename one to continue.",O=d?tv.t("Too many stages. Remove one to continue."):"Too many stages. Remove one to continue.",L=d?tv.t("Add three or more stages to continue."):"Add three or more stages to continue.",M=u?tv.t("Couldn’t swap multiple stage names at once. Try again by renaming only one stage at a time."):"Couldn’t swap multiple stage names at once. Try again by renaming only one stage at a time.",D=u?tv.t("Changing only a name’s capitalization isn’t supported. Use a different name."):"Changing only a name’s capitalization isn’t supported. Use a different name.",P=u?tv.t("Stage names must be {max} characters or fewer.",{max:255}):"Stage names must be 255 characters or fewer.",B=o??"",F=d?tv.t("“{name}” is already a lead status. To continue, choose another name for this opportunity stage.",{name:B}):`“${B}” is already a lead status. To continue, choose another name for this opportunity stage.`,U=m?tv.t("“{name}” is already a status on the {leads} tab. To continue, choose another name for this stage.",{name:B,leads:p.labelPlural,__react:!0}):F,z=d?tv.t("Renaming an opportunity stage will create a new stage with that name. Records with the old stage name will need to be moved to the new stage, and the old stage will be visible at the end of the Sales Tracker."):"Renaming an opportunity stage will create a new stage with that name. Records with the old stage name will need to be moved to the new stage, and the old stage will be visible at the end of the Sales Tracker.",K=m?tv.t("Renaming a stage creates a new stage with that name. Records with the old stage name will need to be moved to the new stage, and the old stage will be visible at the end of the Sales Tracker."):z,V=u?tv.t("Renaming an opportunity stage can take a moment if you have lots of records in that stage. You’ll be notified when it’s done."):"Renaming an opportunity stage can take a moment if you have lots of records in that stage. You’ll be notified when it’s done.",$=m?tv.t("Renaming a stage can take a moment if you have lots of records in that stage. You’ll be notified when it’s done."):V,W=d?tv.t("Won stage"):"",q=d?tv.t("Closed stage"):"",G=d?tv.t("To move this stage, mark a different stage as Won"):"To move this stage, mark a different stage as Won",Y=d?tv.t("To delete this stage, mark a different stage as Won"):"To delete this stage, mark a different stage as Won",X=d?tv.t("To move this stage, mark a different stage as Closed"):"To move this stage, mark a different stage as Closed",Q=d?tv.t("To delete this stage, mark a different stage as Closed"):"To delete this stage, mark a different stage as Closed",J=(0,s.useMemo)(()=>e.filter(e=>e.is_active),[e]),ee=(0,s.useMemo)(()=>J.map(e=>({value:e.full_name,label:e.label})),[J]),ea=(0,s.useMemo)(()=>ee.map(e=>`${e.value}:${e.label}`).join("|"),[ee]),et=J.find(tn.Lk),er=J.find(tn.p5),es=(0,s.useMemo)(()=>et?{value:et.full_name,label:et.label}:null,[et]),el=(0,s.useMemo)(()=>er?{value:er.full_name,label:er.label}:null,[er]),en=(0,s.useMemo)(()=>[{id:f,message:j}],[f,j]),eo=(0,s.useMemo)(()=>[{id:y,message:T}],[y,T]),ei=(0,s.useMemo)(()=>{let e=new Set;return et&&e.add(et.full_name),er&&e.add(er.full_name),e.size>0?e:void 0},[et,er]),ec=(0,s.useCallback)(e=>et&&e.full_name===et.full_name?(0,r.jsx)(H.Ah,{name:"emoji-celebration",size:"16",role:"img","aria-hidden":"false","aria-label":W}):er&&e.full_name===er.full_name?(0,r.jsx)(H.Ah,{name:"archive",size:"16",role:"img","aria-hidden":"false","aria-label":q}):null,[et,er,W,q]),ed=(0,s.useCallback)(e=>et&&e.full_name===et.full_name?{moveDisabledTooltip:G,deleteDisabledTooltip:Y}:er&&e.full_name===er.full_name?{moveDisabledTooltip:X,deleteDisabledTooltip:Q}:void 0,[et,er,G,Y,X,Q]),eu=(0,s.useCallback)(t=>{if(t){if(er?.full_name===t.value&&et){let r=(0,tn.VY)((0,tn.Ld)(e,t.value),et.full_name),s=(0,tn.te)(r,t.value,1);a((0,tn.te)(s,et.full_name,0));return}a((0,tn.te)((0,tn.Ld)(e,t.value),t.value,1))}},[e,a,et,er]),em=(0,s.useCallback)(t=>{if(t){if(et?.full_name===t.value&&er){let r=(0,tn.Ld)((0,tn.VY)(e,t.value),er.full_name),s=(0,tn.te)(r,t.value,0);a((0,tn.te)(s,er.full_name,1));return}a((0,tn.te)((0,tn.VY)(e,t.value),t.value,0))}},[e,a,et,er]),ep=(0,s.useMemo)(()=>"won_count"===l?[{id:S,message:w}]:void 0,[l,S,w]),eh=(0,s.useMemo)(()=>"closed_count"===l?[{id:C,message:R}]:void 0,[l,C,R]),eg=l?({empty:E,duplicate_name:I,exceeds_stage_cap:O,below_minimum:L,name_collision:U,rename_chain:M,case_only_rename:D,name_too_long:P})[l]??null:null,eb=i&&null===l&&!u,ef=i&&null===l&&u,ek=d?tv.t("Opportunity stages"):"Opportunity stages",eS=m?tv.t("{object} stages",{object:h.label,__react:!0}):ek,e_=(0,s.useMemo)(()=>({listAriaLabel:eS,addInputAriaLabel:d?tv.t("New stage name"):"New stage name",addPlaceholder:d?tv.t("Add a stage"):"Add a stage",addButtonAriaLabel:d?tv.t("Add Stage"):"Add Stage",capReachedTooltip:d?tv.t("You’ve reached the maximum number of stages"):"You’ve reached the maximum number of stages",dragHandleAriaLabel:e=>d?tv.t("Reorder {label}",{label:e}):`Reorder ${e}`,moveUpAriaLabel:e=>d?tv.t("Move {label} up",{label:e}):`Move ${e} up`,moveUpTooltip:d?tv.t("Move up"):"Move up",moveDownAriaLabel:e=>d?tv.t("Move {label} down",{label:e}):`Move ${e} down`,moveDownTooltip:d?tv.t("Move down"):"Move down",editAriaLabel:e=>d?tv.t("Edit {label}",{label:e}):`Edit ${e}`,editTooltip:d?tv.t("Edit"):"Edit",renameInputAriaLabel:e=>d?tv.t("Rename {label}",{label:e}):`Rename ${e}`,deleteAriaLabel:e=>d?tv.t("Delete {label}",{label:e}):`Delete ${e}`,deleteTooltip:d?tv.t("Delete"):"Delete",duplicateNameError:d?tv.t("A stage with this name already exists."):"A stage with this name already exists.",moveAnnouncement:(e,a,t)=>d?tv.t("Moved {label} to position {position} of {total}",{label:e,position:a,total:t}):"",deleteAnnouncement:e=>d?tv.t("Deleted {label}",{label:e}):""}),[d,eS]);return(0,r.jsxs)("div",{className:ti.tab,children:[eg?(0,r.jsx)("div",{className:ti.listBanner,children:(0,r.jsx)(ts.Ay,{id:x,level:"error",type:"boxed",children:eg})}):null,eb?(0,r.jsx)(c.z,{children:(0,r.jsx)("div",{className:ti.listBanner,children:(0,r.jsx)(ts.Ay,{level:"warning",type:"boxed",children:K})})}):null,ef?(0,r.jsx)(c.z,{children:(0,r.jsx)("div",{className:ti.listBanner,children:(0,r.jsx)(ts.Ay,{level:"info",type:"boxed",children:$})})}):null,(0,r.jsx)(StageListEditor,{stages:e,onStagesChange:a,stageCap:t,createStage:createOpportunityStage,protectedFullNames:ei,renderRoleIcon:ec,getReservedRowTooltips:ed,labels:e_,listDescribedBy:eg?x:void 0,reservedTrailingActiveCount:2}),(0,r.jsxs)("div",{className:ti.fields,children:[(0,r.jsxs)("div",{className:ti.field,children:[(0,r.jsx)(StageFieldLabel,{iconName:"emoji-celebration",text:d?tv.t("Won stage"):"Won stage",id:g}),(0,r.jsx)(tl.Ay,{ariaLabelledBy:g,selectId:b,options:ee,selectedOption:es,onSelectionChange:eu,hints:en,errors:ep,isInvalid:void 0!==ep,width:"100%",isRequired:!0},ea)]}),(0,r.jsxs)("div",{className:ti.field,children:[(0,r.jsx)(StageFieldLabel,{iconName:"archive",text:d?tv.t("Closed stage"):"Closed stage",id:_}),(0,r.jsx)(tl.Ay,{ariaLabelledBy:_,selectId:v,options:ee,selectedOption:el,onSelectionChange:em,hints:eo,errors:eh,isInvalid:void 0!==eh,width:"100%",isRequired:!0},ea)]})]})]})};OpportunityStagesTab.displayName="OpportunityStagesTab";var ty=t("B/45"),tC=t("7jQB"),tx=t("CwcT"),tA=t("VVo6"),tj=t("8b/I");let tN=new i.Ay("slackforce"),tT="edit-sales-tracker-save-blocked",tw=new Set([tx.hf.LeadStatusesUpdateRejected,tx.hf.OpportunityStagesUpdateRejected,tx.hf.StageSettingsUpdateRejected]),tR={Lead:"lead",Opportunity:"opportunity"},tE={elementName:"stage_management_tab",elementValue:tR.Lead,onClick:{action:36,enableClogAction:!0}},tI={elementName:"stage_management_tab",elementValue:tR.Opportunity,onClick:{action:36,enableClogAction:!0}},EditSalesTrackerModalContents=({initialTab:e})=>{let a=(0,l.wA)(),{showSpeedBump:t,enableSpeedBump:o,closeModal:i}=(0,a7.k)(),c=(0,n.d4)(k.mT),d=(0,n.d4)(k.BJ),{leadStatuses:m,opportunityStages:p,stageCap:h,loading:g,hasLoaded:b,error:f}=(0,ta.$)(),S=(0,X.U)(),_=(0,n.d4)(Z.Ic),v=(0,Q.s)(S??void 0,et.Dj.Lead)?.labelPlural,y=(0,Q.s)(S??void 0,et.Dj.Opportunity)?.labelPlural,{lead:C,opportunity:A}=(0,a9.a)(),j=(0,tt.c)({salesforceOrgId:S??""}),{sendMessageToAnnouncerAPI:N}=(0,P.V)(),[T,w]=(0,s.useState)(e),R=(0,s.useMemo)(()=>({elementName:"cancel",elementValue:T,onClick:{action:36,enableClogAction:!0}}),[T]),E=(0,s.useMemo)(()=>({elementName:"save_stages",elementValue:T,onClick:{action:36,enableClogAction:!0}}),[T]),I=(0,s.useMemo)(()=>({continueButton:{elementName:"discard_changes",elementValue:T,onClick:{action:36,enableClogAction:!0}},cancelButton:{elementName:"keep_editing",elementValue:T,onClick:{action:36,enableClogAction:!0}}}),[T]),O=(0,s.useMemo)(()=>({continueButton:{elementName:"confirm_save",elementValue:T,onClick:{action:36,enableClogAction:!0}},cancelButton:{elementName:"cancel_save",elementValue:T,onClick:{action:36,enableClogAction:!0}}}),[T]),[L,M]=(0,s.useState)(!1),[D,B]=(0,s.useState)(!1),[H,F]=(0,s.useState)(null),[U,z]=(0,s.useState)(m),[K,V]=(0,s.useState)(p),[$,W]=(0,s.useState)(m),[q,G]=(0,s.useState)(p);$!==m&&(W(m),z((0,tn.sP)((0,tn.$Y)(m)))),q!==p&&(G(p),V((0,tn.L0)(p)));let Y=(0,s.useMemo)(()=>(0,ty.hv)(U,h,m.length),[U,h,m]),J=(0,s.useMemo)(()=>(0,ty.$A)(K,h,p.length)??((0,ty.cM)(K,p)?"case_only_rename":null)??(d&&(0,ty.i5)(K,p)?"rename_chain":null),[K,h,p,d]),ee=(0,s.useMemo)(()=>(0,ty.Ui)(U,K,m,p),[U,K,m,p]),ea=null===Y&&null===J&&null===ee,er=(0,s.useMemo)(()=>{let e=new Map(p.map(e=>[e.full_name,e.label]));return K.some(a=>{let t=e.get(a.full_name);return a.is_active&&void 0!==t&&t!==a.label})},[K,p]),es=(0,s.useMemo)(()=>new Set(m.map(e=>e.full_name)),[m]),el=(0,s.useMemo)(()=>new Set(p.map(e=>e.full_name)),[p]);null!==ee&&H?.name!==ee&&F({tab:T,name:ee}),null===ee&&null!==H&&F(null);let en=H?.tab??null,eo=null!==ee&&c?tN.t("“{name}” is used by both a lead status and an opportunity stage. Rename one to save.",{name:ee}):"",ei=null!==ee&&_?tN.t("“{name}” is used on both the {leads} and {opportunities} tabs. Rename one to save.",{name:ee,leads:C.labelPlural,opportunities:A.labelPlural,__react:!0}):eo;(0,s.useEffect)(function(){""!==ei&&N({message:ei,assertive:!0})},[ei,N]);let ec=Y??(null!==ee&&en===tR.Lead?"name_collision":null),ed=J??(null!==ee&&en===tR.Opportunity?"name_collision":null),eu=c?tN.t("Leads"):"Leads",em=c?tN.t("Opportunities"):"Opportunities",ep=v??eu,eh=y??em,eg=void 0!==v||void 0!==y,eb=_?tN.t("Statuses on the {leads} tab and stages on the {opportunities} tab can’t share a name. Rename one to save.",{leads:C.labelPlural,opportunities:A.labelPlural,__react:!0}):null,ef=(0,s.useMemo)(()=>ea?null:null===Y&&null===J&&null!==ee?null!==eb?eb:c?tN.t("A lead status and an opportunity stage can’t share a name. Rename one to save."):"A lead status and an opportunity stage can’t share a name. Rename one to save.":_&&eg?null!==Y&&null!==J?tN.t("Fix the errors on the {leads} and {opportunities} tabs to save.",{leads:ep,opportunities:eh,__react:!0}):tN.t("Fix the errors on the {tab} tab to save.",{tab:null!==J?eh:ep,__react:!0}):null!==Y&&null!==J?c?tN.t("Fix the errors on the Leads and Opportunities tabs to save."):"Fix the errors on the Leads and Opportunities tabs to save.":null!==J?c?tN.t("Fix the errors on the Opportunities tab to save."):"Fix the errors on the Opportunities tab to save.":c?tN.t("Fix the errors on the Leads tab to save."):"Fix the errors on the Leads tab to save.",[ea,Y,J,ee,eb,c,_,eg,ep,eh]),ek=(0,s.useMemo)(()=>(0,tn.h5)(m,U)||(0,tn.h5)(p,K),[m,U,p,K]),eS=(0,s.useMemo)(()=>(0,tn.cp)(m,U,p,K),[m,U,p,K]);(0,s.useEffect)(function(){o(eS)},[eS,o]);let e_=(0,s.useCallback)(async()=>{if(!ea||!S||L)return!1;M(!0);let e=await j({leadStatuses:(0,tn.hF)((0,tn.X6)(U,es)).map(tn.Qj),opportunityStages:(0,tn.L0)((0,tn.X6)(K,el)).map(tn.Pg)});return e.ok?(a((0,tj.u)({salesforceOrgId:S,force:!0})),a((0,tA.x)({salesforceOrgId:S})),a(e.recordMigrationStartFailed?(0,tC.Yu)():(0,tC.PR)()),a((0,a6.O)()),!0):(d&&void 0!==e.error&&tw.has(e.error)?(a((0,tj.u)({salesforceOrgId:S,force:!0})),a((0,tA.x)({salesforceOrgId:S})),a((0,tC.kH)()),a((0,a6.O)())):(M(!1),a((0,tC.SL)())),!1)},[ea,S,L,j,U,K,es,el,d,a]),ev=c?tN.t("Cancel"):"Cancel",ey=c?tN.t("Save"):"Save",eC=c?tN.t("Saving changes"):"Saving changes",ex=(0,s.useCallback)(()=>{if(ea&&!L){if(ek){B(!0),t(!0);return}e_()}},[ea,L,ek,t,e_]),eA=(0,s.useCallback)(async()=>{await e_()||(B(!1),t(!1))},[e_,t]),ej=(0,s.useCallback)(()=>{i()},[i]),eN=(0,s.useCallback)(()=>{t(!1)},[t]),eT=(0,s.useCallback)(()=>{B(!1),t(!1)},[t]),ew=(0,s.useCallback)(()=>{i({force:!0})},[i]),eR=(0,s.useCallback)(()=>D?(0,r.jsx)(EditSalesTrackerSaveSpeedBump,{isSubmitting:L,onCancel:eT,onSubmit:eA,autoClogProps:O}):(0,r.jsx)(a3.ty,{onCancel:eN,onContinue:ew,autoClogProps:I}),[D,L,eA,eT,eN,ew,I,O]),eE=c?tN.t("Changes apply to everyone on your team and update the available statuses on all lead and opportunity records."):"Changes apply to everyone on your team and update the available statuses on all lead and opportunity records.",eI=_?tN.t("Changes apply to everyone on your team and update the available statuses and stages on all {leads} and {opportunities}.",{leads:C.labelPlural,opportunities:A.labelPlural,__react:!0}):eE,eO=(0,s.useMemo)(()=>(0,r.jsx)("span",{id:"edit-sales-tracker-modal-subtitle",children:eI}),[eI]),eL=(0,s.useMemo)(()=>[{id:tR.Lead,title:ep,autoClogProps:tE,content:(0,r.jsx)(LeadStatusesTab,{stages:U,onStagesChange:z,stageCap:h,validationError:ec,collidingName:ee})},{id:tR.Opportunity,title:eh,autoClogProps:tI,content:(0,r.jsx)(OpportunityStagesTab,{stages:K,onStagesChange:V,stageCap:h,validationError:ed,collidingName:ee,hasRenamedStage:er})}],[ep,eh,U,K,h,ec,ed,ee,er]),renderContent=()=>g||!b?(0,r.jsx)(a3.qf,{children:(0,r.jsx)(u.A,{size:"medium"})}):f?(0,r.jsx)(a3.qf,{children:c?tN.t("Something went wrong loading your stages. Please try again."):"Something went wrong loading your stages. Please try again."}):(0,r.jsx)(a3.qf,{children:(0,r.jsx)(a5.A,{ariaLabel:c?tN.t("Sales Tracker stage settings"):"",tabs:eL,currentTabId:T,onTabChange:w})});return renderContent.displayName="renderContent",(0,r.jsxs)(av.A,{clogImpression:!0,enableClogImpressionOffScreen:!0,eventId:1824,uiComponentName:x.I9,action:1,elementName:"stage_management_modal",elementValue:e,children:[(0,r.jsx)(a3.rQ,{children:(0,r.jsx)(a3.Rc,{id:"edit-sales-tracker-modal-title",title:c?tN.t("Customize Sales Tracker",{fallbackHash:"aa4b2338fc3642822e263c824e2868dc0597cff2"}):(0,r.jsx)(r.Fragment,{children:"Customize Sales Tracker"}),subtitle:eO})}),(0,r.jsx)(a3.$m,{children:renderContent()}),(0,r.jsx)(a3.jl,{renderSpeedBump:eR,children:(0,r.jsxs)(a3.ox,{children:[(0,r.jsx)(aC.Ay,{type:"outline",onClick:ej,autoClogProps:R,children:ev}),null!==ef?(0,r.jsx)("span",{id:tT,className:"KAnlUv",children:ef}):null,(0,r.jsx)(aC.lV,{type:"primary",onClick:ex,loading:L,disabled:!ea,"aria-describedby":ea?void 0:tT,ariaLoadingMessage:eC,autoClogProps:E,children:ey})]})})]})};EditSalesTrackerModalContents.displayName="EditSalesTrackerModalContents";let EditSalesTrackerModal=({initialTab:e=tR.Lead})=>{let a=(0,l.wA)(),t=(0,s.useCallback)(()=>{a((0,a6.O)())},[a]);return(0,r.jsx)(a3.dW,{centered:!0,closeModal:t,labelledby:"edit-sales-tracker-modal-title",describedby:"edit-sales-tracker-modal-subtitle",children:(0,r.jsx)(EditSalesTrackerModalContents,{initialTab:e})})};EditSalesTrackerModal.displayName="EditSalesTrackerModal";var tO=t("7n0+"),tL=t("oyXu"),tM=t("si3K");let transformRecords=e=>e.map(e=>({...e,id:String(e.id??""),pipeline_stage:e.type===et.Dj.Lead?String(e.status??""):e.type===et.Dj.Opportunity?String(e.stage_name??""):""}));var tD=t("UqO+"),tP=t("+4Wr");let convertColumn=e=>({key:e.key,name:e.name,isPrimaryColumn:e.is_primary_column,type:e.type,options:e.options?{choices:e.options.choices}:void 0,id:e.key}),extractOrderedStageChoices=(e,a)=>{let t=e?.find(e=>e.key===a);return t?.options?.choices?t.options.choices.map(e=>({value:String(e.value),label:e.label})):[]},tB=["company","account","name","last_activity_date","amount"],tH=".p-board_card",tF=".p-list_primary_column_actions",tU=".p-board_lane_header__title",tz=(0,w.A)({label:"use-first-board-card-ref"}),tK=".p-board_view__column";function useLaneImpressionTracking({clogger:e,boardContainerRef:a,orderedGroups:t,records:r,leadStageValues:l,opportunityStageValues:n,hasInitiallyLoaded:o}){let i=(0,s.useRef)(new Set),c=(0,s.useRef)(null);(0,s.useEffect)(function(){if(i.current=new Set,!o||!a.current||"u"<typeof IntersectionObserver)return;let s=a.current;for(let a of(c.current=new IntersectionObserver(a=>{let o=Array.from(s.querySelectorAll(tK));for(let s of a){if(!s.isIntersecting)continue;let a=o.indexOf(s.target);if(-1===a||i.current.has(a))continue;let c=t[a];if(!c)continue;i.current.add(a);let d=String(c.value),u=r.filter(e=>String(e.pipeline_stage??"")===d),m="Mixed";l.has(d)?m=et.Dj.Lead:n.has(d)&&(m=et.Dj.Opportunity),(0,x.CE)(e,{statusLabel:c.label,recordCount:u.length,recordType:m})}},{root:s,threshold:.1}),s.querySelectorAll(tK)))c.current.observe(a);return()=>{c.current?.disconnect(),c.current=null}},[o,a,t,r,l,n,e])}var tV=t("mLz0"),t$=t("trXi");let tW={searchQuery:"",sorts:[],filters:[],showDeletedStages:!0};var tq=t("rv7J"),tG=t("vHZK");t("4SMJ");let tY=new i.Ay("slackforce"),NotQualifiedDropTarget=({isDragging:e,isCollapsing:a,draggedRecordType:t,terminalStageLabel:s,droppableProvided:l,droppableSnapshot:o,droppedRecordId:i,renderDroppedCard:c})=>{let d=(0,n.d4)(k.vW),u=t===et.Dj.Lead,m=void 0!==s?s:u?d?tY.t("Unqualified"):"Unqualified":d?tY.t("Closed lost"):"Closed lost",p=null!==i;return(0,r.jsxs)("div",{...l.droppableProps,ref:l.innerRef,style:{"--collapse-duration":"500ms"},className:(0,V.A)("qkDS8S",{n28hNC:(o.isDraggingOver||p)&&!a,BmF0G_:a,WAbtnf:!e}),children:[(0,r.jsxs)("div",{className:"nmqT7r",children:[(0,r.jsx)("span",{id:"not-qualified-drop-target-label",className:"k2xScr",children:m}),(0,r.jsx)("span",{className:"gvZdPp","aria-hidden":"true",children:(0,r.jsx)(H.Ah,{name:"archive",size:"16"})})]}),(0,r.jsx)("div",{className:"Llw1BW",children:p?c?.():l.placeholder})]})};NotQualifiedDropTarget.displayName="NotQualifiedDropTarget";let tX=new i.Ay("slackforce"),getMoveBlockedCopy=({experimentSlackCrmRenameObjectsGroupOn:e,experimentSalesTrackerKanbanGroupOn:a,leadObjectLabels:t,opportunityObjectLabels:s})=>e&&t&&s?{title:tX.t("{opportunities} can’t move to {lead} stages",{opportunities:s.labelPlural,lead:t.label}),body:tX.rt("{opportunities} can’t be reverted to {leads} once they’re created. {opportunities} that are no longer active can be moved to the <strong>Closed lost</strong> stage.",{opportunities:s.labelPlural,leads:t.labelPlural})}:a?{title:tX.t("Opportunities can’t move to lead stages"),body:tX.rt("Once an opportunity has been created, it can’t be reverted to a lead. Opportunities that are no longer active can be moved to the <strong>Closed lost</strong> stage.")}:{title:"Opportunities can’t move to lead stages",body:(0,r.jsxs)(r.Fragment,{children:["Once an opportunity has been created, it can’t be reverted to a lead. Opportunities that are no longer active can be moved to the ",(0,r.jsx)("strong",{children:"Closed lost"})," stage."]})};getMoveBlockedCopy.displayName="getMoveBlockedCopy";let OpportunityMoveBlockedModal=()=>{let e=(0,l.wA)(),a=(0,n.d4)(k.vW),t=(0,n.d4)(Z.Ic),o=(0,X.U)()||"",i=(0,Q.s)(o,et.Dj.Lead),c=(0,Q.s)(o,et.Dj.Opportunity),d=(0,s.useCallback)(()=>{e((0,a6.O)())},[e]),{title:u,body:m}=getMoveBlockedCopy({experimentSlackCrmRenameObjectsGroupOn:t,experimentSalesTrackerKanbanGroupOn:a,leadObjectLabels:i,opportunityObjectLabels:c});return(0,r.jsxs)(a3.dW,{centered:!0,closeModal:d,role:"alertdialog",contentLabel:u,children:[(0,r.jsx)(a3.rQ,{children:(0,r.jsx)(a3.Rc,{title:u})}),(0,r.jsx)(a3.$m,{children:(0,r.jsx)(a3.qf,{children:m})}),(0,r.jsx)(a3.jl,{children:(0,r.jsx)(a3.ox,{children:(0,r.jsx)(aC.Ay,{type:"primary",onClick:d,children:a?tX.t("OK"):"OK"})})})]})};OpportunityMoveBlockedModal.displayName="OpportunityMoveBlockedModal";var tZ=t("XCBq");let tQ=new i.Ay("slackforce"),SalesTrackerCardHoverActions=({recordId:e,recordType:a,recordName:t,salesforceOrgId:o,forceVisible:i,controlledSlackbotMenuIsOpen:c,renderMenuForItem:d})=>{let u=(0,l.wA)(),m=(0,U.A)(),[p,h]=(0,s.useState)(0),g=p>0,b=(0,s.useRef)(c);(0,s.useEffect)(function(){b.current&&!c&&h(0),b.current=c},[c]);let f=(0,n.d4)(k.WS),_=(0,n.d4)(aD.o),v=(0,n.d4)(S.wA),y=(0,n.d4)(a$.H7),C=(0,l.Pj)(),A=a===et.Dj.Lead,j=(0,s.useMemo)(()=>y&&o&&e?(0,aH._)({team:y,orgId:o,recordId:e}):null,[y,o,e]),N=(0,s.useCallback)(t=>{let r=(0,aF.j)(o,e);u((0,az.k)({entryPoint:aK.XM.SalesTrackerCardHoverActions,canOpenNewView:!0,...t?{delta:t}:{},recordId:r,objectApiName:a,xArgs:{ai_context_type:"slackbot_embed"}}))},[u,e,a,o]),T=(0,s.useCallback)(()=>{(0,x.uL)(m,{skill:"research",recordId:(0,aF.j)(o,e)});let r=((0,tZ.Nl)(C.getState(),o,a,!1)?.label||a).toLowerCase();N(buildLinkedPromptDelta(f?tQ.t("Research {name} {recordType} using the {skillName}.",{name:"​",recordType:r,skillName:D.Im}):`Research ​ ${r} using the ${D.Im}.`,t,j)),v||u(aV())},[m,o,e,u,v,t,a,C,j,f,N]),w=(0,s.useCallback)(()=>{(0,x.uL)(m,{skill:"meeting_prep",recordId:(0,aF.j)(o,e)}),N(buildLinkedPromptDelta(f?tQ.t("Help me prepare for a meeting with {name} using the {skillName}",{name:"​",skillName:D.ay}):`Help me prepare for a meeting with ​ using the ${D.ay}`,t,j))},[m,o,e,t,j,f,N]),R=(0,s.useCallback)(()=>{(0,x.uL)(m,{skill:"update_record",recordId:(0,aF.j)(o,e)}),N(buildLinkedPromptDelta(f?A?tQ.t("Update {name}
 emoji_keywords.356a192: 1
 emoji_keywords.b1d5781: 10
 emoji_keywords.310b86e: 100
@@ -12919,6 +12918,7 @@ lists.c05d7c1: Browse all canvases
 lists.3436b80: Browse views
 lists.5623d64: Build your own in workflow builder
 lists.69fe1a4: Bulk Edit {count} {count, plural, one {Item} other {Items}}
+lists.dc84266: Bulk edit
 lists.1d960ec: By Slack
 lists.9f774db: By Slack, powered by Salesforce
 lists.e1ddc21: CSV download failed
@@ -12961,6 +12961,7 @@ lists.04f4379: Collaboratively manage projects, prioritize issues, organize requ
 lists.84eb913: Collect responses in a form
 lists.1d0c830: Color
 lists.fce06e2: Comments
+lists.b0678b9: Comments on {recordName}
 lists.c07bfa8: Comments only
 lists.ea96354: Compare Plans
 lists.1f5a1ab: Complete
@@ -13317,6 +13318,7 @@ lists.9346b80: Open share dialog to organization list
 lists.cc14044: Open subtask
 lists.abf5542: Open subtasks
 lists.e31d972: Option
+lists.85e6001: Options on {count} {count, plural, one {column} other {columns}} will be reverted
 lists.07217c7: Overdue
 lists.db24830: Paste
 lists.ebe3908: Paste a link
@@ -13391,7 +13393,9 @@ lists.afa7c71: Restore is not enabled for this workspace yet.
 lists.a45dd2b: Restore this record?
 lists.16b4be0: Restore this version?
 lists.b3f2c62: Restore version by {author}, {date} at {time}
+lists.42eb290: Restores
 lists.9dade49: Restoring the list to the version last edited by {author} on {date} at {time}.
+lists.1c39035: Restoring the list to the version last edited by {author} on {date} at {time}. No structural changes detected.
 lists.a731412: Revert template to a list
 lists.a22db1c: Revert to List
 lists.fff0de8: Reverts
@@ -13420,6 +13424,7 @@ lists.cf056ee: Select a view for {listName}
 lists.32c0676: Select an option…
 lists.f1f1aec: Select date format
 lists.26fc701: Select number of decimals
+lists.a477b12: Select version from {date} at {time}
 lists.f12b653: Selected Users
 lists.2332b06: Selected version by {author}, {date} at {time}
 lists.941d70a: Send a summary of due items in channel
@@ -13504,6 +13509,7 @@ lists.f25b700: Templates
 lists.c3328c3: Text
 lists.943ee41: The first row of your .csv file should be the name of each column.
 lists.f6e747b: The items from the <strong>{viewName}</strong> view will be archived and no longer show up in this or any other view. They will be saved in the <strong>{listTitle}</strong> archive. Items can be unarchived.
+lists.6f724c6: The items that matched your filter have been archived or deleted, so there’s nothing to update.
 lists.a4e6003: The list has been modified since the restore was previewed. Please close and try again.
 lists.b44da4d: The restore didn’t finish, so some of the list may already be restored. Review the list, then try again.
 lists.3d690cb: There was a problem converting the list to template.
@@ -13513,9 +13519,15 @@ lists.6105f09: They should be available for your organization over the next mont
 lists.77a4a5c: This adds seven fields to this list to track agent work: Work status, Agent, Agent status, Needs from, Waiting on, Summary and Link. They stay on the list if you stop tracking.
 lists.f443f60: This field type cannot be changed
 lists.df8fa2e: This is the list’s primary field. It cannot be hidden or moved.
+lists.09e7953: This item is due in {N} days.
 lists.26dd59b: This item is due today.
+lists.fbd8bd6: This item is due tomorrow.
 lists.d68f46d: This item is overdue by 1 day.
+lists.819145f: This item is overdue by 1 month.
+lists.afba4f2: This item is overdue by 1 year.
 lists.6dbd544: This item is overdue by {N} days.
+lists.3823b72: This item is overdue by {N} months.
+lists.dbe2191: This item is overdue by {N} years.
 lists.2f54a9a: This item was deleted
 lists.c9ba2ce: This item will be archived and saved in the <strong>{listName}</strong> archive. Items can be unarchived.
 lists.865fec8: This list doesn’t have a message field. Continuing will automatically create one.
@@ -13538,6 +13550,7 @@ lists.ec63ff0: Thread in {channel}
 lists.bb12e8a: Threads
 lists.6561ca9: Threads and attachments require JSON download
 lists.018514a: Timeline
+lists.1e08353: To change more fields at once, narrow your filter to {max} items or fewer.
 lists.74d3a29: To edit and create lists, upgrade to a paid plan.
 lists.1630784: To ensure you don’t lose any data, you can create a new field instead.
 lists.8f4977b: To make changes, ask the owner for edit access.
@@ -13579,6 +13592,7 @@ lists.0020c03: Untitled list
 lists.523baab: Upcoming
 lists.7537eb2: Update in a list item
 lists.5276c29: Update in {itemName}
+lists.37c8c99: Update {count} {count, plural, one {Item} other {Items}}
 lists.09a80c7: Upgrade now
 lists.609b46c: Upgrade to a paid plan to use lists.
 lists.b31960c: Upgrade to create and edit lists
@@ -13626,6 +13640,7 @@ lists.fe58301: Yes, Delete This Field
 lists.da24830: Yesterday
 lists.905cb32: You
 lists.75ac8cc: You <t1>voted</t1>
+lists.aab148e: You can bulk edit up to {max} items at a time. Narrow your filter to {max} items or fewer, then try again.
 lists.ce90aa8: You can choose from these available workflows.
 lists.514625c: You can now pin the views you’d like to see here.
 lists.b21d4a3: You can only upload up to 10 files
@@ -13688,8 +13703,25 @@ lists.8a284c7: {checkboxColumnLabel}: {checkboxColumnValue}
 lists.ea610df: {count, plural, =1 {Tracking agent work. Added # field to this list.} other {Tracking agent work. Added # fields to this list.}}
 lists.f8b7aad: {count, plural, =1 {View comment} other {View comments}}
 lists.125d4b2: {count, plural, =1 {View {count} comment} other {View {count} comments}}
+lists.ae39313: {count, plural, one {+{count} more} other {+{count} more}}
+lists.aa7f77b: {count, plural, one {Choose the fields to change and their new values. Changes apply to the # item that matches your filter.} other {Choose the fields to change and their new values. Changes apply to the # items that match your filter.}}
+lists.2564ccd: {count} cell {count, plural, one {value} other {values}} will be changed
+lists.9036caa: {count} cell {count, plural, one {value} other {values}} will be cleared
+lists.7181ae5: {count} column {count, plural, one {type} other {types}} will be reverted
+lists.4fb4219: {count} deleted {count, plural, one {column} other {columns}} will be restored
+lists.68176d5: {count} deleted {count, plural, one {row} other {rows}} will be restored
 lists.53a45e4: {count} {count, plural, =1 {item} other {items}}
+lists.dbdf017: {count} {count, plural, one {cell} other {cells}}
+lists.c88bd23: {count} {count, plural, one {column change} other {column changes}} will be reverted
+lists.94e4097: {count} {count, plural, one {column} other {columns}}
+lists.73db5b6: {count} {count, plural, one {column} other {columns}} will be deleted
+lists.9b627d9: {count} {count, plural, one {column} other {columns}} will be renamed
+lists.d751b1f: {count} {count, plural, one {column} other {columns}}: <names>{columnNames}</names>
 lists.110b060: {count} {count, plural, one {item} other {items}} updated
+lists.b3d5b70: {count} {count, plural, one {row} other {rows}}
+lists.3964324: {count} {count, plural, one {row} other {rows}} will be deleted
+lists.25058e4: {currentName} → {restoredName}
+lists.6a79d00: {currentName}, renamed to {restoredName}
 lists.870984d: {date} at {time}
 lists.c51d5fc: {disallowedFieldCount, plural, =1 {# field is} other {# fields are}} not supported: {names}. Unsupported fields will not be available in the form.
 lists.424a8a7: {emojiName}, {voteCount} {voteCount, plural, =1 {vote} other {votes}}
@@ -13710,6 +13742,8 @@ lists.3c56ca9: {itemCount} {itemCount, plural, =1 {item has} other {items have}}
 lists.74aef03: {listTitle} (Archive)
 lists.02612bf: {listTitle}, List template
 lists.3fafaf6: {listTitle}, {versionLabel}
+lists.7337e78: {name} ({ordinal} of {count})
+lists.e603888: {name} ({type})
 lists.a69deee: {name} ({type}, {ordinal} of {count})
 lists.43124fd: {numAssociatedAlertAutomations} active
 lists.5ae3e65: {numConnectedTeams, plural, =1 {{firstTeamName}} other {{firstTeamName} and {secondTeamName}}}.
@@ -13719,6 +13753,7 @@ lists.a7405ca: {pillValueNumber} values
 lists.7cb426e: {ratingText} <span className="p-refine_pill__text--operator">or</span> 1 other
 lists.d7c33ab: {ratingText} <span className="p-refine_pill__text--operator">or</span> {othersCount} others
 lists.d4f9a2c: {ratingText} <span className="p-refine_pill__text--operator">or</span> {ratingTextSecondValue}
+lists.222e89b: {rating} out of {max}
 lists.0671548: {recordCount, plural, =1 {# item} other {# items}}
 lists.52a3e99: {replyCount, plural, =1 {# Comment} other {# Comments}}
 lists.4f47d60: {replyCount}+ Comments
@@ -16778,7 +16813,6 @@ notification_banner.15be1ae: Get a {discountPercent}% discount on a paid plan
 notification_banner.1c5b768: Minimize
 notification_banner.b1e5359: Not Now
 notification_banner.c462b3b: See Upgrade Options
-notification_bar.b03ff7c: Slack is trying to connect.
 notifications.70afe9e: Dismiss
 notifications.016e1d5: Manager Approval
 notifications.56a75db: Nice, notifications are enabled!
@@ -17248,7 +17282,6 @@ prefs.a488d0b: <strong>Note:</strong> You can set notification keywords and chan
 prefs.c11adfd: @you, @channel, @here
 prefs.dbadfe6: A Workspace Owner has restricted who can post to {channelName} to admins and/or owners. These notifications can not be ignored.
 prefs.4e09fe2: A clearer font is coming to Slack.
-prefs.b8c96ee: ARIA Application Role Usage
 prefs.d660049: Accessibility
 prefs.e5a176a: Active only
 prefs.61cc55a: Add
@@ -17264,6 +17297,7 @@ prefs.e6ea411: After every meeting
 prefs.6a72085: All
 prefs.9b6c1f2: All new messages
 prefs.b36ed0c: All new posts
+prefs.2442e04: All of Slack’s functionality in a compact, more predictable layout designed to be easier to navigate and promote focus.
 prefs.0c8123c: Alphabetically
 prefs.d5bf2d0: Already shown
 prefs.246c6d4: Also include {atChannel} and {atHere}
@@ -17271,10 +17305,8 @@ prefs.f65b78c: Alt text reminders
 prefs.a91bcce: Always
 prefs.41def7a: Appearance
 prefs.cfea419: Apply
-prefs.4fa742a: Apply to list views
 prefs.87b56ec: Are you sure you want to set your verbosity settings to default?
 prefs.410bf23: Are you sure?
-prefs.6d920a5: Ask if I want to toggle my away status when I log in after having set myself away
 prefs.5fda23d: Author
 prefs.20ec7e3: A–Z
 prefs.74f3969: Before
@@ -17283,16 +17315,12 @@ prefs.77dfd21: Cancel
 prefs.4a5c25d: Capture is turned off by admin
 prefs.9622983: Caret browsing
 prefs.6ccb600: Categories
-prefs.d63cb50: Change download location
-prefs.49b1cd8: Change…
 prefs.9b3ce53: Channel member suggestions
 prefs.18e03e2: Channels
 prefs.643678e: Channels set to “All new posts”
-prefs.b27e05e: Choose location for each download
 prefs.bbfa773: Close
 prefs.36a5cc4: Cmd
 prefs.1df39aa: Compact
-prefs.2c4b31d: Confirmations and warnings
 prefs.b65463c: Connect
 prefs.aa27afd: Connect Gmail
 prefs.4c0c87f: Connect Gmail or Outlook to log your emails with contacts and leads.
@@ -17317,10 +17345,7 @@ prefs.9747db9: Disconnect Einstein Activity Capture?
 prefs.574ff9b: Display
 prefs.08482ad: Dogfood
 prefs.e9b450d: Done
-prefs.b82af0c: Download Location
-prefs.de3f125: Download location
 prefs.5301648: Edit
-prefs.7c516a7: Edit your last message
 prefs.b2222e7: Einstein Activity Capture
 prefs.df9983f: Einstein Activity Capture already logs your email.
 prefs.c63fd55: Email activity capture
@@ -17346,13 +17371,11 @@ prefs.308cfff: Get notified about all thread replies in this channel
 prefs.9c70b6c: Get notified about all thread replies in this conversation
 prefs.c8a4874: Got It
 prefs.d7925e8: Halloween
-prefs.b701146: Hello World.
 prefs.70f8bb9: Home
 prefs.7eefba1: Icons only
 prefs.88a7229: If you disconnect {eacConnectedEmail}, future emails and events from this account don’t appear on the activity timeline of related Salesforce records. Past emails and events remain.
 prefs.f034e50: If you want desktop or mobile notifications for thread replies, update your settings in <a>Preferences</a>.
 prefs.d6fbc9d: Import
-prefs.3098fd1: In reply to: Anyone available for a review?
 prefs.7684c07: Just mentions
 prefs.ced7d4a: Keep Editing
 prefs.6662c40: Keyboard
@@ -17373,8 +17396,6 @@ prefs.932eeb1: Monday
 prefs.a1e34f9: More actions
 prefs.88ac2cf: Most recent
 prefs.71b35d4: Most relevant
-prefs.1bdf634: Move focus to the message list
-prefs.ddade2b: Move focus to the message list, only if the message field is empty
 prefs.3a4727a: Mute channel
 prefs.b9e78ce: Muted
 prefs.9764196: Muted channels are greyed out at the bottom of your channel list. You’ll still see a badge in the sidebar if you’ve been mentioned.
@@ -17388,8 +17409,6 @@ prefs.41c06c1: No one
 prefs.6eef664: None
 prefs.5cb5187: Not available for this organization.
 prefs.8b02f3d: Not connected
-prefs.aaeb3b6: Note: You can always press {modifier_key} + {up_arrow_key} to edit your last message.
-prefs.5b5e2a6: Note: this setting is for this computer only and affects all workspaces you are signed in to.
 prefs.4481948: Nothing
 prefs.753a22b: Notifications
 prefs.9ce3bd4: OK
@@ -17400,7 +17419,6 @@ prefs.0c6e3f4: Other display options
 prefs.f931216: Pinned
 prefs.16a4155: Please select an option
 prefs.9dfd349: Preferences
-prefs.1024b98: Press {up_arrow_key} in the empty message field to:
 prefs.886cbff: Priority
 prefs.df70fc7: Production
 prefs.a49698c: Recap
@@ -17428,8 +17446,6 @@ prefs.09ca55c: Share
 prefs.cfc0f27: Share file…
 prefs.469d5b1: Shift
 prefs.114b300: Show a badge in your channel list ({mentionBadge}) for every message sent
-prefs.894e1d8: Show me a confirmation when I use {modifierKey}{zKey} to unsend a message I just sent
-prefs.3248f2a: Show previews when hovering over tabs
 prefs.6e780f3: Show workspaces in {currentTeamName}
 prefs.f5171c9: Sidebar
 prefs.87403e6: Simplified Layout is not yet supported in Slack 6
@@ -17444,9 +17460,6 @@ prefs.88d8206: Start time
 prefs.bc5dd04: Sunday
 prefs.24fae0b: Sync across workspaces
 prefs.7bb0ddf: Task
-prefs.fa7af7d: Team photo
-prefs.5894841: The last message you sent will be selected and in editing mode
-prefs.16eb2de: The most recent message in the list will be selected
 prefs.a797e30: Theme
 prefs.d56662b: Thread replies
 prefs.76031dd: Thursday
@@ -17471,9 +17484,6 @@ prefs.59cdce6: Unreads only
 prefs.cee4949: Use different settings for mobile devices
 prefs.944b88d: VIP
 prefs.6491e3d: View your organization’s policies.
-prefs.e17618b: Warn me about potentially malicious links
-prefs.fb6fc48: Warn me when sharing canvases with external organizations
-prefs.aa7dd10: Warn me when sharing files with external organizations
 prefs.89efa12: We can automatically prompt you to add alt text to your images before sending messages. You can always turn these reminders on or off in the Accessibility section of Preferences.
 prefs.381cedd: Web search
 prefs.5656b9b: Wednesday
@@ -17482,6 +17492,7 @@ prefs.4538e18: What to show in Activity
 prefs.205b456: Workspaces
 prefs.aa0aa33: Would you like reminders to add alt text?
 prefs.5397e05: Yes
+prefs.40ffef2: You can also change the zoom level by pressing {cmdKey} +/-
 prefs.caa8542: You can improve the way you use Slack by learning our {keyboardShortcutsLink}.
 prefs.94747cd: You can switch now, before everyone gets the update.
 prefs.dcf07a3: Your browser does not support desktop notifications. <a>Try using our app instead.</a>
@@ -24318,7 +24329,6 @@ slack_seasonal_delight.6e81474: Your updated card was sent, but the earlier one 
 slackbot-admin-mode.506a59c: Admin mode enabled.
 slackbot-ai.18fc177: (No content)
 slackbot-ai.2f1f27d: (No subject)
-slackbot-ai.0869180: ),i(-1)},[]),c=(0,s.useCallback)(()=>{i(e=>{let t=r.current.length-1;return t<0||e>=t?-1:e+1})},[]),u=(0,s.useCallback)(()=>{i(e=>{let t=r.current.length-1;return t<0?-1:e<0?t:0===e?-1:e-1})},[]),m=t.trim().length>0;return{filterText:t,setFilterText:l,clear:d,isFilterActive:m,results:o,activeIndex:a,setActiveIndex:i,moveNext:c,movePrev:u}}function resolveSchemaSection(e,t){if(e)return t.some(t=>t.id===e)?e:void 0}let u7=
 slackbot-ai.1e70a9e: @Slackbot
 slackbot-ai.ac846e2: About {seconds}s left
 slackbot-ai.bb54db5: Accept
@@ -24490,7 +24500,6 @@ slackbot-ai.0f50dd9: Give your task a name
 slackbot-ai.f4b0369: Give {agentName} a prompt and a schedule. It runs the prompt for you and sends you what it finds, so you don’t have to ask again.
 slackbot-ai.a4c0a82: Go to My Tasks
 slackbot-ai.e76c619: Group related conversations around a topic and give Slackbot custom instructions so every chat picks up where the last one left off.
-slackbot-ai.4eb2fde: Help me respond to this thread: {permalink}
 slackbot-ai.bd5db47: Help me set up a new task.
 slackbot-ai.d04e481: Here’s what’s coming up next, based on a peek of your calendar:
 slackbot-ai.90ccd64: History
@@ -24661,7 +24670,6 @@ slackbot-ai.be9e91d: Show selected text
 slackbot-ai.e09212c: Skills
 slackbot-ai.3da4745: Skip
 slackbot-ai.490df2e: Skip for Now
-slackbot-ai.b03ff7c: Slack is trying to connect.
 slackbot-ai.9fbb94b: Slackbot
 slackbot-ai.854109a: Slackbot can only do {totalRuns} task runs per day. Consider adjusting how many times your tasks run.
 slackbot-ai.4a64f52: Slackbot drafts a plan, and you approve
@@ -24985,10 +24993,13 @@ slackbot-ai-thread-zero-state.b58833f: Your personal AI agent
 slackbot-ai-thread-zero-state.04940c2: {count} channels → sections
 slackbot-coming-soon.fbb81b8: Your team has been upgraded. You’ll be able to use Slackbot’s cool new skills on {date}.
 slackbot-coming-soon.c5d1ecd: You’ll have access to Slackbot soon
-slackbot-home.0869180: ),i(-1)},[]),c=(0,s.useCallback)(()=>{i(e=>{let t=r.current.length-1;return t<0||e>=t?-1:e+1})},[]),u=(0,s.useCallback)(()=>{i(e=>{let t=r.current.length-1;return t<0?-1:e<0?t:0===e?-1:e-1})},[]),m=t.trim().length>0;return{filterText:t,setFilterText:l,clear:d,isFilterActive:m,results:o,activeIndex:a,setActiveIndex:i,moveNext:c,movePrev:u}}function resolveSchemaSection(e,t){if(e)return t.some(t=>t.id===e)?e:void 0}let u7=
 slackbot-home.bf49bb2: + {count} More
 slackbot-home.de79a9e: A popular skill — used {count} times
 slackbot-home.69ddd34: A skill built by your team
+slackbot-home.0004651: Any decisions?
+slackbot-home.bf8499e: Anything for me?
+slackbot-home.e98c9ff: Anything important?
+slackbot-home.0bf888d: Anything unanswered?
 slackbot-home.62f798a: Ask about this group conversation — or anything
 slackbot-home.e7c7ca1: Ask about this thread in {label} — or anything
 slackbot-home.e244a82: Ask about your conversation with {label} — or anything
@@ -24997,17 +25008,27 @@ slackbot-home.f80ab76: Ask about {label} — or anything
 slackbot-home.fffbce7: Ask anything
 slackbot-home.668c106: Automate recurring tasks
 slackbot-home.e441ce3: Automate something
+slackbot-home.fdd4175: Based on what I’m looking at, what should I do next?
+slackbot-home.43e1fa5: Briefly list the sections in my sidebar and what each one shows
 slackbot-home.311f0a5: Build a dashboard in minutes
 slackbot-home.adab509: Calendar
 slackbot-home.f0f556a: Calendar event
 slackbot-home.131cf57: Catch me up
+slackbot-home.42abb96: Catch me up on these app messages
+slackbot-home.c94c719: Catch me up on this channel
+slackbot-home.717ff3b: Catch me up on this conversation
+slackbot-home.3385a8b: Catch me up on this group conversation
 slackbot-home.eb19a62: Channels, apps, and notifications tailored to you
 slackbot-home.8dc7b2b: Daily briefing
 slackbot-home.060597f: Describe how you want your sidebar to look
-slackbot-home.efcfea4: Dismiss todo list
+slackbot-home.6042b5d: Draft a follow-up
+slackbot-home.80fd7cc: Draft a follow-up message about this record
 slackbot-home.09bf3cb: Draft a meeting invite
 slackbot-home.d7d6d9c: Draft a reply
+slackbot-home.62cc68d: Draft a reply to this conversation for me
+slackbot-home.19979c0: Draft a reply to this thread for me
 slackbot-home.03bedbf: Draft emails in your own voice
+slackbot-home.c622ca7: Early start, {firstName}. Let’s get things going.
 slackbot-home.c250d77: Event Details
 slackbot-home.aab139f: Features and shortcuts worth knowing
 slackbot-home.769b45c: Follow up on a meeting
@@ -25018,6 +25039,7 @@ slackbot-home.90e40d5: Get started
 slackbot-home.043d199: Get the most out of Slack
 slackbot-home.f5efeda: Give it a moment and try again.
 slackbot-home.195fa87: Give me my daily briefing
+slackbot-home.0997b9a: Give me the vibe of this channel: key topics, tone, and anything unresolved
 slackbot-home.f1ef7c1: Good afternoon, {firstName}!
 slackbot-home.43e305a: Good evening, {firstName}!
 slackbot-home.804eb5a: Good morning, {firstName}!
@@ -25035,6 +25057,9 @@ slackbot-home.74a0508: How does your team use Slack?
 slackbot-home.56e394a: How does {teamName} use Slack?
 slackbot-home.8f95d64: How to use Slack
 slackbot-home.722fe78: Invite your team
+slackbot-home.6149aad: Is there anything in these app messages that needs my attention?
+slackbot-home.30f7a1e: Is there anything in this channel that needs my attention or reply?
+slackbot-home.f162dd2: Is there anything in this conversation I still need to respond to or follow up on?
 slackbot-home.3cd17dc: I’m all set up with context from your team, so I can be your trusty guide for just about anything.
 slackbot-home.e0d7314: Join
 slackbot-home.1c254a4: Learn how you can use Slackbot to work faster with Salesforce
@@ -25046,10 +25071,16 @@ slackbot-home.15ed0bb: Meeting prep
 slackbot-home.0217856: No meetings
 slackbot-home.396cc16: No meetings today
 slackbot-home.877e551: Not using your view as context. Turn back on anytime.
+slackbot-home.6316546: Open a channel, thread, or canvas and I’ll follow along. Or just ask me anything!
 slackbot-home.20984a5: Popular first moves for teams like mine
 slackbot-home.5ecde2f: Prep for tomorrow
 slackbot-home.fa508e6: Prep for your next meeting
 slackbot-home.6be9515: Prompts, skills and integrations to help you get your work done
+slackbot-home.eaeb774: Pull out action items
+slackbot-home.c1d1a56: Pull the action items out of this canvas
+slackbot-home.8f973c7: Put DMs first
+slackbot-home.f691b5c: Put my unread DMs at the top of my sidebar
+slackbot-home.e47e804: Quick actions
 slackbot-home.a47df33: Reading along in {label}
 slackbot-home.957fe4e: Reading your {label} messages
 slackbot-home.6807422: Ready to customize your sidebar
@@ -25060,12 +25091,15 @@ slackbot-home.b351a59: See what Slackbot can do for you
 slackbot-home.6967e86: Set up Slack for my team
 slackbot-home.2f50c3e: Set up Slack {preposition, select, for {for} other {to}} {useCase}
 slackbot-home.1106768: Set up a workflow in seconds
+slackbot-home.7b58603: Show 10 recent conversations in my sidebar
 slackbot-home.985612b: Show full calendar
+slackbot-home.b45fa00: Show more recents
 slackbot-home.c233357: Slackbot is in your navigation bar
 slackbot-home.8c54963: Slackbot moved inside the More tab
 slackbot-home.f421414: Slackbot will no longer use your view as context
 slackbot-home.8d712d0: Slackbot will use your view as context again
 slackbot-home.8d886c0: Something went wrong
+slackbot-home.78b93c5: Starting conversation with Slackbot
 slackbot-home.63f1fea: Status: ready when you are!
 slackbot-home.a7137fd: Stop focusing on your sidebar
 slackbot-home.84bcfb3: Stop using this as context
@@ -25079,7 +25113,15 @@ slackbot-home.fe52fb9: Stop using this thread as context
 slackbot-home.9884ae2: Stop using your conversation with {label} as context
 slackbot-home.acbac41: Stop using your {label} messages as context
 slackbot-home.52357fa: Stop using {label} as context
+slackbot-home.16c7d55: Suggest improvements
+slackbot-home.de9a84c: Suggest ways to improve this canvas
+slackbot-home.bf93215: Summarize any decisions or open questions in this group conversation
+slackbot-home.8646193: Summarize this
 slackbot-home.7f45722: Summarize this canvas
+slackbot-home.9af8429: Summarize this list
+slackbot-home.9b050ef: Summarize this record
+slackbot-home.857d718: Summarize this thread
+slackbot-home.13772d3: Summarize what I’m looking at
 slackbot-home.a0495bd: Tidy up your sidebar
 slackbot-home.cef2fe0: Try Again
 slackbot-home.59c0ae0: Turn visual context back on
@@ -25087,13 +25129,20 @@ slackbot-home.ef8d264: Untitled event
 slackbot-home.1174433: Untitled meeting
 slackbot-home.388047b: Welcome, {firstName}! I’m Slackbot.
 slackbot-home.f419aa0: What can you help me with?
+slackbot-home.a28be9d: What do people in this thread need from me?
 slackbot-home.7ec4c12: What do teams like mine do first?
+slackbot-home.ff9ae9a: What do they need?
+slackbot-home.f597145: What does anyone in this group conversation need from me?
+slackbot-home.8faa347: What items in this list are urgent or overdue?
+slackbot-home.babd626: What should I do next?
+slackbot-home.10a24ce: What’s in my sidebar?
+slackbot-home.ae00f15: What’s the vibe?
+slackbot-home.861a92e: What’s urgent?
 slackbot-home.305c538: With a fresh set of tools, Slackbot now has a dedicated page where you can dig into more complex work.
 slackbot-home.c49696a: You can control what appears here in your <link>workspace preferences</link>.
 slackbot-home.dce6cd8: You can view your chat history with Slackbot anytime.
 slackbot-home.ad4e269: You have {unreadCount, plural, =1 {# unread} other {# unreads}} today
 slackbot-home.ad043f3: Your AI teammate has a new home
-slackbot-home.c8dc8de: Your Slackbot todo list
 slackbot-home.2ea4229: Your day, summarized in seconds
 slackbot-home.246ea29: Your favorite coworker is ready!
 slackbot-home.27e90df: at
@@ -25191,19 +25240,15 @@ slackbot_3p_handoff.c1e01db: Open conversation
 slackbot_3p_handoff.11dc9e1: Status:
 slackbot_3p_handoff.47f32c3: Thread:
 slackbot_ai.d3bc9a3: , 
-slackbot_ai.bbfa773: Close
 slackbot_ai.70afe9e: Dismiss
 slackbot_ai.a676843: Dismiss channel summary notification
 slackbot_ai.95a88fc: Everyone in #{channelName} can use Slackbot.
 slackbot_ai.a725be7: Everyone in this conversation can use Slackbot.
-slackbot_ai.e64b733: Help me respond
-slackbot_ai.6e64625: Here’s what you need to know
 slackbot_ai.c65d27c: Keep My Message
 slackbot_ai.91803e1: Mention @Slackbot whenever your team needs to do research, build a report or answer a question.
 slackbot_ai.e7c5c26: Old system notifications sent from Slackbot moved to your <r1>conversation with @Slack.</r1>
 slackbot_ai.16afa1f: Only the person who made this request can respond.
 slackbot_ai.058e19b: Only {name} can approve or decline this request.
-slackbot_ai.89e4827: Open Slackbot to help you respond to this thread
 slackbot_ai.a7cf7b2: Replace
 slackbot_ai.e244866: Replace your message?
 slackbot_ai.66300e0: Share to channel
@@ -25231,20 +25276,19 @@ slackbot_channel.6a9d57a: Couldn’t remove this response. Please try again.
 slackbot_channel.0d975f9: Couldn’t restore this response. Only the person who removed it, a channel manager, or an admin of this channel’s workspace can restore it.
 slackbot_channel.cff04a7: Response removed.
 slackbot_channel.39fc721: Undo
+slackbot_nux_carousel.f995b13: Added to your todo list
 slackbot_nux_carousel.25342fe: Any other priorities I should be aware of?
 slackbot_nux_carousel.2fd0950: Anything else I should know? Share more about yourself…
+slackbot_nux_carousel.578b5b6: Carousel progress
 slackbot_nux_carousel.eb758b2: Couldn’t load this right now.
 slackbot_nux_carousel.e9b450d: Done
 slackbot_nux_carousel.6b51c3f: From Slackbot onboarding
-slackbot_nux_carousel.e5cc5e8: Let’s dig into your priorities
+slackbot_nux_carousel.f798a77: Go to step {step}
 slackbot_nux_carousel.bc98198: Next
-slackbot_nux_carousel.919cf1d: Next priority
 slackbot_nux_carousel.a4cf971: Next slide
 slackbot_nux_carousel.6f3e6eb: No Thanks
 slackbot_nux_carousel.2f35ceb: Nope
-slackbot_nux_carousel.439762e: Previous priority
 slackbot_nux_carousel.8e53512: Previous slide
-slackbot_nux_carousel.8c0ad90: Priorities
 slackbot_nux_carousel.4faa65b: Recommendations
 slackbot_nux_carousel.9bc2575: Send
 slackbot_nux_carousel.09ca55c: Share
@@ -25252,11 +25296,10 @@ slackbot_nux_carousel.d70f21e: Share more with Slackbot
 slackbot_nux_carousel.ade5a4d: Skip Slackbot onboarding
 slackbot_nux_carousel.e15779c: Slackbot onboarding
 slackbot_nux_carousel.b0d2ef9: Step {step} of {total}
+slackbot_nux_carousel.994273a: Thanks — I’ll factor that in
 slackbot_nux_carousel.cef2fe0: Try Again
 slackbot_nux_carousel.7b0d81e: Yep
-slackbot_nux_carousel.c8dc8de: Your Slackbot todo list
 slackbot_nux_carousel.490528f: there
-slackbot_nux_carousel.beb8fc4: {position} of {total}
 slackbotpagesidebarlink.2b166e1: Meet Slackbot
 slackforce.d35fd9d: (no content)
 slackforce.49b20da: (no subject)
@@ -25460,7 +25503,6 @@ slackforce.c375815: Couldn’t save your changes. Try again.
 slackforce.afa3e69: Couldn’t update this workflow. Try again later.
 slackforce.dabdf3b: Create a channel for one of my records and link it to the record. Ask me which record.
 slackforce.21648bb: Create a channel for {record} and link it to the record.
-slackforce.57fefb4: Create a {slackSurface} of my current pipeline
 slackforce.16d4ff2: Create accounts for current and future customers so your team can collaborate on sales, service and more.
 slackforce.21eebd0: Create records based on conversations found in Slack or any connected calendars and inboxes.
 slackforce.9a5823c: Create records for more of your customers so you can manage your whole pipeline.
@@ -26773,6 +26815,8 @@ stories_av.7546789: Share Screen
 stories_av.2c80bbe: Share clip
 stories_av.cfc0f27: Share file…
 stories_av.68f8a2f: Share your screen (optional)
+stories_av.4b4023c: Show all media in thread
+stories_av.3e33b48: Show only this message’s media
 stories_av.d525601: Show thread
 stories_av.95f234b: Show thread & transcript
 stories_av.f5171c9: Sidebar
