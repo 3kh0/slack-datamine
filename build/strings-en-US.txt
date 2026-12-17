@@ -712,6 +712,7 @@ activity.dc3decb: Details
 activity.c1e9003: Direct Message
 activity.92bd46d: Direct Message with {channelName}
 activity.fc7f864: Direct message
+activity.d345254: Direct message with {name}
 activity.f58418e: Direct message with {name}, {count, plural, =1 {# unread message} other {# unread messages}}
 activity.e7596a0: Direct messages
 activity.36fff63: Discard
@@ -2623,6 +2624,7 @@ assistant.af74f7c: Copy
 assistant.2f84eea: Copy link
 assistant.a117154: Copy link to thread
 assistant.81076fd: Couldn’t import memories. Please try again.
+assistant.a326888: Couldn’t load more results. Try again later.
 assistant.eb758b2: Couldn’t load this right now.
 assistant.7b7e9ac: Couldn’t load your memories
 assistant.51f7a72: Couldn’t remove that memory. Please try again.
@@ -2952,7 +2954,9 @@ assistant.28abc03: Search by name
 assistant.7087888: Search conversations
 assistant.620fcad: Search history
 assistant.0144dae: Search results
+assistant.98cc363: Searching
 assistant.7be281a: Searching Slack conversations…
+assistant.b46b239: Searching messages…
 assistant.2fce269: See original
 assistant.bde5201: See text
 assistant.79e2876: Send a message in this conversation first, then try again.
@@ -3000,6 +3004,7 @@ assistant.dc1aed7: Something went wrong generating an AI summary
 assistant.760f2d5: Something went wrong moving this conversation. Please try again.
 assistant.3dc5e24: Something went wrong on our end. Try closing and reopening this window.
 assistant.9a3ea05: Something went wrong. Please try again.
+assistant.2fe35de: Something went wrong. Try searching again.
 assistant.adc4e96: Sort
 assistant.d952db5: Sort by {sortLabel}
 assistant.3c3fc79: Sort search results: {currentSort}
@@ -3214,6 +3219,7 @@ assistant.3e84ff6: {channelName} muted
 assistant.a2ce024: {channelName} unmuted
 assistant.eb0d11e: {channelName}, {isChannelSelected, select, selected {selected} other {not selected}}, {isChannelMuted, select, muted {muted} other {not muted}}
 assistant.6838bdd: {count, plural, =1 {This is unavailable because the messages Slackbot saved it from are no longer available. Slackbot doesn’t use it, and you can only remove it.} other {These are unavailable because the messages Slackbot saved them from are no longer available. Slackbot doesn’t use them, and you can only remove them.}}
+assistant.272667c: {count, plural, one {# result found} other {# results found}}
 assistant.9e04b10: {count, plural, one {# result} other {# results}}
 assistant.7673c56: {count, plural, one {# unread conversation} other {# unread conversations}}
 assistant.452db9d: {count, plural, one {Moving your conversation, but # person couldn’t be added.} other {Moving your conversation, but # people couldn’t be added.}}
@@ -3239,7 +3245,6 @@ assistant.aaf9b41: {startDate} from {startTime} to {stopDate} at {stopTime}
 assistant.d03fa79: {startDate} from {startTime} to {stopTime}
 assistant.e22d643: {startTime} to {stopTime}
 assistant.9dabc64: {stepNumber} of {totalStepCount}
-assistant.1501fe8: {title}, needs input
 assistant.f909122: {title}, unread
 assistant.3bea691: {title}, working
 assistant.bc5052b: {title}, {kind}, {date}
@@ -5467,6 +5472,7 @@ channel_sidebar.f2d2ef2: Added {count, plural, =1{# conversation} other {# conve
 channel_sidebar.6404090: Added {count, plural, =1{# item} other {# items}} to {section}.
 channel_sidebar.15b7c24: Added {entityLabel} {entityType} to {channelSection}.
 channel_sidebar.e3d3a57: Added {item} to {section}.
+channel_sidebar.b24a10b: Added {section} to {mode}
 channel_sidebar.2e8bbf3: Advanced settings
 channel_sidebar.5ce2e6f: Agent
 channel_sidebar.4545739: Agent chats
@@ -5503,7 +5509,10 @@ channel_sidebar.ca56706: Can’t load scores from {model}.
 channel_sidebar.cf4e4cb: Can’t score with a model named {model}. Check the name and try again.
 channel_sidebar.8703a74: Catch up
 channel_sidebar.e96407b: Changed agents at top of sidebar
+channel_sidebar.1df6657: Changed {mode}
+channel_sidebar.2bef5e6: Changed {section} in {mode}
 channel_sidebar.9be1668: Changes requested
+channel_sidebar.194e441: Changes to save
 channel_sidebar.879f0b1: Channel
 channel_sidebar.610e4cf: Channel invitations
 channel_sidebar.da5d596: Channel or user name
@@ -5546,6 +5555,7 @@ channel_sidebar.2e3bede: Custom model
 channel_sidebar.dda3472: Custom sections are no longer available
 channel_sidebar.0e8e35d: DMs
 channel_sidebar.d536cfe: Delete message?
+channel_sidebar.c9b74cc: Deleted {section}
 channel_sidebar.fc7f864: Direct message
 channel_sidebar.e7596a0: Direct messages
 channel_sidebar.1029544: Directories
@@ -5610,6 +5620,7 @@ channel_sidebar.d4b940d: Latest activity
 channel_sidebar.501e012: Latest activity, unreads first
 channel_sidebar.c4a51db: Latest message
 channel_sidebar.7e3520a: Leave
+channel_sidebar.9c37ce6: Left all temporary channels
 channel_sidebar.0538185: List options
 channel_sidebar.aa8e27d: Loading agents…
 channel_sidebar.33ce417: Loading…
@@ -5655,6 +5666,7 @@ channel_sidebar.fb71e75: Moved {numEntities, plural, =1{entity} other {# entitie
 channel_sidebar.9292bb6: Moved {numEntities, plural, =1{entity} other {# entities}}.
 channel_sidebar.c1bfe35: Mute all conversations
 channel_sidebar.b9e78ce: Muted
+channel_sidebar.d0e00d2: Muted conversations in {section}
 channel_sidebar.48500a0: My agents
 channel_sidebar.24a3adc: Name hidden
 channel_sidebar.a126722: Needs attention
@@ -5738,6 +5750,10 @@ channel_sidebar.7654001: Removed {entityLabel} {entityType} from {channelSection
 channel_sidebar.d0c625b: Removed {item} from {section}.
 channel_sidebar.71c287d: Removed {numChannels, plural, =1{conversation} other {# conversations}} from {channelSection}.
 channel_sidebar.a0a74e2: Removed {numEntities, plural, =1{entity} other {# entities}} from {channelSection}.
+channel_sidebar.6130896: Removed {section} from {mode}
+channel_sidebar.2d7f114: Renamed {section} to {name}
+channel_sidebar.0defc27: Reordered sidebar pages
+channel_sidebar.1509b28: Reordered {mode} sections
 channel_sidebar.c1ad1c4: Reset section
 channel_sidebar.4a197b0: Reset section changes
 channel_sidebar.299ef4a: Reset to Defaults
@@ -5828,6 +5844,7 @@ channel_sidebar.34241da: Unfortunately, you can have up to {numMaxChannelsPerSec
 channel_sidebar.d3f5484: Unfortunately, you can have up to {numMaxEntitiesPerUser} entites in the sidebar — but no more.
 channel_sidebar.8b8730f: Unknown setting
 channel_sidebar.c313beb: Unmute all conversations
+channel_sidebar.54092fd: Unmuted conversations in {section}
 channel_sidebar.2eba6a0: Unpin
 channel_sidebar.5490ce9: Unpin from your sidebar
 channel_sidebar.07b032b: Unread
@@ -5909,6 +5926,7 @@ channel_sidebar.71c68ce: {count, plural, other {# drafts}}
 channel_sidebar.9c2f5b0: {count} most recent (Default)
 channel_sidebar.6ae72e0: {count} {count, plural, =1 {unread highlight} other {unread highlights}}
 channel_sidebar.8b35716: {hours, plural, =1 {# hour} other {# hours}}
+channel_sidebar.bb167a8: {limit, plural, =1 {# row} other {# rows}}
 channel_sidebar.82badf9: {maxPicks} of {maxPicks} selected. Uncheck a conversation to pick a different one.
 channel_sidebar.09a22c2: {minutes} min
 channel_sidebar.26d4d69: {name} (you)
@@ -5919,7 +5937,9 @@ channel_sidebar.f977930: {numUnreads, plural, =1 {# conversation} other {# conve
 channel_sidebar.3f2fea4: {numUnreads, plural, =1 {# conversation} other {# conversations}} with unread messages.
 channel_sidebar.c4f8e1e: {replyCount, plural, =1 {# reply} other {# replies}}
 channel_sidebar.bdc61e9: {resultCount, plural, =1 {# conversation} other {# conversations}} found
+channel_sidebar.12a0862: {sectionName}, has unreads
 channel_sidebar.4f0f8ed: {sectionName}, huddle in session. Press {keyboardShortcut} to join huddle
+channel_sidebar.43541dd: {sectionName}, working
 channel_sidebar.3420971: {selectedItemCount} selected
 channel_sidebar.ded00e3: {status}, {ownerName}
 channel_sidebar.82cb91d: {title}, needs your input
@@ -12264,7 +12284,6 @@ ia4.fd18d0a: has unreads
 ia4.9a3919b: {count, plural, =1 {# meeting left} other {# meetings left}} · {duration} booked
 ia4.7335ba7: {count, plural, =1 {# meeting} other {# meetings}} · {duration} booked
 ia4.12f139d: {count, plural, =1 {# mention} other {# mentions}}
-ia4.eb80469: {count, plural, =1 {# unread conversation} other {# unread conversations}}
 ia4.6afb44b: {count, plural, =1 {# unread item, new since your last visit} other {# unread items, with new ones since your last visit}}
 ia4.21aada4: {count, plural, =1 {# unread item} other {# unread items}}
 ia4.5b5e90c: {count, plural, one {# person invited} other {# people invited}}
@@ -14208,6 +14227,7 @@ menu.b98795a: View profile
 menu.7f25898: View {quipLabel} details
 menu.d7a4841: Workflow
 menu.9dda926: Workflow options ready
+menu.bb167a8: {limit, plural, =1 {# row} other {# rows}}
 menu.7cbc1b0: ⌘ Click
 menu.362e018: ⌘ Opt Click
 menu_file.05bc1ed: Admin mode
@@ -20306,8 +20326,12 @@ search.24e3b2c: {count, plural, =1 {From} other {# messages in}} {conversationNa
 search.24663e6: {count, plural, =1 {From} other {# messages in}} {conversationName}, a shared channel, on {date}:
 search.0b7fa5f: {count, plural, =1 {Group} other {# messages from group}} message with {conversationName} on {date}:
 search.873f193: {count, plural, =1 {{displayCount} result found} other {{displayCount} results found}}
+search.e328b3d: {count, plural, one {# channel found} other {# channels found}}
 search.73a5e17: {count, plural, one {# file found} other {# files found}}
+search.9dce119: {count, plural, one {# group found} other {# groups found}}
 search.0549682: {count, plural, one {# more} other {# more}}
+search.5703415: {count, plural, one {# person found} other {# people found}}
+search.272667c: {count, plural, one {# result found} other {# results found}}
 search.a0f0df2: {count} file types
 search.39a5055: {count} recently used
 search.bc67a44: {count} selected
@@ -21690,6 +21714,7 @@ singer.f6fa4c8: Allow Screen & System Audio Recording, or notes will only includ
 singer.9c52795: Allow Slack in System Settings › Privacy & Security › Microphone.
 singer.c9a6d3f: Allow Slack in System Settings › Privacy & Security › Screen & System Audio Recording.
 singer.3b4556f: Allow Slack in System Settings, then try again.
+singer.df7a666: Allow Slack to use the microphone in System Settings, then try again.
 singer.bf8f964: Allow microphone
 singer.77c7b49: Allowed
 singer.6eea457: An action may or may not have finished. Check the website before continuing. Slackbot won’t try again on its own.
@@ -21789,6 +21814,7 @@ singer.d221f9f: Can’t confirm the recording.
 singer.57d3278: Can’t find your note in this screenshot
 singer.fdcd224: Can’t list windows. Drag Slackbot onto a window instead.
 singer.73528f7: Can’t show the browser right now. The task isn’t affected.
+singer.5625817: Can’t turn that recording into text. Try speaking again or type your message.
 singer.3a27596: Can’t use this screenshot. Remove it to send a task without an image.
 singer.885b7b6: Cards from Singer
 singer.d4d52d4: Cards from Slackbot
@@ -22322,6 +22348,7 @@ singer.396cc16: No meetings today
 singer.8a5f985: No message preview available
 singer.c04921f: No messages yet
 singer.f759728: No more meetings today
+singer.9f4192f: No speech detected. Try speaking again.
 singer.7297e48: No windows on this desktop space
 singer.b1e5359: Not Now
 singer.cad53df: Not added. The suggestion is back.
@@ -22706,11 +22733,6 @@ singer.1aa12f9: Slackbot stays still. Panels fade instead of moving.
 singer.1712dcb: Slackbot task started
 singer.86ac0fd: Slackbot tools
 singer.8acd171: Slackbot’s draft is ready to review.
-singer.b5aad22: Slackbot’s in the menu bar. Bring it back by pressing <key>{control}</key> twice.
-singer.a880cdf: Slackbot’s in the menu bar. Bring it back with <key>{shortcut}</key> in Slack.
-singer.e962e44: Slackbot’s in the menu bar. Bring it back with <key>{shortcut}</key>.
-singer.c7103e0: Slackbot’s tucked into Slack. Bring it back by pressing <key>{control}</key> twice.
-singer.83d80b0: Slackbot’s tucked into Slack. Bring it back with <key>{shortcut}</key>.
 singer.c74fd97: Small
 singer.657d1e1: Snippet
 singer.7bf745a: So Slackbot can hear the call.
@@ -22925,6 +22947,7 @@ singer.5559dd0: View only
 singer.39eb5cd: View thread
 singer.3091c84: Voice
 singer.538f3e5: Voice connected
+singer.cda41b4: Voice input isn’t available. Try again.
 singer.a86dd4a: Voice with Slackbot
 singer.0ab6291: Wait until the message editor is ready to quote a message.
 singer.33d3063: Waiting
@@ -25072,7 +25095,6 @@ slackbot-home.2ea4229: Your day, summarized in seconds
 slackbot-home.246ea29: Your favorite coworker is ready!
 slackbot-home.27e90df: at
 slackbot-home.490528f: there
-slackbot-home.eb80469: {count, plural, =1 {# unread conversation} other {# unread conversations}}
 slackbot-mini.3613a12: Add file from Slack
 slackbot-mini.5b3ac7f: Add file from computer
 slackbot-mini.e8b8f97: Add files and tools
