@@ -2621,6 +2621,7 @@ assistant.2f84eea: Copy link
 assistant.a117154: Copy link to thread
 assistant.81076fd: Couldn’t import memories. Please try again.
 assistant.a326888: Couldn’t load more results. Try again later.
+assistant.72b805a: Couldn’t load older conversations.
 assistant.eb758b2: Couldn’t load this right now.
 assistant.7b7e9ac: Couldn’t load your memories
 assistant.51f7a72: Couldn’t remove that memory. Please try again.
@@ -2667,7 +2668,6 @@ assistant.3ce078e: Doing AI magic…
 assistant.e9b450d: Done
 assistant.99ed6e4: Done and done
 assistant.d4bf577: Don’t Mute
-assistant.cba7d5d: Easily create meeting prep, project briefs, skills, and more.
 assistant.5301648: Edit
 assistant.e9af454: Edit Channels
 assistant.baf0d86: Edit preference
@@ -2708,7 +2708,6 @@ assistant.544db59: Generating your recap
 assistant.d887e24: Generative AI is constantly improving
 assistant.c1a55ff: Get a daily briefing
 assistant.3737292: Get caught up
-assistant.a30a142: Get started with Slackbot
 assistant.7987aab: Getting the highlights…
 assistant.086158f: Give feedback
 assistant.ad2cfa9: Give me a brief summary of what I missed in {channelName}.
@@ -2802,7 +2801,6 @@ assistant.5794db5: Mark Recap Read
 assistant.9b0903f: Mark Recap Unread
 assistant.4b38b55: Mark Unread
 assistant.00b5b30: Marked read
-assistant.2b166e1: Meet Slackbot
 assistant.a465bd2: Meet Slackbot, your AI assistant
 assistant.f07ea34: Members of your workspace now have access to the all-new Slackbot. <learnMoreLink>Learn more</learnMoreLink>
 assistant.89c8a28: Memory
@@ -3063,7 +3061,6 @@ assistant.686661f: Summary updated
 assistant.5621678: Summary was returned quickly
 assistant.3e44c92: Switch
 assistant.385e12f: Switch to {workspace}?
-assistant.8c6cd86: Take the work out of work with Slackbot
 assistant.7937b32: Talk instead of typing
 assistant.7b5637e: Talk through your day, get quick answers, draft messages, and more with Slackbot voice mode.
 assistant.0efd6ee: Talk through your day, get quick answers, draft messages, and more — all without typing a word.
@@ -3241,6 +3238,7 @@ assistant.aaf9b41: {startDate} from {startTime} to {stopDate} at {stopTime}
 assistant.d03fa79: {startDate} from {startTime} to {stopTime}
 assistant.e22d643: {startTime} to {stopTime}
 assistant.9dabc64: {stepNumber} of {totalStepCount}
+assistant.1501fe8: {title}, needs input
 assistant.f909122: {title}, unread
 assistant.3bea691: {title}, working
 assistant.bc5052b: {title}, {kind}, {date}
@@ -5904,12 +5902,14 @@ channel_sidebar.c2c005b: {badgeCount} unread {badgeCount, plural, =1 {invite} ot
 channel_sidebar.2d891d6: {channel}, failed to send message
 channel_sidebar.57c546d: {count, plural, =1 {# file} other {# files}}
 channel_sidebar.12f139d: {count, plural, =1 {# mention} other {# mentions}}
+channel_sidebar.9b502f1: {count, plural, =1 {# needs input} other {# need input}}
 channel_sidebar.accd9c4: {count, plural, =1 {# new message} other {# new messages}}
 channel_sidebar.9cc6424: {count, plural, =1 {# selected} other {# selected}}
 channel_sidebar.2743d1b: {count, plural, =1 {# unread message} other {# unread messages}}
 channel_sidebar.3497b93: {count, plural, =1 {# update} other {# updates}}
 channel_sidebar.c5e835b: {count, plural, one {View # more draft} other {View # more drafts}}
 channel_sidebar.71c68ce: {count, plural, other {# drafts}}
+channel_sidebar.e656cee: {count, plural, other {# working}}
 channel_sidebar.9c2f5b0: {count} most recent (Default)
 channel_sidebar.6ae72e0: {count} {count, plural, =1 {unread highlight} other {unread highlights}}
 channel_sidebar.8b35716: {hours, plural, =1 {# hour} other {# hours}}
@@ -6122,6 +6122,7 @@ checklist_block.a2620ef: Share checklist…
 checklist_block.4c852b2: Show less
 checklist_block.25911d4: Show more
 checklist_block.46e39f6: Something went wrong, try again
+checklist_block.d4bae46: This checklist is no longer available
 checklist_block.453c1a1: This field cannot be edited
 checklist_block.e2f1326: This item couldn’t be added
 checklist_block.55536dc: This shares a copy of the checklist as it is now. People can see its items, but they can’t check them or add new ones, and the copy won’t update.
@@ -12263,7 +12264,6 @@ ia4.fd18d0a: has unreads
 ia4.9a3919b: {count, plural, =1 {# meeting left} other {# meetings left}} · {duration} booked
 ia4.7335ba7: {count, plural, =1 {# meeting} other {# meetings}} · {duration} booked
 ia4.12f139d: {count, plural, =1 {# mention} other {# mentions}}
-ia4.eb80469: {count, plural, =1 {# unread conversation} other {# unread conversations}}
 ia4.6afb44b: {count, plural, =1 {# unread item, new since your last visit} other {# unread items, with new ones since your last visit}}
 ia4.21aada4: {count, plural, =1 {# unread item} other {# unread items}}
 ia4.5b5e90c: {count, plural, one {# person invited} other {# people invited}}
@@ -13895,7 +13895,6 @@ meeting-assistant.a1e34f9: More actions
 meeting-assistant.a75732d: Open in new window
 meeting-assistant.ec642da: Recording in progress
 meeting-assistant.9fbb94b: Slackbot
-meeting-assistant.7247a75: Slackbot actions
 meeting-assistant.892d10a: Still recording
 meeting-assistant.77327e6: Stop Recording
 meeting-assistant.505be18: Suggested prompts
@@ -16957,8 +16956,12 @@ page_pricing.935af2c: Upgrade Now
 page_pricing.c8ad87f: Upgrade to {planName}
 page_pricing.d4db845: {freeLimit} app integrations
 pages_account.5bf7da6: Add backup email
+pages_account.56e2f5d: Later
 pages_account.b1e5359: Not Now
 pages_account.8375f5c: Protect your account
+pages_account.d4867fb: Review Emails
+pages_account.47366f2: Update your email addresses
+pages_account.f053bce: You signed in with your backup email. Review your primary and backup email now.
 pages_downloads.bbfa773: Close
 pages_downloads.e9b450d: Done
 pages_downloads.3900f57: Done downloading? Next:
@@ -19706,6 +19709,7 @@ search.9a3eb2d: Hide search history
 search.ac90094: Hot highlight
 search.9bdf032: Huddle AI Notes
 search.2e4c8c4: Huddle in {channelName}
+search.e04e1be: Huddle with {channelName}
 search.eee102c: I had a general idea, but wasn’t sure it existed
 search.2d5b7b0: I had seen it before, but didn’t remember the details
 search.5d0abe6: I knew exactly what I was looking for and where it was
@@ -19976,7 +19980,6 @@ search.9c7483f: Search channels
 search.fa3f2bf: Search channels at {teamName}
 search.9ffb52f: Search connectors
 search.7087888: Search conversations
-search.4a63147: Search external connections
 search.ee29173: Search far and wide
 search.ec88257: Search files
 search.5e49181: Search files at {teamName}
@@ -19991,7 +19994,6 @@ search.5355946: Search in channel ({shortcut})
 search.d8f281a: Search in conversation
 search.721b52d: Search invitations
 search.373f96c: Search isn’t available in this view. Use Filters to browse templates.
-search.abea65a: Search messages
 search.ea066e4: Search messages at {teamName}
 search.a5ab82b: Search messages in this channel ({shortcut})
 search.3b06bee: Search messages in this channel {shortcut}
@@ -20314,6 +20316,8 @@ search.ae02600: {name} (Deactivated)
 search.9300987: {numRemaining} remaining
 search.564afcc: {reactionAmount} {reactionAmount, plural, =1 {reaction} other {reactions}}
 search.b80ac7a: {replies} · last reply {ago}
+search.fcccd96: {roomName} in {channelName}
+search.7239f09: {roomName} with {channelName}
 search.1db5227: {sender}:
 search.adc9d5d: {startDate} - {endDate}
 search.bbee91a: {step} of {total}
@@ -25100,7 +25104,6 @@ slackbot-home.2ea4229: Your day, summarized in seconds
 slackbot-home.246ea29: Your favorite coworker is ready!
 slackbot-home.27e90df: at
 slackbot-home.490528f: there
-slackbot-home.eb80469: {count, plural, =1 {# unread conversation} other {# unread conversations}}
 slackbot-mini.3613a12: Add file from Slack
 slackbot-mini.5b3ac7f: Add file from computer
 slackbot-mini.e8b8f97: Add files and tools
@@ -25254,7 +25257,6 @@ slackbot_nux_carousel.994273a: Thanks — I’ll factor that in
 slackbot_nux_carousel.cef2fe0: Try Again
 slackbot_nux_carousel.7b0d81e: Yep
 slackbot_nux_carousel.490528f: there
-slackbotpagesidebarlink.2b166e1: Meet Slackbot
 slackforce.d35fd9d: (no content)
 slackforce.49b20da: (no subject)
 slackforce.e7e60a5: **You** removed the amount on **{deal}**
@@ -26182,6 +26184,7 @@ slackforce.1b1c2a8: {opportunity} name is required.
 slackforce.a271cd6: {opportunity} stage
 slackforce.07e1367: {opportunity} values by stage
 slackforce.ce9711e: {ownerName} is already the owner
+slackforce.7f55d7a: {productName} is a Business+ feature. Your trial has ended, and Slack CRM will be disconnected on {disconnectDate}. <link>Upgrade to Business+</link>
 slackforce.0bfcdef: {record} is first on your board. Tell me what changed and I’ll update it.
 slackforce.f0986ff: {sortCount} applied
 slackforce.4635854: {toolCount, plural, =1 {Used # tool} other {Used # tools}}
