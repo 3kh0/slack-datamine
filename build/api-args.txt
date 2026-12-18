@@ -142,6 +142,8 @@ ai.alpha.slackbot.skills.adminReactivate: skill_file_id
 ai.alpha.slackbot.skills.browse: created_by_user, cursor, in_library, is_browse_grid, is_org_template, item_type, limit, order_by, query
 ai.alpha.slackbot.skills.canGrantAdminEditAccess: skill_file_id
 ai.alpha.slackbot.skills.deactivate: skill_id
+ai.alpha.slackbot.skills.files.list: cursor, limit, skill_id
+ai.alpha.slackbot.skills.files.update: ops, skill_id
 ai.alpha.slackbot.skills.getBuiltinInfo: builtin_skill_id
 ai.alpha.slackbot.skills.getBuiltinUsageCounts: builtin_skill_ids
 ai.alpha.slackbot.skills.grantAdminEditAccess: skill_file_id
@@ -169,9 +171,10 @@ ai.alpha.surfaces.deleteVersion: file_id, version_id
 ai.alpha.surfaces.editText: base_version_id, file_id, new_text, old_text
 ai.alpha.surfaces.generateActionDraft: action, card_context, file_id
 ai.alpha.surfaces.getCommentPin: file_id, thread_ts
-ai.alpha.surfaces.getContent: file_id, version_id
+ai.alpha.surfaces.getContent: file_id, supports_slack_images, version_id
 ai.alpha.surfaces.getData: file_id, source
 ai.alpha.surfaces.getDraft: thread_ts, version
+ai.alpha.surfaces.getImage: file_id, image_file_id
 ai.alpha.surfaces.getSourcesShared: file_id
 ai.alpha.surfaces.listVersions: file_id
 ai.alpha.surfaces.openCardComment: card_id, card_title, file_id
@@ -725,6 +728,7 @@ saved.update: date_due, description, item_detail, item_id, item_type, mark, todo
 schemaless.getClientLock: unique_id, unique_id_type
 screenhero.rooms.info: room
 screenhero.rooms.rename: room, room_name
+search.autocomplete.decide: query, skip_simple_array_serialization_in_get_form_data, suggestions
 search.autocomplete.files: include_shares, query
 search.autocomplete.tags: element_id, query
 search.autocomplete.topEmojis: count
@@ -742,7 +746,6 @@ search.team: query
 seasonalDelight.getConfig: data_types
 sfdc.activities.list: item_types, next_limit, owned_by_me, page_key, past_limit, record_id, relative_date_range, salesforce_org_id
 sfdc.activities.listForUser: include_completed, limit, salesforce_org_id
-sfdc.activities.listRecentUpdates: limit, salesforce_org_id
 sfdc.agentforce.channelAgent.configure: channel_id, handoff, knowledge_source
 sfdc.agentforce.channelAgent.requestHelp: channel, message_ts
 sfdc.agentforce.channelAgent.tokenCount: channel
@@ -766,7 +769,8 @@ sfdc.events.searchAttendees: query, salesforce_org_id
 sfdc.fields.create: listview_id, metadata, object_api_name, salesforce_org_id
 sfdc.fields.delete: field_api_name, listview_id, object_api_name, salesforce_org_id
 sfdc.fields.edit: field_api_name, listview_id, metadata, object_api_name, salesforce_org_id
-sfdc.fields.listEligible: object_api_name, salesforce_org_id
+sfdc.fields.listEligible: object_api_name, object_fields_only, salesforce_org_id
+sfdc.fields.relabel: field_api_name, label, object_api_name, salesforce_org_id
 sfdc.fields.updateVisibility: field_api_names, listview_id, object_api_name, salesforce_org_id
 sfdc.files.list: cursor, file_type_categories, limit, parent_record_id, salesforce_org_id
 sfdc.files.upload: file, salesforce_org_id
@@ -810,8 +814,6 @@ sfdc.records.delete: record_id, salesforce_org_id
 sfdc.records.performQuickAction: action_api_name, action_type, fields, object_api_name, record_id, salesforce_org_id
 sfdc.records.undelete: record_id, salesforce_org_id
 sfdc.salesTracker.convertLead: deal_amount, lead_id, sales_opportunity_name, salesforce_org_id
-sfdc.salesTracker.getContent: limit, salesforce_org_id
-sfdc.salesTracker.getPipelineSummary: salesforce_org_id
 sfdc.salesTracker.getSchema: salesforce_org_id
 sfdc.salesTracker.updateStageSettings: lead_statuses, opportunity_stages, salesforce_org_id
 sfdc.searchObjects: optional_enrichments, query, salesforce_org_id, skip_simple_array_serialization_in_get_form_data, sobjects
@@ -829,7 +831,6 @@ sharedInvites.getLink: emails, message
 sharedInvites.revoke: id
 signin.confirmCode: code, email, intent, token
 signup.confirmEmail: confirmation_type, email, entry_point, intent, locale
-slackAi.permissions.getForUser: permissions
 slackbot.artifacts.list: cursor
 slackbot.mcp.callTool: arguments, executor_id, service_type, tool_name
 slackbot.mcp.discover: server_url
