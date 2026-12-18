@@ -847,6 +847,8 @@ activity.6306ef7: Invitation
 activity.0825f9a: Joined your workspace. A welcome from you will help them get started.
 activity.6f3a063: Jump to new activity
 activity.ced7d4a: Keep Editing
+activity.38ada9f: Keyword filter
+activity.8659d73: Keyword filter: {query}
 activity.666d30f: Keyword mention
 activity.9970240: Keyword mention in a direct message
 activity.eca72ed: Keyword mention in a thread
@@ -1048,6 +1050,7 @@ activity.3dc28d3: Toggle mention sub-filters
 activity.1948bf2: Tomorrow
 activity.d11556e: Turn off notifications for replies
 activity.3deb745: Type
+activity.1e92c6b: Type to filter
 activity.62873ed: Typing…
 activity.39fc721: Undo
 activity.6584e89: Unmute channel
@@ -4317,14 +4320,11 @@ champion_welcome_dm.db48290: profile photo
 champion_welcome_dm.72c5853: {linkText} to stay connected
 channel-agent-sessions.5ce2e6f: Agent
 channel-agent-sessions.05989d8: Agent sessions
-channel-agent-sessions.8d3d657: Agent: {agent}
 channel-agent-sessions.6a5f390: All sessions
 channel-agent-sessions.eddc813: Archived
 channel-agent-sessions.dd6947b: Code channels
 channel-agent-sessions.0d9ea1c: Couldn’t load agent sessions.
 channel-agent-sessions.817b79b: Creator
-channel-agent-sessions.9b6f8fb: Creator: You
-channel-agent-sessions.61e19c3: Creator: {name}
 channel-agent-sessions.bf5a147: Filter agent sessions
 channel-agent-sessions.35202c4: Filter by agent
 channel-agent-sessions.7fd246c: Filter by creator
@@ -5683,6 +5683,7 @@ channel_sidebar.610e4cf: Channel invitations
 channel_sidebar.da5d596: Channel or user name
 channel_sidebar.8f4f417: Channel sections keep related conversations close together.
 channel_sidebar.18e03e2: Channels
+channel_sidebar.0688ebf: Channels and direct messages
 channel_sidebar.0b92124: Checks failing
 channel_sidebar.876d683: Choose what to pin…
 channel_sidebar.130cd7f: Classic
@@ -6361,8 +6362,6 @@ classic_nav.8af5dea: Build with Slackbot
 classic_nav.77dfd21: Cancel
 classic_nav.a3f80b8: Canvas
 classic_nav.db43b37: Canvas, opens in new window
-classic_nav.78d6972: Canvases, lists, surfaces, skills, and more
-classic_nav.df839bd: Canvases, lists, workflows, and huddles
 classic_nav.879f0b1: Channel
 classic_nav.29c148c: Clear status
 classic_nav.49bcd35: Code channel
@@ -6380,7 +6379,6 @@ classic_nav.5301648: Edit
 classic_nav.8080853: Edit channel topic
 classic_nav.dcabd72: Edit status: {emoji}, {status}
 classic_nav.d8560c4: Edit topic
-classic_nav.ba2714e: Files & more
 classic_nav.ba4e722: Forward
 classic_nav.97302de: Forward in history
 classic_nav.e6295cf: Get access to messages and files sent more than {limitInDays} days ago.
@@ -6408,6 +6406,7 @@ classic_nav.25ebc0e: List, opens in new window
 classic_nav.68f4145: Message
 classic_nav.a4bcbdd: Messages and files sent more than {limitInDays} days ago are available on paid plans.
 classic_nav.72eafe8: Messages and files sent more than {limitInDays} days ago are hidden.
+classic_nav.4bab2d8: More
 classic_nav.bc728f9: Never miss a notification
 classic_nav.ba7f41e: Note: some extra information will be included, including your search query and the results it brought up. If you’re looking to send feedback unrelated to search, <contact>contact our Support team</contact> or visit our <helpCenter>Help Center</helpCenter>.
 classic_nav.7044004: Notes
@@ -6504,6 +6503,10 @@ classic_nav.ec551dc: three people celebrating
 classic_nav.9521879: {daysRemaining, plural, =1 {# day} other {# days}} left to view full history
 classic_nav.9587e27: {daysRemaining, plural, =1 {# day} other {# days}} left to view your history
 classic_nav.925f24d: {discountOfferNumDaysRemaining, plural, =1 {# day} other {# days}} left to get this offer
+classic_nav.76cbf56: {first, select, huddle {Huddle} canvas {Canvas} workflow {Workflow} code_channel {Code channel} list {List} skill {Skill} other {Surface}}
+classic_nav.83cd89b: {first, select, huddle {Huddle} canvas {Canvas} workflow {Workflow} code_channel {Code channel} list {List} skill {Skill} other {Surface}} and {second, select, huddle {huddle} canvas {canvas} workflow {workflow} code_channel {code channel} list {list} skill {skill} other {surface}}
+classic_nav.68d9b38: {first, select, huddle {Huddle} canvas {Canvas} workflow {Workflow} code_channel {Code channel} list {List} skill {Skill} other {Surface}}, {second, select, huddle {huddle} canvas {canvas} workflow {workflow} code_channel {code channel} list {list} skill {skill} other {surface}}, and {third, select, huddle {huddle} canvas {canvas} workflow {workflow} code_channel {code channel} list {list} skill {skill} other {surface}}
+classic_nav.94a6af8: {first, select, huddle {Huddle} canvas {Canvas} workflow {Workflow} code_channel {Code channel} list {List} skill {Skill} other {Surface}}, {second, select, huddle {huddle} canvas {canvas} workflow {workflow} code_channel {code channel} list {list} skill {skill} other {surface}}, {third, select, huddle {huddle} canvas {canvas} workflow {workflow} code_channel {code channel} list {list} skill {skill} other {surface}}, and more
 classic_nav.71e4f35: {maxBadgeCount}+
 classic_nav.0214f8c: {mentionCount, plural, =1 {{count} new mention} other {{count} new mentions}}
 classic_nav.6228be0: {messageAndFileCount} messages and files are hidden.
@@ -6777,7 +6780,6 @@ code-channels-browser.5ce2e6f: Agent
 code-channels-browser.05989d8: Agent sessions
 code-channels-browser.b2fc5bc: Agent thread · {ago}
 code-channels-browser.ad2571a: Agent threads
-code-channels-browser.8d3d657: Agent: {agent}
 code-channels-browser.6a72085: All
 code-channels-browser.6a5f390: All sessions
 code-channels-browser.6405179: All statuses
@@ -6805,8 +6807,6 @@ code-channels-browser.6e157c5: Create
 code-channels-browser.4e2f50a: Create a Code Channel
 code-channels-browser.8c29271: Created by you
 code-channels-browser.817b79b: Creator
-code-channels-browser.9b6f8fb: Creator: You
-code-channels-browser.61e19c3: Creator: {name}
 code-channels-browser.56db6a4: Describe the task you’d like the agent to help with.
 code-channels-browser.25df03a: Describe the task you’d like the agent to help with. You can attach screenshots and files.
 code-channels-browser.dc3decb: Details
@@ -6833,7 +6833,6 @@ code-channels-browser.5ddd0af: In: #{channel}
 code-channels-browser.09af574: Inactive
 code-channels-browser.14de9dc: Leave this blank and the agent will name the channel for you.
 code-channels-browser.e2013fa: Loading code channels
-code-channels-browser.42c9975: Loading latest message…
 code-channels-browser.5c91419: Loading more code channels
 code-channels-browser.a87d40d: Loading more sessions
 code-channels-browser.a1e34f9: More actions
@@ -11939,7 +11938,6 @@ huddles.f6fdbe4: Delete
 huddles.ce2ebbb: Delete AI notes?
 huddles.55f8ebc: Description
 huddles.ea757c9: Device settings
-huddles.dd0401e: Direct message suggestions
 huddles.e7596a0: Direct messages
 huddles.364d3c2: Disable preview
 huddles.f4f4473: Disabled
@@ -12121,10 +12119,12 @@ huddles.953e5f3: Join huddle in {channelEntity}
 huddles.232deee: Join huddle in {channelName}
 huddles.a8d4503: Join huddle with {allMemberNames}
 huddles.4bba5c1: Join huddle with {senderName}
+huddles.92fb4ec: Join on this device
 huddles.186866d: Join when ready.
 huddles.810c18e: Join when you’re ready!
 huddles.32439b4: Join whenever you’re ready
 huddles.43a1c62: Joined
+huddles.2f7f2f8: Joined on another device
 huddles.0839e85: Joining a huddle?
 huddles.b081287: Joining huddle…
 huddles.2167ca4: Joining soon
@@ -12326,7 +12326,6 @@ huddles.46155e2: Show huddle thread
 huddles.25911d4: Show more
 huddles.55db756: Show more live huddles
 huddles.d525601: Show thread
-huddles.1f724b2: Showing filtered huddles
 huddles.89bc3d2: Side-by-side
 huddles.f38d892: Side-by-side (opens in a new window)
 huddles.b624166: Slack - Huddle
@@ -12373,7 +12372,6 @@ huddles.e52ecee: Start huddle in {channelName}
 huddles.5aba7b0: Start huddle with {dmPersons}
 huddles.88d8206: Start time
 huddles.f36f789: Start transcription automatically for every huddle in {channelDisplayName}?
-huddles.68c1c5a: Start typing a name…
 huddles.df08177: Starting a huddle?
 huddles.9dca595: Stickers
 huddles.6200d72: Stickers stay on until you remove them.
@@ -12395,7 +12393,6 @@ huddles.71cbafb: Take meeting notes
 huddles.65a09f1: Take notes in canvas
 huddles.06d7052: Take notes with AI
 huddles.f0cb571: Talk it out in real time on a huddle, with screen-sharing, expressive reactions and a message thread that automatically saves for later reference.
-huddles.39776ca: Talk privately 1:1 with someone
 huddles.d5c6dc8: Talk with a teammate
 huddles.d890e6d: Test Speaker
 huddles.b4e4669: Thanks for letting us know! Your feedback helps us keep the good stuff coming.
@@ -12813,6 +12810,7 @@ ia4.5193d67: Admin security advisor
 ia4.ee86451: Admin tools
 ia4.55d3a1f: Admin tools and settings have moved. You can now access them directly from the sidebar.
 ia4.b8be3d1: Administration
+ia4.891e9d6: Agenda
 ia4.2fb458a: Agentforce
 ia4.2719b2b: All docs
 ia4.22e3fb7: All workspaces
@@ -12900,6 +12898,7 @@ ia4.f0ef273: How likely are you to recommend Slack to a friend or colleague?
 ia4.76342d9: How noisy does Slack feel?
 ia4.ad15834: How satisfied or dissatisfied are you with Slack on your computer?
 ia4.a77f392: How satisfied or dissatisfied are you with Slack on your phone?
+ia4.cfed893: Huddles
 ia4.4868f39: In {minutes, plural, one {# minute} other {# minutes}}
 ia4.8f5d26b: Including external people
 ia4.52bfb42: Invite people to {teamDisplayName}
@@ -12914,6 +12913,7 @@ ia4.c833553: Legal holds
 ia4.09b2882: Let’s Go
 ia4.c2e9847: Link copied
 ia4.57c9502: Lists
+ia4.0021852: Loading huddles
 ia4.0d9b55d: Loading your day…
 ia4.30c8fb2: Looking fresh! No new recommendations.
 ia4.8d9a304: MCP servers
@@ -12933,6 +12933,9 @@ ia4.4c463a8: Meet {tractorChannel}, your team’s first channel
 ia4.317411b: Meeting reminder {current} of {total}: {title}
 ia4.26e36a8: Meeting reminder: {title} is starting now
 ia4.bd47dfb: Meeting reminder: {title} starts in {minutes, plural, one {# minute} other {# minutes}}
+ia4.b23a193: Meetings
+ia4.b181d4e: Meetings sections
+ia4.95e90b8: Meetings, {countdown}
 ia4.1cb449c: Members
 ia4.eb15e02: Message to Slackbot
 ia4.4fb52d2: More analytics, data exports, control and access.
@@ -12958,6 +12961,7 @@ ia4.8bb6efd: Now you’ve got Later
 ia4.00da205: Only external people
 ia4.ced4671: Only internal people
 ia4.cf9b770: Open
+ia4.9ebf202: Open Meetings
 ia4.ff59e8d: Open Pocket Agent
 ia4.41547e8: Open calendar
 ia4.a75732d: Open in new window
@@ -12978,6 +12982,7 @@ ia4.ec3d9e2: Prep with Slackbot
 ia4.3b00360: Prep with Slackbot for {title}
 ia4.f72baf4: Press Shift+F10 to view your calendar.
 ia4.e2b6b0a: Previous day
+ia4.87827f0: Previous reminder
 ia4.886cbff: Priority
 ia4.93069f6: Recency
 ia4.f97d1ab: Recently used workflows
@@ -13036,6 +13041,7 @@ ia4.fe18fb5: Some quick questions about Slack.
 ia4.2e5778d: Somewhat noisy
 ia4.108b931: Sort conversations by:
 ia4.f6d7eaa: SqAqOF
+ia4.f7b6ca5: Start a huddle
 ia4.2dacf65: Submit
 ia4.dbec140: Suggested channel sections
 ia4.22b4b0c: Surfaces
@@ -13070,6 +13076,7 @@ ia4.6d8ecd1: Very noisy
 ia4.7b44610: Very satisfied
 ia4.01e84c8: View app requests
 ia4.aab123b: View full day
+ia4.7d9fde9: View past huddles
 ia4.ddb9730: We added a new view to the More menu for you to quickly access the messages you save for later.
 ia4.6d4ed53: Welcome to the new Slack!
 ia4.35a7425: We’ve customized this set just for you based on what you already use.
@@ -13094,8 +13101,10 @@ ia4.fd18d0a: has unreads
 ia4.9a3919b: {count, plural, =1 {# meeting left} other {# meetings left}} · {duration} booked
 ia4.7335ba7: {count, plural, =1 {# meeting} other {# meetings}} · {duration} booked
 ia4.12f139d: {count, plural, =1 {# mention} other {# mentions}}
+ia4.eb80469: {count, plural, =1 {# unread conversation} other {# unread conversations}}
 ia4.6afb44b: {count, plural, =1 {# unread item, new since your last visit} other {# unread items, with new ones since your last visit}}
 ia4.21aada4: {count, plural, =1 {# unread item} other {# unread items}}
+ia4.5b5e90c: {count, plural, one {# person invited} other {# people invited}}
 ia4.30eade9: {currentStep} of {totalSteps}
 ia4.7e20641: {current} of {total}
 ia4.4cec49b: {draftsCount, plural, =1 {# draft} other {# drafts}}
@@ -13639,6 +13648,7 @@ lists.2200f14: Action undone
 lists.61cc55a: Add
 lists.d89450c: Add Comment
 lists.55f9626: Add Field
+lists.8099690: Add Filter Group
 lists.4dba3be: Add Item
 lists.b927d32: Add Subtask
 lists.901fa4d: Add a description
@@ -13921,6 +13931,8 @@ lists.ad6359f: Filter by field
 lists.0b1a5ef: Filter by field…
 lists.e4438e7: Filter by username
 lists.90aefc1: Filter by: {field}
+lists.f23d37d: Filter group {count}
+lists.c2e8d7b: Filter group {count}: {match}
 lists.99a8462: Filtered Fields
 lists.65acd37: Filters can have up to {count} groups
 lists.649aa73: Flamingo
@@ -13957,7 +13969,6 @@ lists.ced42ec: Hide fields ({hiddenCount} hidden)
 lists.90ccd64: History
 lists.2f9e6e0: Honeycomb
 lists.ba0401e: Horchata
-lists.b661091: How filter groups are combined
 lists.0f8e688: If they have access to the list, people will be notified when mentioned in this field.
 lists.a07e092: If this item gets shared in other conversations in Slack, they will show up here.
 lists.2bd9a76: If you unarchive this item, the oldest item in the list will be automatically archived.
@@ -14175,6 +14186,8 @@ lists.3bc2662: Remove as tab
 lists.3788ddc: Remove condition {count}
 lists.f4e0360: Remove field
 lists.97f6a40: Remove filter
+lists.bbfa2e8: Remove filter group
+lists.3a5d3fa: Remove filter group: {conditions}
 lists.77785c8: Remove from Featured
 lists.8d9c672: Remove from Later
 lists.3503818: Remove from Saved
@@ -18303,6 +18316,7 @@ prefs.753a22b: Notifications
 prefs.9ce3bd4: OK
 prefs.a9afbb0: Once a day
 prefs.6dd67ec: Open Preferences
+prefs.7155c8e: Open Slackbot
 prefs.4e13562: Open System Settings
 prefs.e2cadb4: Open font preferences
 prefs.0c6e3f4: Other display options
@@ -26134,6 +26148,7 @@ slackbot-home.2ea4229: Your day, summarized in seconds
 slackbot-home.27e90df: at
 slackbot-home.db3d405: on
 slackbot-home.490528f: there
+slackbot-home.eb80469: {count, plural, =1 {# unread conversation} other {# unread conversations}}
 slackbot-mini.3613a12: Add file from Slack
 slackbot-mini.5b3ac7f: Add file from computer
 slackbot-mini.e8b8f97: Add files and tools
@@ -28883,6 +28898,7 @@ threads.b6a61f6: replied to a thread
 threads.2629738: replied to section
 threads.bd37e5e: started in <a>a thread</a>
 threads.8dcc1c2: started in a thread:
+threads.d114108: started in the thread:
 threads.8af56de: you
 threads.f2ef5af: {count, plural, =1 {# comment} other {# comments}}
 threads.b0442f3: {count, plural, =1 {# person will be added to the new channel.} other {# people will be added to the new channel.}}
@@ -29230,6 +29246,7 @@ today.db3d405: on
 today.371dd62: {accepted} Yes, {declined} No, {maybe} Maybe
 today.292d76d: {calendarEmoji} Get a head start on tomorrow. {generateLink}
 today.e553892: {count, plural, =1 {# other} other {# others}}
+today.5b5e90c: {count, plural, one {# person invited} other {# people invited}}
 today.14a3463: {count} meeting{count, plural, one {} other {s}}
 today.81bce6d: {count} replies
 today.4eee023: {count} reply
@@ -30532,6 +30549,7 @@ workflow_access.77dfd21: Cancel
 workflow_builder.0e37539: "Only visible to you" Message
 workflow_builder.127f729: "{segmentTitle}" step added
 workflow_builder.7f74002: "{segmentTitle}" step updated
+workflow_builder.238c01f: #General
 workflow_builder.a45046f: (first matching branch will run)
 workflow_builder.b16c7ac: (optional)
 workflow_builder.c99c13b: ))&&(z=Y.createElement(H),Y.head.insertBefore(z,Y.querySelector(
@@ -30790,7 +30808,6 @@ workflow_builder.77dfd21: Cancel
 workflow_builder.f840ac6: Canceled
 workflow_builder.273d582: Cannot access file
 workflow_builder.a3f80b8: Canvas
-workflow_builder.f3f9267: Canvas Title
 workflow_builder.4f51ed7: Canvas variables from triggers are not allowed in this step. Please remove them to continue.
 workflow_builder.e2d397a: Canvases
 workflow_builder.fc08c02: Can’t load agents. Close this step and open it again.
