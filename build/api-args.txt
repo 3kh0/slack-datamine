@@ -304,7 +304,7 @@ client.codeChannels.action: action_key, channel_id, client_token
 client.codeChannels.addReviewComment: line, path, pending, pr_url, revision, side, text, thread_root_id
 client.codeChannels.browse: agent_user_id, archive_state, cursor, initiator_user_id, limit, origin_channel_id, query
 client.codeChannels.convertThread: channel_id, invitees, name, thread_ts
-client.codeChannels.create: app_id, blocks, entrypoint, file_ids, is_private, name, origin_channel_id, origin_message_ts, team_id
+client.codeChannels.create: app_id, blocks, entrypoint, file_ids, idempotency_key, is_private, name, origin_channel_id, origin_message_ts, team_id
 client.codeChannels.createAndStart: app_id, blocks, entrypoint, is_private, team_id
 client.codeChannels.deleteComment: comment_node_id, pr_url
 client.codeChannels.editComment: comment_node_id, pr_url, text
@@ -899,6 +899,7 @@ teams.authorized.ip.range.checkIp: file
 templates.provision: channel_id, channel_template_id, excluded_items, skip_simple_array_serialization_in_get_form_data, solution_template_id
 threads.setName: channel, name, thread_ts
 threads.shareThread: blocks, channel, share_channel, thread_ts
+threads.shareThreadToCanvas: canvas_id, channel, highlight_ts, thread_ts
 today.focus: future, ignore_cache
 today.ignoreChannels: channel_ids
 today.items.blocks.dismiss: block_id, channel_id, message_ts
@@ -980,6 +981,7 @@ workflows.channelOptIn.list: channel_id
 workflows.channelOptIn.set: channel_id, opted_in, workflow_id
 workflows.channels.add: channel_id, workflow_id
 workflows.createFromTemplate: creation_source_type, payload, template_id
+workflows.errorVisibility.channelPostingSettings.set: channel_id, keep_workflows_posting
 workflows.featured.add: channel_id, trigger_ids
 workflows.featured.remove: channel_id, trigger_ids
 workflows.notificationOptOut.set: is_opted_out, workflow_id

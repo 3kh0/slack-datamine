@@ -89,7 +89,7 @@
  with an ID Slack gives the thread.
  workspace.
 %cTip: This selector is causing unnecessary re-renders. Consider using a shallow equality check or empty constants. Note that deeper equality checks come with added performance cost.
-&&e&&!xr.has(l)&&(xr.add(l),decideSpokenHandoff(i,e,void 0,isSingerCodingHandoffGoAheadWords(e)?
+&&e&&!xi.has(l)&&(xi.add(l),decideSpokenHandoff(i,e,void 0,isSingerCodingHandoffGoAheadWords(e)?
 ) are ignored.
 ) that performed expensive computation.
 ))),e((0,m.R3)(f)),e((0,m.p4)(f?a:void 0)),g(f?
@@ -413,11 +413,13 @@ Active only
 Active, notifications snoozed
 Activity Drafts tab send failed
 Activity Outgoing tab scheduled send failed
+Activity chart lines
 Activity count type
 Activity dismissed. Messages stay unread.
 Activity feed unavailable
 Activity has nothing for you right now.
 Activity has nothing left for you.
+Activity interval
 Activity item actions
 Activity log
 Activity log details
@@ -1743,10 +1745,11 @@ Blocking prejoin init since a prejoin SDK is already active
 Blockquote Layout Container Section Handler
 BlueJeans Meeting
 Blur again
-Blur all conversations, including public channels
 Blur all conversations, including public channels, when Privacy Mode turns on.
 Blur background
 Blur video background
+Blurs all conversations
+Blurs sensitive content
 Board Meeting Prep
 Bold text
 Bonaire, Sint Eustatius and Saba
@@ -1884,7 +1887,6 @@ Bulk loads:
 Bulk manage files
 Bulk mark a display-rule section
 Bulk mark a resolved set of section channels as read
-Bulk mark channels as read in section
 Bulk replace messages
 Bulk select
 Bulk set client counts from API response
@@ -1995,6 +1997,7 @@ Calls the files.list endpoint
 Calls the files.refresh endpoint
 Calls the relevant handler for the given message
 Calls the relevant rtm handlers with the given rtm message, skipping the queue and without preprocessing (this is intended for degraded mode usage only)
+Calls the threads.shareThreadToCanvas API
 Calls to Automerge.change cannot be nested
 Calls users.prefs.setNotifications endpoint
 Calls users.prefs.setNotifications endpoint with multiple pref values
@@ -2325,7 +2328,6 @@ Channel content has been flagged
 Channel creation failed.
 Channel details
 Channel icon
-Channel insights
 Channel join
 Channel keywords
 Channel link copied
@@ -2361,7 +2363,6 @@ Channel summary
 Channel tab name
 Channel type
 Channel variables from triggers are not allowed in this step. Please remove them to continue.
-Channel views
 Channel was updated (privacy, permissions or externally shared status changed)
 Channel where the workflow is used
 Channel where the workflow was used
@@ -2788,6 +2789,7 @@ Code channel
 Code channel archive suggestion
 Code channel details
 Code channel view actions
+Code channel views
 Code channels
 Code channels are a multiplayer coding environment designed for everyone, not just developers.
 Code channels created by workflows are always public.
@@ -3014,6 +3016,7 @@ Connect email
 Connect email and chat apps
 Connect email for your team
 Connect email provider
+Connect it once, get a plan every weekday
 Connect securely with people outside your company
 Connect the apps your team uses
 Connect to Gmail
@@ -4370,6 +4373,8 @@ Edit (your own message)
 Edit AI Notes
 Edit AI use setting
 Edit Agent About Section
+Edit Avatar Crop
+Edit Avatar Upload
 Edit Channels
 Edit Contact Information Section
 Edit Custom Status
@@ -4657,6 +4662,7 @@ Enter a domain or URL prefix.
 Enter a folder name
 Enter a link to a Google Doc, Google Slides, or uploaded Google Drive file.
 Enter a link to the docs, not a webhook link.
+Enter a message link
 Enter a name for the agent.
 Enter a name for the category.
 Enter a name or email
@@ -4694,7 +4700,6 @@ Enter the number of days or months for which the field has not changed
 Enter the password.
 Enter the prompt that you want the task to run
 Enter the username Slack signs in with.
-Enter to decline the call
 Enter url for link.
 Enter your full name
 Enter your payment details to keep these premium features after your trial ends.
@@ -5014,7 +5019,6 @@ Export to Microsoft Word
 Export un-migrated users list
 Export workflow
 Exporting canvas
-Exporting channel insights
 Exporting locks this canvas and leaves behind a link to the new document.
 ExtKnowledgeConnector (Beta)
 Extension factory cannot receive dynamic inputs - specify inputs during registration instead
@@ -5028,7 +5032,6 @@ External channels cannot be used with this step.
 External channels will be reconnected once you upgrade.
 External connector filters cleared
 External content from
-External demo
 External documents referenced
 External file filters
 External group conversations
@@ -5999,6 +6002,8 @@ GPT-6.1 Sol
 GPT-6.1 Sol (OpenAI)
 GPT-6.1 Terra
 GPT-6.1 Terra (OpenAI)
+GPT-6.2 Sol
+GPT-6.2 Sol (OpenAI)
 GPU does not fully support 4-channel float32 or float16 formats
 GPU rendering requested but WebGL2RenderingContext not provided.
 Gain full context into every conversation, project, and task
@@ -6626,6 +6631,7 @@ Huddle summary is not started
 Huddle summary is not started or not currently paused
 Huddle thread
 Huddle transcript
+Huddle views
 Huddle window actions
 Huddle window with six people talking over audio and video
 Huddle with
@@ -6651,6 +6657,7 @@ I Checked the Window
 I Understand
 I Want This
 I can help you do your best work in Slack.
+I can see your Slack activity, but not your meetings. Add your calendar so your plan covers both.
 I can set reminders, search files and pull in info from your calendar and other connected apps, and recommend time-saving strategies.
 I checked the website
 I found this article confusing or difficult to read
@@ -6959,6 +6966,7 @@ Internal legal email and customer contract threads. My information has two entri
 Internal planning email, travel messages and a news report from October 2001.
 Internal process email, settlement and deal-booking threads, and customer confirmation threads.
 Internal storage
+Internal, blurs sensitive content
 Internet Explorer
 Interstitial Date range missing X-ASSET-(LIST|URI)
 Introducing canvas | A new surface to share and organize knowledge | Slack
@@ -7509,7 +7517,6 @@ Let Slack check the meeting window
 Let Slackbot Write It
 Let Slackbot organize your wins and updates
 Let Slackbot search the web
-Let Slackbot see your schedule and add events
 Let Slackbot write this
 Let Speck choose
 Let VIPs speak up in Quiet
@@ -7666,7 +7673,6 @@ Loading agents and apps
 Loading apps
 Loading automations
 Loading calendar
-Loading channel insights
 Loading channels
 Loading chunk
 Loading code channels
@@ -8339,6 +8345,7 @@ Mark Unread
 Mark Whitt
 Mark a canvas comment read from its hover card, and clog the view
 Mark a reminder complete in redux and call the API
+Mark a sidebar thread
 Mark above as read
 Mark all as done
 Mark all as incomplete
@@ -8485,6 +8492,7 @@ Meeting detected window closing
 Meeting detected window position: falling back to (0, 0)
 Meeting detected window position: no display found
 Meeting detected window shown
+Meeting detection: hearing about the mic failed
 Meeting link
 Meeting microphone
 Meeting notes
@@ -8609,11 +8617,9 @@ Message not sent
 Message not shared with Slackbot
 Message notification sound
 Message options
-Message posts
 Message preview
 Message preview in notifications
 Message previews
-Message reactions
 Message removed.
 Message results from channel
 Message results loaded successfully
@@ -9203,7 +9209,6 @@ No active recorder found.
 No active recording or not currently paused
 No active selection for event
 No active topics
-No activity in this date range.
 No additional comments on this page.
 No advanced AI
 No agent card at this URL.
@@ -9423,7 +9428,6 @@ No pending huddle start in resolvePendingJoin
 No pending metrics to process
 No people found
 No persisted state found
-No popular messages in this range
 No preferred devices found in local storage.
 No preferred devices found in local storage. Detecting preferences from selection records
 No prefs were passed.
@@ -9715,6 +9719,7 @@ Nothing left in Activity.
 Nothing matches these filters
 Nothing moves until you do.
 Nothing needs you
+Nothing needs you right now.
 Nothing new
 Nothing new needs you right now.
 Nothing new right now.
@@ -9865,6 +9870,7 @@ OneDrive & SharePoint
 OneDrive and SharePoint
 Online and unfocused, completing cold boot reload
 Online and unfocused, waiting 10000 ms to reload
+Only 100 people and workflows can post in this channel. Remove some from specific people, then save again.
 Only 9 people can be in a direct message.
 Only AI-generated content can be edited
 Only Org Admins and specific people can post
@@ -9950,6 +9956,8 @@ Oops! Something went wrong. Please try again in a moment.
 Oops! We couldn
 Oops! You still have placeholder text.
 Oops, something went wrong
+Oops, something went wrong with updating channel permissions. Please try again.
+Oops, something went wrong with updating message posting permissions. Please try again.
 Oops, something went wrong with updating message retention settings. Please try again.
 Oops, something went wrong. Please try again.
 Open App
@@ -10419,8 +10427,6 @@ People or agent name
 People outside your company
 People outside your org will only have access to this huddle and anything shared in this thread.
 People outside your organization see this photo in external conversations instead of your profile photo.
-People posted
-People reacted
 People results
 People results loaded successfully
 People search: bulk update an external org filter
@@ -10438,7 +10444,6 @@ People search: update location filter
 People search: update title filter
 People section
 People to exclude
-People viewed
 People you might know
 People, agents, & apps
 People, apps, and agents
@@ -10446,6 +10451,7 @@ Perception Analysis
 Performance APIs not available. Update your Slack app!
 Performs deep link handling for arguments parsed from a slack: URI
 Period covered
+Permalink deep link workspace has no store, opening from this team
 Permanently delete this template?
 Permanently delete this workflow?
 Permission actions
@@ -10773,6 +10779,7 @@ Prioritize what you need to do and what can wait.
 Priority is not optional for beforeRender
 Privacy & visibility
 Privacy Mode
+Privacy Mode audience
 Privacy Mode is off.
 Privacy Mode is on
 Privacy Mode is on. Sensitive content stays blurred.
@@ -11090,6 +11097,7 @@ Received ICE gathering started event after initial batch was sent, ignoring
 Received NEW_SSRC message without ssrc, ignoring
 Received a message from a source that is not the viewer iframe
 Received attempt to enqueue an invalid message; dropping it
+Received channel_converted_to_shared without a channel, ignoring.
 Received create offer event after initial batch was sent, ignoring
 Received empty items array from RTM event: ai_today_item_created
 Received empty message.
@@ -12520,6 +12528,7 @@ Select specific people who can use the app.
 Select status
 Select target
 Select text to beginning of current line
+Select the conversation you wish to run this workflow from
 Select the expiration for your link
 Select the invite type (member, frontline, guest)
 Select the invite type (member, guest)
@@ -12974,6 +12983,8 @@ Share Screen
 Share Selection
 Share Skill
 Share Template
+Share Thread
+Share Workflow
 Share Your Anniversary
 Share a Tasks v2 task with one person in a DM
 Share a canvas
@@ -14626,7 +14637,7 @@ The name of type. First letter must be uppercase.
 The name of variable, key, signal and etc.
 The native edit could not be verified.
 The network timeout happened in suspiciously less time than our fixed timeout length
-The note to Jay is saved in the chat; TBD has no way to send it.
+The note to Jay is saved in the chat; Parker has no way to send it.
 The org you logged into has already been added
 The original Slack sidekick
 The original reply will still be visible in its thread.
@@ -14767,6 +14778,7 @@ There was an error creating your template.
 There was an error duplicating this step.
 There was an error loading notifications
 There was an error loading this document.
+There was an error unpublishing your workflow.
 There was an error updating your template.
 There was an error updating your workflow.
 There was an exception when trying to set initial state with persisted data
@@ -14779,7 +14791,7 @@ These organizations are no longer connected.
 These people already have Frontline accounts for your organization, so you can only invite them in that role.
 These tools will be shared with anyone who reviews this app.
 These updates are marked read.
-They can read this conversation and reply when someone mentions them. Anyone here can remove them.
+They can read and reply in this conversation. Anyone here can remove them.
 They should be available for your organization over the next month
 Things you visit will show up here
 Think of me as your personal AI assistant. I
@@ -15044,6 +15056,7 @@ This skill is deactivated
 This skill is enabled for your workspace. To make it private, an admin must first remove it from the workspace skill settings.
 This skill is still loading. Try again in a moment.
 This skill may no longer be available, or the link may be incorrect.
+This skill was built for another agent, not for Slackbot.
 This skill works best with these integrations. Connect them to get the full experience.
 This socket already has a delegate
 This source has been disabled by your organization administrator for AI answers.
@@ -15111,6 +15124,7 @@ This workflow contains triggers that were disabled by your admin
 This workflow has an AI step and may take longer to run.
 This workflow is ready to use as-is.
 This workflow might take a little longer to run.
+This workflow needs a channel for steps that post to or update the channel.
 This workflow no longer exists.
 This workflow uses AI. The contents of this canvas can be shared by the workflow and become visible to the workflow builder. Make sure you
 This workflow uses AI. The contents of this channel and canvas can be shared by the workflow and become visible to the workflow builder. Make sure you
@@ -15139,6 +15153,7 @@ Thread names must include at least one letter or number.
 Thread removed.
 Thread replies
 Thread replies in the Activity badge
+Thread shared
 Thread summary not available
 Thread visibility prototype
 Thread was moved to a new channel.
@@ -15316,16 +15331,11 @@ Tori Wells
 Total Amount
 Total Processing Time
 Total Redux store size on client:
-Total activity
 Total count
 Total count on hover
 Total memory usage:
 Total messages you sent
 Total published workflows or integrations with other apps
-Total reactions
-Total replies
-Total shares
-Total views
 Touch base on the go, without all the typing
 Tracing is not sampled by default for this session.
 Tracing is not sampled by default for this team.
@@ -15587,7 +15597,6 @@ Turn complicated processes like quarterly reports or event plans into a one-step
 Turn it off anytime
 Turn off
 Turn off Automatic AI Notes
-Turn off Privacy Mode
 Turn off Product Demo Mode
 Turn off all channel suggestions
 Turn off automated messages
@@ -15710,11 +15719,8 @@ Unable to get get stored state from IndexedDB
 Unable to get silent frame for given audio codec; duplicating last frame instead.
 Unable to get work object
 Unable to inspect string.
-Unable to load Activity
 Unable to load Einstein Activity Capture status.
 Unable to load Membership
-Unable to load Popular messages
-Unable to load channel insights
 Unable to load email activity capture status.
 Unable to load files
 Unable to load preview
@@ -15811,7 +15817,6 @@ Unhide profile
 Unhide user
 Unified file picker opened with no visible file-type tabs; closing
 Uniform location
-Unique people
 Unit not on record
 United Arab Emirates
 United Kingdom
@@ -16051,7 +16056,6 @@ Update the default list view id set for the specific List channel tab
 Update the description of a loaded code channel pull request
 Update the gif picker prefs for the team or workspace
 Update the list of desktop client ids for the current user
-Update the onboarding prefs, redirect to the client, redeem eligible trials, and load Megaphone notifications
 Update the screen share of a peer
 Update the store with whether a user has filtered the member list
 Update the teams this channel is shared with on your organization or update to cross-workspace or org-wide
@@ -16937,6 +16941,8 @@ Workflow Creation
 Workflow Details
 Workflow Editor
 Workflow ID copied to clipboard.
+Workflow Publish Confirmation
+Workflow Publish Error
 Workflow Templates
 Workflow app accounts
 Workflow bookmarked
@@ -17327,7 +17333,6 @@ Your preview ended. Upgrade to pick up where you left off.
 Your private conversation is ready
 Your profile
 Your profile photo
-Your question
 Your questions, recap and notes go to a thread in your DM with Slackbot. Only you can see it until you share.
 Your questions, recap, notes and transcript go to a thread in your DM with Slackbot. Only you can see it until you share.
 Your recap preview is about to end. It can keep you informed with daily channel recaps, and save you some reading time.
