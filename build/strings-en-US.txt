@@ -1178,6 +1178,7 @@ advanced-search.7466239: Channel membership
 advanced-search.0385c3e: Channel types
 advanced-search.18e03e2: Channels
 advanced-search.381c4bf: Clear Filters
+advanced-search.1c915d9: Clear Filters ({filterCount})
 advanced-search.5d73cc3: Created by
 advanced-search.7d3bd16: Created by me
 advanced-search.817b79b: Creator
@@ -1192,6 +1193,7 @@ advanced-search.3f66052: From
 advanced-search.aef3650: In
 advanced-search.c75d097: In a thread
 advanced-search.264f1bf: In {teamName}
+advanced-search.118ebb5: Learn more about search
 advanced-search.d051707: Link
 advanced-search.d0f1872: Linked to Salesforce
 advanced-search.d219c68: Location
@@ -1855,7 +1857,6 @@ ai_apps.156b60d: About {agentName}
 ai_apps.bbd3e6e: About {appName}
 ai_apps.51b5c8d: Active in {count, plural, one {# channel or DM} other {# channels and DMs}}
 ai_apps.61cc55a: Add
-ai_apps.70e99c7: Add Agents
 ai_apps.2fd97f5: Add agent
 ai_apps.1f7f16d: Add an Agent
 ai_apps.5ce2e6f: Agent
@@ -1951,7 +1952,6 @@ ai_apps.bb1f603: Open {appName}
 ai_apps.1718e55: Open {name} agent
 ai_apps.5a281e6: Opening a sandbox signs you in with your confirmed email.
 ai_apps.3ae9cb0: Pin {name} to top bar
-ai_apps.28efb42: Pinned by admin
 ai_apps.86b41d6: Pinned by you
 ai_apps.9bef397: Pinned by your admin
 ai_apps.6fe36ed: Popular agents
@@ -1984,7 +1984,6 @@ ai_apps.ea86ba7: There aren’t any sidekicks matching your search criteria.
 ai_apps.196ce5f: There was a problem loading agents. Please try again.
 ai_apps.06245fe: This app hasn’t shared a privacy policy link. Contact the developer directly for more information.
 ai_apps.2b76d52: This tool uses generative AI, which can produce inaccurate or harmful responses. Review for accuracy and safety before using.
-ai_apps.35c58ac: Toggle all agents
 ai_apps.ad5058d: Too many sandboxes are being set up right now. Try again later.
 ai_apps.2c37bbe: Try these prompts:
 ai_apps.c21b577: Unpin {name}
@@ -2012,7 +2011,6 @@ ai_apps.2f2bbaa: {isConnecting, select, true {Connecting…} other {Connect}}
 ai_apps.a2629ba: {name}, pinned
 ai_apps.0c8333b: {sandboxName} and everything in it will be deleted. This can’t be undone.
 ai_apps.cc1489e: {used} of {max} used
-ai_apps.60a9601: {visible} of {total} Agents
 ai_workspace_setup.e450199:  Welcome to #{name}
 ai_workspace_setup.2e8bbf3: Advanced settings
 ai_workspace_setup.77dfd21: Cancel
@@ -2159,47 +2157,96 @@ app-config.2fab0fb: This workflow has reached the {max_number_of_steps}-step lim
 app-config.dda6ac2: Verify
 app-home-html.3711f05: App home
 app_action_picker.d3a0a22: Add a custom MCP server
+app_action_picker.d907fee: Add agents and apps to this DM
+app_action_picker.b27f6c6: Add agents and apps to this channel
+app_action_picker.6a9b0f3: Add agents and apps to this group DM
 app_action_picker.c64cae2: Add an MCP server
+app_action_picker.e9cc812: Add apps to this DM
+app_action_picker.8b748bd: Add apps to this channel
+app_action_picker.de8409a: Add apps to this group DM
 app_action_picker.e8b8f97: Add files and tools
+app_action_picker.446cbed: Add from Box
+app_action_picker.09dfc18: Add from Dropbox
+app_action_picker.56dbe58: Add from Google Drive
+app_action_picker.ccbec6c: Add from OneDrive & SharePoint
 app_action_picker.d9a3685: Apps
 app_action_picker.1afff01: Attach
+app_action_picker.cb38f9f: Attach a GIF
 app_action_picker.fc05e2a: Available apps
 app_action_picker.c0774ce: Browse apps
 app_action_picker.2190a3b: Browse channels
 app_action_picker.524932e: Browse files
+app_action_picker.7e1f893: Browse people and user groups
 app_action_picker.0f0d51a: Can’t load apps
 app_action_picker.05fa886: Can’t update that app. Try again.
+app_action_picker.28abb28: Change this channel’s notifications
+app_action_picker.aadf401: Change this group DM’s notifications
 app_action_picker.31737aa: Channel muted
 app_action_picker.ab55e78: Channel unmuted
+app_action_picker.27ace61: Clear your status
 app_action_picker.4b1e950: Connectors
 app_action_picker.6ac4a1e: Create a canvas
 app_action_picker.3ac4864: Create a channel
 app_action_picker.4759d42: Create a document
 app_action_picker.febc2fd: Create a presentation
 app_action_picker.743e1bd: Create a spreadsheet
+app_action_picker.9079207: Create a text snippet
+app_action_picker.cb43368: Create a workflow
 app_action_picker.e8161b7: DM muted
 app_action_picker.b978411: DM unmuted
 app_action_picker.70afe9e: Dismiss
+app_action_picker.2bda0f2: Edit this channel’s description
+app_action_picker.dd0625a: Edit this channel’s topic
 app_action_picker.a1a762f: Follow thread
 app_action_picker.522d603: Followed thread
 app_action_picker.d8b5ed5: Group DM muted
 app_action_picker.af898cd: Group DM unmuted
+app_action_picker.7c5575f: Invite someone new to join this workspace
+app_action_picker.8fe512a: Invite someone to this channel
+app_action_picker.8c25ced: Invite someone to this conversation
 app_action_picker.2e0db25: Join huddle
 app_action_picker.48ce9cd: Leave huddle
+app_action_picker.997e8d0: Leave this DM
+app_action_picker.32c128e: Leave this channel
+app_action_picker.11d25c0: Leave this group DM
 app_action_picker.40de3c4: Manage Connectors
 app_action_picker.5b7111c: Manage apps
+app_action_picker.412d8f8: Mute this DM
+app_action_picker.05ee17e: Mute this channel
+app_action_picker.14052c0: Mute this group DM
 app_action_picker.472d469: No available apps
 app_action_picker.c58c9bd: No connectors
 app_action_picker.28477b1: Notifications resumed
+app_action_picker.64c989f: Open Workflow Builder
 app_action_picker.a8bbfcc: Opening {connector_name} in a new window
 app_action_picker.67786fd: Opening {connector_name} settings
+app_action_picker.6310dfd: Pause all your notifications
 app_action_picker.ffd32b1: Rename this channel
 app_action_picker.bbe877a: Request an MCP server
+app_action_picker.ba6a2d9: Resume all your notifications
+app_action_picker.272876f: Search — for anything, anywhere in Slack
+app_action_picker.33afb42: Send a new message
+app_action_picker.6d1c95d: Send feedback to Slack
+app_action_picker.633b813: Set yourself a reminder
+app_action_picker.b0b7151: Set yourself as active
+app_action_picker.bd46e48: Set yourself as away
 app_action_picker.430b38b: Slack
 app_action_picker.d9a37db: Start huddle
 app_action_picker.ef98f1f: Start or join huddle
+app_action_picker.2dda3c1: Toggle dark mode
+app_action_picker.603714f: Unfollow thread
 app_action_picker.3421434: Unfollowed thread
+app_action_picker.4928b8e: Unmute this DM
+app_action_picker.e7f9206: Unmute this channel
+app_action_picker.7863efd: Unmute this group DM
 app_action_picker.6ffdfad: Update your status
+app_action_picker.f45575f: View all your DMs
+app_action_picker.af9fdb3: View all your downloads
+app_action_picker.0d48128: View all your drafts
+app_action_picker.e253749: View all your mentions & reactions
+app_action_picker.2ce3d34: View all your saved items
+app_action_picker.da4dc5f: View keyboard shortcuts
+app_action_picker.b951b13: View your preferences
 app_action_picker.43e92d7: You’re set to active
 app_action_picker.f150453: You’re set to away
 app_action_picker.2bb6b98: active
@@ -3506,6 +3553,8 @@ bbm.a603825: Add Workspace
 bbm.b52b36b: Back
 bbm.0ecef6f: Breadcrumbs
 bbm.e9b450d: Done
+bbm.f83b6fe: Exit
+bbm.b77f462: Exit Simplified layout mode
 bbm.f03e2d0: Go Back
 bbm.de33883: Has new messages
 bbm.4bab2d8: More
@@ -5024,6 +5073,7 @@ channel_details.d2c0905: Selected workspaces
 channel_details.b135296: Send emails to this channel
 channel_details.5c220f8: Send emails to this conversation
 channel_details.c52c0c7: Set Up
+channel_details.633b813: Set yourself a reminder
 channel_details.c7f73bb: Settings
 channel_details.99622de: Share <span>{channelName}</span> with all <span>{totalEnterpriseTeams}</span> workspaces in <strong>{orgName}</strong>.
 channel_details.769172d: Share <span>{channelName}</span> with members of {teamNames}.
@@ -6392,7 +6442,6 @@ classic_nav.c47ae15: Help
 classic_nav.c05ea34: Help, with {unreads, plural, =1 {# unread} other {# unreads}}
 classic_nav.eff152e: Hide workspace switcher
 classic_nav.90ccd64: History
-classic_nav.615e0f7: History Navigation
 classic_nav.8c99a8e: How does this impact your current use of Slack or how could it potentially improve your use of Slack in the future?
 classic_nav.2e29f8d: How would you describe the search results you’re seeing?
 classic_nav.a0767c2: Huddle
@@ -6439,6 +6488,7 @@ classic_nav.08d7aa3: Select an option
 classic_nav.02d1eda: Set yourself as <strong>{presenceLabel}</strong>
 classic_nav.bef780e: Share your feedback on Search
 classic_nav.82f7a72: Show Workspace Switcher
+classic_nav.1c69e35: Show history
 classic_nav.b318b8b: Show workspace switcher
 classic_nav.ada2e9e: Sign in
 classic_nav.4212b2a: Sign in on mobile
@@ -6636,7 +6686,12 @@ client.fd49d0d: {groupName} User Group
 client.b10139f: {name} Profile
 client.27129a2: {viewName} collapsed
 client-v2.90e40d5: Get started
+client-v2.7f0f386: How you’ll use Slack
+client-v2.3bd1a1b: Onboarding steps
 client-v2.04e7217: See what you can do
+client-v2.5dce343: Share your goals
+client-v2.0b98dcd: Welcome (or welcome back)
+client-v2.e7dcd0c: Your free trial benefits
 client_error_screens.cce7155: Reload
 client_error_screens.34b1507: Reload Slack
 client_error_screens.34ac7fd: Your current network has blocked this workspace.
@@ -7087,6 +7142,7 @@ code-tab.df251b0: Find
 code-tab.686d4da: Find in diff
 code-tab.986c321: GitHub couldn’t change this pull request’s status. Check it on GitHub.
 code-tab.aad611d: GitHub isn’t available for your organization.
+code-tab.36defb4: Hide Comment
 code-tab.d98bec1: Hide Resolved
 code-tab.c5543c0: Hide file tree
 code-tab.7545b0d: Hide whitespace
@@ -7137,6 +7193,7 @@ code-tab.efc007a: Save
 code-tab.ccc7c45: Saving comment
 code-tab.ed27be4: Saving description
 code-tab.a414274: Show All Changes
+code-tab.5f6e802: Show Comment
 code-tab.9606d0b: Show Resolved
 code-tab.f5b60f4: Show file tree
 code-tab.4c852b2: Show less
@@ -7154,6 +7211,12 @@ code-tab.b78e420: There was a problem unresolving this conversation. Give it ano
 code-tab.cd287d8: These commits don’t change any files.
 code-tab.a2cd3f2: This also deletes the comment on GitHub. This can’t be undone.
 code-tab.c8e66c7: This comment no longer exists on GitHub.
+code-tab.45e1f89: This comment was hidden.
+code-tab.0a63247: This comment was marked as a duplicate.
+code-tab.9546b19: This comment was marked as off-topic.
+code-tab.aee0587: This comment was marked as outdated.
+code-tab.976096c: This comment was marked as resolved.
+code-tab.71a56fd: This comment was marked as spam.
 code-tab.35b46ef: This conversation no longer exists on GitHub.
 code-tab.c27f171: This conversation was marked as resolved.
 code-tab.a0ddf21: This description was changed on GitHub. Reload the Code tab to edit the latest version.
@@ -10854,7 +10917,6 @@ files.2163b58: Removed from message
 files.d01c223: Rename this section
 files.c551b66: Report to Slack
 files.44c57ab: Reset
-files.5be6985: Reset Filters
 files.7aabe41: Restore file
 files.635bf9e: Restore {fileType, select, quip {canvas} other {list}}
 files.94488e0: Restore {fileType, select, quip {canvas} other {list}} {title}
@@ -12944,6 +13006,7 @@ ia4.5e2f04f: Move between workspaces
 ia4.e47cb95: My day
 ia4.00f3ac6: Neither easy nor difficult
 ia4.15447d6: Neither satisfied nor dissatisfied
+ia4.335e0ef: New Slack
 ia4.09c8ea4: New activity within the last 30 days
 ia4.bc98198: Next
 ia4.38f859d: Next day
@@ -13065,6 +13128,7 @@ ia4.4fa8cc8: Tools
 ia4.3b3ca9e: Tools & settings
 ia4.6260d1c: Try Business+ at no extra cost
 ia4.69f95df: Try Business+ for the price of Pro
+ia4.14391aa: Try the New Slack
 ia4.e1b23f4: Unleash your team’s potential
 ia4.c32f0ec: Unlock SSO, automated user management, data exports, channel management and more.
 ia4.1174433: Untitled meeting
@@ -16115,6 +16179,7 @@ modernselling.ef8d2ac: Closing within the next …
 modernselling.6dc658f: Collaborate with my team on deals and accounts
 modernselling.76e5b1b: Collaborate with your team and track your sales prospects as you move them from being new leads all the way to paying customers.
 modernselling.207b3c2: Collaborate with your team and track your sales prospects as you move them from {leads} all the way to paying customers.
+modernselling.e86864b: Collapse Sales Tracker
 modernselling.897ff24: Company is a required field. Match a column to Company to continue.
 modernselling.2f49793: Condition
 modernselling.51fad57: Confirm integration switch
@@ -16231,6 +16296,7 @@ modernselling.51afbf1: Exclude the person who created the opportunity
 modernselling.4f23c07: Exclude the person who made the update
 modernselling.fd504ca: Existing sales notifications will stop sending to channels not in those workspaces. The people who created the notifications won’t be notified.
 modernselling.f9047ef: Existing sales notifications will stop sending to those channels. The people who created the notifications won’t be notified.
+modernselling.9000764: Expand Sales Tracker
 modernselling.b7d2491: Explore your trial
 modernselling.5f24bd8: Export full member list
 modernselling.b151065: Export started…
@@ -19975,6 +20041,7 @@ resurrected_user_welcome.c2e3e25: View all people
 resurrected_user_welcome.b807833: Welcome back
 resurrected_user_welcome.c079f5c: Welcome new teammates
 resurrected_user_welcome.aeb4a30: Your team has been talking in these channels — see what the conversation is all about.
+rich_previews.93b9e28: Types
 rimeto-profile-sections.1674318: PROTOTYPE
 rimeto-profile-sections.4c852b2: Show less
 rimeto-profile-sections.a3a4618: Show {numberMore} more
@@ -22704,12 +22771,15 @@ singer.f6fa4c8: Allow Screen & System Audio Recording, or notes will only includ
 singer.9c52795: Allow Slack in System Settings › Privacy & Security › Microphone.
 singer.c9a6d3f: Allow Slack in System Settings › Privacy & Security › Screen & System Audio Recording.
 singer.3b4556f: Allow Slack in System Settings, then try again.
-singer.df7a666: Allow Slack to use the microphone in System Settings, then try again.
 singer.bf8f964: Allow microphone
 singer.77c7b49: Allowed
+singer.1ffd482: Already answered
 singer.6eea457: An action may or may not have finished. Check the website before continuing. Slackbot won’t try again on its own.
 singer.c36b29c: An admin turned off transcription for this workspace, so Slackbot can’t take meeting notes.
+singer.07d294e: Answer ready
 singer.666ebb3: Answer style
+singer.d560471: Answer to: {words}
+singer.ed143f0: Answer {index} of {count}
 singer.4510493: Answers still on their way will appear here.
 singer.c80fdcc: Answers you pin will appear here.
 singer.d785411: Any time
@@ -22717,12 +22787,16 @@ singer.9b5641a: Anyone
 singer.fc4a695: App
 singer.41def7a: Appearance
 singer.7b2c7f1: Approve
+singer.54a5817: Approve Plan
 singer.41b81eb: Approved
+singer.089661a: Approved, go ahead.
 singer.d9a3685: Apps
 singer.2621c6f: Archive
 singer.eddc813: Archived
+singer.7c858af: As of {time}
 singer.3562777: Ask
 singer.476e0b4: Ask Singer instead
+singer.ae9ecc1: Ask Singer to fix or change some code, and its progress shows up here.
 singer.310efbc: Ask Slackbot
 singer.559a89c: Ask Slackbot a follow-up about {title}
 singer.c70d736: Ask Slackbot about the meeting while it happens. You’ll share a note so everyone knows.
@@ -22730,6 +22804,7 @@ singer.8b5f464: Ask Slackbot anything
 singer.67377f9: Ask Slackbot anything while it records your mic and computer audio.
 singer.de02ef8: Ask Slackbot instead
 singer.61027d6: Ask Slackbot questions live during the call
+singer.6ba63c1: Ask Slackbot to fix or change some code, and its progress shows up here.
 singer.5c943d7: Ask a follow-up
 singer.09aecde: Ask about it
 singer.c42c3b8: Ask about this meeting
@@ -22773,7 +22848,6 @@ singer.03342db: Balanced
 singer.99613c7: Blocked
 singer.7ed5336: Blocker
 singer.54e403a: Bright and friendly.
-singer.d61a8e6: Bring Slackbot to this meeting?
 singer.3bc880e: Bring Slackbot to your meetings
 singer.0ed5751: Bring Slackbot to {title}?
 singer.2f3b5c5: Browse
@@ -22804,16 +22878,15 @@ singer.d221f9f: Can’t confirm the recording.
 singer.57d3278: Can’t find your note in this screenshot
 singer.fdcd224: Can’t list windows. Drag Slackbot onto a window instead.
 singer.73528f7: Can’t show the browser right now. The task isn’t affected.
-singer.5625817: Can’t turn that recording into text. Try speaking again or type your message.
 singer.885b7b6: Cards from Singer
 singer.d4d52d4: Cards from Slackbot
 singer.131cf57: Catch me up
-singer.fad94e1: Catch me up on these unread updates. Highlight what needs my attention and link to the messages. Keep it brief.
 singer.8703a74: Catch up
 singer.0459705: Catch-up offers
 singer.7534779: Catching up
 singer.d907d11: Change it…
 singer.c659bae: Change shortcut
+singer.7da7e4e: Change this later in Settings.
 singer.9be1668: Changes requested
 singer.879f0b1: Channel
 singer.18e03e2: Channels
@@ -22844,11 +22917,11 @@ singer.72cad85: Choose Attach to use this window.
 singer.b697764: Choose a window
 singer.d3da8bd: Choose another window
 singer.40ca98f: Choose shortcut
-singer.a3e3e45: Choose “{huddleAction}” or drag Singer onto a meeting window in another app.
 singer.130cd7f: Classic
 singer.0f82e1f: Clean sweep.
 singer.895ce74: Clear Status
 singer.1c18173: Clear skies ahead.
+singer.27ace61: Clear your status
 singer.21b5d31: Click Slack’s menu bar icon and choose Show Slackbot or Hide Slackbot, or press <key>{control}</key> twice from any app.
 singer.11f21ee: Click Slack’s menu bar icon and choose Show Slackbot or Hide Slackbot, or press <key>{shortcut}</key> from any app.
 singer.395f155: Click Slack’s menu bar icon and choose Show Slackbot or Hide Slackbot, or press <key>{shortcut}</key> in Slack.
@@ -22883,11 +22956,14 @@ singer.704c3a4: Connect GitHub so Speck can open the PR as you. Speck can start 
 singer.bd8efdc: Connect an account to continue
 singer.7a7bc9d: Connect calendar
 singer.4c7abfe: Connect to Slack to load your skills. Your draft is still here.
+singer.dc17221: Connect to see this
+singer.528e510: Connect your account to see your answer.
 singer.c2f9b7b: Connected
 singer.db929b8: Connecting to the browser…
 singer.fd3e796: Connecting…
 singer.cc11b3a: Context
 singer.2e02623: Continue
+singer.ce1e90d: Continuing…
 singer.9bc71e3: Conversational
 singer.07c59b4: Conversations
 singer.8e1d874: Conversations in this catch-up
@@ -22904,6 +22980,7 @@ singer.9975d23: Copy link to profile
 singer.78aaebc: Copy member ID
 singer.138ab00: Copy name
 singer.9b2c4b5: Copy note
+singer.f05e44a: Copy reply
 singer.f13bb33: Copy this note, then paste and send it in your meeting app so everyone knows.
 singer.58df7ed: Copy transcript
 singer.63cf1fe: Couldn’t add this to-do.
@@ -22941,10 +23018,15 @@ singer.d4df57f: Couldn’t open that conversation. Try again.
 singer.517b3bf: Couldn’t open that item. Try again.
 singer.e1f58c2: Couldn’t open this activity. Try again.
 singer.a3b9990: Couldn’t open this conversation
+singer.9e20b19: Couldn’t open this reply. Dismiss the update to get back to Slackbot.
 singer.fae2b75: Couldn’t reach the agent. Your draft is saved here.
 singer.24d6da6: Couldn’t request a retry.
+singer.d92b74e: Couldn’t save · open the canvas to edit
+singer.32537ce: Couldn’t send your answer. Try again.
 singer.55275fb: Couldn’t send your question. Try again.
+singer.052b8ee: Couldn’t send. Try again.
 singer.39e0c56: Couldn’t send. Your draft is saved here.
+singer.5166139: Couldn’t show this
 singer.d3f8c92: Cozy Knit
 singer.daaf089: Create Channel
 singer.bd444a3: Create List
@@ -22999,7 +23081,6 @@ singer.5f0c084: Draft a reply for this Slack conversation: {link}\n\nReturn only
 singer.77522ab: Draft a reply to {name}
 singer.32c30b7: Draft added. Review it before sending.
 singer.84e7338: Draft with Slackbot
-singer.9076dbd: Drag Singer onto the meeting window
 singer.2ffeefd: Drag Singer onto the meeting window if this isn’t correct
 singer.25885ed: Drag Singer onto the window.
 singer.8b01e78: Drag Slackbot onto the window.
@@ -23033,6 +23114,9 @@ singer.10a9e46: Find a conversation or file
 singer.873d82d: Finding windows…
 singer.0f7d9f4: Finish dictating
 singer.2798aac: Finish dictating before leaving this message.
+singer.73bcd83: Finish dictating, then start Meeting Assistant again.
+singer.24c1968: Finish in your browser. Singer picks up from there.
+singer.cf4296b: Finish in your browser. Slackbot picks up from there.
 singer.816a9da: Finish recording before starting a voice call
 singer.d163ad1: Finish this request or draft, then attach again.
 singer.c269e76: Finish this request or draft, then try again.
@@ -23079,6 +23163,7 @@ singer.1e522e5: Here, take this apple
 singer.b104384: Here, take this: :apple:
 singer.2a70e2a: Here’s a pony.
 singer.5b0f71c: Hidden while you’re in control
+singer.34d8b60: Hide
 singer.fe3f4c7: Hide Singer
 singer.faf501e: Hide Singer and stop recording?
 singer.0bfb089: Hide Singer when Slack is visible
@@ -23102,6 +23187,7 @@ singer.a0767c2: Huddle
 singer.664fda1: Huddle invite
 singer.ddb36ec: Huddle invites
 singer.b27e958: Huddle notes
+singer.b47a302: Huddle notes are already on for this call.
 singer.9ee66f5: Huddle notes on
 singer.7e966cf: Huddle transcript
 singer.cc1ebdd: Idle
@@ -23147,6 +23233,7 @@ singer.466fc49: Keep
 singer.fc018de: Keep Going
 singer.fcbba3a: Keep Recording
 singer.12a4498: Keep Slackbot or Speck selected after you send.
+singer.6902b08: Keep going
 singer.77ccc1b: Keep recording
 singer.f4c7228: Keep your agent selected after you send.
 singer.44eeee6: Keys go to the website · Shift+Esc returns to Singer
@@ -23191,6 +23278,7 @@ singer.c566964: Loading thread…
 singer.0d9b55d: Loading your day…
 singer.33ce417: Loading…
 singer.8bf95ea: Log
+singer.868881e: Look Further Back
 singer.633201e: Look into this.
 singer.4413fa4: Looking for your note in the meeting…
 singer.f71edd8: Lovely!
@@ -23267,6 +23355,7 @@ singer.84d1b0a: Move Slackbot onto a window, then choose Attach to ask about it.
 singer.154d690: Move back to top
 singer.6013941: Move to Next Display
 singer.1097d8d: Move to next display
+singer.5a78c9d: Move to task stack
 singer.c0a3ef6: Move to…
 singer.fe7b205: Multi-Channel Guest
 singer.0f09734: Mute
@@ -23281,15 +23370,19 @@ singer.a3b4254: Needs approval
 singer.a126722: Needs attention
 singer.660cb81: Needs sign-in
 singer.0d9d0df: Needs you
+singer.39b173c: Needs you to connect
 singer.7e4da52: Needs you today
 singer.0ff3d64: Needs your OK
+singer.c838ea1: Needs your answer
 singer.e51f426: Needs your attention
 singer.ab027dc: Needs your okay
+singer.6fb730d: Never show again
 singer.6403f2b: New
 singer.e4cc33d: New Meeting
 singer.e176200: New Slackbot conversation
 singer.10d95f6: New activity lands here when it arrives.
 singer.0eb6323: New activity will show up here.
+singer.1c942a7: New lines below
 singer.1ed2e7b: New message
 singer.6d86712: New messages
 singer.17b2b83: New task
@@ -23305,6 +23398,7 @@ singer.6bccbf1: No audio
 singer.ebd7d5b: No audio from your mic or computer
 singer.2be64d9: No audio is being recorded.
 singer.6fe9f48: No audio is being recorded. Stop recording, then try again.
+singer.41f901c: No code tasks yet
 singer.fcddb96: No coding agent is available in this workspace. Your task is saved in the input.
 singer.bba47e1: No conversations match. Try a different name or phrase.
 singer.896f7cf: No conversations or files found.
@@ -23316,7 +23410,6 @@ singer.8a5f985: No message preview available
 singer.c04921f: No messages yet
 singer.f759728: No more meetings today
 singer.11df05a: No skills ready to use here
-singer.9f4192f: No speech detected. Try speaking again.
 singer.eb6771e: No unread conversations in this view.
 singer.7297e48: No windows on this desktop space
 singer.b1e5359: Not Now
@@ -23328,6 +23421,7 @@ singer.d6e07cb: Not looking
 singer.e457149: Not now
 singer.43ff311: Not on Slack
 singer.525b648: Not sent yet. These stay unread.
+singer.db2c45d: Not started
 singer.2c924e3: Note
 singer.ae01f69: Note Sent
 singer.26d9579: Note copied. Now paste it in your meeting app and press Send.
@@ -23344,6 +23438,7 @@ singer.dad1837: Nothing is recorded or saved.
 singer.9a6f0f4: Nothing left for you here.
 singer.55965e3: Nothing left here.
 singer.3f8b4e0: Nothing left in Activity.
+singer.3298bd1: Nothing new needs you right now.
 singer.373df07: Nothing new right now.
 singer.5a2f5ac: Nothing to chart yet
 singer.cb02233: Nothing to see here
@@ -23358,6 +23453,7 @@ singer.a045dfa: Off track
 singer.0822566: Offer a summary when a few updates pile up.
 singer.e01fa71: Offline
 singer.3996ed6: Offsite plan
+singer.a5558e8: Okay to continue?
 singer.e0049a6: On
 singer.38350e8: On track
 singer.a13a301: Only Singer changes size. The island stays put.
@@ -23383,6 +23479,7 @@ singer.97f01f9: Open and close
 singer.80d9f57: Open and close Slackbot
 singer.5e59500: Open canvas
 singer.ed441ab: Open channel
+singer.23a058d: Open here
 singer.a70ff38: Open in Salesforce
 singer.6fa88ea: Open in Singer
 singer.92df56b: Open in Singer.
@@ -23463,6 +23560,8 @@ singer.dcfabac: Private channel
 singer.dc5eb70: Public
 singer.a9795b7: Public channel
 singer.afe14d1: Pull request merged
+singer.4f3e620: Put away
+singer.de4446d: Put away all
 singer.6a59987: Queued
 singer.fe73d79: Quiet
 singer.cdc1698: Quiet for 30 minutes
@@ -23501,13 +23600,13 @@ singer.1846979: Records your mic and computer audio
 singer.3e039e1: Reduce Motion is on in macOS, so Slackbot moves less.
 singer.4a7e2a2: Reduced
 singer.56e3bad: Refresh
+singer.0a35045: Refresh this with the latest data
 singer.2c69f6a: Remember my last choice
 singer.255c9a4: Remember sign-ins
 singer.9bdd931: Remind Me
 singer.25df3f7: Remind me
 singer.1ac6b9e: Remind me about this
 singer.e963907: Remove
-singer.8de5d6d: Remove attached files
 singer.a2d32f8: Remove attached window
 singer.8d9c672: Remove from Later
 singer.58c6143: Remove meeting transcript
@@ -23553,6 +23652,7 @@ singer.efc007a: Save
 singer.fa2984b: Save Changes
 singer.d882158: Save for later
 singer.0cd9450: Saved for later
+singer.7f3e3b7: Saved · edited by you just now
 singer.2d6407d: Saving audio.
 singer.11b99ed: Saving the recording
 singer.56a2285: Saving…
@@ -23565,6 +23665,7 @@ singer.39c166f: Screenshot, current step
 singer.f6c6c4c: Screenshot, done
 singer.5c4f644: Screenshot, needs attention
 singer.bce0641: Search
+singer.99b812b: Search More Widely
 singer.2e1878c: Search Slackbot conversations
 singer.4fb3393: Search activity
 singer.28abc03: Search by name
@@ -23576,6 +23677,7 @@ singer.16bb02b: Search the transcript
 singer.06d9735: Search words or a time
 singer.7ff5a6d: Sections
 singer.af3ffa1: See Full Day
+singer.ac78691: See in Slackbot
 singer.39ba42f: See the answer
 singer.e58b580: See today’s meetings at a glance.
 singer.9bc2575: Send
@@ -23632,9 +23734,12 @@ singer.7306fdc: Singer blinks, looks around, and animates cards.
 singer.63e219d: Singer can’t confirm the recording
 singer.47c1162: Singer can’t reach a full-screen window. Exit full screen in your meeting app first.
 singer.d1971dd: Singer chose Offsite plan. Sample answer: Just the venue.
+singer.20d7bef: Singer has a question
+singer.aae507a: Singer is asking: {title}
 singer.7926bb6: Singer is back
 singer.8cc6463: Singer is typing…
 singer.c8d7e2d: Singer moving onto a sample meeting window
+singer.79c7e53: Singer needs your OK to continue
 singer.9cd8f6e: Singer offers you a heart
 singer.711064e: Singer options
 singer.c6c7248: Singer sees only the window you choose. macOS may ask for permission first.
@@ -23664,13 +23769,18 @@ singer.b4d7c1e: Slackbot can’t see meeting messages here
 singer.e1949a5: Slackbot can’t tell when your note was sent, so confirm everyone knows before you start.
 singer.92034f0: Slackbot chose Offsite plan. Sample answer: Just the venue.
 singer.879ed10: Slackbot couldn’t answer that
+singer.c34d6e7: Slackbot couldn’t finish this reply.
+singer.9df26dc: Slackbot couldn’t finish this reply. Try again is available.
+singer.2fa94d6: Slackbot couldn’t open Meeting Assistant. Try again.
 singer.23a3804: Slackbot couldn’t write a draft. Your message is still here.
 singer.fe4d27b: Slackbot didn’t start listening.
 singer.1fdceca: Slackbot gives you a heads-up before each meeting.
+singer.13f1849: Slackbot is asking: {title}
 singer.05d5141: Slackbot is back
 singer.f07d19f: Slackbot is drafting a reply…
 singer.be52fba: Slackbot is finishing your answer…
 singer.ffc8d58: Slackbot is paused and can’t see the browser.
+singer.20eaf93: Slackbot is still finishing another meeting. Try again in a moment.
 singer.ffca704: Slackbot is typing…
 singer.9bb3b7c: Slackbot offers you a heart
 singer.0e56605: Slackbot options
@@ -23684,6 +23794,11 @@ singer.5259cdb: Slackbot settings…
 singer.1aa12f9: Slackbot stays still. Panels fade instead of moving.
 singer.86ac0fd: Slackbot tools
 singer.8acd171: Slackbot’s draft is ready to review.
+singer.b5aad22: Slackbot’s in the menu bar. Bring it back by pressing <key>{control}</key> twice.
+singer.a880cdf: Slackbot’s in the menu bar. Bring it back with <key>{shortcut}</key> in Slack.
+singer.e962e44: Slackbot’s in the menu bar. Bring it back with <key>{shortcut}</key>.
+singer.c7103e0: Slackbot’s tucked into Slack. Bring it back by pressing <key>{control}</key> twice.
+singer.83d80b0: Slackbot’s tucked into Slack. Bring it back with <key>{shortcut}</key>.
 singer.c74fd97: Small
 singer.657d1e1: Snippet
 singer.7bf745a: So Slackbot can hear the call.
@@ -23695,7 +23810,6 @@ singer.f56c292: Some files couldn’t be attached.
 singer.d591a93: Some files couldn’t be attached. Check the message and try again.
 singer.6c9ce6b: Some invitees aren’t listed. They may be outside your company. Make sure everyone is OK with being recorded.
 singer.892b990: Some people here are outside your company. Make sure they’re OK with being recorded.
-singer.bb5e4bc: Some people here are outside {company}. Make sure they’re OK with being recorded.
 singer.416cfcc: Some people here may be outside your company. Make sure everyone is OK with being recorded.
 singer.fc30e76: Some updates couldn’t be marked read. Try again.
 singer.48f88ac: Something else
@@ -23731,6 +23845,7 @@ singer.130aede: Stay behind other windows after
 singer.7a01937: Step {step, number} of {total, number}
 singer.b0d2ef9: Step {step} of {total}
 singer.cdde4f2: Steps
+singer.dae8247: Steps Slackbot took
 singer.4d1f144: Steps to start listening
 singer.46511a4: Still listening.
 singer.e2b6f61: Still respects Slack’s Do Not Disturb and VIP settings.
@@ -23750,6 +23865,7 @@ singer.2c856a9: Stopped at the 2-hour limit. Creating notes.
 singer.72f0f48: Stopped listening. Creating notes
 singer.418d250: Stopped listening. Creating notes.
 singer.fed6991: Stopped recording. Creating notes.
+singer.bbbc008: Stopped. What was written stays.
 singer.a22a235: Stopping the recording…
 singer.827c972: Stopping…
 singer.ae8bb93: Suggest asks about
@@ -23821,7 +23937,6 @@ singer.ae79ea1: To
 singer.547d686: To attach the window in front without dragging, press A.
 singer.7749d23: To read a window you drop Slackbot on, Slack needs the macOS {permission} permission. Everything else works without it.
 singer.7bf27f8: To take meeting notes and read a window you drop Singer on, Slack needs the macOS {permission} permission. Singer works without it.
-singer.4c2afb0: To {agent}
 singer.7939660: To-do
 singer.6ce08d6: To-dos
 singer.24345a1: Today
@@ -23843,6 +23958,7 @@ singer.042c862: Try again
 singer.624fb21: Try again.
 singer.bc62763: Try another word, or browse your library in Slack.
 singer.0bc604c: Try my previous request again.
+singer.2a49050: Tuck into the task notification
 singer.a5aa418: Turn On
 singer.fb53790: Turned off in System Settings
 singer.3deb745: Type
@@ -23870,7 +23986,6 @@ singer.eed023d: Use My Mic Only
 singer.b75e1f6: Use This Huddle
 singer.3bb3465: Use a Screenshot Instead
 singer.352af95: Use the arrow keys to move between items, and Enter to ask about one.
-singer.17ecaa3: Use the arrow keys to move through the values.
 singer.1ec22fa: Use this huddle
 singer.9c7b544: User group
 singer.944b88d: VIP
@@ -23894,7 +24009,6 @@ singer.5559dd0: View only
 singer.39eb5cd: View thread
 singer.3091c84: Voice
 singer.538f3e5: Voice connected
-singer.cda41b4: Voice input isn’t available. Try again.
 singer.a86dd4a: Voice with Slackbot
 singer.0ab6291: Wait until the message editor is ready to quote a message.
 singer.33d3063: Waiting
@@ -23905,6 +24019,7 @@ singer.02c7b60: Want help in meetings and other apps?
 singer.d2bdcf6: Want help in meetings?
 singer.6c49f07: Want help in other apps?
 singer.600ee44: Warm and steady.
+singer.4a35db6: Ways to ask again
 singer.45c6f16: Welcome to Slackbot!
 singer.1cea5fc: Well, well, well. Look who it is.
 singer.ed36041: What can speak up
@@ -23919,7 +24034,6 @@ singer.bc6b225: While you were quiet
 singer.5fd7559: Who answers
 singer.4973f4c: Win
 singer.41dfc0a: Window
-singer.7a823cf: Window detached.
 singer.502ef92: Window edits
 singer.2d7f39a: Words show up here about every 30 seconds.
 singer.d7a4841: Workflow
@@ -23935,10 +24049,13 @@ singer.905cb32: You
 singer.cc39c6a: You can read the reply in your conversation after the intro.
 singer.8e7d0d0: You can’t send messages here. Open in Slack to check access.
 singer.3d1eb4c: You can’t view this file here.
+singer.384d50c: You don’t have access
 singer.cb8caea: You look nice today
 singer.ac7281a: You said <b>“{words}”</b>
+singer.a31f11c: You stopped this reply.
 singer.ab7c906: Your Slackbot shortcut opens the message box with the cursor in it. Turn off to bring Singer up without taking focus.
 singer.35a1c83: Your VIPs in Slack will appear here.
+singer.e0ec4c9: Your admin turned off meeting notes for this workspace.
 singer.d538fdd: Your answer is ready.
 singer.f9bc20f: Your answer wasn’t sent.
 singer.c7a8ead: Your calendar couldn’t load.
@@ -27523,48 +27640,55 @@ stock_ticker_snapshots.28234cf: 1Y
 stock_ticker_snapshots.6dce163: 3M
 stock_ticker_snapshots.f21c381: 52-week high
 stock_ticker_snapshots.8ef5bf0: 52-week low
-stock_ticker_snapshots.bcea0b6: 52-week range
 stock_ticker_snapshots.d7ca85c: 5D
-stock_ticker_snapshots.4ae6368: <identity>{name} ({symbol})</identity> · {exchange} · USD\n<price>{price}</price> · <movement>{amount} ({percent}) from previous close</movement>\nQuote from {date}\nPrices may be delayed.
 stock_ticker_snapshots.23c9aa1: Add a message, if you’d like.
+stock_ticker_snapshots.ea85e9c: An upcoming earnings date for {symbol} isn’t available.
+stock_ticker_snapshots.148a50b: An upcoming earnings date isn’t available right now.
+stock_ticker_snapshots.4642e32: Change since the first shared close. Only dates with both prices are shown.
 stock_ticker_snapshots.a79d9cc: Chart change
-stock_ticker_snapshots.06acb90: Checks the quote and open details. Cached data may be returned.
+stock_ticker_snapshots.4540264: Chart high and low for {symbol}
 stock_ticker_snapshots.5112632: Choose a conversation where you can share files.
-stock_ticker_snapshots.fae58c5: Clear Selection
+stock_ticker_snapshots.dc24501: Close Comparison
 stock_ticker_snapshots.2081969: Closing price: {price}
 stock_ticker_snapshots.61db4b7: Closing price: {price} on {day}
-stock_ticker_snapshots.69939d4: Copy snapshot for {symbol}
-stock_ticker_snapshots.e9385a3: Couldn’t copy snapshot. Try again.
+stock_ticker_snapshots.8d105cf: Compare
+stock_ticker_snapshots.1c1c668: Compare Stocks
+stock_ticker_snapshots.e49ecd5: Compare {symbol} with
+stock_ticker_snapshots.376128c: Couldn’t compare these stocks. Check the ticker or try again.
 stock_ticker_snapshots.0dd4bc3: Couldn’t prepare the chart. Try again.
 stock_ticker_snapshots.c9f0b36: Couldn’t share this chart. Try again.
 stock_ticker_snapshots.a0b43e0: Current quote
 stock_ticker_snapshots.032947e: Current quote {price}; 52-week low {low}; 52-week high {high}.
 stock_ticker_snapshots.e5933d7: Daily prices · Adjusted for splits · No live updates
 stock_ticker_snapshots.5a9fa2e: Drag between dates, select two dates, or use Shift + arrow keys to compare.
+stock_ticker_snapshots.083935a: Enter a different stock ticker.
+stock_ticker_snapshots.6d8bcc8: Expected earnings for {symbol} loaded.
+stock_ticker_snapshots.7bee70c: Expected {date} · {session}
 stock_ticker_snapshots.8c86cc3: Five-minute close: {price} at {time}
 stock_ticker_snapshots.174aadf: Five-minute closes · 9:30 AM–4 PM ET · Adjusted for splits
 stock_ticker_snapshots.bb8d3ca: Five-minute closes · At least 15 minutes delayed · Adjusted for splits
-stock_ticker_snapshots.4392f76: Historical snapshot · Adjusted for splits · Does not update
+stock_ticker_snapshots.1dbd5db: High {price}
 stock_ticker_snapshots.e365e26: History through {day} · Closing price: {price}
 stock_ticker_snapshots.8c3374e: Hourly closes · Includes extended hours · Adjusted for splits · No live updates
 stock_ticker_snapshots.b945e2c: Hourly prices aren’t available right now. Showing daily closes.
-stock_ticker_snapshots.b093786: Includes extended hours · Adjusted for splits · Does not update
 stock_ticker_snapshots.27ac2e5: Key Metrics
 stock_ticker_snapshots.d5c8429: Key metrics aren’t available right now.
 stock_ticker_snapshots.619a5a9: Key metrics for {symbol} aren’t available right now.
 stock_ticker_snapshots.e570ac0: Key metrics for {symbol} loaded.
 stock_ticker_snapshots.62e011c: Latest available session · {day}
+stock_ticker_snapshots.c7b8070: Loading comparison…
+stock_ticker_snapshots.4cef112: Loading earnings date…
 stock_ticker_snapshots.e988b37: Loading hourly prices…
 stock_ticker_snapshots.f2def2e: Loading key metrics…
 stock_ticker_snapshots.3daffbf: Loading price history…
 stock_ticker_snapshots.418958c: Loading quote…
 stock_ticker_snapshots.c8836c3: Loading stock details…
 stock_ticker_snapshots.bbba2ab: Loading stock quote
-stock_ticker_snapshots.690d2fa: Market cap
+stock_ticker_snapshots.dd551b3: Low {price}
 stock_ticker_snapshots.e0def02: Message (optional)
+stock_ticker_snapshots.3501e6b: Next earnings
 stock_ticker_snapshots.aa21d9b: No quotes for today yet.
 stock_ticker_snapshots.1827870: Not enough daily prices for this range.
-stock_ticker_snapshots.51703e3: P/E (trailing 12 months)
 stock_ticker_snapshots.25e8efe: Previous close · {price}
 stock_ticker_snapshots.dbeec2e: Price History
 stock_ticker_snapshots.97f908f: Price history for {symbol} isn’t available.
@@ -27573,13 +27697,8 @@ stock_ticker_snapshots.45cf152: Price history isn’t available right now.
 stock_ticker_snapshots.5d857bf: Price history range for {symbol}
 stock_ticker_snapshots.c02eecc: Quote unavailable
 stock_ticker_snapshots.37921e9: Quote: {price} at {day}
-stock_ticker_snapshots.cd0a309: Quote: {price} at {time}
 stock_ticker_snapshots.a29737f: Quote: {price} at {time}. Waiting for another quote…
 stock_ticker_snapshots.306526d: Quotes collected while Stock details is open · May be delayed
-stock_ticker_snapshots.950a428: Quotes collected while Stock details was open · May be delayed
-stock_ticker_snapshots.a2b0094: Refresh snapshot for {symbol}
-stock_ticker_snapshots.7c2a7fb: Retrieved {date}
-stock_ticker_snapshots.67bd5ad: Search Slack for {cashtag}
 stock_ticker_snapshots.c761160: Select a date or press Esc to clear the range.
 stock_ticker_snapshots.770689c: Select another date to compare, or select the same date to clear.
 stock_ticker_snapshots.09ca55c: Share
@@ -27589,13 +27708,11 @@ stock_ticker_snapshots.bed54c7: Share Selection
 stock_ticker_snapshots.b9071ee: Share stock chart
 stock_ticker_snapshots.a260b33: Share to
 stock_ticker_snapshots.3e3f9ac: Sharing chart
-stock_ticker_snapshots.5f74074: Snapshot checked
-stock_ticker_snapshots.58eccaf: Snapshot copied
-stock_ticker_snapshots.85f17a5: Some data couldn’t be refreshed. Previous values are still shown.
 stock_ticker_snapshots.9262436: Stock actions for {symbol}
 stock_ticker_snapshots.cdfafc3: Stock details
 stock_ticker_snapshots.64373d2: Stock details aren’t available right now.
 stock_ticker_snapshots.1525e67: The quote is still unavailable. Try again in a few seconds.
+stock_ticker_snapshots.8cf8acf: These stocks need at least two trading days in common. Try a longer range.
 stock_ticker_snapshots.1f68827: This sends a dated image. It won’t update when prices change.
 stock_ticker_snapshots.0b1c4c5: Today · {day}
 stock_ticker_snapshots.9681cb6: Trading day for {symbol}
@@ -27604,27 +27721,20 @@ stock_ticker_snapshots.c65501a: Trading time for {symbol}
 stock_ticker_snapshots.cef2fe0: Try Again
 stock_ticker_snapshots.101c6b8: Try again in a few seconds.
 stock_ticker_snapshots.2c9c1f7: Unavailable
-stock_ticker_snapshots.9c97fac: You can refresh once a minute.
 stock_ticker_snapshots.86c1e5e: {cashtag} stock details
+stock_ticker_snapshots.c4ef98e: {day} · {returns}
 stock_ticker_snapshots.9057608: {description} Change: {change}.
 stock_ticker_snapshots.019c5b0: {exchange} · {symbol} · USD
 stock_ticker_snapshots.e7fb2e8: {from}–{to}
 stock_ticker_snapshots.842170c: {from}–{to} · {change}
+stock_ticker_snapshots.ae7dfdf: {from}–{to} · {symbol} {change} · {peer} {peerChange}
 stock_ticker_snapshots.5ddfd1b: {low} – {high}
-stock_ticker_snapshots.424d7a2: {start} – {end}
 stock_ticker_snapshots.6a4837d: {summary} Trading session: {open} to {close}.
+stock_ticker_snapshots.158a839: {symbol} (solid) {primary} · {peer} (dashed) {secondary}
 stock_ticker_snapshots.c2579a0: {symbol} daily closing prices: {firstPrice} on {firstDay} to {lastPrice} on {lastDay}. Low {low}; high {high}. Adjusted for splits.
 stock_ticker_snapshots.6d0db80: {symbol} five-minute closing prices: {firstPrice} on {firstDay} to {lastPrice} on {lastDay}. Low {low}; high {high}. Adjusted for splits.
-stock_ticker_snapshots.11c4643: {symbol} historical chart: {start} to {end}. Daily closes from {first} to {last}; low {low}, high {high}. USD, adjusted for splits. This snapshot does not update.
-stock_ticker_snapshots.b1d6b36: {symbol} historical chart: {start} to {end}. Five-minute closes from {first} to {last}; low {low}, high {high}. USD, adjusted for splits. This snapshot does not update.
-stock_ticker_snapshots.7ca5ccf: {symbol} historical chart: {start} to {end}. Hourly closes from {first} to {last}; low {low}, high {high}. Includes extended hours. USD, adjusted for splits. This snapshot does not update.
 stock_ticker_snapshots.eaa5183: {symbol} hourly closing prices: {firstPrice} on {firstDay} to {lastPrice} on {lastDay}. Low {low}; high {high}. Adjusted for splits.
-stock_ticker_snapshots.1261772: {symbol} observed quotes from {start} to {end}: {first} to {last}. Low {low}, high {high}. USD. Prices may be delayed.
 stock_ticker_snapshots.61fa2fb: {symbol} observed quotes: {firstPrice} on {firstDay} to {lastPrice} on {lastDay}. Low {low}; high {high}.
-stock_ticker_snapshots.e74e21d: {symbol} · Daily closing prices (USD)
-stock_ticker_snapshots.f97e24c: {symbol} · Five-minute closing prices (USD)
-stock_ticker_snapshots.3d3afde: {symbol} · Hourly closing prices (USD)
-stock_ticker_snapshots.ef68f38: {symbol} · Observed quotes (USD)
 stories_av.0a9b013: (Optional) Check your <a>system preferences</a> to make sure Slack has permission to access your camera, and try again.
 stories_av.5b4cfa0: (Optional) Check your <a>system settings</a> to make sure Slack has permission to access your camera, and try again.
 stories_av.2bf43af: (Optional) Check your browser settings to make sure Slack has permission to access your camera, and try again.
@@ -29326,6 +29436,7 @@ tractor_channel_simplification.50597b5: Add Channel Description
 tractor_channel_simplification.ce431bf: Add a Template
 tractor_channel_simplification.92cf78f: Add content, invite your team, and connect the tools you need.
 tractor_channel_simplification.b3adfb1: Add from Google Contacts
+tractor_channel_simplification.56dbe58: Add from Google Drive
 tractor_channel_simplification.de2f06e: Bring in the right people
 tractor_channel_simplification.3e04902: Continue your setup
 tractor_channel_simplification.45455fa: Couldn’t continue setup. Please try again.
