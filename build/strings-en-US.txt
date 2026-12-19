@@ -648,11 +648,7 @@ about_page_security.1d30108: Uses token rotation
 about_page_security.44ac545: Vulnerability disclosure program URL
 about_page_security.7528fba: Vulnerability disclosure program covers Slack app
 about_page_security.5397e05: Yes
-access_limited.6934343: <strong>Your current network has blocked this workspace.</strong> Your current network will only allow you to access certain Slack workspaces (usually, just the ones you use for work). To get connected, change networks and <a>try again</a>.
-access_limited.a0fded3: To get connected, change networks and try again.
 access_limited.cef2fe0: Try Again
-access_limited.34ac7fd: Your current network has blocked this workspace.
-access_limited.5774fbf: Your current network will only allow you to access certain Slack workspaces (usually, just the ones you use for work).
 activate_solution_gallery.44b972e: Canvas template
 activate_solution_gallery.1e67887: Examine {content}
 activate_solution_gallery.9b69a35: Invitations
@@ -3098,6 +3094,7 @@ assistant.a49698c: Recap
 assistant.1ba10aa: Recap and mute noisy channels
 assistant.6dc8acf: Recap {numDigestChannels} Channels
 assistant.c02f79d: Record meeting notes
+assistant.ef8521c: Recording ends in {seconds}…
 assistant.460b7c2: Recording stopped
 assistant.c3fc8a7: Refines draft messages and docs using your unique writing style and voice.
 assistant.e66ab59: Refresh recap
@@ -6679,7 +6676,6 @@ client.5d7024a: Workflow Editor
 client.825ce9e: Workflows
 client.eff15f6: Workflows managed by you
 client.47b649e: You don’t have permission to start a huddle. You can use /huddle to join an active huddle.
-client.003c810: You have been removed from <strong>{team_name}</strong>.
 client.289f364: Your workflow templates
 client.40b10c0: {appName} App
 client.fd49d0d: {groupName} User Group
@@ -6694,7 +6690,6 @@ client-v2.0b98dcd: Welcome (or welcome back)
 client-v2.e7dcd0c: Your free trial benefits
 client_error_screens.cce7155: Reload
 client_error_screens.34b1507: Reload Slack
-client_error_screens.34ac7fd: Your current network has blocked this workspace.
 cmd_handlers.ae237f2: *{agent_name}* can be added in Channel Settings.
 cmd_handlers.8ebc66c: *{agent_name}* can be removed in Channel Settings.
 cmd_handlers.ee6c628: *{cmd}* can only invite a user to a single channel.
@@ -19657,6 +19652,7 @@ quip_collab.9bd4fb7: anchor link
 quip_collab.cffa50a: and
 quip_collab.7aa1583: canvas
 quip_collab.fbe7d7b: channel
+quip_collab.5ff5d33: create a list
 quip_collab.49f033e: date button
 quip_collab.aa1f83f: date button with reminder set
 quip_collab.f1c573b: date button with reminder set for {reminder_text}
@@ -22773,7 +22769,6 @@ singer.c9a6d3f: Allow Slack in System Settings › Privacy & Security › Screen
 singer.3b4556f: Allow Slack in System Settings, then try again.
 singer.bf8f964: Allow microphone
 singer.77c7b49: Allowed
-singer.1ffd482: Already answered
 singer.6eea457: An action may or may not have finished. Check the website before continuing. Slackbot won’t try again on its own.
 singer.c36b29c: An admin turned off transcription for this workspace, so Slackbot can’t take meeting notes.
 singer.07d294e: Answer ready
@@ -22963,7 +22958,6 @@ singer.db929b8: Connecting to the browser…
 singer.fd3e796: Connecting…
 singer.cc11b3a: Context
 singer.2e02623: Continue
-singer.ce1e90d: Continuing…
 singer.9bc71e3: Conversational
 singer.07c59b4: Conversations
 singer.8e1d874: Conversations in this catch-up
@@ -23022,7 +23016,6 @@ singer.9e20b19: Couldn’t open this reply. Dismiss the update to get back to Sl
 singer.fae2b75: Couldn’t reach the agent. Your draft is saved here.
 singer.24d6da6: Couldn’t request a retry.
 singer.d92b74e: Couldn’t save · open the canvas to edit
-singer.32537ce: Couldn’t send your answer. Try again.
 singer.55275fb: Couldn’t send your question. Try again.
 singer.052b8ee: Couldn’t send. Try again.
 singer.39e0c56: Couldn’t send. Your draft is saved here.
@@ -23056,6 +23049,7 @@ singer.dc3decb: Details
 singer.e9e9c62: Device Control and Data Access
 singer.47f0c5a: Dictate a message
 singer.fcd31ff: Did the meeting end?
+singer.739fce1: Didn’t finish
 singer.fc7f864: Direct message
 singer.e7596a0: Direct messages
 singer.70afe9e: Dismiss
@@ -23115,8 +23109,6 @@ singer.873d82d: Finding windows…
 singer.0f7d9f4: Finish dictating
 singer.2798aac: Finish dictating before leaving this message.
 singer.73bcd83: Finish dictating, then start Meeting Assistant again.
-singer.24c1968: Finish in your browser. Singer picks up from there.
-singer.cf4296b: Finish in your browser. Slackbot picks up from there.
 singer.816a9da: Finish recording before starting a voice call
 singer.d163ad1: Finish this request or draft, then attach again.
 singer.c269e76: Finish this request or draft, then try again.
@@ -23370,10 +23362,8 @@ singer.a3b4254: Needs approval
 singer.a126722: Needs attention
 singer.660cb81: Needs sign-in
 singer.0d9d0df: Needs you
-singer.39b173c: Needs you to connect
 singer.7e4da52: Needs you today
 singer.0ff3d64: Needs your OK
-singer.c838ea1: Needs your answer
 singer.e51f426: Needs your attention
 singer.ab027dc: Needs your okay
 singer.6fb730d: Never show again
@@ -23421,7 +23411,6 @@ singer.d6e07cb: Not looking
 singer.e457149: Not now
 singer.43ff311: Not on Slack
 singer.525b648: Not sent yet. These stay unread.
-singer.db2c45d: Not started
 singer.2c924e3: Note
 singer.ae01f69: Note Sent
 singer.26d9579: Note copied. Now paste it in your meeting app and press Send.
@@ -23453,7 +23442,6 @@ singer.a045dfa: Off track
 singer.0822566: Offer a summary when a few updates pile up.
 singer.e01fa71: Offline
 singer.3996ed6: Offsite plan
-singer.a5558e8: Okay to continue?
 singer.e0049a6: On
 singer.38350e8: On track
 singer.a13a301: Only Singer changes size. The island stays put.
@@ -23607,6 +23595,7 @@ singer.9bdd931: Remind Me
 singer.25df3f7: Remind me
 singer.1ac6b9e: Remind me about this
 singer.e963907: Remove
+singer.8de5d6d: Remove attached files
 singer.a2d32f8: Remove attached window
 singer.8d9c672: Remove from Later
 singer.58c6143: Remove meeting transcript
@@ -23734,12 +23723,9 @@ singer.7306fdc: Singer blinks, looks around, and animates cards.
 singer.63e219d: Singer can’t confirm the recording
 singer.47c1162: Singer can’t reach a full-screen window. Exit full screen in your meeting app first.
 singer.d1971dd: Singer chose Offsite plan. Sample answer: Just the venue.
-singer.20d7bef: Singer has a question
-singer.aae507a: Singer is asking: {title}
 singer.7926bb6: Singer is back
 singer.8cc6463: Singer is typing…
 singer.c8d7e2d: Singer moving onto a sample meeting window
-singer.79c7e53: Singer needs your OK to continue
 singer.9cd8f6e: Singer offers you a heart
 singer.711064e: Singer options
 singer.c6c7248: Singer sees only the window you choose. macOS may ask for permission first.
@@ -23775,7 +23761,6 @@ singer.2fa94d6: Slackbot couldn’t open Meeting Assistant. Try again.
 singer.23a3804: Slackbot couldn’t write a draft. Your message is still here.
 singer.fe4d27b: Slackbot didn’t start listening.
 singer.1fdceca: Slackbot gives you a heads-up before each meeting.
-singer.13f1849: Slackbot is asking: {title}
 singer.05d5141: Slackbot is back
 singer.f07d19f: Slackbot is drafting a reply…
 singer.be52fba: Slackbot is finishing your answer…
@@ -23858,7 +23843,6 @@ singer.901fca9: Stop and Make Notes
 singer.962101f: Stop and hide
 singer.7f12569: Stop and make notes
 singer.ee0d9dc: Stop recording
-singer.1b8a9b0: Stop request expired. Say <b>“{phrase}”</b> to ask again.
 singer.68a76b5: Stop response
 singer.51e9111: Stopped
 singer.2c856a9: Stopped at the 2-hour limit. Creating notes.
@@ -23987,6 +23971,7 @@ singer.b75e1f6: Use This Huddle
 singer.3bb3465: Use a Screenshot Instead
 singer.352af95: Use the arrow keys to move between items, and Enter to ask about one.
 singer.1ec22fa: Use this huddle
+singer.c7592a6: Used {count, plural, one {# tool} other {# tools}}
 singer.9c7b544: User group
 singer.944b88d: VIP
 singer.b61e603: VIP activity
@@ -24012,7 +23997,6 @@ singer.538f3e5: Voice connected
 singer.a86dd4a: Voice with Slackbot
 singer.0ab6291: Wait until the message editor is ready to quote a message.
 singer.33d3063: Waiting
-singer.7f56473: Waiting for <b>“{phrase}”</b>
 singer.9afc81c: Waiting for an update
 singer.069b0a3: Waiting for confirmation
 singer.02c7b60: Want help in meetings and other apps?
@@ -24043,6 +24027,7 @@ singer.920453c: Working on your request
 singer.74da170: Workspace Admin
 singer.345f223: Workspace Owner
 singer.fe0710a: Wrap-ups
+singer.2dabb83: Writing
 singer.5397e05: Yes
 singer.da24830: Yesterday
 singer.905cb32: You
@@ -24051,7 +24036,6 @@ singer.8e7d0d0: You can’t send messages here. Open in Slack to check access.
 singer.3d1eb4c: You can’t view this file here.
 singer.384d50c: You don’t have access
 singer.cb8caea: You look nice today
-singer.ac7281a: You said <b>“{words}”</b>
 singer.a31f11c: You stopped this reply.
 singer.ab7c906: Your Slackbot shortcut opens the message box with the cursor in it. Turn off to bring Singer up without taking focus.
 singer.35a1c83: Your VIPs in Slack will appear here.
@@ -24103,17 +24087,13 @@ singer.b82b40b: chart
 singer.9ea336d: ends {time}
 singer.e820952: fn + left ⌘
 singer.4798363: fn + right ⌘
-singer.64292b1: group
 singer.a7f8e7c: just now
 singer.c9bc849: now
 singer.b6a61f6: replied to a thread
 singer.548e523: shift command o
-singer.ca29f29: someone
 singer.f06013c: the agent
 singer.2dac81d: tomorrow
 singer.8af56de: you
-singer.c81ffaf: {agent} is working. Singer stays quiet until you ask.
-singer.be4fd85: {agent} is working. Slackbot stays quiet until you ask.
 singer.f3cbd42: {agent} needs you on {task}.
 singer.d61cb30: {check} failed
 singer.c9deb2b: {check} failed on {task}.
@@ -24153,6 +24133,7 @@ singer.09a22c2: {minutes} min
 singer.b1603e9: {minutes}m
 singer.f776ba3: {name}, {when}: {text}
 singer.340a84f: {pixels}px
+singer.acf825b: {step}…
 singer.08e906b: {task} shipped.
 singer.8a6ac33: {task}, {state}.
 singer.8d3026c: {timeRange} · {provider}
@@ -29048,6 +29029,7 @@ timeline_condensed.80d96a2: (Sources)
 timeline_condensed.7f2f6a1: Error
 timeline_condensed.b6bd42e: In progress
 timeline_condensed.018514a: Timeline
+timeline_condensed.c7592a6: Used {count, plural, one {# tool} other {# tools}}
 timeline_condensed.87fa9b7: View sources
 toast.bbfa773: Close
 today.aab633d:  Use the Meeting Prep skill.
