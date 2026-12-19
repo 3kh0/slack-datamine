@@ -251,7 +251,7 @@ assistant.threads.rename: channel_id, thread_ts, title
 auth.removePendingTeam: encoded_team_id
 avatars.crop: avatar, cropbox
 avatars.upload: image
-blocks.actions: actions, client_token, container, function_execution_id, service_id, service_team_id, skip_simple_array_serialization_in_get_form_data, state
+blocks.actions: actions, client_token, container, service_id, skip_simple_array_serialization_in_get_form_data
 blocks.format: blocks
 blocks.suggestions: action_id, block_id, container, function_execution_id, service_id, service_team_id, value
 bookmarks.edit: bookmark, channel, emoji, link, title
@@ -535,6 +535,7 @@ folders.update: description, folder_id
 functions.get: function_ids
 functions.list: cursor, function_type, limit
 functions.shortcuts.copy: title, trigger_id, workflow_id
+functions.workflows.adminTasks.deploy: dry_run, skill_id
 functions.workflows.channelTasks.list: channel_id
 functions.workflows.channelTasks.register: trigger_id
 functions.workflows.collaborators.add: collaborator_ids, workflow_id
