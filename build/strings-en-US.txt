@@ -1304,6 +1304,7 @@ agents.fb2c404: Add a shared skill
 agents.766aa04: Add a skill to Slackbot
 agents.c60846e: Add an app
 agents.9cbb3e6: Add an example prompt
+agents.dbf4e30: Add files or a folder
 agents.6e95c79: Add new skills
 agents.d61f09b: Add skill
 agents.5343e0f: Add the apps this skill needs, and Slackbot will offer to connect them when it runs.
@@ -2394,8 +2395,10 @@ app_dialog.b16c7ac: (optional)
 app_dialog.2dacf65: Submit
 app_dialog.ab90d9d: This field is required.
 app_home.f0ee13e: Access restricted
+app_home.50b5f3f: In the meantime, learn more about {app} and what it can do by visiting the About tab.
 app_home.378cbbf: Learn More
 app_home.cce7155: Reload
+app_home.43623c4: This is still a work in progress
 app_home.8ea3d5e: Use app with settings from…
 app_home.6ee8635: You don’t have permission to use this app. Contact your workspace admin for access.
 app_launcher.583ca39: <p>On Slack, apps belong to you and your team. Install once and everyone can use them. Teams on the free version of Slack get a limited number of apps. <Link>Upgrade to a paid plan</Link> to get as many as you want.</p>
@@ -9464,6 +9467,7 @@ emoji_keywords.4b69632: muscle
 emoji_keywords.3a01be1: music
 emoji_keywords.c38ad78: mute
 emoji_keywords.e4b074a: muted
+emoji_keywords.6ae9995: name
 emoji_keywords.c2640f7: nap
 emoji_keywords.edee940: next
 emoji_keywords.00ac24f: noodles
@@ -14539,6 +14543,7 @@ lists.9d78f12: is not equal to
 lists.bcdc9fd: is not me
 lists.a7f8e7c: just now
 lists.279431f: mm/dd/yyyy
+lists.6ae9995: name
 lists.4f351b0: select {currentRating} out of {maxRating} {emojiName}
 lists.2853e6e: yyyy/mm/dd
 lists.6f8e01c: {attachmentCount} {attachmentCount, plural, =1 {attachment} other {attachments}}
@@ -24331,6 +24336,7 @@ slack-docs.3a55dfc: If the problem persists, please <a>drop us a line.</a>
 slack-docs.1091991: Includes {names}
 slack-docs.95802da: Insert
 slack-docs.f8611e0: Insert a variable
+slack-docs.56d3696: Insertion options
 slack-docs.b465751: Keyboard Shortcuts
 slack-docs.824d76b: Learn more
 slack-docs.a1fffaa: List
@@ -25959,8 +25965,6 @@ slackbot-ai-nux.c95fe7b: Surprise me!
 slackbot-ai-nux.d37f208: Tell me about what you can do.
 slackbot-ai-nux-splash.deefbca: Hey there! I’m Slackbot.
 slackbot-ai-nux-splash.3a98093: Let me reintroduce myself…
-slackbot-ai-nux-splash.c6f4982: Let me show you what I can do.
-slackbot-ai-nux-splash.7e11425: You now have access to the new Slackbot
 slackbot-ai-paywall.3630488: Back to Slackbot
 slackbot-ai-paywall.b7540d2: Brainstorm talking points for my next meeting.
 slackbot-ai-paywall.ea96354: Compare Plans
@@ -26079,7 +26083,6 @@ slackbot-ai-paywall.1e82a06: You’ve reached your Slackbot limit.
 slackbot-ai-sampling-nux-zero-state.a3889b9: Hi, I’m Slackbot!
 slackbot-ai-sampling-nux-zero-state.3cd17dc: I’m all set up with context from your team, so I can be your trusty guide for just about anything.
 slackbot-ai-sampling-nux-zero-state.505be18: Suggested prompts
-slackbot-ai-sampling-nux-zero-state.50cf376: Think of me as your personal AI assistant. I’m all set up with context from your docs and channels and ready to jump in with you.
 slackbot-ai-sampling-nux-zero-state.325b56e: What happened in Slack this week?
 slackbot-ai-sampling-nux-zero-state.7b10966: What needs my attention today?
 slackbot-ai-thread-zero-state.ac9080f: Declutter your channel list to find stuff faster.
@@ -30753,6 +30756,7 @@ workflow_builder.5100a8a: 9+
 workflow_builder.5228b08: <b>Be sure to keep your request URL secure</b>, as anyone with the link will have the ability to trigger your workflow.
 workflow_builder.81758f3: <b>Goal:</b> <i>Briefly explain what this workflow achieves</i>
 workflow_builder.28c45f1: <b>Heads up:</b> For privacy reasons, keywords that are @ mentions of users won’t start this workflow.
+workflow_builder.042aea5: <label>If you restore:</label> {changes}
 workflow_builder.209f327: <span>Changed: </span>{title}
 workflow_builder.80ee942: <span>Step {index}, changed:</span>{summary}
 workflow_builder.234c28e: <span>Step {index}:</span>{summary}
@@ -30890,6 +30894,9 @@ workflow_builder.254dee1: Add to
 workflow_builder.9790eb5: Add to Channel
 workflow_builder.fd9ba1c: Add words or phrases
 workflow_builder.f555704: Added to the daily digest.
+workflow_builder.9180414: Added {count, plural, one {# step} other {# steps}}.
+workflow_builder.deaa195: Added “{firstStep}” and “{secondStep}”.
+workflow_builder.bddd494: Added “{stepTitle}”.
 workflow_builder.d17f58f: Adding a bookmark
 workflow_builder.10f297c: Adding a canvas tab to a channel
 workflow_builder.32485fa: Adding a channel manager
@@ -30963,6 +30970,7 @@ workflow_builder.853a8ec: Awaiting user action
 workflow_builder.28d6304: BETA
 workflow_builder.b43a246: BUSINESS+
 workflow_builder.b52b36b: Back
+workflow_builder.bec8b25: Back to Current Draft
 workflow_builder.24295cd: Back to Editing
 workflow_builder.be7e10d: Bad
 workflow_builder.7d44bc4: Blue
@@ -30970,11 +30978,16 @@ workflow_builder.b76ff49: Boolean
 workflow_builder.8908193: Bottom 10
 workflow_builder.cc01cc4: Bottom 5
 workflow_builder.07a63cf: Bottom 50
+workflow_builder.1627510: Branch
 workflow_builder.748f3d0: Branch name
 workflow_builder.24520bc: Branch workflow
 workflow_builder.d5e65be: Branch {branchIndex}
 workflow_builder.2b3e37b: Branch {index}.
 workflow_builder.4a24f8b: Branching workflow
+workflow_builder.c8dd486: Brings back {count, plural, =1 {an error} other {# errors}}.
+workflow_builder.74c2eda: Brings back {count, plural, one {# step} other {# steps}}.
+workflow_builder.5cb06d2: Brings back “{firstStep}” and “{secondStep}”.
+workflow_builder.e35c2a2: Brings back “{stepTitle}”.
 workflow_builder.11fc7f4: Browse and search for starting actions from Slack and popular connectors with the tools you use every day.
 workflow_builder.f20b352: Build your own
 workflow_builder.db07f48: Builder user ID:
@@ -31007,6 +31020,7 @@ workflow_builder.dda50a9: Change Trigger
 workflow_builder.25a3d34: Change how this workflow starts
 workflow_builder.158fc4e: Change list
 workflow_builder.ced9534: Change spreadsheet
+workflow_builder.1ec6653: Changed “{stepTitle}” to a different kind of step.
 workflow_builder.ddaebb7: Changes not loaded
 workflow_builder.9bcc895: Changes unavailable
 workflow_builder.62a326d: Changes you’ve made to this step will be lost, and other steps might stop working if they’re using information from the step you delete.
@@ -31251,6 +31265,10 @@ workflow_builder.529c8a8: Edit {buttonName} button
 workflow_builder.3358e4f: Edit {label}
 workflow_builder.3dfae1c: Edit {name}
 workflow_builder.46d5eb7: Edit {title}
+workflow_builder.f0ce859: Edited {count, plural, one {# step} other {# steps}}.
+workflow_builder.9630241: Edited “{firstStep}” and “{secondStep}”.
+workflow_builder.d436fc6: Edited “{stepTitle}”.
+workflow_builder.760d6c3: Edited “{stepTitle}”: {fields}.
 workflow_builder.346a83a: Editor loaded
 workflow_builder.c4340df: Eek
 workflow_builder.84add5b: Email
@@ -31336,6 +31354,8 @@ workflow_builder.b4a26b3: Finding the good stuff…
 workflow_builder.b1f5782: Finish Up
 workflow_builder.fca49a3: Finish Up Template
 workflow_builder.916a78d: First
+workflow_builder.4e0da43: Fixed an error in “{stepTitle}”.
+workflow_builder.f5b31dd: Fixed errors in {count, plural, one {# step} other {# steps}}.
 workflow_builder.8044634: Form
 workflow_builder.f9a7172: Form Responses
 workflow_builder.6f091e5: Form questions
@@ -31418,6 +31438,8 @@ workflow_builder.ae6084c: Instructions for builder:
 workflow_builder.9edcfff: Integer
 workflow_builder.5b52a0b: Interactive buttons {newBadge}
 workflow_builder.1d69a34: Intl local date
+workflow_builder.81796da: Introduced an error in “{stepTitle}”.
+workflow_builder.4905740: Introduced errors in {count, plural, one {# step} other {# steps}}.
 workflow_builder.7383633: Invalid content. Remove any '{{' '}}' characters.
 workflow_builder.73b9d15: Invalid format.
 workflow_builder.c6115bb: Invalid question
@@ -31474,6 +31496,7 @@ workflow_builder.5d94aec: Local options use your timezone,
 workflow_builder.154d67c: Look up objects like people, channels, or custom records
 workflow_builder.6d955b5: Looking for integrations?
 workflow_builder.4a8f387: Looking up a Salesforce channel record
+workflow_builder.dc7f77b: Loop
 workflow_builder.3c23b77: MCP Servers
 workflow_builder.903edbb: MCP servers use your builder credentials when this step runs without a person present. Otherwise, they use the credentials of the person running it.
 workflow_builder.4ae26c7: Madlib
@@ -31546,6 +31569,7 @@ workflow_builder.ff161bb: No responses yet
 workflow_builder.e9cc6d0: No results found.
 workflow_builder.98355be: No results found. Search for another step, or build your own form.
 workflow_builder.915cf89: No selection
+workflow_builder.1ecf22e: No step changes. The editor sometimes saves on its own, for example when it refreshes a step’s settings.
 workflow_builder.90f5661: No variables available
 workflow_builder.8890be5: No variables for this field type available. If compatible variables are added to earlier steps, they’ll appear here.
 workflow_builder.5798946: None selected
@@ -31603,6 +31627,7 @@ workflow_builder.f3b218b: PRO
 workflow_builder.05058e0: Paragraph
 workflow_builder.7de7b2b: Parent reference field
 workflow_builder.cbbd3c1: Paste this URL in any channel, bookmarks bar or space to run this workflow from anywhere.
+workflow_builder.519e391: Path
 workflow_builder.9084178: Pattern noted
 workflow_builder.25d1b4b: Pending approval
 workflow_builder.b37554f: People
@@ -31663,6 +31688,7 @@ workflow_builder.87020f4: Publish workflows
 workflow_builder.483bf20: Published
 workflow_builder.15bf422: Published to {workspaceName}
 workflow_builder.7bb275b: Published {date}
+workflow_builder.215a767: Puts “{versionStep}” back in place of “{draftStep}”.
 workflow_builder.a60d848: Question type
 workflow_builder.55628de: Question type is set to match the Field type, so people can submit info in the right format.
 workflow_builder.c56ee00: Question {questionNumber}
@@ -31699,6 +31725,12 @@ workflow_builder.8dd7a10: Remove variable from {label}
 workflow_builder.e0bdb34: Remove workflow icon
 workflow_builder.712da75: Remove yourself as a template manager?
 workflow_builder.a7d90a7: Remove yourself as a workflow manager?
+workflow_builder.d5ccd68: Removed {count, plural, one {# step} other {# steps}}.
+workflow_builder.6b448a9: Removed “{firstStep}” and “{secondStep}”.
+workflow_builder.ca38b5d: Removed “{stepTitle}”.
+workflow_builder.5176935: Removes {count, plural, one {# step} other {# steps}}.
+workflow_builder.2de4c36: Removes “{firstStep}” and “{secondStep}”.
+workflow_builder.a6c6939: Removes “{stepTitle}”.
 workflow_builder.71d7b6b: Removing a reaction from a message
 workflow_builder.a1d4fec: Removing someone from a user group
 workflow_builder.db20f52: Removing yourself as a template manager means you’ll immediately lose access to edit this template. To become a template manager of this template again, a current manager will need to add you.
@@ -31712,6 +31744,8 @@ workflow_builder.899a00b: Repeat for each member of a user group
 workflow_builder.66bdfe3: Repeat on
 workflow_builder.a441afa: Repeat step started
 workflow_builder.27d1544: Repeating for each item
+workflow_builder.dde58e5: Replaced {count, plural, one {# step} other {# steps}}.
+workflow_builder.7fd6ecc: Replaced “{removedStep}” with “{newStep}”.
 workflow_builder.fe0e71f: Replying to a message in thread
 workflow_builder.4aed03c: Request
 workflow_builder.859ca6c: Request access
@@ -31724,6 +31758,9 @@ workflow_builder.c26bf60: Requested
 workflow_builder.5859b82: Required columns
 workflow_builder.ac7f958: Resolve
 workflow_builder.aad7b30: Resolve {title}
+workflow_builder.3cbe6d6: Restore
+workflow_builder.8c2dd69: Restore Version
+workflow_builder.16b4be0: Restore this version?
 workflow_builder.c218f8a: Restrict to specific users
 workflow_builder.0398d2a: Restricted: you cannot publish or edit this step but the workflow will continue to run.
 workflow_builder.4c2b142: Reticulating splines…
@@ -31817,6 +31854,7 @@ workflow_builder.d332a20: Select a starting on time
 workflow_builder.30f8cc7: Select a time
 workflow_builder.b1a53ab: Select a type…
 workflow_builder.b5d6b19: Select a value…
+workflow_builder.6297f7b: Select a version to see what changed and restore it.
 workflow_builder.aec8a73: Select a workspace
 workflow_builder.7ea198c: Select an AI agent
 workflow_builder.cfbf45d: Select an existing Salesforce data source and object, so your trigger knows what to look for. Then add conditions to your trigger to get even more specific about when it should fire.
@@ -31930,6 +31968,8 @@ workflow_builder.2807cc6: Show link previews
 workflow_builder.25911d4: Show more
 workflow_builder.39eb41a: Show more permissions
 workflow_builder.fac0592: Show reasoning trace
+workflow_builder.b18bdff: Showing the version from {date} at {time} in the editor. {changeCount, plural, =0 {It matches your draft.} =1 {It has 1 change from your draft.} other {It has # changes from your draft.}}
+workflow_builder.80f95c7: Showing your current draft in the editor.
 workflow_builder.8c72a70: Sign in to Salesforce in the Salesforce App to publish a workflow using this step.
 workflow_builder.3aca143: Skip the manual form set up — let us create a form using this step’s data for you.
 workflow_builder.430b38b: Slack
@@ -32022,6 +32062,7 @@ workflow_builder.12b71c3: Summary
 workflow_builder.48c98ca: Sun
 workflow_builder.bc5dd04: Sunday
 workflow_builder.3a14803: Sunflower
+workflow_builder.e529266: Swaps back {count, plural, one {# replaced step} other {# replaced steps}}.
 workflow_builder.74c06a3: Switch to Enhanced Text
 workflow_builder.7772649: Switch to Text
 workflow_builder.d502e4e: Switch to enhanced text output?
@@ -32157,6 +32198,7 @@ workflow_builder.2ae608c: This is not a valid message URL or timestamp.
 workflow_builder.e35de3c: This is not a valid number.
 workflow_builder.156bcc1: This is not a valid string.
 workflow_builder.992d932: This is not a valid timestamp.
+workflow_builder.f3f90d4: This is the draft you’re editing.
 workflow_builder.1ecb780: This knowledge source has already been selected. Please choose a different one.
 workflow_builder.96e68a8: This list couldn’t be created because it requires the first field to be text.
 workflow_builder.5c6a7b6: This message is only visible to a specific person in the channel. A few notes about “only visible to you” messages:
@@ -32203,6 +32245,9 @@ workflow_builder.ef33a41: This variable is not available.
 workflow_builder.0cd4b28: This variable is not supported in this input field.
 workflow_builder.e029798: This variable’s type changed and the saved comparison is no longer valid.
 workflow_builder.5f4ac54: This variable’s type changed and the saved comparison is no longer valid. Select a different comparison.
+workflow_builder.818b590: This version couldn’t be loaded. Try again in a moment.
+workflow_builder.5b3920a: This version couldn’t be restored. Try again in a moment.
+workflow_builder.755e5b2: This version’s changes couldn’t be loaded. Try again in a moment.
 workflow_builder.c487d11: This was before you last saved these settings.
 workflow_builder.b24c3e5: This will immediately replace the workflows’s URL with a new one. Regenerating a URL may be needed if it’s no longer secure or accessible.
 workflow_builder.afe0027: This will revert the workflow to the last published version. Any new changes since last publish will be lost.
@@ -32275,6 +32320,9 @@ workflow_builder.5b0ec19: Unarchiving a channel
 workflow_builder.39fc721: Undo
 workflow_builder.407b7d7: Undo {changeCount} Unpublished {changeCount, plural, =1 {Change} other {Changes}}
 workflow_builder.fa2477b: Undo {changeCount} unpublished {changeCount, plural, =1 {change} other {changes}}
+workflow_builder.2031c07: Undoes edits to {count, plural, one {# step} other {# steps}}.
+workflow_builder.8b1a3ad: Undoes edits to “{firstStep}” and “{secondStep}”.
+workflow_builder.5716d11: Undoes edits to “{stepTitle}”.
 workflow_builder.13526e9: Unknown format
 workflow_builder.d53d292: Unpin a message in {channelDisplay}
 workflow_builder.a0ec5fd: Unpin a message in {error}
@@ -32289,6 +32337,7 @@ workflow_builder.2804548: Unpublish workflow
 workflow_builder.fc6556a: Unpublished
 workflow_builder.20919d5: Unsupported step type
 workflow_builder.b22ae03: Untitled Workflow
+workflow_builder.f80a5f3: Untitled step
 workflow_builder.178b368: Unusual formatting
 workflow_builder.c20a738: Up to {limit} rows will be returned.
 workflow_builder.fb91e24: Update
@@ -32503,6 +32552,8 @@ workflow_builder.7327002: Your changes will not be saved.
 workflow_builder.330163f: Your collection will be available as a variable to use in next steps
 workflow_builder.1dc4d76: Your conditions will be lost.
 workflow_builder.4942374: Your current prompt will be replaced with the selected example.
+workflow_builder.5555620: Your draft already matches this version.
+workflow_builder.856ec0d: Your draft’s steps will be replaced with the steps from {date} at {time}. Nothing goes live until you publish.
 workflow_builder.6ef7af0: Your list schema has changed. Open and save this step to update your form.
 workflow_builder.ab42293: Your name
 workflow_builder.ba3e352: Your organization allows workflows that start from Salesforce to send messages to private channels only.
@@ -32533,6 +32584,7 @@ workflow_builder.45b7df2: You’ll need to add a message step with a button here
 workflow_builder.6997476: You’ll need to add a message step with a button to use the function in the next step.
 workflow_builder.c5e6323: You’ll need to pick a person or a user group.
 workflow_builder.49066ee: You’re not a member of the selected channel. To edit this step, rejoin the channel or select a different one.
+workflow_builder.9409109: You’re viewing the version from {date} at {time}. Highlighted steps are different in your current draft. Nothing changes until you restore it.
 workflow_builder.ae4bd73: You’ve added the maximum of {max} channels.
 workflow_builder.1c3c04c: You’ve imported a workflow
 workflow_builder.7f336f4: Zoe Maxwell
@@ -32543,6 +32595,7 @@ workflow_builder.cffa50a: and
 workflow_builder.27e90df: at
 workflow_builder.ad256c7: canvases
 workflow_builder.75e4aed: checked
+workflow_builder.afad9a6: condition
 workflow_builder.caeb909: contains
 workflow_builder.20eb322: contains all of
 workflow_builder.b2e7d2b: contains any of
@@ -32596,6 +32649,8 @@ workflow_builder.ed94c56: it’s using a channel with restricted access
 workflow_builder.213ed3e: last
 workflow_builder.da2ea5b: lists
 workflow_builder.fd3e3d9: loading…
+workflow_builder.6942793: loop settings
+workflow_builder.6ae9995: name
 workflow_builder.1758356: or
 workflow_builder.68b5a47: or pick a start action …
 workflow_builder.84446bf: previously after
@@ -32661,7 +32716,6 @@ workflow_builder.5920522: {listName} · {count} rows
 workflow_builder.455ac29: {listifiedIncludeKeywords}, but not {listifiedExcludeKeywords}
 workflow_builder.0f7ae9a: {maxSelectedItemQty} items
 workflow_builder.c7130fb: {name} ({host})
-workflow_builder.5d96d3b: {name} has been published!
 workflow_builder.6919ea9: {nthDay} {dayOfWeek} of the month
 workflow_builder.42d64ae: {providerName} account connected
 workflow_builder.0081538: {providerName} account used
