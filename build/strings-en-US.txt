@@ -2385,8 +2385,10 @@ app_dialog.b16c7ac: (optional)
 app_dialog.2dacf65: Submit
 app_dialog.ab90d9d: This field is required.
 app_home.f0ee13e: Access restricted
+app_home.50b5f3f: In the meantime, learn more about {app} and what it can do by visiting the About tab.
 app_home.378cbbf: Learn More
 app_home.cce7155: Reload
+app_home.43623c4: This is still a work in progress
 app_home.8ea3d5e: Use app with settings from…
 app_home.6ee8635: You don’t have permission to use this app. Contact your workspace admin for access.
 app_launcher.583ca39: <p>On Slack, apps belong to you and your team. Install once and everyone can use them. Teams on the free version of Slack get a limited number of apps. <Link>Upgrade to a paid plan</Link> to get as many as you want.</p>
@@ -3143,7 +3145,6 @@ assistant.9a3ea05: Something went wrong. Please try again.
 assistant.2fe35de: Something went wrong. Try searching again.
 assistant.adc4e96: Sort
 assistant.d952db5: Sort by {sortLabel}
-assistant.3c3fc79: Sort search results: {currentSort}
 assistant.89ab448: Source no longer available
 assistant.2eb56be: Sources
 assistant.cfa1db7: Speaking speed
@@ -25557,11 +25558,11 @@ slackbot-ai.156c201: Create a Task
 slackbot-ai.b5fec02: Create a task with Slackbot
 slackbot-ai.03d1805: Create from scratch
 slackbot-ai.f1f1450: Create task
+slackbot-ai.0c1e64c: Create tasks for everyone this skill is auto-enabled for?
 slackbot-ai.3cde32a: Create with Slackbot
 slackbot-ai.6ef32f9: Create your first task
 slackbot-ai.5d73cc3: Created by
-slackbot-ai.e94dc61: Created in {conversation}
-slackbot-ai.d6cf0c1: Created with Slackbot
+slackbot-ai.4c3e171: Creating tasks…
 slackbot-ai.366371f: Customize Slackbot
 slackbot-ai.91e1bb5: Customizing settings for {channelName}
 slackbot-ai.b58b1c6: Daily at {time} {timezone}
@@ -25582,6 +25583,7 @@ slackbot-ai.df0e254: Discover new skills for Slackbot here
 slackbot-ai.647cfa0: Dismiss projects intro
 slackbot-ai.24da7bb: Draft email
 slackbot-ai.4a77481: ENABLE_LOGGING
+slackbot-ai.a091486: Each task runs as that person, in their own DM with Slackbot.
 slackbot-ai.95f8d49: Edit channel join
 slackbot-ai.4173a96: Edit details
 slackbot-ai.5e7a8c4: Edit reaction
@@ -25607,7 +25609,7 @@ slackbot-ai.ddf4a50: Every {repeatsEvery} months at {time} {timezone}
 slackbot-ai.30be0d3: Every {repeatsEvery} months between {startTime} and {endTime} {timezone}
 slackbot-ai.d1d2717: Every {repeatsEvery} years on {date} at {time} {timezone}
 slackbot-ai.61472b8: Every {repeatsEvery} years on {date} between {startTime} and {endTime} {timezone}
-slackbot-ai.c658aea: Everyone this skill is shared with gets a task on this schedule. You won’t get one.
+slackbot-ai.bd2fb78: Everyone in the user groups this skill is auto-enabled for gets a task on this schedule. You won’t get one.
 slackbot-ai.4294832: Example prompts
 slackbot-ai.88d7798: Failed to copy link. Please try again.
 slackbot-ai.2c3cafa: File
@@ -25684,7 +25686,6 @@ slackbot-ai.fd57e65: New Project
 slackbot-ai.cc3dbd4: New Task
 slackbot-ai.1ed2e7b: New message
 slackbot-ai.bc98198: Next
-slackbot-ai.9d23ac9: Next artifacts
 slackbot-ai.b7f992b: Next email
 slackbot-ai.816c52f: No
 slackbot-ai.7b204b2: No apps available yet
@@ -25695,6 +25696,8 @@ slackbot-ai.cac330d: No projects yet
 slackbot-ai.658e79f: No results found
 slackbot-ai.578f60a: No runs yet
 slackbot-ai.d7c07a0: No tasks found
+slackbot-ai.cb5f43d: No tasks were created. This skill was turned off or isn’t auto-enabled for any user groups anymore.
+slackbot-ai.6ad9830: No tasks were created. You don’t have permission to automate this skill for others.
 slackbot-ai.1562a21: No tasks yet
 slackbot-ai.6eef664: None
 slackbot-ai.e457149: Not now
@@ -25719,7 +25722,6 @@ slackbot-ai.5ef5732: Preparing your briefing…
 slackbot-ai.95cc208: Preparing your plan…
 slackbot-ai.f1fbb2b: Preview
 slackbot-ai.1373f6a: Preview ended
-slackbot-ai.bd3cdf2: Previous artifacts
 slackbot-ai.aee7e47: Previous email
 slackbot-ai.b75fca7: Project memory
 slackbot-ai.73e4ae3: Project memory saved. Your newer edits aren’t saved yet.
@@ -25779,7 +25781,6 @@ slackbot-ai.d4998b9: Search for channels
 slackbot-ai.c1a4de1: Search for lists
 slackbot-ai.90d5635: Search your tasks
 slackbot-ai.cfa1b08: Search {teamName}
-slackbot-ai.8196e42: See All
 slackbot-ai.c510d6c: See more
 slackbot-ai.9bc2575: Send
 slackbot-ai.d34635f: Send Without Attachments
@@ -25803,7 +25804,6 @@ slackbot-ai.9fbb94b: Slackbot
 slackbot-ai.854109a: Slackbot can only do {totalRuns} task runs per day. Consider adjusting how many times your tasks run.
 slackbot-ai.4a64f52: Slackbot drafts a plan, and you approve
 slackbot-ai.63dea14: Slackbot preview
-slackbot-ai.a087f2f: Slackbot sections
 slackbot-ai.b2b7ea5: Slackbot setup progress
 slackbot-ai.eb2c4cf: Slackbot uses this context across conversations in the project and may update it automatically each week.
 slackbot-ai.ea93ed2: Slackbot will ask before taking write actions. You can approve again the next time this task runs.
@@ -25812,6 +25812,7 @@ slackbot-ai.1e35470: Slides
 slackbot-ai.3b9a535: Some variables in this prompt aren’t available for this trigger. They’ll be removed when you save.
 slackbot-ai.8d886c0: Something went wrong
 slackbot-ai.a558cc3: Something went wrong loading apps.
+slackbot-ai.9cbe021: Something went wrong while creating the tasks, and some people may have gotten one anyway.
 slackbot-ai.9a3ea05: Something went wrong. Please try again.
 slackbot-ai.efe8028: Sort conversations
 slackbot-ai.2eb56be: Sources
@@ -25847,6 +25848,8 @@ slackbot-ai.6c2e03e: There was a problem loading recent runs.
 slackbot-ai.644bd01: There was a problem loading tasks.
 slackbot-ai.0f17b71: This app isn’t available anymore.
 slackbot-ai.df7ef69: This project can’t hold any more canvases. Remove one to add another.
+slackbot-ai.06ed32c: This schedule can’t be used. Pick a start time at least 5 minutes from now.
+slackbot-ai.e95db8c: This skill is now auto-enabled for more than 50 people, so tasks can’t be created for it. Auto-enable it for fewer or smaller user groups to automate it.
 slackbot-ai.551e206: This task is paused, so it can’t run right now.
 slackbot-ai.7bd7ee9: This task just started. Try again in a minute.
 slackbot-ai.da05b77: This will remove all {name} tools from Slackbot. You can reconnect anytime.
@@ -25858,6 +25861,7 @@ slackbot-ai.24345a1: Today
 slackbot-ai.325ca2e: Today’s calendar events
 slackbot-ai.28660e3: Toggle task active state
 slackbot-ai.1948bf2: Tomorrow
+slackbot-ai.ebe9e51: Too many tries. Wait a minute and try again.
 slackbot-ai.97304bf: Topic tracker
 slackbot-ai.cef2fe0: Try Again
 slackbot-ai.6eb1f1b: Try Business+ at No Extra Cost
