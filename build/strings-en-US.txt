@@ -1,6 +1,5 @@
 2fa_modal.77dfd21: Cancel
 2fa_modal.bab167a: Finish signing into {teamName}
-a11y.4f12fbc:  {count} unread messages. Selecting will open at the newest reply.
 a11y.adfe2b3:  {count} unread messages. Selecting will open at the oldest unread message.
 a11y.aa16061: APP
 a11y.0131aeb: Added you to {channelNameorId} (private channel).
@@ -974,6 +973,7 @@ activity.ae7b3fb: Scheduled to reply in {location}
 activity.d17da5e: Scrolling for something you might have missed?
 activity.bce0641: Search
 activity.7087888: Search conversations
+activity.992188e: Search debug
 activity.d64ed64: Search pull requests
 activity.787447b: Search: {query}
 activity.aa9f072: See all your unreads in one place
@@ -1444,7 +1444,6 @@ agents.bdfa7dc: Failed to add skill set. Please try again.
 agents.6d2ddee: Failed to add skill. Please try again.
 agents.88d7798: Failed to copy link. Please try again.
 agents.3e91f94: Failed to copy skill set. Please try again.
-agents.57033ba: Failed to create skill set. Please try again.
 agents.ae413b7: Failed to create skill. Please try again.
 agents.1dfd031: Failed to duplicate skill. Please try again.
 agents.96f5f37: Failed to load skill details.
@@ -1473,7 +1472,6 @@ agents.a1b9c30: Gathering information…
 agents.9be6b90: Generating response…
 agents.c7cefb8: Get more from {skillName}
 agents.f16d095: Give Feedback
-agents.3c382cc: Help me create a new skill: {description}
 agents.f8c2483: Hide details
 agents.d6fbc9d: Import
 agents.64751c7: Import a markdown file
@@ -1513,6 +1511,7 @@ agents.88ac2cf: Most recent
 agents.71b35d4: Most relevant
 agents.525df57: Move left
 agents.3a43e56: Move right
+agents.8c75e17: My skills
 agents.63177a2: Names already used
 agents.661041c: Names can’t be used
 agents.cf4b287: Names can’t start or end with a space, or use slashes or other special characters.
@@ -1634,6 +1633,7 @@ agents.1e71a96: Skill set is already in your Slackbot library.
 agents.15ccba1: Skill sources
 agents.edc4714: Skill too large
 agents.e09212c: Skills
+agents.b12892b: Skills library
 agents.04aecf5: Skills teach Slackbot how you work, and it uses them when they’re relevant. Create your own, or start from one made by Slack.
 agents.f07f739: Skills to add
 agents.9fbb94b: Slackbot
@@ -1762,7 +1762,6 @@ agents.68d409a: Your workspace
 agents.032aefe: You’re already one impressive human. Together with AI agents, you’ll be a force to be reckoned with. Browse agents that take the grunt work out of your day, and the guesswork out of decisions.
 agents.f139bf3: You’re getting an early look at Sidekicks! They’re still warming up, but they can already help automate tasks, pull in the right info, and keep work moving. Take a spin through the gallery or build your own to see what’s possible.
 agents.9f7823f: You’re getting an early look at custom agents! They’re still warming up, but they can already help automate tasks, pull in the right info, and keep work moving. Take a spin through the gallery or build your own to see what’s possible.
-agents.6d245a3: [New skill set]
 agents.b9f9b32: [New skill]
 agents.0608c40: agent
 agents.d1e6a41: an external organization
@@ -1861,7 +1860,6 @@ ai_apps.156b60d: About {agentName}
 ai_apps.bbd3e6e: About {appName}
 ai_apps.51b5c8d: Active in {count, plural, one {# channel or DM} other {# channels and DMs}}
 ai_apps.61cc55a: Add
-ai_apps.70e99c7: Add Agents
 ai_apps.2fd97f5: Add agent
 ai_apps.1f7f16d: Add an Agent
 ai_apps.5ce2e6f: Agent
@@ -1957,7 +1955,6 @@ ai_apps.bb1f603: Open {appName}
 ai_apps.1718e55: Open {name} agent
 ai_apps.5a281e6: Opening a sandbox signs you in with your confirmed email.
 ai_apps.3ae9cb0: Pin {name} to top bar
-ai_apps.28efb42: Pinned by admin
 ai_apps.86b41d6: Pinned by you
 ai_apps.9bef397: Pinned by your admin
 ai_apps.6fe36ed: Popular agents
@@ -1990,7 +1987,6 @@ ai_apps.ea86ba7: There aren’t any sidekicks matching your search criteria.
 ai_apps.196ce5f: There was a problem loading agents. Please try again.
 ai_apps.06245fe: This app hasn’t shared a privacy policy link. Contact the developer directly for more information.
 ai_apps.2b76d52: This tool uses generative AI, which can produce inaccurate or harmful responses. Review for accuracy and safety before using.
-ai_apps.35c58ac: Toggle all agents
 ai_apps.ad5058d: Too many sandboxes are being set up right now. Try again later.
 ai_apps.2c37bbe: Try these prompts:
 ai_apps.c21b577: Unpin {name}
@@ -2018,7 +2014,6 @@ ai_apps.2f2bbaa: {isConnecting, select, true {Connecting…} other {Connect}}
 ai_apps.a2629ba: {name}, pinned
 ai_apps.0c8333b: {sandboxName} and everything in it will be deleted. This can’t be undone.
 ai_apps.cc1489e: {used} of {max} used
-ai_apps.60a9601: {visible} of {total} Agents
 ai_workspace_setup.e450199:  Welcome to #{name}
 ai_workspace_setup.2e8bbf3: Advanced settings
 ai_workspace_setup.77dfd21: Cancel
@@ -3156,6 +3151,7 @@ assistant.9a3ea05: Something went wrong. Please try again.
 assistant.2fe35de: Something went wrong. Try searching again.
 assistant.adc4e96: Sort
 assistant.d952db5: Sort by {sortLabel}
+assistant.3c3fc79: Sort search results: {currentSort}
 assistant.89ab448: Source no longer available
 assistant.2eb56be: Sources
 assistant.cfa1db7: Speaking speed
@@ -6377,7 +6373,6 @@ classic_nav.c47ae15: Help
 classic_nav.c05ea34: Help, with {unreads, plural, =1 {# unread} other {# unreads}}
 classic_nav.eff152e: Hide workspace switcher
 classic_nav.90ccd64: History
-classic_nav.615e0f7: History Navigation
 classic_nav.8c99a8e: How does this impact your current use of Slack or how could it potentially improve your use of Slack in the future?
 classic_nav.2e29f8d: How would you describe the search results you’re seeing?
 classic_nav.a0767c2: Huddle
@@ -8509,6 +8504,12 @@ deeplink_creator_onboarding.518858f: This channel is for everything {channelName
 deeplink_creator_onboarding.c48a1ab: Track and triage bugs
 deeplink_creator_onboarding.9a94131: Track sales deals
 deeplink_creator_onboarding.0db9d80: 👋 Welcome to the {channelName}
+depreactions_banners.fe40da6: This version of the app won’t be supported starting {date}. Ask your admins for help getting up to date. <HelpLink>Learn more</HelpLink>
+depreactions_banners.d4cfda8: This version of the app won’t be supported starting {date}. To continue using Slack, update to the latest version. <HelpLink>Update now</HelpLink>
+depreactions_banners.1c129e0: To keep your data safe and secure, we recommend updating your OS to meet <HelpLink>Slack’s system requirements</HelpLink> by {date}.
+depreactions_banners.d08fb57: To keep your data safe and secure, we recommend updating your OS to meet <HelpLink>Slack’s system requirements</HelpLink> by {date}. Contact your admins for more details.
+depreactions_banners.f70ec00: Your app and operating system versions won’t be supported starting {date}. Ask your admins for help getting up to date. <HelpLink>Learn more</HelpLink>
+depreactions_banners.1413d89: Your app and operating system versions won’t be supported starting {date}. Update them to continue using Slack without interruption. <HelpLink>Learn more</HelpLink>
 depreactions_modals.1e27c65: Get the Slack App
 depreactions_modals.378cbbf: Learn More
 depreactions_modals.490df2e: Skip for Now
@@ -9381,6 +9382,7 @@ emoji_keywords.0e93069: child
 emoji_keywords.0e37d72: chilling
 emoji_keywords.46e505c: christmas
 emoji_keywords.ef4d54d: cinema
+emoji_keywords.14e1083: citation
 emoji_keywords.c19ab8d: clap
 emoji_keywords.f9551d5: clapper
 emoji_keywords.2bbed95: climbing
@@ -10467,8 +10469,13 @@ file-details.0e76292: image
 file-details.e40b3d8: {title}
 file-permissions.0a083f1: Can comment
 file-permissions.cb0ab3d: Can edit
+file-permissions.8928d83: Can use
 file-permissions.1b3e400: Can view
+file-permissions.bc6e5fa: Change the skill’s instructions
 file-permissions.89ff312: Owner
+file-permissions.0ab7663: Rename the dashboard only
+file-permissions.b3ee002: Rename the report only
+file-permissions.ed02ff6: Run the skill as-is
 file-upload.84b189d: All of those files are too large and cannot be uploaded. Please contact your Box admin for file size limit.
 file-upload.83646a4: All of those files are too large and cannot be uploaded. The limit is {limit}.
 file-upload.931020f: Also send as direct message
@@ -14954,12 +14961,14 @@ menu.c0774ce: Browse apps
 menu.2190a3b: Browse channels
 menu.124c499: Browse external connections
 menu.524932e: Browse files
+menu.7bd6043: Canvas details
 menu.c1ecc60: Change to a private channel
 menu.c24b99e: Channel details
 menu.164ed0a: Channel options
 menu.bbfa773: Close
 menu.8962525: Close conversation
 menu.af5d69d: Combine all channels
+menu.78b2866: Conversation details
 menu.db62f1e: Conversation options
 menu.af74f7c: Copy
 menu.dc6bf85: Copy channel email address
@@ -15047,6 +15056,10 @@ menu.753a22b: Notifications
 menu.a97e173: Notify you about…
 menu.abac53b: Only badge the channel when someone @mentions you
 menu.6cd2cfc: Only get notified if someone @mentions you personally
+menu.2b2df31: Open app details
+menu.fc8e543: Open canvas details
+menu.489fd24: Open channel details
+menu.61ec70d: Open conversation details
 menu.5a99577: Open in Slackbot
 menu.e23fa2c: Open in floating window
 menu.c103886: Open in home
@@ -15107,6 +15120,7 @@ menu.e6ba0dd: Unreads
 menu.59cdce6: Unreads only
 menu.10dad62: Unstar channel
 menu.7c11f7e: Unstar conversation
+menu.acdf387: View app details
 menu.fa4fe5f: View channel details
 menu.2c07fc7: View conversation details
 menu.dac6cd8: View full profile
@@ -15114,6 +15128,7 @@ menu.80b8479: View in Slack Marketplace
 menu.4d66568: View members
 menu.225220d: View paused workflows
 menu.b98795a: View profile
+menu.7f25898: View {quipLabel} details
 menu.d7a4841: Workflow
 menu.9dda926: Workflow options ready
 menu.bb167a8: {limit, plural, =1 {# row} other {# rows}}
@@ -19240,6 +19255,7 @@ quip_collab.bcb602b: <b>Click</b> for options
 quip_collab.1b59f06: <b>Drag</b> to move
 quip_collab.b553375: A new comment selection cannot contain other comments or reactions.
 quip_collab.cbc4c14: A new reaction selection cannot contain other reactions or comments.
+quip_collab.8a5d078: AI generated content inaccurately. Take extra care verifying other content in this message.
 quip_collab.159f9f5: AI gutter entrypoint
 quip_collab.a85e90f: ALT
 quip_collab.d89450c: Add Comment
@@ -19247,9 +19263,6 @@ quip_collab.80195e6: Add Text Below
 quip_collab.d35c8fa: Add a Divider
 quip_collab.c220715: Add a Link
 quip_collab.7e3faa8: Add a Profile
-quip_collab.71b5a18: Add a bulleted list
-quip_collab.98c5b53: Add a checklist
-quip_collab.4ed36ca: Add a numbered list
 quip_collab.7087c44: Add a page break
 quip_collab.b77e443: Add a single space between lines
 quip_collab.5f1b1a8: Add an Image
@@ -19281,7 +19294,6 @@ quip_collab.25836c4: Blue5
 quip_collab.ed830f2: Blue60
 quip_collab.5f19299: Blue70
 quip_collab.19e0743: Bold
-quip_collab.ce3a6ef: Bulleted List
 quip_collab.6faa896: Bulleted list style
 quip_collab.77edb1c: Calendar icon
 quip_collab.f1647ad: Callout
@@ -19290,6 +19302,7 @@ quip_collab.2cc16b0: Callouts cannot contain collapsed sections.
 quip_collab.8a80d45: Callouts cannot contain columns or other callouts.
 quip_collab.77dfd21: Cancel
 quip_collab.1708dfd: Canvas icon
+quip_collab.6575d3c: Canvas link
 quip_collab.443c9a4: Canvas preview
 quip_collab.6862eea: Captioned image container
 quip_collab.4d4ce73: Card
@@ -19347,6 +19360,7 @@ quip_collab.65640c6: December
 quip_collab.e40d8bc: Delete Content
 quip_collab.a3a78d3: Delete Live Paste Content?
 quip_collab.2424529: Deleted canvas
+quip_collab.d239dfa: Deleted content
 quip_collab.3876d76: Deleted file
 quip_collab.4fdf6c0: Deleted item
 quip_collab.40bee6c: Deleted list
@@ -19354,6 +19368,7 @@ quip_collab.3d4c9eb: Deleted list view
 quip_collab.d92706a: Deleted {removed}
 quip_collab.912fc14: Divider
 quip_collab.e214b8a: Document
+quip_collab.a8be039: Document icon
 quip_collab.e9b450d: Done
 quip_collab.ebb44af: Download original
 quip_collab.0d84b3e: Drag to move
@@ -19369,7 +19384,6 @@ quip_collab.ad02e14: Embed
 quip_collab.1e95187: Empty quote
 quip_collab.a2bb9d3: End
 quip_collab.2b9eceb: Enter
-quip_collab.64e6dd6: Entering blockquote
 quip_collab.65e80dd: Entering {background_color_name} color callout
 quip_collab.b4cfe1f: Escape
 quip_collab.28140a8: Excel file icon
@@ -19482,8 +19496,6 @@ quip_collab.932eeb1: Monday
 quip_collab.e36f592: More Options
 quip_collab.14373e5: Move a list item down
 quip_collab.67ae66a: Move a list item up
-quip_collab.12d333c: Moved image down:
-quip_collab.778cae3: Moved image up:
 quip_collab.6403f2b: New
 quip_collab.252f486: New Style
 quip_collab.103101b: Next Result
@@ -19493,7 +19505,6 @@ quip_collab.8d942cd: No secondary action available for this content
 quip_collab.fc276bd: Nonmember user link
 quip_collab.bb9bfef: Nov
 quip_collab.3c5bf77: November
-quip_collab.dd9dc34: Numbered List
 quip_collab.ed09a58: Numbered list style
 quip_collab.9ce3bd4: OK
 quip_collab.51327ae: Oct
@@ -19509,7 +19520,6 @@ quip_collab.955ea76: Orange5
 quip_collab.c20f058: Orange50
 quip_collab.62e6723: Orange60
 quip_collab.d41f5cb: Orange70
-quip_collab.0e73e58: Out of blockquote
 quip_collab.d3ff682: Out of callout
 quip_collab.4798207: PDF file icon
 quip_collab.c862c67: Page Break
@@ -19528,6 +19538,7 @@ quip_collab.57a82c7: Previous Result
 quip_collab.decd52e: Previous line
 quip_collab.01e0a1f: Private canvas
 quip_collab.dcfabac: Private channel
+quip_collab.2e36b2a: Private content
 quip_collab.982b29c: Private file
 quip_collab.4e5fa24: Private list
 quip_collab.d20f37c: Purple10
@@ -19567,6 +19578,7 @@ quip_collab.b5daec3: Salesforce Data Mention
 quip_collab.77985e5: Salesforce List
 quip_collab.9127d48: Salesforce Record
 quip_collab.365d15c: Salesforce Report
+quip_collab.a50a762: Salesforce data
 quip_collab.6b782d4: Sat
 quip_collab.17063c5: Saturday
 quip_collab.efc007a: Save
@@ -19607,6 +19619,7 @@ quip_collab.3ec1ae0: Template
 quip_collab.d3596ce: Text file icon
 quip_collab.734c65a: This canvas was deleted
 quip_collab.937efb2: This content contains sections that are referenced elsewhere with Live Paste. Deleting this content will prevent future updates from syncing in those documents
+quip_collab.e67acf4: This content was deleted
 quip_collab.3cfc6dc: This file was deleted
 quip_collab.2f54a9a: This item was deleted
 quip_collab.154830b: This list view was deleted
@@ -19651,6 +19664,7 @@ quip_collab.de84147: View full screen
 quip_collab.4f1a723: View in Slack
 quip_collab.db84d98: View reactions
 quip_collab.39eb5cd: View thread
+quip_collab.4d53b72: Warning icon
 quip_collab.23408b1: Wed
 quip_collab.5656b9b: Wednesday
 quip_collab.37619fc: White
@@ -19668,19 +19682,28 @@ quip_collab.4499686: Yellow70
 quip_collab.da24830: Yesterday
 quip_collab.9bd4fb7: anchor link
 quip_collab.cffa50a: and
+quip_collab.002f47e: app citation
 quip_collab.7aa1583: canvas
+quip_collab.e6d38f9: canvas citation
 quip_collab.fbe7d7b: channel
+quip_collab.14e1083: citation
 quip_collab.5ff5d33: create a list
 quip_collab.49f033e: date button
 quip_collab.aa1f83f: date button with reminder set
 quip_collab.f1c573b: date button with reminder set for {reminder_text}
+quip_collab.7f4b5f1: deleted {type} link
 quip_collab.53e1894: editing enabled
 quip_collab.971c419: file
+quip_collab.d8fc8a5: file citation
+quip_collab.6482108: inaccurate {type} link
 quip_collab.a26aafc: insert
 quip_collab.4f0aa52: link
 quip_collab.38b62be: list
+quip_collab.c5c16c9: list citation
 quip_collab.6f9b9af: message
+quip_collab.bc73e1b: message citation
 quip_collab.943992d: private channel
+quip_collab.cb4cb08: private {type} link
 quip_collab.085f484: reader view
 quip_collab.5e69dfc: salesforce data
 quip_collab.12dea96: user
@@ -19695,12 +19718,12 @@ quip_collab.e49c038: {count} instances skipped.
 quip_collab.09f133b: {count} instances within cards skipped.
 quip_collab.fd71679: {count} instances within locked content skipped.
 quip_collab.4e01f33: {count} instances within mentions skipped.
-quip_collab.1bae39f: {distance} percent from top.
 quip_collab.cca1c74: {font_color} font color
 quip_collab.4c3e465: {replaced} of {total} instances replaced
 quip_collab.d94d3e1: {section_style} Section Menu
 quip_collab.7a3e0ad: {style} disabled
 quip_collab.18c4cf9: {style} enabled
+quip_collab.fb0349b: {type} link
 quip_collab.01ba688: {value} selected ({index} of {total})
 quip_embedded_ui.3fae218: Based on this content
 quip_embedded_ui.776db20: Edit with AI
@@ -21262,6 +21285,7 @@ search.56b71e8: Videos
 search.69bd4ef: View
 search.a52fc2a: View all results
 search.36d9162: View all {totalCountStr} results
+search.acdf387: View app details
 search.21cffcf: View as dense
 search.12e66ad: View as detailed
 search.3cf5755: View channel
@@ -24632,6 +24656,7 @@ slack_connect.1055dea: Invitation no longer active
 slack_connect.9e0807e: Invitation not sent to
 slack_connect.614e86b: Invitation not yet sent to
 slack_connect.988ba74: Invitation sent
+slack_connect.edea330: Invitations to review
 slack_connect.2821ed1: Invite to DM
 slack_connect.8e710dc: Invited to
 slack_connect.65670d8: Invited to direct message:
@@ -24701,6 +24726,7 @@ slack_connect.69bd4ef: View
 slack_connect.efd8355: View All
 slack_connect.6a77416: View All Invitations
 slack_connect.23a6732: View message
+slack_connect.1345c48: View {count} more {count, plural, =1 {invitation} other {invitations}}
 slack_connect.dd90008: We noticed there are more Slack Connect channels in <strong>{remainingSuggestedWorkspacesCount, plural, =1 {# other workspace} other {# other workspaces}}</strong> than there are in this one. Do you want to add this channel to another workspace?
 slack_connect.6e288e7: We noticed there are more Slack Connect channels in your <strong>{suggestedWorkspaceName}</strong> workspace than there are in this one. Do you want to add this channel there instead?
 slack_connect.03b6629: Which workspace should this channel live in?
@@ -25551,6 +25577,8 @@ slackbot-ai.0c1e64c: Create tasks for everyone this skill is auto-enabled for?
 slackbot-ai.3cde32a: Create with Slackbot
 slackbot-ai.6ef32f9: Create your first task
 slackbot-ai.5d73cc3: Created by
+slackbot-ai.e94dc61: Created in {conversation}
+slackbot-ai.d6cf0c1: Created with Slackbot
 slackbot-ai.4c3e171: Creating tasks…
 slackbot-ai.366371f: Customize Slackbot
 slackbot-ai.91e1bb5: Customizing settings for {channelName}
@@ -25668,6 +25696,7 @@ slackbot-ai.fd57e65: New Project
 slackbot-ai.cc3dbd4: New Task
 slackbot-ai.1ed2e7b: New message
 slackbot-ai.bc98198: Next
+slackbot-ai.9d23ac9: Next artifacts
 slackbot-ai.b7f992b: Next email
 slackbot-ai.816c52f: No
 slackbot-ai.7b204b2: No apps available yet
@@ -25703,6 +25732,7 @@ slackbot-ai.5ef5732: Preparing your briefing…
 slackbot-ai.95cc208: Preparing your plan…
 slackbot-ai.f1fbb2b: Preview
 slackbot-ai.1373f6a: Preview ended
+slackbot-ai.bd3cdf2: Previous artifacts
 slackbot-ai.aee7e47: Previous email
 slackbot-ai.b75fca7: Project memory
 slackbot-ai.73e4ae3: Project memory saved. Your newer edits aren’t saved yet.
@@ -25762,6 +25792,7 @@ slackbot-ai.d4998b9: Search for channels
 slackbot-ai.c1a4de1: Search for lists
 slackbot-ai.90d5635: Search your tasks
 slackbot-ai.cfa1b08: Search {teamName}
+slackbot-ai.8196e42: See All
 slackbot-ai.c510d6c: See more
 slackbot-ai.9bc2575: Send
 slackbot-ai.d34635f: Send Without Attachments
@@ -28014,7 +28045,6 @@ surface-draft-pane.e8dca10: Slackbot is painting a surface for you…
 surface-edit-hint.2b9eceb: Enter
 surface-edit-hint.1f7a4f9: Esc
 surface-edit-hint.9b09986: {enter} saves {esc} cancels
-surface-tab.70404ab: AI-generated. Review for accuracy.
 surface-tab.859005b: Add To-do
 surface-tab.93cccf5: Add a person or channel
 surface-tab.79b2d52: Add a to-do
@@ -28050,7 +28080,6 @@ surface-tab.cafe8fd: Couldn’t send the message, so it’s saved as a draft.
 surface-tab.209fe7a: Couldn’t write a draft. You can write your own.
 surface-tab.56b3710: Couldn’t write a to-do. You can write your own.
 surface-tab.4fc0e2b: Current
-surface-tab.a3df9c8: Dashboard actions
 surface-tab.2fa37cc: Dashboard title
 surface-tab.63272ff: Dashboard tools
 surface-tab.f6fdbe4: Delete
@@ -28063,7 +28092,6 @@ surface-tab.a706abd: Draft saved
 surface-tab.6597b9e: Edit text
 surface-tab.9996af5: Enter a title.
 surface-tab.09fef5d: Failed
-surface-tab.7d3291f: Failed to load surface
 surface-tab.02e3c3e: Generated {dateTime}
 surface-tab.b8043fa: Loading versions…
 surface-tab.16fd2e0: Make Current
@@ -28082,7 +28110,6 @@ surface-tab.a75732d: Open in new window
 surface-tab.03a322d: Open in split view
 surface-tab.c0a8060: Original
 surface-tab.5eae06d: Out of date
-surface-tab.8e9a775: Past version saved {dateTime}
 surface-tab.43ad838: Press Enter to comment.
 surface-tab.a618b4b: Query
 surface-tab.56e3bad: Refresh
@@ -28104,7 +28131,6 @@ surface-tab.dc2661e: Send a message
 surface-tab.09ca55c: Share
 surface-tab.163d817: Showing
 surface-tab.2eb56be: Sources
-surface-tab.b7fae81: Surface actions
 surface-tab.7849105: Text edited by {name}
 surface-tab.671adf7: That change would make this page too big for Slackbot to edit later. Ask Slackbot to make the change instead.
 surface-tab.8f284dd: That text appears more than once, so it can’t be changed here. Ask Slackbot to make the change instead.
@@ -28863,6 +28889,7 @@ text-selection-floating-menu.af74f7c: Copy
 text-selection-floating-menu.55cbfd1: Explain
 text-selection-floating-menu.7dd81d5: Quote reply
 text-selection-floating-menu.b30688b: Text selection actions
+texty.6575d3c: Canvas link
 texty.879f0b1: Channel
 texty.48f51f4: Deleted {slugType}
 texty.d08a68c: Deselect link object to edit
@@ -28899,6 +28926,7 @@ thinking_steps.090ec5f: Tasks
 thinking_steps.ef48c5d: This plan is no longer available.
 thinking_steps.13b7bfc: Working…
 thinking_steps.e40b3d8: {title}
+thread-share.affd442: This thread isn’t available
 thread-share.45cbe55: Thread in direct message
 thread-share.4aabda3: {replyCount, plural, one {# reply} other {# replies}}
 threads.7b918bf: 1 draft
@@ -29813,6 +29841,7 @@ trials_highlight_paid_features.69f9f9a: If you choose not to upgrade by <strong>
 trials_highlight_paid_features.57c7964: If you choose not to upgrade by <strong>{trialExpirationDate}</strong>, your team’s huddles will be limited to 2 people and will no longer include AI notes. We recommend {planName} to keep group huddles and AI notes.
 trials_highlight_paid_features.ace0560: Installing an unlimited number of apps is a paid feature, available with your free trial through <strong>{trialEndDate}</strong>. <learnMoreLink>Learn more</learnMoreLink>
 trials_highlight_paid_features.de02a1c: Installing an unlimited number of apps is a paid feature, available with your free trial. <learnMoreLink>Learn more</learnMoreLink>
+trials_highlight_paid_features.1f159a3: Introducing canvas | A new surface to share and organize knowledge | Slack
 trials_highlight_paid_features.1163307: It’s the last day of your Pro trial
 trials_highlight_paid_features.ad03c5b: It’s the last day of your trial
 trials_highlight_paid_features.378cbbf: Learn More
@@ -30220,7 +30249,6 @@ view.e47cb95: My day
 view.55ffd95: My tasks
 view.c1418c2: New Workflow
 view.1ed2e7b: New message
-view.be119df: Newest source from {ago}
 view.bc98198: Next
 view.cac330d: No projects yet
 view.1562a21: No tasks yet
@@ -30228,7 +30256,6 @@ view.b54a538: Nothing saved yet
 view.8d3fe6b: Nothing written yet
 view.c18f8f2: Notification
 view.753a22b: Notifications
-view.7e439c3: On this page
 view.57d4066: OneDrive & SharePoint
 view.a75732d: Open in new window
 view.03a322d: Open in split view
@@ -30255,7 +30282,6 @@ view.a49698c: Recap
 view.fd316b7: Recently viewed
 view.8438010: Recents
 view.9ef9375: Recommended
-view.917df91: Related
 view.4ef507f: Related Channels List
 view.3857d09: Related Threads List
 view.b87a192: Reminder
@@ -30357,11 +30383,13 @@ view.3eaacda: You are viewing {channel_or_group}, an archived channel
 view.0302004: You are viewing {channel_or_group}, an archived channel. <a>Unarchive</a> it to continue the discussion.
 view.bcf43d4: You don’t have permission to message this conversation.
 view.ac1e950: You don’t have permission to message {member}.
+view.e218749: Your agent groups related work into projects as it goes. The first one shows up here.
 view.f2c2f44: Your agent keeps what it learns about you, your projects and your people here.
 view.36b680b: Your guide to using Slack
 view.adcfed3: Your templates
 view.732f940: Your two organizations are no longer connected.
 view.0c1a054: replaced {date}
+view.ec552df: {agentName} uses AI and can make mistakes.
 view.86a3db1: {app_name} has turned off direct messaging, so you won’t be able to respond to these messages.
 view.c0827b0: {channelName} summary
 view.a767640: {channelName} summary from {startDate} to {endDate}
@@ -30854,7 +30882,6 @@ workflow_builder.7b58006: Add a Field
 workflow_builder.eb84cdf: Add a Source
 workflow_builder.5df0e8b: Add a branch
 workflow_builder.83445b6: Add a channel
-workflow_builder.dce4ec6: Add a channel for failure alerts
 workflow_builder.f475c9e: Add a form for this step
 workflow_builder.6db0d60: Add a form for this step?
 workflow_builder.dbdffd1: Add a message step with a "Continue Workflow" button before this interactive step in order to use it.
@@ -32583,7 +32610,6 @@ workflow_builder.6997476: You’ll need to add a message step with a button to u
 workflow_builder.c5e6323: You’ll need to pick a person or a user group.
 workflow_builder.49066ee: You’re not a member of the selected channel. To edit this step, rejoin the channel or select a different one.
 workflow_builder.9409109: You’re viewing the version from {date} at {time}. Highlighted steps are different in your current draft. Nothing changes until you restore it.
-workflow_builder.ae4bd73: You’ve added the maximum of {max} channels.
 workflow_builder.1c3c04c: You’ve imported a workflow
 workflow_builder.7f336f4: Zoe Maxwell
 workflow_builder.1c31f25: _blank_
