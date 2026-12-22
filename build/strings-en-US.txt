@@ -2391,9 +2391,6 @@ app_details.96cb78d: ‘{appName}’ will be able to view
 app_dialog.b16c7ac: (optional)
 app_dialog.2dacf65: Submit
 app_dialog.ab90d9d: This field is required.
-app_dialog.26dc55d: We had some trouble connecting. <a>Try again?</a>
-app_dialog.38ffdb9: You can't enter more than {maxLength, plural, =1 {# character} other {# characters}}.
-app_dialog.d800655: You must enter at least {minLength, plural, =1 {# character} other {# characters}}.
 app_home.f0ee13e: Access restricted
 app_home.378cbbf: Learn More
 app_home.cce7155: Reload
@@ -2568,7 +2565,6 @@ app_view.77dfd21: Cancel
 app_view.bbfa773: Close
 app_view.2e02623: Continue
 app_view.9ce3bd4: OK
-app_views.26dc55d: We had some trouble connecting. <a>Try again?</a>
 app_views.e5b8f14: We had some trouble connecting. Please try again.
 apps_browser.61cc55a: Add
 apps_browser.3ce6301: Add agents and apps to {channelName}
@@ -2820,6 +2816,7 @@ assistant.f79e1b5: Direct message with {count} others
 assistant.4827ea2: Discover
 assistant.70afe9e: Dismiss
 assistant.d1fe7b6: Dismiss summary
+assistant.ab8a340: Dismiss voice mode tip
 assistant.4ef589c: Do a dance
 assistant.3ce078e: Doing AI magic…
 assistant.e9b450d: Done
@@ -3165,6 +3162,7 @@ assistant.e61561a: Starred
 assistant.fa66610: Start Voice Mode
 assistant.ccdaf21: Start date (ex. {dateExample})
 assistant.0e3eee9: Start voice mode
+assistant.3a43067: Start voice mode in a new chat
 assistant.65d0752: Stay in the loop on channels you care about
 assistant.febf9ab: Stop Recaps
 assistant.0708f58: Stop receiving recaps
@@ -3262,6 +3260,7 @@ assistant.0c7c4bd: Translate summary
 assistant.cef2fe0: Try Again
 assistant.8469938: Try It
 assistant.70d408b: Try Slackbot voice mode
+assistant.491b5de: Try Voice Mode
 assistant.3f79fc2: Try adding channels you like to keep tabs on to your Slack AI recap to automatically get a daily summary.
 assistant.042c862: Try again
 assistant.e45aeae: Unavailable memory
@@ -8773,9 +8772,7 @@ drafts.a75732d: Open in new window
 drafts.03a322d: Open in split view
 drafts.f878560: Organization is always just a click away.
 drafts.7894fbf: People you add will be invited to join {workspaceName}.
-drafts.2aac237: Remove audio clip
 drafts.304b14b: Remove file
-drafts.7ebdca8: Remove video clip
 drafts.4d8d3b1: Reschedule message
 drafts.efc007a: Save
 drafts.77d9d75: Save as draft
@@ -12860,7 +12857,6 @@ ia4.5477033: Create new
 ia4.bae6013: Create your own…
 ia4.3c7746e: Created by agents
 ia4.ec5cfba: Current plan
-ia4.0d7d3eb: Custom agents
 ia4.d7f0ac9: Customization
 ia4.6afc124: Customize sidebar
 ia4.c9a613a: Customize workspace
@@ -13741,6 +13737,7 @@ lists.859bbf5: Attach a list
 lists.0c431f4: Attach file
 lists.805137f: Attach or drop a file
 lists.67fbdff: Aubergine
+lists.d4dcc59: Auto-close old channels according to certain rules
 lists.c8f3b83: Available workflows
 lists.b52b36b: Back
 lists.74f3969: Before
@@ -25546,7 +25543,6 @@ slackbot-ai.5d73cc3: Created by
 slackbot-ai.4c3e171: Creating tasks…
 slackbot-ai.366371f: Customize Slackbot
 slackbot-ai.91e1bb5: Customizing settings for {channelName}
-slackbot-ai.b58b1c6: Daily at {time} {timezone}
 slackbot-ai.5ff5066: Daily between {startTime} and {endTime} {timezone}
 slackbot-ai.5b72d01: Daily/Weekly Briefing
 slackbot-ai.b59cf9e: Decline
@@ -25584,11 +25580,8 @@ slackbot-ai.ee3eca1: Email {current} of {total}, {subject}
 slackbot-ai.438a8eb: Enter the prompt that you want the task to run
 slackbot-ai.cba3a11: Enterprise search
 slackbot-ai.f52a251: Every Monday · {time}
-slackbot-ai.053327c: Every {repeatsEvery} days at {time} {timezone}
 slackbot-ai.a385703: Every {repeatsEvery} days between {startTime} and {endTime} {timezone}
-slackbot-ai.ddf4a50: Every {repeatsEvery} months at {time} {timezone}
 slackbot-ai.30be0d3: Every {repeatsEvery} months between {startTime} and {endTime} {timezone}
-slackbot-ai.d1d2717: Every {repeatsEvery} years on {date} at {time} {timezone}
 slackbot-ai.61472b8: Every {repeatsEvery} years on {date} between {startTime} and {endTime} {timezone}
 slackbot-ai.bd2fb78: Everyone in the user groups this skill is auto-enabled for gets a task on this schedule. You won’t get one.
 slackbot-ai.4294832: Example prompts
@@ -25625,9 +25618,7 @@ slackbot-ai.4a15e2b: I’m putting together your action plan with priorities and
 slackbot-ai.81283a6: Just tell Slackbot what you need it to do. Then set a schedule and Slackbot takes it from there.
 slackbot-ai.ced7d4a: Keep Editing
 slackbot-ai.df833fe: Last 7 days
-slackbot-ai.74d759c: Last day of every month at {time} {timezone}
 slackbot-ai.a3f0ea3: Last day of every month between {startTime} and {endTime} {timezone}
-slackbot-ai.7dea45e: Last day of the month, every {repeatsEvery} months at {time} {timezone}
 slackbot-ai.19dedee: Last day of the month, every {repeatsEvery} months between {startTime} and {endTime} {timezone}
 slackbot-ai.cf1b916: Last update
 slackbot-ai.56e2f5d: Later
@@ -25647,7 +25638,6 @@ slackbot-ai.5168708: Memories
 slackbot-ai.89c8a28: Memory
 slackbot-ai.68c2cc7: Model
 slackbot-ai.e60d2ad: Model: {model}
-slackbot-ai.86c5462: Monthly at {time} {timezone}
 slackbot-ai.39a5951: Monthly between {startTime} and {endTime} {timezone}
 slackbot-ai.a1e34f9: More actions
 slackbot-ai.2ecb68b: More actions for {title}
@@ -25685,7 +25675,6 @@ slackbot-ai.e457149: Not now
 slackbot-ai.63f34dd: Older
 slackbot-ai.c23a7e1: Once connected, Slackbot can use {name}’s tools to answer questions and take action on your behalf.
 slackbot-ai.6767b46: Once it’s connected, I’ll show your day right here.
-slackbot-ai.49d988e: Once on {date} at {time} {timezone}
 slackbot-ai.599bb6a: Once on {date} between {startTime} and {endTime} {timezone}
 slackbot-ai.5bd0cb8: Only you can see this
 slackbot-ai.03a322d: Open in split view
@@ -25801,6 +25790,7 @@ slackbot-ai.9c96af1: Star conversation
 slackbot-ai.3e7c8b7: Star conversation: {title}
 slackbot-ai.e61561a: Starred
 slackbot-ai.d4bac89: Start every day with a plan
+slackbot-ai.3a43067: Start voice mode in a new chat
 slackbot-ai.2b6722c: Starting soon
 slackbot-ai.bae7d5b: Status
 slackbot-ai.8d183db: Subject
@@ -25883,7 +25873,6 @@ slackbot-ai.dc4961f: Working on it below
 slackbot-ai.13b7bfc: Working…
 slackbot-ai.4a48932: Write
 slackbot-ai.2cf6c19: Write tools
-slackbot-ai.cd0bd56: Yearly on {date} at {time} {timezone}
 slackbot-ai.f290738: Yearly on {date} between {startTime} and {endTime} {timezone}
 slackbot-ai.5397e05: Yes
 slackbot-ai.905cb32: You
@@ -25916,9 +25905,7 @@ slackbot-ai.bc8d0df: {count, plural, one {# person you work with uses} other {# 
 slackbot-ai.7edf653: {count, plural, one {# source} other {# sources}}
 slackbot-ai.7e20641: {current} of {total}
 slackbot-ai.870984d: {date} at {time}
-slackbot-ai.78a8849: {days} at {time} {timezone}
 slackbot-ai.7ff9cb5: {days} between {startTime} and {endTime} {timezone}
-slackbot-ai.35772be: {days} every {repeatsEvery} weeks at {time} {timezone}
 slackbot-ai.bbfbec7: {days} every {repeatsEvery} weeks between {startTime} and {endTime} {timezone}
 slackbot-ai.5e71bf3: {failedNames} could not be loaded. The file may have been deleted or you may have lost access.
 slackbot-ai.773f608: {name} actions
@@ -25930,9 +25917,7 @@ slackbot-ai.e50fb1d: {name}, view details
 slackbot-ai.dd2efbf: {name}, {otherName} and {count, plural, one {# other person} other {# others}} you work with use Slackbot tasks
 slackbot-ai.1c63ee4: {name}, {tagline}
 slackbot-ai.3c6cfdb: {name}, {typeLabel}, {tagline}
-slackbot-ai.c473dea: {ordinal} {day} every {repeatsEvery} months at {time} {timezone}
 slackbot-ai.c391f33: {ordinal} {day} every {repeatsEvery} months between {startTime} and {endTime} {timezone}
-slackbot-ai.479747d: {ordinal} {day} of every month at {time} {timezone}
 slackbot-ai.3101266: {ordinal} {day} of every month between {startTime} and {endTime} {timezone}
 slackbot-ai.b76f7f2: {prompt} — Connect to try
 slackbot-ai.3f6c9b2: {section}, {count, plural, one {# unread chat} other {# unread chats}}
@@ -28848,6 +28833,7 @@ team_creation.7ce01f6: Success!
 team_creation.07c7e76: That code’s no longer valid. <a>Request a new code</a> and try again.
 team_creation.a20f57d: There were too many attempts to submit an email address. Try again in a few minutes.
 team_creation.8a6783f: digit {inputIndex} of {numberOfInputs}
+team_creation_setup.78c44c5: Hi everyone. Here’s a space for our {channelName} conversations!
 team_picker.e27938a: &Finish signing in
 team_picker.b332843: &Leave
 team_picker.763c2eb: &Remove
@@ -31722,6 +31708,7 @@ workflow_builder.aad7b30: Resolve {title}
 workflow_builder.c218f8a: Restrict to specific users
 workflow_builder.0398d2a: Restricted: you cannot publish or edit this step but the workflow will continue to run.
 workflow_builder.4c2b142: Reticulating splines…
+workflow_builder.9f5cd8a: Retry
 workflow_builder.b1ecbba: Return to Managed by you
 workflow_builder.5b9eb4b: Returns the full text that AI generates
 workflow_builder.3acd4d2: Returns the full text that AI generates, plus visual elements like tables and graphs
