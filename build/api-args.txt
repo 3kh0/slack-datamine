@@ -428,10 +428,13 @@ emailConnectorSelfServe.disconnect: provider
 emailConnectorSelfServe.emails.list: cursor, limit, provider, query
 emailConnectorSelfServe.importedEmails.list: channel_id, cursor, limit
 emails.info: emails
+emoji.add: alias_for, image, mode, name
 emoji.addCollection: collection_id
 emoji.collections.list: installed_only
 emoji.getInfo: name
+emoji.remove: name
 emoji.removeCollection: collection_id
+emoji.rename: name, new_name
 enterprise.apps.search: limit, query
 enterprise.channels.admin.listDefault: limit
 enterprise.channels.admin.removeDefault: channel
@@ -568,6 +571,7 @@ functions.workflows.steps.run: execution_data, function, inputs, step_function_i
 functions.workflows.steps.variables.schema.get: function_id, inputs, workflow_id
 functions.workflows.unpublish: workflow_id
 functions.workflows.update: description, icon_url, title, workflow_id
+functions.workflows.versions.list: limit, workflow_id
 gif.featured: limit
 gif.search: limit, query
 google.directory.groups.list: query
