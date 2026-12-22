@@ -8591,7 +8591,6 @@ dialogs_purpose.2ebe5b3: Edit description
 dialogs_purpose.efc007a: Save
 dm_message_nudge.bc4d6d9: <strong>Send a quick message</strong> and welcome your coworker to Slack.
 dm_message_nudge.70afe9e: Dismiss
-dms_list.9b56082: DMs results, page {page} of {pageCount}
 dms_search_entity.c741683: (invited you)
 dms_search_entity.1647df1: (you)
 dms_search_entity.24a3adc: Name hidden
@@ -13736,7 +13735,6 @@ lists.859bbf5: Attach a list
 lists.0c431f4: Attach file
 lists.805137f: Attach or drop a file
 lists.67fbdff: Aubergine
-lists.d4dcc59: Auto-close old channels according to certain rules
 lists.c8f3b83: Available workflows
 lists.b52b36b: Back
 lists.74f3969: Before
@@ -17999,6 +17997,7 @@ platform-admin.789c821: Everyone with app access, except {usergroupCount, plural
 platform-admin.18001c5: Failed to save app access settings
 platform-admin.0940563: Filter by channel name
 platform-admin.e2722c7: Get unlimited apps, including AI assistants
+platform-admin.4fa0338: If you don’t unpublish the workflow it will continue to run but it won’t appear in the workflows tab. Unpublishing will stop the workflow from running until you publish it again in workflow builder.
 platform-admin.6878f62: Learn how to get started connecting your IDP to Slack
 platform-admin.be5f086: Load More Channels
 platform-admin.61afdda: Loading channels
@@ -18018,6 +18017,8 @@ platform-admin.d3d93f1: No one can use the app.
 platform-admin.9bd7a98: Not seeing your workflows? Workflows are a paid feature, so all workflows have been unpublished. Upgrade to a paid plan to publish an unlimited number of workflows. <a>Upgrade Now</a>
 platform-admin.a7d83b8: Only specific channels
 platform-admin.031691a: Only specific people or groups
+platform-admin.ffb4cbc: Remove & Unpublish
+platform-admin.75c6b02: Remove Only
 platform-admin.aa2a08d: Restricted
 platform-admin.efc007a: Save
 platform-admin.943a4ee: Save anyway
@@ -18048,6 +18049,7 @@ platform-admin.abad5d1: Who can use {appName}?
 platform-admin.679a33a: With Slack Pro, you can install unlimited apps, including AI assistants. {bannerCta}
 platform-admin.f837044: With Slack’s Pro plan, you can effortlessly embed conversations with AI assistants.
 platform-admin.205b456: Workspaces
+platform-admin.4dc3277: Would you also like to unpublish?
 platform-admin.cec647d: You don’t have access to this page.
 platform-admin.2266fe4: You’re all caught up
 platform-admin.ba76df8: You’ve reached your limit of 10 installed apps. With Slack Pro, you can install unlimited apps including AI assistants. {bannerCta}
@@ -18069,7 +18071,9 @@ platform-admin.dc48661: {status, select, approved {{decider, select, you {Approv
 platform-admin.58f233d: {text}, opens in new window
 platform-admin.0edc8b1: {unresolvedCount, plural, =1 {# previously-configured channel couldn’t be loaded and will be removed if you save.} other {# previously-configured channels couldn’t be loaded and will be removed if you save.}}
 platform-admin.4b9addc: {usergroupCount, plural, =1 {# group} other {# groups}} and {userCount, plural, =1 {# person} other {# people}}
+platform-admin.1acd3e9: {workflowName} will be removed from all workspaces in your organization, and people won’t be able to use it anymore.
 platform-admin.2864df0: {workflow} has been removed from bookmarks
+platform-admin.50f51ff: {workflow} has been unpublished
 platform_ai.b7d1ca2: AI in Slack is still learning and might not always hit the mark <LearnMoreLink>Learn more</LearnMoreLink>
 platform_ai.6d73be4: About building workflows with AI
 platform_ai.a5bbeb0: Ask for meeting items and update a canvas
@@ -19757,7 +19761,6 @@ quote_reply.4c852b2: Show less
 quote_reply.25911d4: Show more
 quote_reply.d7600d9: Unknown author
 quote_reply.976e5d8: {count, plural, =1 {# attachment} other {# attachments}}
-r2p_upvote.f64cb9f: I Want This
 r2p_upvote.c26bf60: Requested
 r2p_upvote_banner.bbfa773: Close
 r2p_upvote_banner.bfb9b6b: Stay caught up on everything. Get recaps from any channel every morning.
@@ -21282,7 +21285,6 @@ search.3cf5755: View channel
 search.22829a6: View full search
 search.b98795a: View profile
 search.f311c7d: Want to see more? Connect <app-icon>appIcon</app-icon> <app-name>appName</app-name> to see all results beyond what’s shared in Slack. <Link>Connect here.</Link>
-search.d413d19: Want your team to upgrade so you get full access? Show that you’re interested!
 search.5656b9b: Wednesday
 search.158f3da: Weekly
 search.a637987: Weekly on Fridays
@@ -21316,7 +21318,6 @@ search.205b456: Workspaces
 search.57ba8c4: Yes, I found exactly what I needed
 search.da24830: Yesterday
 search.905cb32: You
-search.3a425cd: You are previewing AI search
 search.70eecbc: You can search for information from this source right in Slack if you’d like.
 search.abd3e82: You made it
 search.e5dac54: You made it!
@@ -25998,7 +25999,6 @@ slackbot-ai-paywall.b8054cd: Hey, I’m Slackbot!
 slackbot-ai-paywall.91783fb: Hi there, want to see more Slackbot?
 slackbot-ai-paywall.ef6490b: Hi {firstName}, here’s your Slackbot preview
 slackbot-ai-paywall.5d31774: Hide Slackbot in the navigation bar
-slackbot-ai-paywall.f64cb9f: I Want This
 slackbot-ai-paywall.00a269e: I can help you do your best work in Slack.
 slackbot-ai-paywall.c147f48: I have some cool new AI-powered capabilities, but they’re only available on some paid plans.
 slackbot-ai-paywall.4db773d: I’m catching my breath! Come back later and I’ll be ready to go.
@@ -26029,7 +26029,6 @@ slackbot-ai-paywall.e76feca: Skills not available
 slackbot-ai-paywall.44fc1e1: Skills, locked
 slackbot-ai-paywall.9fbb94b: Slackbot
 slackbot-ai-paywall.a4dbba8: Slackbot has some cool new AI-powered capabilities, but they’re only available on some paid plans.
-slackbot-ai-paywall.a304a07: Slackbot has some cool new skills.
 slackbot-ai-paywall.8f28690: Slackbot is hidden
 slackbot-ai-paywall.443c3ca: Slackbot is off for your organization.
 slackbot-ai-paywall.af6ddc6: Slackbot is showing
@@ -28817,7 +28816,6 @@ team_creation.7ce01f6: Success!
 team_creation.07c7e76: That code’s no longer valid. <a>Request a new code</a> and try again.
 team_creation.a20f57d: There were too many attempts to submit an email address. Try again in a few minutes.
 team_creation.8a6783f: digit {inputIndex} of {numberOfInputs}
-team_creation_setup.78c44c5: Hi everyone. Here’s a space for our {channelName} conversations!
 team_picker.e27938a: &Finish signing in
 team_picker.b332843: &Leave
 team_picker.763c2eb: &Remove
