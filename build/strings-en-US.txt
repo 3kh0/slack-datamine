@@ -2391,6 +2391,9 @@ app_details.96cb78d: ‘{appName}’ will be able to view
 app_dialog.b16c7ac: (optional)
 app_dialog.2dacf65: Submit
 app_dialog.ab90d9d: This field is required.
+app_dialog.26dc55d: We had some trouble connecting. <a>Try again?</a>
+app_dialog.38ffdb9: You can't enter more than {maxLength, plural, =1 {# character} other {# characters}}.
+app_dialog.d800655: You must enter at least {minLength, plural, =1 {# character} other {# characters}}.
 app_home.f0ee13e: Access restricted
 app_home.378cbbf: Learn More
 app_home.cce7155: Reload
@@ -2565,6 +2568,7 @@ app_view.77dfd21: Cancel
 app_view.bbfa773: Close
 app_view.2e02623: Continue
 app_view.9ce3bd4: OK
+app_views.26dc55d: We had some trouble connecting. <a>Try again?</a>
 app_views.e5b8f14: We had some trouble connecting. Please try again.
 apps_browser.61cc55a: Add
 apps_browser.3ce6301: Add agents and apps to {channelName}
@@ -3358,7 +3362,6 @@ assistant.0e00092: {actionItems, plural, =1 {# action item for you} other {# act
 assistant.3e84ff6: {channelName} muted
 assistant.a2ce024: {channelName} unmuted
 assistant.eb0d11e: {channelName}, {isChannelSelected, select, selected {selected} other {not selected}}, {isChannelMuted, select, muted {muted} other {not muted}}
-assistant.8edf62c: {count, plural, =1 {# source} other {# sources}}
 assistant.6838bdd: {count, plural, =1 {This is unavailable because the messages Slackbot saved it from are no longer available. Slackbot doesn’t use it, and you can only remove it.} other {These are unavailable because the messages Slackbot saved them from are no longer available. Slackbot doesn’t use them, and you can only remove them.}}
 assistant.272667c: {count, plural, one {# result found} other {# results found}}
 assistant.9e04b10: {count, plural, one {# result} other {# results}}
@@ -18000,7 +18003,6 @@ platform-admin.789c821: Everyone with app access, except {usergroupCount, plural
 platform-admin.18001c5: Failed to save app access settings
 platform-admin.0940563: Filter by channel name
 platform-admin.e2722c7: Get unlimited apps, including AI assistants
-platform-admin.4fa0338: If you don’t unpublish the workflow it will continue to run but it won’t appear in the workflows tab. Unpublishing will stop the workflow from running until you publish it again in workflow builder.
 platform-admin.6878f62: Learn how to get started connecting your IDP to Slack
 platform-admin.be5f086: Load More Channels
 platform-admin.61afdda: Loading channels
@@ -18020,8 +18022,6 @@ platform-admin.d3d93f1: No one can use the app.
 platform-admin.9bd7a98: Not seeing your workflows? Workflows are a paid feature, so all workflows have been unpublished. Upgrade to a paid plan to publish an unlimited number of workflows. <a>Upgrade Now</a>
 platform-admin.a7d83b8: Only specific channels
 platform-admin.031691a: Only specific people or groups
-platform-admin.ffb4cbc: Remove & Unpublish
-platform-admin.75c6b02: Remove Only
 platform-admin.aa2a08d: Restricted
 platform-admin.efc007a: Save
 platform-admin.943a4ee: Save anyway
@@ -18052,7 +18052,6 @@ platform-admin.abad5d1: Who can use {appName}?
 platform-admin.679a33a: With Slack Pro, you can install unlimited apps, including AI assistants. {bannerCta}
 platform-admin.f837044: With Slack’s Pro plan, you can effortlessly embed conversations with AI assistants.
 platform-admin.205b456: Workspaces
-platform-admin.4dc3277: Would you also like to unpublish?
 platform-admin.cec647d: You don’t have access to this page.
 platform-admin.2266fe4: You’re all caught up
 platform-admin.ba76df8: You’ve reached your limit of 10 installed apps. With Slack Pro, you can install unlimited apps including AI assistants. {bannerCta}
@@ -18074,9 +18073,7 @@ platform-admin.dc48661: {status, select, approved {{decider, select, you {Approv
 platform-admin.58f233d: {text}, opens in new window
 platform-admin.0edc8b1: {unresolvedCount, plural, =1 {# previously-configured channel couldn’t be loaded and will be removed if you save.} other {# previously-configured channels couldn’t be loaded and will be removed if you save.}}
 platform-admin.4b9addc: {usergroupCount, plural, =1 {# group} other {# groups}} and {userCount, plural, =1 {# person} other {# people}}
-platform-admin.1acd3e9: {workflowName} will be removed from all workspaces in your organization, and people won’t be able to use it anymore.
 platform-admin.2864df0: {workflow} has been removed from bookmarks
-platform-admin.50f51ff: {workflow} has been unpublished
 platform_ai.b7d1ca2: AI in Slack is still learning and might not always hit the mark <LearnMoreLink>Learn more</LearnMoreLink>
 platform_ai.6d73be4: About building workflows with AI
 platform_ai.a5bbeb0: Ask for meeting items and update a canvas
@@ -26469,6 +26466,7 @@ slackforce.0c0d196: <strong>File too large</strong>. The size limit for attachme
 slackforce.822a4fc: <strong>Files too large</strong>. The size limit for attachments is {maxEmailAttachmentsSizeLimitInMb}MB total. One or more files can’t be uploaded.
 slackforce.d70e281: <strong>Keep this list view in your sidebar for quick access</strong>
 slackforce.1651f2c: <strong>Monthly email limit reached</strong>. Your team has sent the maximum number of emails ({maxEmailsAllowedPerMonth}) for this month. You can still receive email. The limit resets on the first day of every month.
+slackforce.4ef8776: ===e.prop&&e.can_set))}catch{}})(),()=>{e=!0}},[n.id,f,N]);let R=(0,m.p)(n),[L,D]=(0,i.useState)(void 0),O=L??R,F=N&&M&&void 0!==L&&L!==R,B=N?C.t(
 slackforce.d2b9241: A Friday wins recap
 slackforce.5b54ae1: A brief before every meeting
 slackforce.b8a6d63: A brief on who’s coming, where the deal stands, and the last few conversations.
@@ -28033,11 +28031,23 @@ surface-tab.92d41f5: Back to Current
 surface-tab.77dfd21: Cancel
 surface-tab.153d7a5: Comment
 surface-tab.49dc4f7: Comment threads
+surface-tab.fb2d626: Comment {pinNumber}
+surface-tab.9622baa: Comment {pinNumber} by {authorName}
+surface-tab.c774ad9: Comment {pinNumber} by {authorName} and {otherCount, plural, =1 {# other} other {# others}}
+surface-tab.b7739cb: Comment {pinNumber} by {authorName} and {otherCount, plural, =1 {# other} other {# others}}, unread
+surface-tab.c3d893b: Comment {pinNumber} by {authorName}, unread
+surface-tab.6cb4f92: Comment {pinNumber}, unread
 surface-tab.fce06e2: Comments
+surface-tab.e02514d: Comments · {count, plural, other {# Open}}
+surface-tab.f903044: Comments · {count, plural, other {# Resolved}}
+surface-tab.cac8c2f: Comments · {openCount, plural, other {# Open}} · {resolvedCount, plural, other {# Resolved}}
+surface-tab.aeddf26: Comments: {count, plural, other {# open}}
+surface-tab.8b549a6: Comments: {count, plural, other {# resolved}}
+surface-tab.7627bb5: Comments: {openCount, plural, other {# open}}, {resolvedCount, plural, other {# resolved}}
 surface-tab.8e3df45: Copied
 surface-tab.2f84eea: Copy link
+surface-tab.e2dc6df: Couldn’t add your comment. Please try again.
 surface-tab.e288281: Couldn’t load versions.
-surface-tab.08a7c24: Couldn’t open comments. Please try again.
 surface-tab.83524fb: Couldn’t re-open this thread. Please try again.
 surface-tab.4a2419d: Couldn’t rename this dashboard.
 surface-tab.997e901: Couldn’t rename this report.
@@ -28049,6 +28059,7 @@ surface-tab.56b3710: Couldn’t write a to-do. You can write your own.
 surface-tab.4fc0e2b: Current
 surface-tab.a3df9c8: Dashboard actions
 surface-tab.2fa37cc: Dashboard title
+surface-tab.63272ff: Dashboard tools
 surface-tab.f6fdbe4: Delete
 surface-tab.c5fb7da: Delete dashboard
 surface-tab.efc8fda: Delete surface
@@ -28059,10 +28070,8 @@ surface-tab.a706abd: Draft saved
 surface-tab.6597b9e: Edit text
 surface-tab.9996af5: Enter a title.
 surface-tab.09fef5d: Failed
-surface-tab.1ca34b9: Generated {ago}
+surface-tab.7d3291f: Failed to load surface
 surface-tab.02e3c3e: Generated {dateTime}
-surface-tab.24f7909: Loading dashboard…
-surface-tab.757df13: Loading surface…
 surface-tab.b8043fa: Loading versions…
 surface-tab.16fd2e0: Make Current
 surface-tab.68f4145: Message
@@ -28092,6 +28101,7 @@ surface-tab.fee5595: Rename report
 surface-tab.be97bcf: Renamed to {title}
 surface-tab.2db3986: Renamed to “{title}” by {name}
 surface-tab.02f5c8e: Report title
+surface-tab.c8be3c8: Report tools
 surface-tab.b1b3926: Run
 surface-tab.efc007a: Save
 surface-tab.cc1316d: Save Draft
@@ -28102,8 +28112,6 @@ surface-tab.09ca55c: Share
 surface-tab.163d817: Showing
 surface-tab.2eb56be: Sources
 surface-tab.b7fae81: Surface actions
-surface-tab.8fa0262: Surface has no content
-surface-tab.8b6955f: Surface not found
 surface-tab.7849105: Text edited by {name}
 surface-tab.671adf7: That change would make this page too big for Slackbot to edit later. Ask Slackbot to make the change instead.
 surface-tab.8f284dd: That text appears more than once, so it can’t be changed here. Ask Slackbot to make the change instead.
@@ -28139,18 +28147,22 @@ surface-tab.2e71505: To-dos aren’t available for you yet.
 surface-tab.e5fd9aa: Unknown error
 surface-tab.07b032b: Unread
 surface-tab.9b229e0: Update this report on a schedule
-surface-tab.9418194: Updating dashboard…
 surface-tab.a239107: Versions
 surface-tab.41034b4: View drafts
 surface-tab.23a6732: View message
+surface-tab.17fbfdf: View {count, plural, =1 {# comment thread} other {# comment threads}}
 surface-tab.1c8b33a: Writing a draft…
 surface-tab.3d2a70e: Writing a to-do…
+surface-tab.dc87d17: You can’t add more comments to this dashboard.
+surface-tab.156c663: You can’t add more comments to this report.
 surface-tab.92c4167: You can’t resolve threads here anymore.
 surface-tab.5ff5cd7: Your admins haven’t turned on Slackbot’s AI for you, so write this message yourself.
 surface-tab.a78b438: Your admins haven’t turned on Slackbot’s AI for you, so write this to-do yourself.
 surface-tab.6a04dc9: Your workspace reviews new files first, so text can’t be changed here. Ask Slackbot instead.
+surface-tab.ee323ed: You’ve reached your comment limit for this dashboard. You can still reply to existing comments.
+surface-tab.0576fab: You’ve reached your comment limit for this report. You can still reply to existing comments.
 surface-tab.522c3ee: {count, plural, =0 {No replies yet} =1 {# reply} other {# replies}}
-surface-tab.8edf62c: {count, plural, =1 {# source} other {# sources}}
+surface-tab.cf375f2: {count, plural, =1 {# Comment Thread} other {# Comment Threads}}
 surface-tab.27a52a8: {failed} of {total} data sources didn’t refresh.
 surface-tab.9595c4c: {failed} of {total} data sources didn’t refresh. The dashboard was last fully refreshed {ago}.
 surface-tab.9ab0272: {label} · {link}
@@ -29491,6 +29503,7 @@ todos.7352d96: When people assign tasks to you, you’ll track them here
 todos.e800137: You may want to try adjusting your filters.
 toggle_floating_sidebars.a290685: Hide sidebars
 toggle_floating_sidebars.39bc84d: Show sidebars
+tractor_channel_simplification.50597b5: ,(e,t,{listId:n,recordId:a,columnId:i,mark:r,reason:s})=>{if(!n||!a||!i)return Promise.reject(Error(`LATER toggleSavedListRecordFieldArchived() requires listId, recordId and columnId arguments. Received ${n}, ${a}, ${i}`));let o=(0,F.gc)({listId:n,recordId:a,columnId:i}),l=(0,P.dc)(t(),o);if(!l)return Promise.reject(Error(
 tractor_channel_simplification.50597b5: Add Channel Description
 tractor_channel_simplification.ce431bf: Add a Template
 tractor_channel_simplification.92cf78f: Add content, invite your team, and connect the tools you need.
@@ -30211,6 +30224,7 @@ view.e47cb95: My day
 view.55ffd95: My tasks
 view.c1418c2: New Workflow
 view.1ed2e7b: New message
+view.be119df: Newest source from {ago}
 view.bc98198: Next
 view.cac330d: No projects yet
 view.1562a21: No tasks yet
@@ -30218,6 +30232,7 @@ view.b54a538: Nothing saved yet
 view.8d3fe6b: Nothing written yet
 view.c18f8f2: Notification
 view.753a22b: Notifications
+view.7e439c3: On this page
 view.57d4066: OneDrive & SharePoint
 view.a75732d: Open in new window
 view.03a322d: Open in split view
@@ -30244,6 +30259,7 @@ view.a49698c: Recap
 view.fd316b7: Recently viewed
 view.8438010: Recents
 view.9ef9375: Recommended
+view.917df91: Related
 view.4ef507f: Related Channels List
 view.3857d09: Related Threads List
 view.b87a192: Reminder
