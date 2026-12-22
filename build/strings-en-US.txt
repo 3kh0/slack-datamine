@@ -1443,6 +1443,7 @@ agents.bdfa7dc: Failed to add skill set. Please try again.
 agents.6d2ddee: Failed to add skill. Please try again.
 agents.88d7798: Failed to copy link. Please try again.
 agents.3e91f94: Failed to copy skill set. Please try again.
+agents.57033ba: Failed to create skill set. Please try again.
 agents.ae413b7: Failed to create skill. Please try again.
 agents.1dfd031: Failed to duplicate skill. Please try again.
 agents.96f5f37: Failed to load skill details.
@@ -1471,7 +1472,7 @@ agents.a1b9c30: Gathering information…
 agents.9be6b90: Generating response…
 agents.c7cefb8: Get more from {skillName}
 agents.f16d095: Give Feedback
-agents.410bbfd: Give Slackbot instructions on how you work. Slackbot applies the right skill automatically when it’s relevant.
+agents.3c382cc: Help me create a new skill: {description}
 agents.f8c2483: Hide details
 agents.d6fbc9d: Import
 agents.64751c7: Import a markdown file
@@ -1506,7 +1507,6 @@ agents.a1e34f9: More actions
 agents.aaf2ce0: More actions for skill set
 agents.9110744: More actions for {skillName}
 agents.e3904de: More actions for {skillSetName}
-agents.61ef448: More results loaded
 agents.5adbdd0: Most popular
 agents.88ac2cf: Most recent
 agents.71b35d4: Most relevant
@@ -1531,6 +1531,7 @@ agents.1756acc: No one at your organization will be able to use this skill unles
 agents.c2e3ac1: No results for "{query}"
 agents.9d7789c: No sessions yet
 agents.926a64f: No skills added yet
+agents.d35cee0: No skills are on
 agents.f01097f: No skills found
 agents.fbae275: No skills match
 agents.6eef664: None
@@ -1633,7 +1634,6 @@ agents.15ccba1: Skill sources
 agents.edc4714: Skill too large
 agents.e09212c: Skills
 agents.04aecf5: Skills teach Slackbot how you work, and it uses them when they’re relevant. Create your own, or start from one made by Slack.
-agents.c13dc5b: Skills teach agents how you work. Activate a skill for Slackbot, or for any agent in your workspace.
 agents.f07f739: Skills to add
 agents.9fbb94b: Slackbot
 agents.6b10a48: Slackbot already has this skill
@@ -1681,6 +1681,7 @@ agents.66d0794: This skill’s agent isn’t available to you.
 agents.45cbe55: Thread in direct message
 agents.ec63ff0: Thread in {channel}
 agents.768e0c1: Title
+agents.ea54c7e: To find skills you made that are off, select Created by you.
 agents.e580145: To share this prompt, add a space before the slash “/”.
 agents.c829afe: To use this skill, ask {name} for a share link. If your admin allows it, you can add a copy.
 agents.24345a1: Today
@@ -1716,7 +1717,6 @@ agents.700c7c4: Use Skill
 agents.15e93c3: Use skill
 agents.e947182: Use the canvas to write your own skill instructions
 agents.cfec1ed: Use this skill
-agents.74352ec: Use this skill automatically
 agents.645f192: Use this skill set
 agents.41c979f: Use this skill set in Slackbot
 agents.bb57aad: Use {skillName}
@@ -1761,6 +1761,7 @@ agents.68d409a: Your workspace
 agents.032aefe: You’re already one impressive human. Together with AI agents, you’ll be a force to be reckoned with. Browse agents that take the grunt work out of your day, and the guesswork out of decisions.
 agents.f139bf3: You’re getting an early look at Sidekicks! They’re still warming up, but they can already help automate tasks, pull in the right info, and keep work moving. Take a spin through the gallery or build your own to see what’s possible.
 agents.9f7823f: You’re getting an early look at custom agents! They’re still warming up, but they can already help automate tasks, pull in the right info, and keep work moving. Take a spin through the gallery or build your own to see what’s possible.
+agents.6d245a3: [New skill set]
 agents.b9f9b32: [New skill]
 agents.0608c40: agent
 agents.d1e6a41: an external organization
@@ -1778,6 +1779,7 @@ agents.0901ac7: {count, plural, one {Person added} other {People added}}
 agents.a04f698: {count, plural, one {Person used this week} other {People used this week}}
 agents.90cda85: {count, plural, one {Person used} other {People used}}
 agents.6d457cf: {count, plural, one {Run this week} other {Runs this week}}
+agents.98de682: {count, plural, one {Showing # skill} other {Showing # skills}}
 agents.8bbb11b: {count, plural, one {Total run} other {Total runs}}
 agents.69ab8f7: {count, plural, other {#+ messages}}
 agents.3338ced: {count} uses
@@ -6730,9 +6732,6 @@ code-channel-pr-comments.da61d4b: {count, plural, one {# other} other {# others}
 code-channel-pr-comments.1db130a: {provider} connected
 code-channel-response-mode.d7e6f5c: Earlier changes
 code-channel-response-mode.288cd5c: set {first}, {second}, and <tooltip>{count, plural, =1 {# more} other {# more}}</tooltip> to only respond when @mentioned
-code-channel-response-mode.5d2fbe3: set {first}, {second}, and <tooltip>{count, plural, =1 {# more} other {# more}}</tooltip> to respond to all messages
-code-channel-response-mode.479612c: {actor} set {first}, {second}, and <tooltip>{count, plural, =1 {# more} other {# more}}</tooltip> to only respond when @mentioned
-code-channel-response-mode.9d6b555: {actor} set {first}, {second}, and <tooltip>{count, plural, =1 {# more} other {# more}}</tooltip> to respond to all messages
 code-channel-review-request.eb3b730: Summarizing…
 code-channel-review-request.384b0fe: Summary of the work
 code-channel-review-request.0f56f9d: Summary of the work is ready
@@ -13158,6 +13157,7 @@ includes_client.c9aea15: Mention someone
 includes_client.87a9243: Show formatting
 inline-agent-view-canvas-block.232f7ea: Open {title}
 inline-agent-view-html-block.232f7ea: Open {title}
+inline-code-diff-block.2b69f52: View Full Diff
 inline-code-diff-block.525dedc: {count, plural, one {# file changed} other {# files changed}}
 inline_attachments.9ce3bd4: OK
 inline_attachments.e963907: Remove
