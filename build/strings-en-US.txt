@@ -2385,10 +2385,8 @@ app_dialog.b16c7ac: (optional)
 app_dialog.2dacf65: Submit
 app_dialog.ab90d9d: This field is required.
 app_home.f0ee13e: Access restricted
-app_home.50b5f3f: In the meantime, learn more about {app} and what it can do by visiting the About tab.
 app_home.378cbbf: Learn More
 app_home.cce7155: Reload
-app_home.43623c4: This is still a work in progress
 app_home.8ea3d5e: Use app with settings from…
 app_home.6ee8635: You don’t have permission to use this app. Contact your workspace admin for access.
 app_launcher.583ca39: <p>On Slack, apps belong to you and your team. Install once and everyone can use them. Teams on the free version of Slack get a limited number of apps. <Link>Upgrade to a paid plan</Link> to get as many as you want.</p>
@@ -3353,6 +3351,7 @@ assistant.0e00092: {actionItems, plural, =1 {# action item for you} other {# act
 assistant.3e84ff6: {channelName} muted
 assistant.a2ce024: {channelName} unmuted
 assistant.eb0d11e: {channelName}, {isChannelSelected, select, selected {selected} other {not selected}}, {isChannelMuted, select, muted {muted} other {not muted}}
+assistant.8edf62c: {count, plural, =1 {# source} other {# sources}}
 assistant.6838bdd: {count, plural, =1 {This is unavailable because the messages Slackbot saved it from are no longer available. Slackbot doesn’t use it, and you can only remove it.} other {These are unavailable because the messages Slackbot saved them from are no longer available. Slackbot doesn’t use them, and you can only remove them.}}
 assistant.272667c: {count, plural, one {# result found} other {# results found}}
 assistant.9e04b10: {count, plural, one {# result} other {# results}}
@@ -25989,6 +25988,8 @@ slackbot-ai-nux.c95fe7b: Surprise me!
 slackbot-ai-nux.d37f208: Tell me about what you can do.
 slackbot-ai-nux-splash.deefbca: Hey there! I’m Slackbot.
 slackbot-ai-nux-splash.3a98093: Let me reintroduce myself…
+slackbot-ai-nux-splash.c6f4982: Let me show you what I can do.
+slackbot-ai-nux-splash.7e11425: You now have access to the new Slackbot
 slackbot-ai-paywall.3630488: Back to Slackbot
 slackbot-ai-paywall.b7540d2: Brainstorm talking points for my next meeting.
 slackbot-ai-paywall.ea96354: Compare Plans
@@ -26107,6 +26108,7 @@ slackbot-ai-paywall.1e82a06: You’ve reached your Slackbot limit.
 slackbot-ai-sampling-nux-zero-state.a3889b9: Hi, I’m Slackbot!
 slackbot-ai-sampling-nux-zero-state.3cd17dc: I’m all set up with context from your team, so I can be your trusty guide for just about anything.
 slackbot-ai-sampling-nux-zero-state.505be18: Suggested prompts
+slackbot-ai-sampling-nux-zero-state.50cf376: Think of me as your personal AI assistant. I’m all set up with context from your docs and channels and ready to jump in with you.
 slackbot-ai-sampling-nux-zero-state.325b56e: What happened in Slack this week?
 slackbot-ai-sampling-nux-zero-state.7b10966: What needs my attention today?
 slackbot-ai-thread-zero-state.ac9080f: Declutter your channel list to find stuff faster.
@@ -26485,7 +26487,6 @@ slackforce.0c0d196: <strong>File too large</strong>. The size limit for attachme
 slackforce.822a4fc: <strong>Files too large</strong>. The size limit for attachments is {maxEmailAttachmentsSizeLimitInMb}MB total. One or more files can’t be uploaded.
 slackforce.d70e281: <strong>Keep this list view in your sidebar for quick access</strong>
 slackforce.1651f2c: <strong>Monthly email limit reached</strong>. Your team has sent the maximum number of emails ({maxEmailsAllowedPerMonth}) for this month. You can still receive email. The limit resets on the first day of every month.
-slackforce.4ef8776: ===e.prop&&e.can_set))}catch{}})(),()=>{e=!0}},[n.id,f,N]);let R=(0,m.p)(n),[L,D]=(0,i.useState)(void 0),O=L??R,F=N&&M&&void 0!==L&&L!==R,B=N?C.t(
 slackforce.d2b9241: A Friday wins recap
 slackforce.5b54ae1: A brief before every meeting
 slackforce.b8a6d63: A brief on who’s coming, where the deal stands, and the last few conversations.
@@ -28040,6 +28041,7 @@ surface-draft-pane.e8dca10: Slackbot is painting a surface for you…
 surface-edit-hint.2b9eceb: Enter
 surface-edit-hint.1f7a4f9: Esc
 surface-edit-hint.9b09986: {enter} saves {esc} cancels
+surface-tab.70404ab: AI-generated. Review for accuracy.
 surface-tab.859005b: Add To-do
 surface-tab.93cccf5: Add a person or channel
 surface-tab.79b2d52: Add a to-do
@@ -28058,10 +28060,12 @@ surface-tab.83524fb: Couldn’t re-open this thread. Please try again.
 surface-tab.4a2419d: Couldn’t rename this dashboard.
 surface-tab.997e901: Couldn’t rename this report.
 surface-tab.9cde348: Couldn’t resolve this thread. Please try again.
+surface-tab.a59f354: Couldn’t save that change.
 surface-tab.cafe8fd: Couldn’t send the message, so it’s saved as a draft.
 surface-tab.209fe7a: Couldn’t write a draft. You can write your own.
 surface-tab.56b3710: Couldn’t write a to-do. You can write your own.
 surface-tab.4fc0e2b: Current
+surface-tab.a3df9c8: Dashboard actions
 surface-tab.2fa37cc: Dashboard title
 surface-tab.f6fdbe4: Delete
 surface-tab.c5fb7da: Delete dashboard
@@ -28070,9 +28074,13 @@ surface-tab.2bc49ff: Delete this version?
 surface-tab.8edc7fe: Delete version from {date}
 surface-tab.c99ba17: Delete version {title}
 surface-tab.a706abd: Draft saved
+surface-tab.6597b9e: Edit text
 surface-tab.9996af5: Enter a title.
 surface-tab.09fef5d: Failed
+surface-tab.1ca34b9: Generated {ago}
 surface-tab.02e3c3e: Generated {dateTime}
+surface-tab.24f7909: Loading dashboard…
+surface-tab.757df13: Loading surface…
 surface-tab.b8043fa: Loading versions…
 surface-tab.16fd2e0: Make Current
 surface-tab.68f4145: Message
@@ -28083,12 +28091,14 @@ surface-tab.dea2b33: No comments on this report yet.
 surface-tab.207b24f: No comments yet.
 surface-tab.9035ed3: No data sources were recorded for this surface.
 surface-tab.d8fcfe9: No earlier versions yet.
+surface-tab.2f6dbe4: Nothing here can be changed in place yet. Ask Slackbot instead.
 surface-tab.28d886f: Only you can see this. Others see the current version.
 surface-tab.cf9b770: Open
 surface-tab.a75732d: Open in new window
 surface-tab.03a322d: Open in split view
 surface-tab.c0a8060: Original
 surface-tab.5eae06d: Out of date
+surface-tab.8e9a775: Past version saved {dateTime}
 surface-tab.43ad838: Press Enter to comment.
 surface-tab.a618b4b: Query
 surface-tab.56e3bad: Refresh
@@ -28109,7 +28119,15 @@ surface-tab.dc2661e: Send a message
 surface-tab.09ca55c: Share
 surface-tab.163d817: Showing
 surface-tab.2eb56be: Sources
+surface-tab.b7fae81: Surface actions
+surface-tab.8fa0262: Surface has no content
+surface-tab.8b6955f: Surface not found
 surface-tab.7849105: Text edited by {name}
+surface-tab.671adf7: That change would make this page too big for Slackbot to edit later. Ask Slackbot to make the change instead.
+surface-tab.8f284dd: That text appears more than once, so it can’t be changed here. Ask Slackbot to make the change instead.
+surface-tab.34075f8: That text can’t be changed here. Ask Slackbot to make the change instead.
+surface-tab.c58abf9: That text has characters that can’t be saved here. Try plainer text, or ask Slackbot to make the change.
+surface-tab.f93e745: That’s a lot of changes in a row. Turn text editing off and on again to keep going.
 surface-tab.ca0599c: The dashboard couldn’t be refreshed.
 surface-tab.1bcb208: The dashboard couldn’t be refreshed. It was last fully refreshed {ago}.
 surface-tab.313a769: The dashboard owner’s Salesforce isn’t connected.
@@ -28125,9 +28143,12 @@ surface-tab.0d04e8e: There aren’t any open threads
 surface-tab.da21369: There’s no room to resolve more threads here.
 surface-tab.4c04453: This comment isn’t here anymore.
 surface-tab.fbc143b: This content was deleted.
+surface-tab.d24b892: This dashboard shows each viewer their own data, so text can’t be changed here. Ask Slackbot instead.
 surface-tab.cc402dc: This data source isn’t allowed in dashboards.
 surface-tab.84c3359: This data source’s tool isn’t available.
 surface-tab.983db17: This link can’t be opened from a dashboard.
+surface-tab.10361ad: This page can’t keep more versions. Delete some in Versions, then try again.
+surface-tab.c6c19f9: This page changed while you were editing. Reload and try again.
 surface-tab.ae79ea1: To
 surface-tab.7d1eece: To use this skill link, ask Slackbot to edit this dashboard and name the skill it should run.
 surface-tab.bd0cd99: To use this skill link, ask Slackbot to edit this report and name the skill it should run.
@@ -28136,6 +28157,7 @@ surface-tab.2e71505: To-dos aren’t available for you yet.
 surface-tab.e5fd9aa: Unknown error
 surface-tab.07b032b: Unread
 surface-tab.9b229e0: Update this report on a schedule
+surface-tab.9418194: Updating dashboard…
 surface-tab.a239107: Versions
 surface-tab.41034b4: View drafts
 surface-tab.23a6732: View message
@@ -28144,7 +28166,9 @@ surface-tab.3d2a70e: Writing a to-do…
 surface-tab.92c4167: You can’t resolve threads here anymore.
 surface-tab.5ff5cd7: Your admins haven’t turned on Slackbot’s AI for you, so write this message yourself.
 surface-tab.a78b438: Your admins haven’t turned on Slackbot’s AI for you, so write this to-do yourself.
+surface-tab.6a04dc9: Your workspace reviews new files first, so text can’t be changed here. Ask Slackbot instead.
 surface-tab.522c3ee: {count, plural, =0 {No replies yet} =1 {# reply} other {# replies}}
+surface-tab.8edf62c: {count, plural, =1 {# source} other {# sources}}
 surface-tab.27a52a8: {failed} of {total} data sources didn’t refresh.
 surface-tab.9595c4c: {failed} of {total} data sources didn’t refresh. The dashboard was last fully refreshed {ago}.
 surface-tab.9ab0272: {label} · {link}
@@ -29485,7 +29509,6 @@ todos.7352d96: When people assign tasks to you, you’ll track them here
 todos.e800137: You may want to try adjusting your filters.
 toggle_floating_sidebars.a290685: Hide sidebars
 toggle_floating_sidebars.39bc84d: Show sidebars
-tractor_channel_simplification.50597b5: ,(e,t,{listId:n,recordId:a,columnId:i,mark:r,reason:s})=>{if(!n||!a||!i)return Promise.reject(Error(`LATER toggleSavedListRecordFieldArchived() requires listId, recordId and columnId arguments. Received ${n}, ${a}, ${i}`));let o=(0,F.gc)({listId:n,recordId:a,columnId:i}),l=(0,P.dc)(t(),o);if(!l)return Promise.reject(Error(
 tractor_channel_simplification.50597b5: Add Channel Description
 tractor_channel_simplification.ce431bf: Add a Template
 tractor_channel_simplification.92cf78f: Add content, invite your team, and connect the tools you need.
