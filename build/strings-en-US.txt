@@ -575,6 +575,7 @@ a11y.2728c2d: {teamName}, notifications snoozed
 about_page.f7f9e16: About this app
 about_page.0a19b7e: Calls
 about_page.145ed29: Configurations
+about_page.fc338f8: Features
 about_page.3508595: Loading about page
 about_page.8d9a304: MCP servers
 about_page.1fa4500: Message shortcuts
@@ -10192,13 +10193,14 @@ factory.fec97fe: Add a test user
 factory.1d5131a: Add at least one repo to continue.
 factory.ab39b03: Add your GitHub login to continue.
 factory.9b33134: Add your dev env to continue.
+factory.b68734c: Added
 factory.b673bb7: All managers
 factory.930db9b: All records since your factory started, as one CSV.
 factory.1a7aba1: America/Chicago (Central)
 factory.b56888d: America/Los_Angeles (Pacific)
 factory.c7136b8: America/New_York (Eastern)
 factory.a3e4a56: Applied
-factory.eab3085: Apply Update
+factory.0c9d314: Applies to
 factory.3f75a11: Approvals always stay with you; the manager asks on the dashboard.
 factory.41b81eb: Approved
 factory.2621c6f: Archive
@@ -10220,11 +10222,9 @@ factory.cb5424f: Changed
 factory.9be1668: Changes requested
 factory.ae57895: Changes the Incoming review queue on the Dashboard.
 factory.a1265ae: Channel to announce PRs in
-factory.8604ff8: Check for Updates
 factory.96eae14: Choose how to settle each conflict to continue.
 factory.88d86b7: Closed
 factory.9688825: Code-owner requests to my teams
-factory.8856070: Conflicts with an update
 factory.d47089a: Creating your factory makes these private channels, with only you in them:
 factory.b0a92ef: Daily digest
 factory.d87f47b: Dashboard
@@ -10240,15 +10240,18 @@ factory.4efb4f3: Europe/London (UK)
 factory.52bdc43: Every 2 hours
 factory.6f754e7: Every 30 minutes
 factory.ad6b4ba: Every 4 hours
+factory.193ce37: Every change to your factory is a feature. Share yours, and merge the ones other engineers built.
+factory.f1478c7: Everyone’s features
 factory.7a55089: Expires {time}. A wake lasts at most 30 days.
 factory.f3e4fad: Export
 factory.7089c1c: Export everything
 factory.3c74843: Exporting. The Director posts the CSV in its channel.
 factory.e47b9b1: Factory
 factory.85c9f45: Factory pages
-factory.bbac99c: Factory version
 factory.09fef5d: Failed
 factory.ad565d9: Feature
+factory.fc338f8: Features
+factory.1b305db: Features in your factory · newest first
 factory.6ce6c51: Files
 factory.96e5782: Filters
 factory.31fca4f: Frontend rotation
@@ -10261,10 +10264,7 @@ factory.379258b: How often the Director reads reports, checks GitHub and rebuild
 factory.581e501: How the Director answers after each refresh.
 factory.65590e1: How your factory works for you. Changes go to the Director, which passes them to the managers.
 factory.06a5958: Improvement
-factory.865334e: Improvements are kept as a personal layer and reapplied after each version update. When an update changes the same behavior, the improvement is flagged as a conflict for you to review.
 factory.b6bd42e: In progress
-factory.7bb4405: Installed
-factory.2605719: Installed: {installed} since {installedAt} · released {date}
 factory.23d3c1a: Jira
 factory.cd2d666: Keep Mine
 factory.727edd6: Kept
@@ -10281,22 +10281,32 @@ factory.62789ce: Managers report only when something happens
 factory.a812ac4: Mark drafts ready when QA passes
 factory.8720e6e: Member, can’t create (test)
 factory.bd31cc4: Mention me only for urgent items
+factory.ea8f0d0: Merge
 factory.9654354: Merge follow-ups
+factory.24c2830: Merge “{name}”
 factory.0c44559: Merged
+factory.f167649: Merged from {author}
+factory.15bc6af: Merged “{name}”. It’s listed under My features.
+factory.01d28a5: Merges
 factory.082bc37: Month
 factory.68f4949: Monthly export
 factory.84d78fd: Mute automatic PR updates in manager channels
 factory.80ef5bb: Muted updates
+factory.cc1e326: My features
 factory.c317510: My review rotations
 factory.0d9d0df: Needs you
 factory.6403f2b: New
 factory.468b049: New workers are paused. Running workers finish their tasks; the Task Manager queues new tasks until you resume.
 factory.bc98198: Next
+factory.73e3982: No features yet. Improvements you send from Settings show up here once they land.
 factory.91c94e2: No improvements sent yet.
+factory.29c0e87: No one has shared a feature for this manager yet.
+factory.75bd507: No one has shared a feature yet.
 factory.4dcfd52: No report yet
 factory.4a4816f: No task workers yet.
 factory.00c7cab: No “nothing changed” reports. A quiet manager is normal and isn’t flagged.
 factory.300b100: None in this range
+factory.e36d29d: None of your features change this manager.
 factory.80e9901: None yet
 factory.36a9b94: None yet.
 factory.b1e5359: Not Now
@@ -10306,9 +10316,11 @@ factory.9ce3bd4: OK
 factory.c701f5b: On slack-github.com. Used for every PR and review search.
 factory.ee0be68: On the 1st of each month: a CSV and a one-page PDF in the Archive, then the month is pruned from the dashboard.
 factory.4160de4: Once CI is green, slack-buddy is clear and the video passes.
+factory.b3dc4c0: Once an improvement lands, it’s listed under My features on the Features tab, where you can share it.
 factory.fff529c: One line, or “No changes.”
 factory.867a7b9: One summary DM each morning.
 factory.2529436: Only when something happens
+factory.64fe846: Only you
 factory.d7dee5c: Open Channel
 factory.734d419: Org admin (test)
 factory.bccc1f7: Outside these hours the Director skips its runs. In your time zone.
@@ -10342,6 +10354,7 @@ factory.6e9a90f: Remove {repo}
 factory.ae97887: Remove {user}
 factory.0165f70: Renew
 factory.d075806: Renew the wake 2 days before it expires, and always before a monthly export.
+factory.05033aa: Replaced
 factory.13ea28e: Reply style
 factory.32ff5d4: Report feed keeps items for
 factory.28aa268: Reported in the last 24 hours
@@ -10355,7 +10368,6 @@ factory.2a39fd6: Requests to my rotations
 factory.ac7f958: Resolve
 factory.612e12d: Results
 factory.3662738: Resume New Workers
-factory.5e009ad: Review Update
 factory.696d8d4: Review queue
 factory.af71700: Review rotation
 factory.b83c4cd: Reviews
@@ -10374,7 +10386,13 @@ factory.5715dbd: Sent to the Task Manager.
 factory.906e7b8: Sent to the Task Manager: “{text}” in {repo}. It opens a worker channel and a draft PR, and the worker shows up here.
 factory.94657aa: Set Up My Factory
 factory.c7f73bb: Settings
+factory.09ca55c: Share
+factory.50d0d8d: Shared
+factory.a5fe3b3: Shared by
+factory.f907964: Shared by other engineers · newest first
+factory.90f41a1: Shared on
 factory.7ad1ed9: Short summary
+factory.d97d1ee: Show
 factory.3aa8cbe: Show Fewer
 factory.1e2c2a8: Show {count} More
 factory.06c26af: Slack user
@@ -10388,7 +10406,7 @@ factory.bae7d5b: Status
 factory.5d1953a: Step {number} of {count}: {title}
 factory.13496a8: Succinct: what, why, how, plus repro steps
 factory.12b71c3: Summary
-factory.df7c697: Take the Update
+factory.9384d50: Take Theirs
 factory.7bb0ddf: Task
 factory.3bf0f4b: Task Manager
 factory.9d8838d: Task done
@@ -10411,13 +10429,11 @@ factory.eea79af: Time zone
 factory.24345a1: Today
 factory.39fc721: Undo
 factory.b528b0f: Undone
-factory.21f1865: Update available
-factory.ac9d891: Update to {version}
-factory.a56afb6: Updated to {version}.
 factory.edab5b7: Waiting on you
 factory.4481467: Wake expiry
 factory.0d9fbaf: Weekdays, 8 AM – 8 PM
-factory.7e4b919: What changed
+factory.d0a86be: What it changes
+factory.7593c8e: What you have on the {manager}
 factory.8915618: When a PR is ready for review.
 factory.613fb61: Where QA signs in.
 factory.d765c5f: Where QA videos are recorded
@@ -10429,22 +10445,20 @@ factory.b6ef3ac: Workers
 factory.643655c: Workflow creator (test)
 factory.905cb32: You
 factory.c3e3cd3: Your factory is being set up. These pages fill in as the Director reports.
-factory.599b325: Your improvement “{text}” and the update change the same behavior.
-factory.c5681ac: Your improvements
+factory.7398688: Your feature “{name}” and this one change the same behavior.
 factory.596a4ba: Your improvements · newest first
 factory.2ee3700: Your own dev env. QA workers deploy each PR’s branch to it.
 factory.4489ad8: Your own dev env. QA workers record their Playwright videos here.
-factory.78bd888: You’re on the latest version.
 factory.f90453e: dashboard
 factory.db0fcbc: e.g. Don’t record a QA video for a PR that only changes copy; ask me first
 factory.d6e91b2: in progress
 factory.dbebd8f: not set up
 factory.5fc7e38: open
-factory.55e194f: since {date}
 factory.2dd2bed: today
 factory.f6e1857: videos
 factory.f3a3dae: your layer on top of the factory
-factory.df9f8ae: {date} · {changes, plural, one {# change} other {# changes}} · {conflicts, plural, =0 {no conflicts} one {# conflict} other {# conflicts}} with your improvements
+factory.4285a96: {author} · {manager} · shared {date}
+factory.8fbcd9a: {description} Their change isn’t merged.
 factory.4464f00: {devEnv} · {workspace} · {users, plural, =0 {no test users} one {# test user} other {# test users}}
 factory.d94d937: {name} · {login} · {timeZone}
 factory.1e80ba3: {name}, done
@@ -10454,10 +10468,8 @@ factory.3326d7f: {name}, reported in the last 24 hours
 factory.0190374: {repos} · announce in {channel}
 factory.6d1e694: {rotations, plural, =0 {No rotations} one {# rotation} other {# rotations}}
 factory.b8b9b5c: {running} running · {waiting} waiting on you · {done} done
-factory.f4096d9: {text} Your improvement is removed.
-factory.650eb38: {text}. You sent it on {date}.
-factory.52ec081: “{text}” is still in progress and carries over.
-factory.36c1a04: “{text}” still applies and is reapplied.
+factory.1069a01: {text} Your feature is replaced.
+factory.28e9b05: “{name}” still applies.
 feedback.c8d7677: Feedback
 feedback.f4012d5: Feedback text input
 feedback.d996154: How can we help?
@@ -20840,7 +20852,6 @@ search.f0424e9: Bulk manage files
 search.6d1e856: But if you’ve been loving it, get unlimited AI answers on our Business+ plan.
 search.2444b40: Can you find results related to "{searchText}"?
 search.77dfd21: Cancel
-search.9057a19: Cannot find this item
 search.a3f80b8: Canvas
 search.98cc6bf: Canvas templates
 search.e2d397a: Canvases
@@ -21486,7 +21497,6 @@ search.2996624: This AI answer may include information from sources only you hav
 search.657843d: This browser couldn’t load.
 search.3b3ce71: This channel’s content is not available. 
 search.1e0f92f: This could be a connection issue, or just a little blip.
-search.d24d692: This is taking a while but we haven’t given up yet…
 search.e256dfc: This is your last AI search preview
 search.1b47853: This month
 search.c41dda6: This source has been disabled by your organization administrator for AI answers.
@@ -22586,6 +22596,7 @@ shared_channel_invites.8b476a7: This invitation was sent to <strong>{emailAddres
 shared_channel_invites.9ff4303: This invite can’t be accepted
 shared_channel_invites.84071c5: This link doesn’t look quite right. Please try again or reach out the person who sent it to you and request a new one.
 shared_channel_invites.a7a2914: To accept invitations from external organizations, your workspace needs Slack Connect enabled. Contact an admin to get access.
+shared_channel_invites.6bce552: To join this channel, you need permission to create a private one. <learn-more-link>Ask an admin for help</learn-more-link>.
 shared_channel_invites.1b7d24c: To join this channel, you need permission to create channels in {workspaceName}. <learn-more-link>Ask an admin for help</learn-more-link>.
 shared_channel_invites.85377f2: Unable to accept Slack Connect invitations
 shared_channel_invites.a60d0bb: Unable to accept this Slack Connect invitation
@@ -30786,7 +30797,6 @@ work-objects.e2970cc: Already configured your user?
 work-objects.5414e5c: Already set up MFA?
 work-objects.b2aba32: Already updated your password?
 work-objects.ba5f7ff: Always Approve
-work-objects.d80ec3d: An issue occurred
 work-objects.fc4a695: App
 work-objects.38b8274: Approve & Continue
 work-objects.3c90608: Approve & continue
@@ -30820,8 +30830,6 @@ work-objects.bbfa773: Close
 work-objects.153d7a5: Comment
 work-objects.fce06e2: Comments
 work-objects.ef5ff3f: Comments may be out of date. Sync to get the latest.
-work-objects.3ac8588: Comments posted on this {itemType} will sync back to {productNameLink}.
-work-objects.297d69f: Comments posted on this {itemType} will sync back to {productName}.
 work-objects.ea96354: Compare Plans
 work-objects.93f7c2f: Connect your calendar to Slack to save this event.
 work-objects.2e02623: Continue
@@ -30831,8 +30839,6 @@ work-objects.2f84eea: Copy link
 work-objects.99d6a3c: Copy link to open in your browser.
 work-objects.7f4ae41: Copy link to {tableauType}
 work-objects.385257b: Copy link to {workObjectDisplayType}
-work-objects.eac1d41: Couldn’t load older comments.
-work-objects.13325f9: Couldn’t load older replies.
 work-objects.84cafa9: Couldn’t load preview
 work-objects.64121fb: Couldn’t load {productName} comments.
 work-objects.daaf089: Create Channel
@@ -30973,9 +30979,7 @@ work-objects.bb6d7e5: Tableau
 work-objects.3c8d1d0: Tableau Next
 work-objects.5826e1d: Tentative
 work-objects.738628e: There was an issue and we couldn’t display the comments on this {itemType}. Try again in a few minutes.
-work-objects.5123c76: There was an issue and we couldn’t display this {displayType}. Try again in a few minutes.
 work-objects.5de9513: This attachment was deleted.
-work-objects.aa8bb13: This file can’t be previewed in Slack.
 work-objects.c261b3e: This kind of draft can’t be saved.
 work-objects.26ded30: This review has already been completed.
 work-objects.f69347a: This thread
@@ -31035,6 +31039,7 @@ work-objects.b59a734: Your {productName} account is needed to load the latest da
 work-objects.067816a: new comments available 
 work-objects.b1bf7d5: slackbot
 work-objects.b25d721: {appName} (opens in new window)
+work-objects.545f51f: {appName} content panel
 work-objects.5fd269e: {attachmentCount} attachments
 work-objects.0eb22a4: {commentCount, plural, one {# Comment in {appOrProductName}} other {# Comments in {appOrProductName}}}
 work-objects.bba0828: {count, plural, =1 {# attendee} other {# attendees}}
