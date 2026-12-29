@@ -10203,7 +10203,6 @@ factory.41b81eb: Approved
 factory.2621c6f: Archive
 factory.1e0f3af: Archive and data
 factory.91cf4f5: Around the clock
-factory.6308768: Ask for a Report
 factory.2e0420f: Ask me before approving
 factory.6d5efc8: Auto (Director picks)
 factory.92dbd5c: Auto-renew
@@ -10222,6 +10221,7 @@ factory.a1265ae: Channel to announce PRs in
 factory.96eae14: Choose how to settle each conflict to continue.
 factory.88d86b7: Closed
 factory.9688825: Code-owner requests to my teams
+factory.19567ac: Create My Factory
 factory.d47089a: Creating your factory makes these private channels, with only you in them:
 factory.b0a92ef: Daily digest
 factory.d87f47b: Dashboard
@@ -10239,9 +10239,11 @@ factory.6f754e7: Every 30 minutes
 factory.ad6b4ba: Every 4 hours
 factory.193ce37: Every change to your factory is a feature. Share yours, and merge the ones other engineers built.
 factory.f1478c7: Everyone’s features
+factory.a93b220: Ex. Add an empty state to the reports page when there are no reports
 factory.7a55089: Expires {time}. A wake lasts at most 30 days.
 factory.f3e4fad: Export
 factory.7089c1c: Export everything
+factory.d591ef7: Exported
 factory.3c74843: Exporting. The Director posts the CSV in its channel.
 factory.e47b9b1: Factory
 factory.85c9f45: Factory pages
@@ -10267,12 +10269,10 @@ factory.cd2d666: Keep Mine
 factory.727edd6: Kept
 factory.6b32985: Last 30 days
 factory.df833fe: Last 7 days
-factory.99cbcf6: Last report
 factory.cf1b916: Last update
-factory.decd7ca: Latest
 factory.5846955: Legend
 factory.00ba100: Lists on the Dashboard show this many rows, then Show More.
-factory.b6ace89: Manager channel
+factory.e202891: Loading your factory…
 factory.4f7b3cf: Managers
 factory.62789ce: Managers report only when something happens
 factory.a812ac4: Mark drafts ready when QA passes
@@ -10287,19 +10287,18 @@ factory.15bc6af: Merged “{name}”. It’s listed under My features.
 factory.01d28a5: Merges
 factory.082bc37: Month
 factory.68f4949: Monthly export
+factory.a8d9507: Monthly records · newest first
 factory.84d78fd: Mute automatic PR updates in manager channels
-factory.80ef5bb: Muted updates
 factory.cc1e326: My features
 factory.c317510: My review rotations
 factory.0d9d0df: Needs you
 factory.6403f2b: New
-factory.468b049: New workers are paused. Running workers finish their tasks; the Task Manager queues new tasks until you resume.
 factory.bc98198: Next
 factory.73e3982: No features yet. Improvements you send from Settings show up here once they land.
 factory.91c94e2: No improvements sent yet.
+factory.ab6d90c: No months archived yet. The first export runs on the 1st.
 factory.29c0e87: No one has shared a feature for this manager yet.
 factory.75bd507: No one has shared a feature yet.
-factory.4dcfd52: No report yet
 factory.4a4816f: No task workers yet.
 factory.00c7cab: No “nothing changed” reports. A quiet manager is normal and isn’t flagged.
 factory.300b100: None in this range
@@ -10315,22 +10314,20 @@ factory.ee0be68: On the 1st of each month: a CSV and a one-page PDF in the Archi
 factory.4160de4: Once CI is green, slack-buddy is clear and the video passes.
 factory.b3dc4c0: Once an improvement lands, it’s listed under My features on the Features tab, where you can share it.
 factory.fff529c: One line, or “No changes.”
+factory.90545c6: One record per month: the month’s data as CSV and a one-page PDF. Exported on the 1st of each month, then pruned from the {dashboard}.
 factory.867a7b9: One summary DM each morning.
-factory.2529436: Only when something happens
 factory.64fe846: Only you
-factory.d7dee5c: Open Channel
 factory.734d419: Org admin (test)
 factory.bccc1f7: Outside these hours the Director skips its runs. In your time zone.
 factory.d613d88: PDF
 factory.55af204: PR
 factory.85de0d8: PR Review Manager
 factory.b20a66e: PR description style
-factory.9d3965b: Pause New Workers
+factory.3c880c7: PRs
 factory.f10b01c: Personal improvements
 factory.f236d05: Pick up
 factory.763d92d: Pick up review requests from
 factory.4cd3455: Platform reviewers
-factory.337f71a: Post {command} in its channel to get a report now.
 factory.f6f4da8: Project
 factory.53e890d: Projects
 factory.d851aef: QA
@@ -10353,9 +10350,9 @@ factory.0165f70: Renew
 factory.d075806: Renew the wake 2 days before it expires, and always before a monthly export.
 factory.05033aa: Replaced
 factory.13ea28e: Reply style
+factory.e6ca572: Repo
 factory.32ff5d4: Report feed keeps items for
 factory.28aa268: Reported in the last 24 hours
-factory.c9e579d: Reporting
 factory.88bc3fe: Reports
 factory.d84c1eb: Repos
 factory.3ed4174: Repos and review
@@ -10364,7 +10361,6 @@ factory.7437283: Requests to me directly
 factory.2a39fd6: Requests to my rotations
 factory.ac7f958: Resolve
 factory.612e12d: Results
-factory.3662738: Resume New Workers
 factory.696d8d4: Review queue
 factory.af71700: Review rotation
 factory.b83c4cd: Reviews
@@ -10379,9 +10375,8 @@ factory.9bc2575: Send
 factory.b98cc23: Send to
 factory.35f49dc: Sent
 factory.319bb81: Sent to
-factory.5715dbd: Sent to the Task Manager.
-factory.906e7b8: Sent to the Task Manager: “{text}” in {repo}. It opens a worker channel and a draft PR, and the worker shows up here.
 factory.94657aa: Set Up My Factory
+factory.a03c96f: Set up my factory
 factory.c7f73bb: Settings
 factory.09ca55c: Share
 factory.50d0d8d: Shared
@@ -10394,12 +10389,14 @@ factory.3aa8cbe: Show Fewer
 factory.1e2c2a8: Show {count} More
 factory.06c26af: Slack user
 factory.46f68c6: Software Factory
+factory.516e53c: Some of the Director’s updates since its last snapshot aren’t shown. They’ll appear once it posts a new one.
 factory.952f375: Start
-factory.5cadf04: Start a Task
+factory.c75be82: Start a task
 factory.faa9e7e: Started
 factory.0c363c4: Starts a task worker for each piece of work. Up to 10 run at once, each opening and fixing its own PR.
 factory.a725020: State
 factory.bae7d5b: Status
+factory.c1ccb2b: Step {number} of {count}
 factory.5d1953a: Step {number} of {count}: {title}
 factory.13496a8: Succinct: what, why, how, plus repro steps
 factory.12b71c3: Summary
@@ -10410,17 +10407,19 @@ factory.9d8838d: Task done
 factory.8514dd3: Task in progress
 factory.8e425fd: Task workers
 factory.160b6f9: Task workers write descriptions this way.
-factory.ceaf999: Task workers · in progress first
 factory.090ec5f: Tasks
+factory.d39141d: Tasks done
 factory.c9a5883: Test org or workspace
 factory.e68b20a: Test users
 factory.1893086: Test users, one per role the feature needs
 factory.5752ef9: The PR Review Manager reviews these and posts comment reviews as you.
+factory.d27b19f: The Task Manager opens a worker channel and a draft PR.
 factory.8992d09: The factory is broken, something blocks a merge or deploy, or a manager calls it urgent. Once per item, never twice. Everything else goes on the dashboard without a mention.
 factory.7d275db: The factory is broken, something blocks a merge or deploy, or a manager calls it urgent. Once per item.
 factory.41e05de: The repo’s PR template
 factory.3eaf838: The same choices as in Settings
-factory.6583212: The three managers that run your factory, and the task workers they start. Up to 10 task workers run at once.
+factory.bf5e35b: There was a problem loading this factory. Give it another try in a few minutes.
+factory.a878a06: There’s no recent factory snapshot from Speck in the Director channel. Ask the Director to post one.
 factory.a815a9a: This is a sample factory with made-up data.
 factory.eea79af: Time zone
 factory.24345a1: Today
@@ -10430,6 +10429,7 @@ factory.edab5b7: Waiting on you
 factory.4481467: Wake expiry
 factory.0d9fbaf: Weekdays, 8 AM – 8 PM
 factory.d0a86be: What it changes
+factory.5ca1d3d: What should the worker do?
 factory.7593c8e: What you have on the {manager}
 factory.8915618: When a PR is ready for review.
 factory.613fb61: Where QA signs in.
@@ -10437,10 +10437,12 @@ factory.d765c5f: Where QA videos are recorded
 factory.98966ae: Where your PRs live
 factory.f5f4de7: Which review requests the PR Review Manager picks up
 factory.6cd7d14: Whose work the factory follows
-factory.99edd8c: Worker
 factory.b6ef3ac: Workers
 factory.643655c: Workflow creator (test)
 factory.905cb32: You
+factory.3030eb5: You can change all of this later in Settings.
+factory.246d4f8: Your factory has loaded.
+factory.c10e8a3: Your factory has loaded. Some of the Director’s updates since its last snapshot aren’t shown.
 factory.c3e3cd3: Your factory is being set up. These pages fill in as the Director reports.
 factory.7398688: Your feature “{name}” and this one change the same behavior.
 factory.596a4ba: Your improvements · newest first
@@ -10454,9 +10456,13 @@ factory.5fc7e38: open
 factory.2dd2bed: today
 factory.f6e1857: videos
 factory.f3a3dae: your layer on top of the factory
+factory.ce72852: {approved} approved · {commented} commented · {changes} changes requested
 factory.4285a96: {author} · {manager} · shared {date}
+factory.fac3279: {count} created
+factory.15d223c: {count} passed
 factory.8fbcd9a: {description} Their change isn’t merged.
 factory.4464f00: {devEnv} · {workspace} · {users, plural, =0 {no test users} one {# test user} other {# test users}}
+factory.9d5aecb: {merged} merged · {closed} closed
 factory.d94d937: {name} · {login} · {timeZone}
 factory.1e80ba3: {name}, done
 factory.9c11653: {name}, in progress
@@ -10464,7 +10470,6 @@ factory.40b5e4b: {name}, quiet for more than 24 hours
 factory.3326d7f: {name}, reported in the last 24 hours
 factory.0190374: {repos} · announce in {channel}
 factory.6d1e694: {rotations, plural, =0 {No rotations} one {# rotation} other {# rotations}}
-factory.b8b9b5c: {running} running · {waiting} waiting on you · {done} done
 factory.1069a01: {text} Your feature is replaced.
 factory.28e9b05: “{name}” still applies.
 feedback.c8d7677: Feedback
@@ -23585,7 +23590,6 @@ singer.16761fc: Kindness always comes around
 singer.738fd1d: Large
 singer.56e2f5d: Later
 singer.db5c797: Later duration
-singer.decd7ca: Latest
 singer.4ad48a0: Launch
 singer.7e3520a: Leave
 singer.054ef1f: Leave Channel
