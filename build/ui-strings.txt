@@ -22,6 +22,7 @@
  characters.
  children.
  could not be created.
+ deletes.
  does not exist!
  exceeds maximum limit (15000). Limit TargetDisplaySize with VideoPreferences to avoid this.
  exceeds maximum limit (15000). Use chooseRemoteVideoSources to select a subset of participants to avoid this.
@@ -87,7 +88,9 @@
  when started fetching a list of available admin Salesforce orgs.
  when started fetching a list of available user Salesforce orgs.
  when the performance problem arises.
+ when you have no value. archivedTotals.reviews, prsMerged and qaVideos are numbers: use 0. Leave out meta, and leave lists as [], when you have no value; never invent one.
  with an ID Slack gives the thread.
+ with the gap in note.
  workspace.
 #100102 merged; closed its task.
 %cTip: This selector is causing unnecessary re-renders. Consider using a shallow equality check or empty constants. Note that deeper equality checks come with added performance cost.
@@ -112,6 +115,12 @@
 ,stateArg:null,context:new Context(a?
 ,teamId:n??void 0,responseType:s?.responseType??
 ,threadTs:a||void 0,tsLink:s?
+- Keep automatic PR updates on in this channel.
+- Mention the owner only for urgent items: the factory is broken, something blocks a merge or deploy, or a manager calls it urgent. Once per item.
+- Mention the owner whenever something needs them.
+- Post a daily digest for the owner.
+- Report on every check, even when nothing changed.
+- Report only when something happens.
 . Are you sure it was registered?
 . Search for them by name.
 . Skipping it!
@@ -144,13 +153,14 @@
 :void 0,credentialless:ec?
 :void 0,credentialless:m?
 :void 0,credentialless:o?
+:void 0,dockFloor:t?
 :void 0,overlayClassName:e?
 :void 0,role:X?
 :void 0,skipDoneDialog:!0,buttonClassName:t?
 :void 0:e.header?
 :void 0:isHuddlesBackgroundWorkerSupported()?
 ?a:void 0)?
-?t.header:void 0)??e?.header??tn,keyPrefix:t?.prefix??e?.prefix??
+?t.header:void 0)??e?.header??td,keyPrefix:t?.prefix??e?.prefix??
 ?void 0:v.observedStatus)??f??v?.observedStatus??(v?.summaryDone?
 A DM with someone
 A December 2000 announcement, an October 2001 organizational memo, email signatures, and customer and organizational threads.
@@ -173,6 +183,7 @@ A client secret is required.
 A coding agent works in its own code channel. Add one to this workspace to start.
 A collection must have a reference to the core
 A color string given in the format 
+A comment was added
 A company-wide memo, internal email addressing, and customer and billing threads.
 A connector resource references an invalid auth token or an auth token that does not belong to you. Reconnect your account to fix this step.
 A connector source used in this step has been disabled by your workspace admin. Remove the restricted knowledge source to continue.
@@ -637,7 +648,6 @@ Add apps to this group DM
 Add as Channel Visitor
 Add as bookmark
 Add as tab
-Add at least one repo to continue.
 Add automation as member
 Add backup email
 Add body text
@@ -821,7 +831,6 @@ Add workspaces
 Add your AI agents and apps to Slack
 Add your Google domain
 Add your details to use this template as is. Or, add more steps to customize it.
-Add your dev env to continue.
 Add your existing tools to Slack
 Add your first skill
 Add your frontline teams
@@ -831,6 +840,7 @@ Add your sources first, and then you can test!
 Add your team
 Add your team to collaborate on cases
 Add your team to collaborate on leads
+Add your test org or workspace ID to continue.
 Add your whole team
 Add your workspace icon
 Add yourself as an agent manager
@@ -995,6 +1005,7 @@ All Contacts
 All Folders
 All List Views
 All MCP connectors
+All Memories
 All ModelObject subclasses need to implement get()
 All ModelObject subclasses need to implement type()
 All Salesforce Orgs
@@ -1254,7 +1265,6 @@ Any type
 Anyone here can message or mention it, and it signs in as you for all of them.
 Anyone here can message or mention it, and it signs in with your client ID and secret for all of them.
 Anyone here can message or mention it.
-Anyone in your entire organization
 Anyone in your workspace can DM it or @mention it.
 Anyone who can see a contact or lead can read the emails logged to it.
 Anyone with a link
@@ -1271,6 +1281,7 @@ Anything unanswered?
 Anytime they think a message needs a reply.
 Apache Conf
 Aperture priority
+App ACL channel hydration: saved channels not found
 App ACL channel hydration: transient failures, retry required
 App ACL group hydration dropped unresolvable ids
 App ACL member channel search cursor did not advance
@@ -1418,7 +1429,6 @@ Are you sure you want to discard this snippet permanently?
 Are you sure you want to disconnect?
 Are you sure you want to flag this channel content as inappropriate?
 Are you sure you want to flag this conversation content as inappropriate?
-Are you sure you want to leave?
 Are you sure you want to make this change?
 Are you sure you want to remove this form?
 Are you sure you want to remove this photo? People outside your organization will see your profile photo instead.
@@ -1489,6 +1499,7 @@ Ask for review
 Ask for the omniswitcher Slackbot mode switch hint after the search modal header reload
 Ask in thread
 Ask me later
+Ask one channel of an existing Software Factory to report in Factory v1 format
 Ask teammates to review a code task pull request, as the person
 Ask the Writing coach skill to polish my draft into a clear, on-voice version and summarize what changed.
 Ask whether the current user could give themselves edit access to a skill
@@ -2404,6 +2415,7 @@ Channel suggestions
 Channel suggestions collapsed
 Channel summary
 Channel tab name
+Channel to announce PRs in
 Channel type
 Channel variables from triggers are not allowed in this step. Please remove them to continue.
 Channel was updated (privacy, permissions or externally shared status changed)
@@ -2547,6 +2559,7 @@ Choose background
 Choose channels
 Choose channels for your recap
 Choose default skin tone
+Choose different access
 Choose how Slack signs in
 Choose how Slackbot helps everyone in this conversation.
 Choose how the target should be compared to the value, such as equals, contains, or does not equal.
@@ -2879,7 +2892,6 @@ Collaborate with your team and track your sales prospects as you move them from 
 Collaborate with your team on sales, support and marketing at no extra cost.
 Collaborate with your team on sales, support and marketing.
 Collaborating on a class project
-Collaboration illustration
 Collaborative lists
 Collaboratively track deals for new customer accounts.
 Collapse all files
@@ -3061,6 +3073,7 @@ Connect accounts
 Connect an account to continue
 Connect an agent to Slack by its URL. Slack works out how to talk to it, and you can try it before anyone else can use it.
 Connect an email account to import emails
+Connect an existing Software Factory to the Factory tab
 Connect an existing project
 Connect another org
 Connect app
@@ -3473,6 +3486,7 @@ Could not reconcile unread threads state
 Could not reconnect and resume ApiQ.
 Could not record fragment response CMCD data.
 Could not record impression
+Could not redirect creator to Slackbot
 Could not refetch channel sections
 Could not refresh your sandboxes. Try again.
 Could not reload the request after its cancel failed
@@ -3525,6 +3539,7 @@ Create FAQs for our sales training program
 Create FAQs for the launch of the new company website, including a timeline
 Create FAQs for the upcoming office move
 Create List
+Create My Factory
 Create New
 Create New Canvas
 Create New List
@@ -3831,6 +3846,7 @@ Data field error
 Data flow diagram data store
 Data hosting company
 Data hosting details
+Data loss prevention
 Data management
 Data not OK
 Data residency
@@ -4290,7 +4306,6 @@ Double-check this link
 Download CSV
 Download JSON
 Download Location
-Download SSB Full-Screen Modal
 Download already in progress
 Download cancelled
 Download chart data
@@ -4303,6 +4318,7 @@ Download location
 Download multiple files
 Download original
 Download table
+Download the Slack desktop app
 Download the Slack mobile app
 Download the mobile app
 Download the mobile app so you have access to your team from anywhere.
@@ -5074,7 +5090,6 @@ Explore Pro
 Explore Pro Features
 Explore SCIM
 Explore SSO
-Explore Slack Pro
 Explore Your Plan
 Explore all templates
 Explore canvas
@@ -5238,6 +5253,8 @@ Failed to fetch history for activity history
 Failed to fetch image.
 Failed to fetch inline video preview
 Failed to fetch markdown file
+Failed to fetch members to copy email addresses
+Failed to fetch members to copy names
 Failed to fetch more skills
 Failed to fetch or create a shared invite link.
 Failed to fetch org channels for app ACL
@@ -5972,6 +5989,7 @@ For 2 hours
 For an API that expects a word like Token before the key.
 For an API that reads its key from a header like X-Api-Key.
 For customer and client communication
+For each QA video, post kind 
 For example: Answer questions about our on-call rotation from the on-call canvas, and tag whoever is on call when something is urgent.
 For myself
 For questions or further assistance, reach out to us at
@@ -6065,6 +6083,7 @@ From a private conversation
 From another organization
 From channels to search, learn how Slack works from top to bottom.
 From huddles
+From now on, besides your usual work, report
 From our Help Center
 From someone
 From the last time GitHub answered
@@ -6720,6 +6739,7 @@ How this works
 How to Build a Successful Team (Published 2019)
 How to add the agent
 How to notify you
+How to work with the owner:
 HtmlSurfaceIframe: an edit started on text other than the last pick
 HtmlSurfaceIframe: app-ui invoke rate limit exceeded, dropping
 HtmlSurfaceIframe: comment pin add ceiling reached, ignoring
@@ -7131,6 +7151,7 @@ Invalid data URL
 Invalid device list detected - Native Device API call on empty devices group experiment enabled
 Invalid direction 
 Invalid entity id
+Invalid entry
 Invalid existing canvas ID format
 Invalid extension access syntax
 Invalid file
@@ -8371,6 +8392,7 @@ Manage Agentforce
 Manage Agents
 Manage Audit Logs
 Manage Connectors
+Manage DLP
 Manage Guest Channels
 Manage Permissions
 Manage Plan
@@ -8404,6 +8426,7 @@ Manage connected accounts
 Manage connection
 Manage connections
 Manage contacts and close deals faster.
+Manage content
 Manage deals right where you work.
 Manage drafts
 Manage email connection
@@ -8689,6 +8712,7 @@ Members on record
 Members will be able to reply and react
 Members will be able to share messages and download files from this channel.
 Memoized component that skips re-renders if props are the same
+Memory canvas
 Memory deleted
 Memory removed
 Memory updated
@@ -9421,6 +9445,7 @@ No canvases yet
 No caret for control insertion
 No change
 No changes to save
+No changes.
 No channel ID or active huddle
 No channel found yet. TEXT-MODE?
 No channel id given
@@ -9545,6 +9570,7 @@ No meetings today
 No members found
 No members to assign to this permission
 No membership data in this date range
+No memories yet
 No merge conflicts
 No message preview available
 No message results found, Try other related matches
@@ -9784,7 +9810,6 @@ Not cloning input audio tracks to output, do not have media streams ready
 Not completed
 Not confirmed in the summary.
 Not connected
-Not connected yet. Try again.
 Not custom files
 Not defined
 Not done
@@ -10510,6 +10535,7 @@ Owns this surface
 PDF file icon
 POST response
 PR Review Manager
+PR Review Manager channel
 PR blocked
 PR closed
 PR draft
@@ -10530,7 +10556,6 @@ Paginated thread comments fetch timed out
 Pagination controls
 Pagination for the audit table
 Paid Plan Benefits
-Paid benefits link
 Paid features
 Paid with free trial
 Palatino Linotype
@@ -10694,6 +10719,8 @@ Physical gas supply
 Pick a 30-minute slot that works best for you, and come chat with our research team about how you use CRM features in Slack.
 Pick a DMs row click
 Pick a channel before inviting Single-Channel Guests.
+Pick a channel for each role to continue.
+Pick a different channel for each role to continue.
 Pick a different default avatar.
 Pick a look
 Pick a random default avatar. The current avatar will be replaced.
@@ -10833,6 +10860,7 @@ Position path
 Possible activity and updates to log to sales records, based on conversations that have happened in Slack.
 Post Email
 Post a Replay card image to a conversation as the person sharing it
+Post a factory snapshot now.
 Post and invite
 Post each review result as a thread reply
 Post messages, add members, collect information with a canvas, or browse the full library of steps to optimize your Salesforce channel.
@@ -11148,6 +11176,7 @@ Put your pen to paper, or get a fast first draft:
 Putting together your action plan
 Q4 Revenue Forecast 2026
 QA Manager
+QA Manager channel
 QA environment
 QA needs a test org with history to record the empty state.
 QA test org
@@ -11922,6 +11951,8 @@ Request to Add
 Request to Join
 Request to join a workspace
 Request was cancelled
+Requested access
+Requested apps filter team changed
 Requested apps next page unavailable
 Requested apps received
 Requested apps row target set
@@ -12093,9 +12124,9 @@ Review opportunities with past close dates
 Review permissions for this template
 Review request
 Review requested
+Review requests
 Review results go in the daily summary instead of their own messages.
 Review results in threads
-Review rotation
 Review summary
 Review text changes before applying them to an attached window.
 Review the channel resources
@@ -12500,6 +12531,7 @@ Search folders
 Search for 
 Search for Salesforce records (DM-only)
 Search for Salesforce records to power full page search
+Search for a channel
 Search for a channel or person
 Search for a contact
 Search for a list by name
@@ -12580,6 +12612,7 @@ Search workspaces
 Search workspaces by name
 Search your history
 Search your skills
+Search your tasks
 Search: all work objects modules sort changed
 Searcher must be instantiated with a team id
 Searches and upserts full channels and returns their accompanying previews
@@ -12800,6 +12833,7 @@ Self-healed corrupted Activity view state: list not in Primary under list-in-pri
 Self-healed corrupted view state: AiApp split view id is not a channel id
 Self-update received
 Self-view hidden
+Send Again
 Send Anyway
 Send As Is
 Send DM as email
@@ -12988,6 +13022,7 @@ Set a list of fetched available admin Salesforce orgs in the redux state.
 Set a list of successfully fetched available user Salesforce orgs in the redux state.
 Set a name
 Set a notification schedule
+Set a recurring wake to check on the factory every hour.
 Set a reminder
 Set a status
 Set a window
@@ -14384,7 +14419,6 @@ Steven P. South
 Still listening.
 Still recording
 Still sending. Your draft is saved here.
-Still signing in? Finish in the other tab, or try again.
 Still waiting for Slackbot. Your message is saved here.
 Stock chart sharing unavailable
 Stock chart upload unavailable
@@ -14702,6 +14736,7 @@ Target not in this graph mgr!
 Target ref is defined but not hydrated
 Target section is deleted
 Task Manager
+Task Manager channel
 Task actions
 Task created successfully.
 Task deleted
@@ -15285,7 +15320,6 @@ This is a dummy coachmark for testing delayed delivery.
 This is a message from a private conversation
 This is a paid feature, available with an upgrade
 This is a paid feature, available with your free trial
-This is a sample factory with made-up data.
 This is an internal app. It has no description.
 This is how Slack talks to the agent now. Change what you need, then try it.
 This is how people see the agent in Slack. Changes apply as soon as you save.
@@ -15541,6 +15575,7 @@ Title card
 Title view
 To add people to a private channel, invite them separately from apps and user groups.
 To add them to more channels, send a request to your admin to upgrade them to a Multi-Channel Guest.
+To approve, use the requested access. You can change access after you approve.
 To attach the window in front without dragging, press A.
 To change how Slack signs in, remove the agent and add it again.
 To check them now, paste an access token under Try the agent.
@@ -16442,6 +16477,7 @@ Upgrade to a paid plan to maintain a record of every conversation and decision.
 Upgrade to a paid plan to unlock templates that help your team work smarter, together.
 Upgrade to add more apps
 Upgrade to continue this conversation with Slackbot.
+Upgrade to join this channel
 Upgrade to keep Pro features
 Upgrade to keep access to:
 Upgrade to manage sales in Slack
@@ -16538,6 +16574,7 @@ Use the Meeting prep skill to prep me for my next meeting with attendees, contex
 Use the arrow keys to move between items, and Enter to ask about one.
 Use the arrow keys to move through the values.
 Use the canvas to write your own skill instructions
+Use the requested access
 Use the suppressErrors option to suppress these errors
 Use this huddle
 Use this message as a jumping off point for a huddle.
@@ -16615,7 +16652,6 @@ VIP notifications
 VIP unreads
 Validate stock candidates without fetching quotes
 Validate that the locale we are loading into is valid
-Validates an A2A Agent Card URL and returns a preview of the agent without publishing it
 Validation errors
 Validation failed.
 Validations passed in much be an object defining all param validations
@@ -16894,7 +16930,6 @@ Voice connected
 Voice conversation failed
 Voice focus device transformer not initialized, triggering full setup for swap
 Voice focus started after the swap timed out
-Voice focus swap did not land, restarting the previous device
 Voice focus swap did not produce a device, audio will continue without noise suppression
 Voice focus swap failed, audio will continue without noise suppression
 Voice focus swap superseded after startAudioInput
@@ -17202,7 +17237,6 @@ Who should get it?
 Whoops! Template names cannot have emojis.
 Whoops! That name is reserved.
 Whoops! Workflow names cannot have emojis.
-Whose work the factory follows
 Why are you flagging this?
 Why do you need it?
 Why it started
@@ -17272,7 +17306,7 @@ Work object search: sort changed
 Work objects results threw an error while loading
 Work objects results timed out
 Work on record
-Work out which actions a Replay deck can offer
+Work out where a Replay deck can send someone to connect apps
 Work securely with external organizations
 Work with Slackbot
 Work with customers
@@ -17424,6 +17458,7 @@ You can also copy a link to this section. To share, paste it in any channel or c
 You can also copy a link to this shortcut. To share, paste it in any channel or conversation.
 You can also press F7 to turn this on or off
 You can always skip muting for now and make changes later.
+You can change this after you approve.
 You can change this anytime in admin settings.
 You can change this setting in Preferences.
 You can choose which Gmail address you want Slack to access in order to bring emails into this channel.
@@ -17484,6 +17519,7 @@ You left this empty, so Slackbot leaves it out.
 You look nice today
 You made it
 You marked this as important.
+You may approve PRs that pass your review.
 You may be screensharing in another app. Try closing other apps or restarting Slack.
 You may lose access to past decisions, important links, and key context.
 You may want to try adjusting search criteria.
@@ -17903,6 +17939,7 @@ t been checked yet were left out.
 t check whether this agent is already connected. Try again.
 t connect this agent. Try again.
 t describe what Glendale buys or sells beyond the ISDA. Its City Council had approved entering into financial transactions and an ISDA with Enron (reported October 8, 2001).
+t edit or delete earlier update messages; post a new one.
 t fully parsed.
 t have any narration.
 t have any responses yet. When responses come in, you can download them here.
