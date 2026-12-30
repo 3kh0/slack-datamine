@@ -244,7 +244,11 @@ about_page_security.1d30108: Uses token rotation
 about_page_security.44ac545: Vulnerability disclosure program URL
 about_page_security.7528fba: Vulnerability disclosure program covers Slack app
 about_page_security.5397e05: Yes
+access_limited.6934343: <strong>Your current network has blocked this workspace.</strong> Your current network will only allow you to access certain Slack workspaces (usually, just the ones you use for work). To get connected, change networks and <a>try again</a>.
+access_limited.a0fded3: To get connected, change networks and try again.
 access_limited.cef2fe0: Try Again
+access_limited.34ac7fd: Your current network has blocked this workspace.
+access_limited.5774fbf: Your current network will only allow you to access certain Slack workspaces (usually, just the ones you use for work).
 activate_solution_gallery.44b972e: Canvas template
 activate_solution_gallery.1e67887: Examine {content}
 activate_solution_gallery.9b69a35: Invitations
@@ -2339,6 +2343,8 @@ assistant.5079520: Browse {categoryLabel} prompts
 assistant.5b992f7: Call moved to {corner} corner
 assistant.99504f7: Call with Slackbot
 assistant.6203754: Call with Slackbot in {workspace}
+assistant.62f94e7: Call with {name}
+assistant.ecb73ce: Call with {name} in {workspace}
 assistant.e0ad844: Can you check my calendar?
 assistant.3cbea5f: Can you create documents for me?
 assistant.032ecd6: Can you set reminders?
@@ -2835,6 +2841,7 @@ assistant.ea252ca: The late shift has its own kind of magic.
 assistant.30c174d: The message format is invalid. Please try again.
 assistant.253c6f8: The selected channel could not be found.
 assistant.9d54d5a: The text version of your conversation with Slackbot will appear here.
+assistant.79b1ac7: The voice couldn’t be played.
 assistant.821bd64: There was an issue summarizing this file. This may be because of the format, or because it’s password protected.
 assistant.a60d9c9: Thinking…
 assistant.160f880: This answer content is no longer valid. Try generating a new answer.
@@ -2867,6 +2874,7 @@ assistant.70d408b: Try Slackbot voice mode
 assistant.491b5de: Try Voice Mode
 assistant.3f79fc2: Try adding channels you like to keep tabs on to your Slack AI recap to automatically get a daily summary.
 assistant.042c862: Try again
+assistant.a1c41c4: Try voice mode
 assistant.e45aeae: Unavailable memory
 assistant.20d0248: Unmute All
 assistant.6584e89: Unmute channel
@@ -2887,6 +2895,7 @@ assistant.1fb5ada: Use the Meeting prep skill to prep me for my next meeting wit
 assistant.b7814b1: View AI Terms and Conditions
 assistant.cd83a0e: View full summary
 assistant.6a610bf: View summary
+assistant.3091c84: Voice
 assistant.43a05e8: Voice call failed. Try again.
 assistant.c5734de: Voice calls aren’t supported in this browser.
 assistant.2dd6967: Voice conversation failed
@@ -2975,7 +2984,10 @@ assistant.4130638: {formattedUserCount} users
 assistant.fc3d938: {header} of thread in {channelDisplayName}
 assistant.1c8fd45: {header} of {channelDisplayName}
 assistant.05d24b0: {messageCount, plural, =1 {# message} other {# messages}}
+assistant.7bc96fe: {name} ended voice mode
 assistant.a25757b: {name} is listening
+assistant.50461aa: {name} is speaking
+assistant.4b02b27: {name} uses AI and can make mistakes.
 assistant.3434aa8: {numChannels, plural, =1 {# Channel} other {# Channels}} added
 assistant.7dfcf49: {numChannels, plural, =1 {# selected channel} other {# selected channels}} 
 assistant.f4bf5d2: {numDigestedChannels, plural, =1 {Your recap channel had new messages from {dateRange}} other {All # of your recap channels had new messages from {dateRange}}}
@@ -6210,6 +6222,7 @@ client.5d7024a: Workflow Editor
 client.825ce9e: Workflows
 client.eff15f6: Workflows managed by you
 client.47b649e: You don’t have permission to start a huddle. You can use /huddle to join an active huddle.
+client.003c810: You have been removed from <strong>{team_name}</strong>.
 client.289f364: Your workflow templates
 client.40b10c0: {appName} App
 client.fd49d0d: {groupName} User Group
@@ -6220,6 +6233,7 @@ client-v2.90e40d5: Get started
 client-v2.04e7217: See what you can do
 client_error_screens.cce7155: Reload
 client_error_screens.34b1507: Reload Slack
+client_error_screens.34ac7fd: Your current network has blocked this workspace.
 cmd_handlers.ae237f2: *{agent_name}* can be added in Channel Settings.
 cmd_handlers.8ebc66c: *{agent_name}* can be removed in Channel Settings.
 cmd_handlers.ee6c628: *{cmd}* can only invite a user to a single channel.
@@ -7954,6 +7968,7 @@ custom_agents.4e5ea00: An admin needs to install it.
 custom_agents.82f24a4: Building it took too long.
 custom_agents.7cc766c: Building…
 custom_agents.71bd8bc: Couldn’t load your custom agents
+custom_agents.1e8f3e2: Custom agent test channel
 custom_agents.0d7d3eb: Custom agents
 custom_agents.5ce01b0: Custom agents aren’t available
 custom_agents.09fef5d: Failed
@@ -7969,9 +7984,11 @@ custom_agents.f261ff7: Status unavailable
 custom_agents.640ab2b: Test
 custom_agents.8534705: Test channel failed
 custom_agents.38e9094: Test {agentName} in its test channel
+custom_agents.cd09814: This channel is for testing a custom agent. Until it’s shipped, only the person who made it can use it.
 custom_agents.cef2fe0: Try Again
 custom_agents.0a1ea52: Waiting for approval
 custom_agents.d1b4ec4: Your workspace has reached its app limit.
+custom_agents.a254cd6: {agentName} is ready to test. Only you can use it until you ship it.
 custom_emoji_list.f3c048f: Add Pack
 custom_emoji_list.da7c5c4: Add custom emoji
 custom_emoji_list.826b910: Add emoji
@@ -12540,7 +12557,6 @@ huddles.5bd0cee: talk with a teammate, or <a>start a free trial</a> to meet with
 huddles.2406541: talk with a teammate, or <a>upgrade</a> to meet with the whole team.
 huddles.e72328e: the meeting notes
 huddles.03ae5c0: this conversation
-huddles.4374aae: to
 huddles.ff03f70: unknown-channel
 huddles.8af56de: you
 huddles.cab0a89: { visibleNamesString } and{ truncatedCount, plural, =1 { # other } other { # others }}
@@ -13609,7 +13625,6 @@ lists.859bbf5: Attach a list
 lists.0c431f4: Attach file
 lists.805137f: Attach or drop a file
 lists.67fbdff: Aubergine
-lists.d4dcc59: Auto-close old channels according to certain rules
 lists.c8f3b83: Available workflows
 lists.b52b36b: Back
 lists.74f3969: Before
@@ -18359,7 +18374,6 @@ prefs.0050de5: You’ve reached the maximum number of workspaces that can be sho
 prefs.9b3cbed: Zoom
 prefs.c7ba743: handy keyboard shortcuts
 prefs.a20bf93: mobile device notifications
-prefs.4374aae: to
 prefs.eefa363: {font} (Default)
 prefs.063ebf7: {font} (System)
 prefs.18f628e: {name}
@@ -21265,7 +21279,6 @@ search.88fc77e: multiple
 search.db3d405: on
 search.ab3ccc8: people
 search.c91e11a: threads
-search.4374aae: to
 search.2dd2bed: today
 search.50d8b4a: unknown
 search.6d8cf9b: view full search
@@ -22682,6 +22695,7 @@ singer.4bba5a7: 15 minutes before
 singer.2046e49: 2 hours
 singer.31bbe88: 30 minutes
 singer.c777f20: 5 minutes before
+singer.15da568: :s.type,interactive:!1,children:(0,i.jsx)(ListSeparator,{})},n);if(
 singer.663a03a: <line>Join {app}</line> <more>& start assistant</more>
 singer.e994d95: <name>Ask Slackbot</name> <typed>“{query}”</typed>
 singer.9db046b: A draft for {name}
